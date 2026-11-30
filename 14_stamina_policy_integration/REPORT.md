@@ -229,3 +229,14 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 ```
 
 [실행 기록](results/runs/20261130-tactics-comparison-codex/RUN.json)
+
+#### 같은 비용 가중치에서의 정책 비교
+
+학습 전이와 고정 상대에서 각 비용 모형의 무가중 정책을 기준으로, 자기 비용 가중치 0.0002를 적용한 정책의 차이를 계산했다.
+
+| 비용 모형 | 자연 승리 가치 변화 | 자기 비용 변화 | 상대 비용 변화 |
+| --- | ---: | ---: | ---: |
+| M0_v2 | −0.209%p | −24.59 J/kg | −33.31 J/kg |
+| M3_v2 | −0.207%p | −25.58 J/kg | −36.01 J/kg |
+
+이 표는 기존 교차 대전·착지 오차 시험과 함께 학습 전이에서 수행한 보완 분석이다. 시험 전이로 재평가한 후속 Bellman 실험은 동결 정책과 평가 시작점이 따로 정의되어 있으므로 각 실행의 비교 범위에 맞추어 해석한다. [기존 가중치별 결과](results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv)
