@@ -1,0 +1,67 @@
+{
+  "timing": {
+    "development_rallies_with_eligible_strokes": 4145,
+    "rally_seconds_dev_median": 7.699999999999818,
+    "earlier_two_seconds_dev_quantiles": [
+      1.5,
+      1.7666666666668789,
+      2.1000000000000227
+    ],
+    "dev_fraction_with_entire_prior_window": {
+      "5": 0.610365509265485,
+      "10": 0.3082488367714693,
+      "20": 0.08006777655254027
+    }
+  },
+  "source": {
+    "rallies": 6044,
+    "reliable_same_set_gaps": 3067,
+    "incoming_under_point2_s": 56,
+    "incoming_over_10_s": 0,
+    "invalid_positions_or_cost_fallback": 37,
+    "eligible_terminal_raw_checks": {
+      "raw_found": 5091,
+      "raw_reason_agrees": 5091,
+      "raw_outcome_agrees": 5091
+    },
+    "raw_post_rally_score_changes_checked_and_agreed": [
+      7325,
+      7309
+    ],
+    "strokes": 65133,
+    "missing_winner_rallies": 11,
+    "score_missing": 480,
+    "sets_per_inferred_fps": {
+      "30": 177,
+      "25": 46
+    },
+    "sets_unverified_fps": 0,
+    "clock_regression_quantiles": [
+      24.992018956154784,
+      24.999288081510507,
+      29.999625503471812,
+      30.00284824139886,
+      30.005033730827112
+    ],
+    "legacy_fps": true,
+    "raw_terminal_disagreements": 0,
+    "dataset_match_counts": {
+      "external": {
+        "ShuttleSet": 2,
+        "ShuttleSet22": 1
+      },
+      "test": {
+        "ShuttleSet": 9,
+        "ShuttleSet22": 6
+      },
+      "train": {
+        "ShuttleSet": 27,
+        "ShuttleSet22": 35
+      },
+      "validation": {
+        "ShuttleSet": 6,
+        "ShuttleSet22": 8
+      }
+    }
+  }
+}
