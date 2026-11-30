@@ -1,0 +1,31 @@
+{
+  "status": "completed",
+  "run_id": "20261201-bellman-report-v1",
+  "seed": 20261201,
+  "verified_inputs_outputs": {
+    "20261201-bellman-natural-end-v1": [
+      5,
+      32
+    ],
+    "20261201-bellman-later-hits-v1": [
+      3,
+      16
+    ],
+    "20261201-bellman-logged-shot-v2": [
+      2,
+      16
+    ]
+  },
+  "saved_action_pairs": 19572,
+  "inputs": {
+    "outputs\\bellman_natural_end\\runs\\20261201-bellman-natural-end-v1\\RUN.json": "a47f8c799d85c05123da6215bbcb7f8b050925108736c5f6f70a785075eb6284",
+    "outputs\\bellman_natural_end\\runs\\20261201-bellman-later-hits-v1\\RUN.json": "0c6ba0e2ff7cbf73e49b9591c2290a99ac4b58ef28e81037a5f124ba896109ff",
+    "outputs\\bellman_natural_end\\runs\\20261201-bellman-logged-shot-v2\\RUN.json": "98c868fc984742b27c9dbce3bacd5236ae3de99ab02323894b4e35e94e3b0263",
+    "experiments\\bellman_natural_end\\summarize.py": "ea8aa7f27a33618c62869db6176c982b4e676febec43a1e198a28d0507ac7501"
+  },
+  "outputs": {
+    "comparison.png": "457f2a677bf4c8987ea919b5b6526a4e74fc31aed43fb08a98cc993bf0414c55",
+    "movement_only.csv": "b92d11afc12b85d6f83c002576a7f3a827e49fbd9349720d54f575f6be4825b5",
+    "support_sensitivity.csv": "e1cb19d137589dc3156df0676b955f10b330cec3f5379ec7cbe5ae175b025224"
+  }
+}

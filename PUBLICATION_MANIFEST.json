@@ -6057,6 +6057,46 @@
       "sha256": "b2b64ed61d64f2e9669e55fe8a70b1d1d5a33089f098fdd8726cd2ad5d486f09"
     },
     {
+      "path": "14_stamina_policy_integration/code/experiments/bellman_natural_end/late.py",
+      "bytes": 4862,
+      "sha256": "b1b693becf9019ad24bc8eb195e22f4a1191fe6a960fef774fd23947f2fc78a9"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/bellman_natural_end/logged.py",
+      "bytes": 7088,
+      "sha256": "4034135626a1119f421b2fc90de34fe5302bdc76f730b6e2cd05dd3ffaae0031"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/bellman_natural_end/PROTOCOL.md",
+      "bytes": 1645,
+      "sha256": "a01cb8c317e6a9ff11cb5fd9b9249034eca936b3c016247ff82dc5d5c48d4b0f"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/bellman_natural_end/run.py",
+      "bytes": 21395,
+      "sha256": "008e82dd4ef7171dd85407588edc0e8899ee6435d170c87c65ea2410b065f194"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/bellman_natural_end/solver.py",
+      "bytes": 3754,
+      "sha256": "6706f9ad2e3665ed1a11381264bdd2135eb474f8ea8ceb8a794e8c99c3558dcd"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/bellman_natural_end/summarize.py",
+      "bytes": 9203,
+      "sha256": "61bc9427ff02f3caf0e1c5845a1a7bc237633664eebac226e6f8992894cafbb0"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/bellman_natural_end/test_logged.py",
+      "bytes": 925,
+      "sha256": "d2540d8860c42b304df9bb4c9376bac90bab25e31745eafdabed23919c314900"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/bellman_natural_end/test_solver.py",
+      "bytes": 986,
+      "sha256": "2572a27fcd6a3703bc72c2464f46b4c7ea333d0f69db1f947400824ef215a54f"
+    },
+    {
       "path": "14_stamina_policy_integration/code/src/ledger.py",
       "bytes": 21877,
       "sha256": "af66df5bcdb83bebd1f676678d7c0cab120d5099a226bced26d2673fda532e1c"
@@ -6187,9 +6227,14 @@
       "sha256": "db04a1e6fabed75595e9333e12091425cfd6ede336961d1546b733a86209339a"
     },
     {
+      "path": "14_stamina_policy_integration/natural_end.md",
+      "bytes": 9905,
+      "sha256": "9b8c507daf9127f1aaad3bb38d0065f2c563faf70901dcff917e848c27b96e66"
+    },
+    {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 31669,
-      "sha256": "6aa3cee2ec922a0a5ed7cedf248aeeeec8de905516867526643bd72fee793efa"
+      "bytes": 32326,
+      "sha256": "f454258f9cc76de4a5972bee6fe8021ffb5f07f29aed84734c5a612a3f12d3d3"
     },
     {
       "path": "14_stamina_policy_integration/results/runs/20261125-frozen-rollout-equivalence-codex/config.json",
@@ -10167,6 +10212,111 @@
       "sha256": "b6a7e426b9df4cb9f19717a6fc4ebfc0579bc59295a59c2d2ca29a9af3042e1b"
     },
     {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-later-hits-v1/hard_grid_check.csv",
+      "bytes": 844,
+      "sha256": "c0748ff0b0246051eb07d58f952587be86dd07e472483a86f06b73b48b0ff95e"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-later-hits-v1/later_actions.parquet",
+      "bytes": 1076990,
+      "sha256": "259714bb0bb9bcb7ac07bf5c41e76aea9ff057e37a44c86152771b641ceddcbb"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-later-hits-v1/later_summary.csv",
+      "bytes": 18640,
+      "sha256": "b360d08ff2a2d620033d2a53c9bdd8067663fa80438fa9883bf3620425ea97eb"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-later-hits-v1/RUN.json",
+      "bytes": 4934,
+      "sha256": "a2c520b3239b86dee423b5572563fe649b7a383208450db6f359804528f7cceb"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-later-hits-v1/source_run.json",
+      "bytes": 3178,
+      "sha256": "0c6ba0e2ff7cbf73e49b9591c2290a99ac4b58ef28e81037a5f124ba896109ff"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-logged-shot-v2/logged_scores.parquet",
+      "bytes": 205724,
+      "sha256": "75fef0c759845fe5175a7c6b21e9332234b2689d10a4be22c33676b6fb7a0ce1"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-logged-shot-v2/logged_summary.csv",
+      "bytes": 6507,
+      "sha256": "2eb96b1931c6ce56be22c0d8c56ce7da850e63fff998d5ad50f370e4c55a3310"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-logged-shot-v2/RUN.json",
+      "bytes": 4767,
+      "sha256": "99a8be561ae654553b1439a6c75b711b8ea30981458fb8a9b8f6d765bc21155f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-logged-shot-v2/source_run.json",
+      "bytes": 3011,
+      "sha256": "98c868fc984742b27c9dbce3bacd5236ae3de99ab02323894b4e35e94e3b0263"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-natural-end-v1/cost_frontier.csv",
+      "bytes": 11462,
+      "sha256": "1efbec5d1e56537fe4461e8948dc343efcb3e29796c41d8f1c1470b69d761715"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-natural-end-v1/first_actions.parquet",
+      "bytes": 797753,
+      "sha256": "4b89d83d229b9b62fc6d112a5475b7512feb17b306555b7f86adb50c336a40be"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-natural-end-v1/RUN.json",
+      "bytes": 8176,
+      "sha256": "52cd0ac5e72adcc3c5144f1777e52053c5741c8f84ac27c21b0cad0e9d8917da"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-natural-end-v1/sensitivity.csv",
+      "bytes": 504,
+      "sha256": "5c6e04e32422b20de45de77ec98fff81ba0951e866dda30dc99f4c78d9d13362"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-natural-end-v1/solver_checks.csv",
+      "bytes": 2234,
+      "sha256": "76a92ca8559eee73ec408ce0d1409e461a752b77349f17d12e275790f0b54025"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-natural-end-v1/source_run.json",
+      "bytes": 5982,
+      "sha256": "a47f8c799d85c05123da6215bbcb7f8b050925108736c5f6f70a785075eb6284"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-natural-end-v1/summary.csv",
+      "bytes": 28737,
+      "sha256": "6933ba88b79d497216ced01cb0d57478fdba1ea4ef9d6f8248449ef573cc0c34"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-report-v1/comparison.png",
+      "bytes": 147477,
+      "sha256": "457f2a677bf4c8987ea919b5b6526a4e74fc31aed43fb08a98cc993bf0414c55"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-report-v1/movement_only.csv",
+      "bytes": 857,
+      "sha256": "b92d11afc12b85d6f83c002576a7f3a827e49fbd9349720d54f575f6be4825b5"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-report-v1/RUN.json",
+      "bytes": 2579,
+      "sha256": "775c27e3da986cbe81708898871d8747744c115dd22979845456570f196cd220"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-report-v1/source_run.json",
+      "bytes": 1283,
+      "sha256": "2ae821bb1e5ef6f86ad19464ee7485b868fcd761d01dabe6e2bc5f21b1e47a00"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-bellman-report-v1/support_sensitivity.csv",
+      "bytes": 2003,
+      "sha256": "e1cb19d137589dc3156df0676b955f10b330cec3f5379ec7cbe5ae175b025224"
+    },
+    {
       "path": "AGENTS.md",
       "bytes": 4605,
       "sha256": "0ce2627da4c793966340b27b936a53e39f40f3808064ab0072f5aeeaba3f1de8"
@@ -10237,5 +10387,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 1795519972
+  "uploaded_content_bytes": 1797914034
 }

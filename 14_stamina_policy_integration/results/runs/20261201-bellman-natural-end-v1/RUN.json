@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "run_id": "20261201-bellman-natural-end-v1",
+  "status": "completed",
+  "code_commit": "18bbaeec0c1151f3b075dc1f309498f9e9f94942",
+  "command": "python -B 14_stamina_policy_integration/code/experiments/bellman_natural_end/run.py <new-id>",
+  "seed": 20261201,
+  "environment": {
+    "original": {
+      "python": "3.13.5"
+    }
+  },
+  "inputs": [
+    {
+      "path": "experiments/bellman_natural_end/PROTOCOL.md",
+      "sha256": "a01cb8c317e6a9ff11cb5fd9b9249034eca936b3c016247ff82dc5d5c48d4b0f"
+    },
+    {
+      "path": "experiments/bellman_natural_end/run.py",
+      "sha256": "76c18a03c1de291f3debe8e7529a48ba55db48e0b33c441208c0694d3dce6ef5"
+    },
+    {
+      "path": "experiments/bellman_natural_end/solver.py",
+      "sha256": "95db21bc5080173a732c9724d5b410d6804ad292e8846250fb8aea8492bc083d"
+    },
+    {
+      "path": "github_publish/.runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
+      "sha256": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277"
+    },
+    {
+      "path": "github_publish/.runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/costs.npz",
+      "sha256": "22deb9d2c71fecc9ed616dc129f1905ff976200d7692930d4a8c1e6dba414af1"
+    },
+    {
+      "path": "github_publish/.runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/common_mask.npy",
+      "sha256": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277"
+    },
+    {
+      "path": "github_publish/.runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/costs.npz",
+      "sha256": "bcfb856d5dc2406d249477e270d27fdf0c67a5e92f1055d7b61b3e228009626e"
+    },
+    {
+      "path": "github_publish/.runtime/outputs/fatigue_terminal/baseline_train.npz",
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db"
+    },
+    {
+      "path": "github_publish/.runtime/src/budget_cql_contract.py",
+      "sha256": "e25582770cc887a38848aaee4d22c211848b389de7f22081bae551eef955000e"
+    },
+    {
+      "path": "github_publish/.runtime/src/budget_policy_comparison.py",
+      "sha256": "b0ea696149c547b0a9965286ab276b5a9977ab254236c88cecfa1c6024acb4e4"
+    },
+    {
+      "path": "github_publish/.runtime/src/energy_strategy.py",
+      "sha256": "9913e0ad0366a67c75d97acd92e7cded3ca0ad5ab745f240634f6958e6b07ef8"
+    },
+    {
+      "path": "github_publish/.runtime/src/estimate_markov_q.py",
+      "sha256": "a67abb264412de34aa388e0b248d904abf06e0ea03ca04cd5c0db2f50daba0d2"
+    },
+    {
+      "path": "github_publish/.runtime/src/estimate_parity_markov.py",
+      "sha256": "d12aaa466c38e903fd861e02a071be58e33519978d2fa81b8b6d7677ed8849a8"
+    },
+    {
+      "path": "github_publish/.runtime/src/fatigue_baseline.py",
+      "sha256": "209a80428ae8bbad53230f029023a2e95c1514c911f5087208fe044121e9afd1"
+    },
+    {
+      "path": "github_publish/.runtime/src/ledger.py",
+      "sha256": "af66df5bcdb83bebd1f676678d7c0cab120d5099a226bced26d2673fda532e1c"
+    },
+    {
+      "path": "github_publish/.runtime/src/research_frontier.py",
+      "sha256": "3c4c4bdd948d85b11acad00e29d2d06c478185d86e7d1f1bcf0612d25e1c4487"
+    },
+    {
+      "path": "github_publish/.runtime/src/stamina_bellman.py",
+      "sha256": "ae3efb6ea6a61bc2668267df5dff41ccd265e996e694f3cf8ba58beffe7ae401"
+    },
+    {
+      "path": "github_publish/.runtime/src/stamina_bellman_validate.py",
+      "sha256": "e099e9ee1625cecca2eed43d39eecfa5fa410f6f9f3fe1faa54331147efc4cc7"
+    },
+    {
+      "path": "github_publish/.runtime/src/stamina_environment.py",
+      "sha256": "d503e9384c3a02d736f379cc37b9abd8f0854996783d4efad535faa07e5d35e5"
+    },
+    {
+      "path": "github_publish/01_data_16zone/results/splits/test.csv",
+      "sha256": "ced8a328b9d66c382cea434a2471f76a184a1859407569feb6d31d1b25ff411c"
+    },
+    {
+      "path": "github_publish/01_data_16zone/results/splits/train.csv",
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path": "github_publish/01_data_16zone/results/splits/validation.csv",
+      "sha256": "36297a5ca55d0481e286386b7fa7f0755cf7d6693b49b43952f7cd4ad720c7b3"
+    },
+    {
+      "path": "github_publish/03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/dataset_contract.json",
+      "sha256": "fb1dc595e4c5b490eff4d2247a7578dce0bc5d74d21193949f9ad6d9ba37694c"
+    },
+    {
+      "path": "github_publish/03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/dataset_contract.json",
+      "sha256": "31a8e6e3d4d713b0aea859e99b79cad7f36bd10521608a07b7748a96af0d474f"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M0_v2.parquet",
+      "sha256": "611808b619d69560cf1a9a5aa60500c88768be75e41c14a155cd54dc547b8fa0"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M3_v2.parquet",
+      "sha256": "0f82a7016bace6703007ac7011c4383db4837264f026f9bec8b4cc4083dd2dad"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/shot_costs.csv",
+      "sha256": "9b4f1a9cebd91c890127d8cf27eb1df7a37b9103118aed47e80ae575ae501796"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/terminal_lookup.parquet",
+      "sha256": "737ee318e40f08ffbc792980fbac915b6b4370461d96c1542cc85259702a2987"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/coefficients.csv",
+      "sha256": "186c0b31e26a9ca89f62cdb70ad1eab6e0a2db83845fd826cd75e07f9d9e5dd5"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/config.json",
+      "sha256": "b12bdbd7100ca054dcbb830a736759ed6377c0799dec9e2b56647592f2bbe588"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/pre_shot_load.parquet",
+      "sha256": "cee56e60dabc045ec38d5f1b6c0c312fc247194b043481d8ba58dc3dbb5fbaee"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/RUN.json",
+      "sha256": "2e9dbf2fd43c85dc117e2978158a29fda43d558c0629852c8bcd7bdc5ccf9f65"
+    }
+  ],
+  "config": {
+    "path": "source_run.json",
+    "sha256": "a47f8c799d85c05123da6215bbcb7f8b050925108736c5f6f70a785075eb6284"
+  },
+  "split": "62 train and 15 test matches (Bellman/archived evaluation); 76 development, 15 previously held-out and 3 group-stage matches (stroke prediction).",
+  "metrics": {
+    "cost_frontier.csv": "See cost_frontier.csv",
+    "sensitivity.csv": "See sensitivity.csv",
+    "solver_checks.csv": "See solver_checks.csv",
+    "summary.csv": "See summary.csv"
+  },
+  "outputs": [
+    {
+      "path": "cost_frontier.csv",
+      "sha256": "1efbec5d1e56537fe4461e8948dc343efcb3e29796c41d8f1c1470b69d761715"
+    },
+    {
+      "path": "first_actions.parquet",
+      "sha256": "4b89d83d229b9b62fc6d112a5475b7512feb17b306555b7f86adb50c336a40be"
+    },
+    {
+      "path": "sensitivity.csv",
+      "sha256": "5c6e04e32422b20de45de77ec98fff81ba0951e866dda30dc99f4c78d9d13362"
+    },
+    {
+      "path": "solver_checks.csv",
+      "sha256": "76a92ca8559eee73ec408ce0d1409e461a752b77349f17d12e275790f0b54025"
+    },
+    {
+      "path": "source_run.json",
+      "sha256": "a47f8c799d85c05123da6215bbcb7f8b050925108736c5f6f70a785075eb6284"
+    },
+    {
+      "path": "summary.csv",
+      "sha256": "6933ba88b79d497216ced01cb0d57478fdba1ea4ef9d6f8248449ef573cc0c34"
+    }
+  ],
+  "limitations": [
+    "Original run paths and executed bytes are recorded in source_run.json.",
+    "The code commit identifies the portable publication version used to check the archive.",
+    "The held-out matches were also used in previous analyses."
+  ]
+}
