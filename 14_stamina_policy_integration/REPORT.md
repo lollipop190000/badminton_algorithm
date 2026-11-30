@@ -197,3 +197,35 @@ python run.py stamina-bellman-validate --run-id GRID_P50 --pair 50 50 --coarse-s
 | M3_v2 | P50 | +31.36%p | +31.36%p | [28.78, 33.56]%p | 0/100 |
 
 격차는 Bellman에서 CQL 5개 시드 평균을 뺀 값이다. 두 최초 차례에서의 값을 동일 가중으로 평균했다. 이 표는 낮거나 중간인 동등 예산만 포함한다. 앞의 32개 조건 평균과 적용 범위가 다르다. 구간은 지정한 경기 표본에서 환경을 다시 추정한 변동을 나타내며 각 평가에는 유한한 시행 오차가 남아 있다. [요약](results/runs/20261130-cluster-refits-codex/bootstrap_summary.csv) · [시행별 격차](results/runs/20261130-cluster-refits-codex/bootstrap_cases.csv) · [재표집과 폴드](results/runs/20261130-cluster-refits-codex/match_folds.csv) · [실행 기록](results/runs/20261130-cluster-refits-codex/RUN.json)
+
+### 양측 정책, 스매시 특화 상대 및 착지 오차
+
+공통 지원 집합을 사용하는 경험 정책, 동결 Bellman, 53차원 CQL을 양쪽 타구 차례에서 각각 실행했다. 동등 P25와 P50, 첫 타구자 A/B, 비용 모형 두 가지에서 조건·조합당 4,096회 시행했다. CQL 양측 조합에서는 각각의 5개 시드를 모두 짝짓고, 같은 시드 대결과 다른 시드 대결을 별도로 집계했다. 양쪽의 이름, 도입부 비용, 첫 타구 차례를 함께 바꾼 검사에서 동일 정책의 시행별 값이 일치했다.
+
+| 비용 모형 | Bellman 대 지원 제한 경험 | Bellman 대 CQL | CQL 대 Bellman | Bellman 대 Bellman |
+|---|---:|---:|---:|---:|
+| M0_v2 | 73.39% | 71.30% | 24.79% | 49.25% |
+| M3_v2 | 75.58% | 73.47% | 26.28% | 51.88% |
+
+행렬의 행에 놓인 정책을 적용하는 선수가 네 번째 타구를 친다. 이 조건에서는 전치 항을 비교할 때 네 번째 타구를 먼저 치는 정책도 바뀐다. 경험 정책에는 공통 마스크를 적용했다. [교차 대전](results/runs/20261130-tactics-comparison-codex/cross_play.csv) · [시드 조합](results/runs/20261130-tactics-comparison-codex/cross_play_seed_groups.csv)
+
+동등 P25에서 가상 상대의 스매시 선택 가중치와 종료 시 타구자 득점 오즈를 각각 1.5배로 높였다. 이 상대에 맞춰 다시 계산한 Bellman은 일반 상대에서 계산한 동결 Bellman보다 M0_v2에서 +0.62%p, M3_v2에서 +0.15%p 높았다. 새 격자의 독립 잔차와 평균 진입 가치의 세분화 차이 및 비용을 반올림하지 않은 모의실험 차이를 함께 기록했다. 개별 상태의 격자 차이가 더 클 수 있어 평균과 최대를 함께 제공한다. 기존 51차원 CQL 비교와는 시작 상태, 정책 입력이 다른 실험이다. [스매시 특화 비교](results/runs/20261130-tactics-comparison-codex/smash_specialist.csv)
+
+네 방향 인접 구획으로 균등하게 벗어나는 타구를 가정했다. 타구 종류와 자연 종료 확률은 유지하고, 계속 전이에서는 실제 도착 구획으로 양측 이동 비용과 다음 상태를 갱신했다. 목표 정확도가 80%일 때 완전 도착 조건 대비 Bellman의 모형 승리 가치는 -3.52%p 및 -3.95%p, CQL은 -0.08%p 및 -0.24%p 변했다. 이동 후 계속 전이의 실행 구획 중 학습에서 해당 이력·행동을 한 번도 보지 못한 비율은 Bellman 5.76% 및 5.31%, CQL 6.34% 및 6.22%였다. 추천 행동의 지원 건수와 실행 구획의 지원 건수는 별도로 집계했다. 예시의 한 타구 오차 계산에서는 후속 정책을 고정하고, 관측이 10건 이상인 추천 중 변동이 있는 경우와 없는 경우를 보여 준다. [착지 오차](results/runs/20261130-tactics-comparison-codex/shot_placement.csv) · [관측 지원](results/runs/20261130-tactics-comparison-codex/action_support.csv) · [대표 추천](results/runs/20261130-tactics-comparison-codex/examples.csv)
+
+### 자연 득점과 기대 소비량
+
+고정 상대와 시간에 따라 변하지 않는 strict 종료확률을 사용했다. 정책의 목적은 자연 득점 확률에서 자기의 기대 비용에 가중치를 곱한 값을 뺀 것으로 정의했다. 종료 타구에는 타격비용, 계속 타구에는 관측된 전이 구조에 대응하는 타격·이동 비용을 적용했다. 공통 학습 도입부의 첫 세 타구 비용을 최종 기대비용에 포함했다. 각 비용 모형에서 가중치 14개가 생성한 결정론적 후보를 평가했다. 득점률은 자연 종료에서 얻은 득점으로 계산했다.
+
+| 비용 모형 | 비용을 가장 중시한 후보 | 자연 득점을 최대화한 후보 |
+|---|---:|---:|
+| M0_v2 | 246.37 J/kg, 65.20% | 324.43 J/kg, 67.84% |
+| M3_v2 | 249.21 J/kg, 65.19% | 328.37 J/kg, 67.84% |
+
+각 후보의 득점과 소비량은 고정 정책 방정식으로 평가했다. 조건마다 4,096회의 독립 시행에서 양측 비용과 승리 가치 오차가 표준오차의 1.78배 이내였다. 비용 축은 타격·이동 비용 대리량이며, 기대 비용 기준에서는 개별 랠리의 소비량이 평균보다 클 수 있다. [정책별 득점·자기와 상대의 비용·길이](results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv)
+
+```powershell
+python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --seed 20261130
+```
+
+[실행 기록](results/runs/20261130-tactics-comparison-codex/RUN.json)

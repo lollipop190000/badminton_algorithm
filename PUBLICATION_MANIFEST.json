@@ -5497,6 +5497,21 @@
       "sha256": "bdba3a24af6f8fde1b3c6735810b433be979534042906ac57b269b7cb9196d11"
     },
     {
+      "path": "14_stamina_policy_integration/code/src/research_dual_rollout.py",
+      "bytes": 3614,
+      "sha256": "0088abeaf2ba829a6408b073c1719b3249cdfee93383fc88d7822fdfde98a856"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/research_frontier.py",
+      "bytes": 5780,
+      "sha256": "3c4c4bdd948d85b11acad00e29d2d06c478185d86e7d1f1bcf0612d25e1c4487"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/research_tactics.py",
+      "bytes": 15605,
+      "sha256": "98e468e702e4dcf882505da04217656b5797cc1ba76747fb4d4b41ae486e82b9"
+    },
+    {
       "path": "14_stamina_policy_integration/code/src/research_validation.py",
       "bytes": 11900,
       "sha256": "fee6f0f8b6058a5d98fd4ec5de2ddb2ed98f4b3f1bff80368074286019d333cb"
@@ -5567,6 +5582,11 @@
       "sha256": "625ccbf176a31d6e5ffc5af69191611190eb6778f1df70a3c5eca17a7e80c968"
     },
     {
+      "path": "14_stamina_policy_integration/code/tests/test_research_tactics.py",
+      "bytes": 873,
+      "sha256": "6bd411b173acd25aa1e72da06d42a00f6965eb408d50bf1d89d3305161e90918"
+    },
+    {
       "path": "14_stamina_policy_integration/code/tests/test_research_validation.py",
       "bytes": 562,
       "sha256": "6e4aa6b355d9a2ac2b4cd2eea46afa6696e81d3608b2947bc4f9a098d4937269"
@@ -5598,8 +5618,8 @@
     },
     {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 27139,
-      "sha256": "5edd19cc4262c86c804cb2ccb96a00aa31bc13f644ca047a0fcd64d5f8ea2dbb"
+      "bytes": 31669,
+      "sha256": "6aa3cee2ec922a0a5ed7cedf248aeeeec8de905516867526643bd72fee793efa"
     },
     {
       "path": "14_stamina_policy_integration/results/runs/20261125-frozen-rollout-equivalence-codex/config.json",
@@ -9532,6 +9552,51 @@
       "sha256": "63da830dec4c7aafa0bb7e752f68345d9620e56d96646a4d5ffee54bf0bfa329"
     },
     {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/action_support.csv",
+      "bytes": 70743,
+      "sha256": "10af04d9448d014ad83a699184dd7b08542916f174d2c9b246a7c3c9960b55a2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/config.json",
+      "bytes": 504,
+      "sha256": "cbdb2bfbaf078ae7f2520deb3f5d68500137e22a54f06b411ed996815d10e7a5"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv",
+      "bytes": 5026,
+      "sha256": "b6936866ceacec4ddb92f1d5053b0f8d2b2892f81fc0196854de980bbe40595c"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/cross_play.csv",
+      "bytes": 134874,
+      "sha256": "44e589c4ab0450c7b7b8d6da936c172700227cc232fe538a12abe048a848f7ef"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/cross_play_seed_groups.csv",
+      "bytes": 1111,
+      "sha256": "cce08ea827c864d933fcfaf79e0d596bfd40732a5ac7aa76639b7c6600c60229"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/examples.csv",
+      "bytes": 1720,
+      "sha256": "dc6fd828cd6952225e94dfa49470a23a74c55d312d1581228b13a0b35040bff6"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/RUN.json",
+      "bytes": 10519,
+      "sha256": "e5c04e617fe05bbcf808592dcf86302ebd8781175fb7c1131d8f01c301aa58a4"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/shot_placement.csv",
+      "bytes": 56431,
+      "sha256": "ce9d94ef3d495f85f9ba0b8117cd28982fc0106e9f9a5d76ad6ba5ac0dceb68d"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/smash_specialist.csv",
+      "bytes": 13916,
+      "sha256": "b6a7e426b9df4cb9f19717a6fc4ebfc0579bc59295a59c2d2ca29a9af3042e1b"
+    },
+    {
       "path": "AGENTS.md",
       "bytes": 4605,
       "sha256": "0ce2627da4c793966340b27b936a53e39f40f3808064ab0072f5aeeaba3f1de8"
@@ -9602,5 +9667,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 1725732751
+  "uploaded_content_bytes": 1726057997
 }
