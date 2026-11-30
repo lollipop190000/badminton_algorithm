@@ -17,6 +17,16 @@ M0와 M3는 각각 M0_v2와 M3_v2 통합 비용 모형이다. 비용은 이동·
 
 [본문용 표 4개](results/runs/20261130-manuscript-layout-codex/manuscript_tables.md)는 표본 수, 예산 분위수, 시험 예측 로그 손실, 정책 승리 가치를 담는다.
 
+### 후속 검증을 반영한 본문 그림
+
+| 그림 | 배치와 캡션 | 파일 |
+|---|---|---|
+| First-shot Recommendations and Natural Scoring | 기존 예산 규칙과 자연 종료 정책의 첫 타구를 비교한다. 시험 15경기에서 추정한 전이, 누적 부하 계수를 끈 조건, 64구간 기존 정책을 사용했다. 자연 종료 가치의 구간은 시험 시작 경기 단위 재표집 결과다. 이전 에너지 전략 그림과 평가 기준이 달라 본문에 두 기준을 명시한다. | [PNG](results/runs/20261201-followup-figures-codex/natural_end_budget.png) · [PDF](results/runs/20261201-followup-figures-codex/natural_end_budget.pdf) |
+| Natural Scoring and Own Cost | 각 점은 학습 전이에서 계산한 가중치별 정책이다. 왼쪽과 오른쪽은 학습 및 시험 전이에서 각각 평가했다. 마름모는 비용 가중치 0.0002다. 두 평가 모두에서 자기 비용이 감소했고 승리 가치 변화는 서로 다른 방향이었다. | [PNG](results/runs/20261201-followup-figures-codex/natural_end_cost.png) · [PDF](results/runs/20261201-followup-figures-codex/natural_end_cost.pdf) |
+| Conditional Win/Loss Prediction | 종료 타구 816개의 동일한 승패 로그손실이다. 오른쪽은 같은 전술 정보를 사용한 A에 직전 이동을 추가한 B의 차이와 경기 단위 95% 구간이다. | [PNG](results/runs/20261201-followup-figures-codex/conditional_movement.png) · [PDF](results/runs/20261201-followup-figures-codex/conditional_movement.pdf) |
+
+[후속 그림 실행 기록](results/runs/20261201-followup-figures-codex/RUN.json)에 입력 스냅샷과 해시를 기록했다.
+
 ## 분석 근거로 함께 제공하는 그림
 
 | 그림 | 배치와 캡션 | 파일 |
