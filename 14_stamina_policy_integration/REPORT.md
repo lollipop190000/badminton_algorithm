@@ -229,3 +229,7 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 ```
 
 [실행 기록](results/runs/20261130-tactics-comparison-codex/RUN.json)
+
+### 제출용 시각 자료
+
+[그림·사진 목록](manuscript_figures.md)에 본문과 부록의 그림, 영문 축과 제목, 캡션, 사용한 결과의 경로를 정리했다. 그래프는 검증된 실행 표에서 재생성하며 이동 추적 사진의 출처는 별도로 기록했다.
