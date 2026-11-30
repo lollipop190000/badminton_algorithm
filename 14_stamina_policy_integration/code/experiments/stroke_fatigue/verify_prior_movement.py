@@ -11,11 +11,17 @@ from features import KEYS, ROOT, sha
 
 def verify(folder):
     metadata = json.loads((folder / "RUN.json").read_text(encoding="utf-8"))
-    for name, digest in metadata["inputs"].items():
-        assert sha(ROOT / name) == digest, name
-    for name, digest in metadata["outputs"].items():
-        assert sha(folder / name) == digest, name
-    data = pd.read_csv(folder / "predictions.csv.gz")
+    if metadata.get("schema_version") == 1:
+        for record in metadata["outputs"]:
+            assert sha(folder / record["path"]) == record["sha256"], record["path"]
+        metadata = json.loads((folder / "source_run.json").read_text(encoding="utf-8"))
+        data = pd.read_parquet(folder / "predictions.parquet")
+    else:
+        for name, digest in metadata["inputs"].items():
+            assert sha(ROOT / name) == digest, name
+        for name, digest in metadata["outputs"].items():
+            assert sha(folder / name) == digest, name
+        data = pd.read_csv(folder / "predictions.csv.gz")
     assert not data.duplicated(["scope", "model"] + KEYS).any()
     cuts = data[["scope", "match_id"]].drop_duplicates()
     assert cuts.match_id.is_unique

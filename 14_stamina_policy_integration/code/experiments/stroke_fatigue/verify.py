@@ -12,12 +12,17 @@ from run import CAUSES, collapse_reasons
 
 def verify_run(out):
     run = json.loads((out / "RUN.json").read_text(encoding="utf-8"))
-    for file, expected in run["outputs"].items():
-        assert sha(out / file) == expected, file
-    for file, expected in run["inputs"].items():
-        assert sha(ROOT / file) == expected, file
-    data = (pd.read_parquet(out / "predictions.parquet") if (out / "predictions.parquet").exists()
-            else pd.read_csv(out / "predictions.csv.gz"))
+    if run.get("schema_version") == 1:
+        for record in run["outputs"]:
+            assert sha(out / record["path"]) == record["sha256"], record["path"]
+    else:
+        for file, expected in run["outputs"].items():
+            assert sha(out / file) == expected, file
+        for file, expected in run["inputs"].items():
+            assert sha(ROOT / file) == expected, file
+    parquet = sorted(out.glob("predictions*.parquet"))
+    data = (pd.concat([pd.read_parquet(path) for path in parquet], ignore_index=True)
+            if parquet else pd.read_csv(out / "predictions.csv.gz"))
     p = data[["p_continue", "p_win", "p_loss"]].to_numpy()
     np.testing.assert_allclose(p.sum(axis=1), 1, atol=1e-12, rtol=0)
     np.testing.assert_allclose(data.log_loss, -np.log(p[np.arange(len(data)), data.result]))
