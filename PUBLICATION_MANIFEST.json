@@ -6057,6 +6057,66 @@
       "sha256": "b2b64ed61d64f2e9669e55fe8a70b1d1d5a33089f098fdd8726cd2ad5d486f09"
     },
     {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/compare_movement_windows.py",
+      "bytes": 6908,
+      "sha256": "35f4a315fd03eba423dc4f122835b5290e78b846310354fc17b7d0148c5c7bf5"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/compare_prior_movement.py",
+      "bytes": 7855,
+      "sha256": "63206d33c381399b88a49239bf6c51b40d7d2865ca5d2567d807f3c6942ad55f"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/describe.py",
+      "bytes": 3172,
+      "sha256": "32b68e45909aed399008b1e8b5ebe6e53322f81d9ae8e32164212119816bea41"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/features.py",
+      "bytes": 14492,
+      "sha256": "5688ffa760ac4549b8f038b3ed39929cc4f067725c171d39abf7ae07899ee6f4"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/plot.py",
+      "bytes": 2690,
+      "sha256": "af36391b6ae837851f3b18363a35a6d4f4b1cb3854ee5f4ae3f6904d4f433394"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/run.py",
+      "bytes": 19151,
+      "sha256": "aa70e0832943786b489f2996ef0d825c096cdcfbc2753e8d48648828df8d19bc"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/terminal_comparison.py",
+      "bytes": 2750,
+      "sha256": "0d42fe6fe1627fd896bde14b57554c91c9a800d444394d7eda7c1694df48fedd"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/test_features.py",
+      "bytes": 2198,
+      "sha256": "14ab3bd559857304bb57cd21266a30a309b16f0442b830d001c6d8ca4fafc430"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/test_movement_windows.py",
+      "bytes": 540,
+      "sha256": "b247c3c212c4c163fc62e265e50dbd1f6ef1827f7724899bf86c7dec4945975e"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/test_prior_movement.py",
+      "bytes": 1441,
+      "sha256": "dc635f9c0b95637d10a22f07b5865faa68fa63a1b6ca7c71c90956053a706413"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/verify.py",
+      "bytes": 4516,
+      "sha256": "3b32923b1ec9f55b8a12223f868e4a360baf2628e259e847d65193f33a1e5dba"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/stroke_fatigue/verify_prior_movement.py",
+      "bytes": 3589,
+      "sha256": "7628343cd5372ad2e790bf481b24574705a006681cf1b3c53d776885b50fe6be"
+    },
+    {
       "path": "14_stamina_policy_integration/code/src/ledger.py",
       "bytes": 21877,
       "sha256": "af66df5bcdb83bebd1f676678d7c0cab120d5099a226bced26d2673fda532e1c"
@@ -6187,9 +6247,14 @@
       "sha256": "db04a1e6fabed75595e9333e12091425cfd6ede336961d1546b733a86209339a"
     },
     {
+      "path": "14_stamina_policy_integration/prior_movement.md",
+      "bytes": 9073,
+      "sha256": "6eca4356d35042b9795cfc381f703a8cd7d7b891d73c334ab0938953aaeca81f"
+    },
+    {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 31669,
-      "sha256": "6aa3cee2ec922a0a5ed7cedf248aeeeec8de905516867526643bd72fee793efa"
+      "bytes": 33273,
+      "sha256": "1bde9cea4a06e7c822f3374f412e47b6d204607973efa48a64d85423ea630093"
     },
     {
       "path": "14_stamina_policy_integration/results/runs/20261125-frozen-rollout-equivalence-codex/config.json",
@@ -10167,6 +10232,311 @@
       "sha256": "b6a7e426b9df4cb9f19717a6fc4ebfc0579bc59295a59c2d2ca29a9af3042e1b"
     },
     {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd-30fps/audit.json",
+      "bytes": 1111,
+      "sha256": "e6d5883c753f81106a755ed10ee7aa0bd19789f8e8c4cfcc6a083727c4527069"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd-30fps/match_losses.csv",
+      "bytes": 104088,
+      "sha256": "e9d91f4627b233ac11c5bb1f7518f8b0e15fa31cd8188b2be821520efb03f9c2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd-30fps/metrics.csv",
+      "bytes": 5567,
+      "sha256": "12ef2aefa20e0eca85db754deff4a844dd3ed0247c2bbca599e24f45a6566a9b"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd-30fps/paired_intervals.csv",
+      "bytes": 5444,
+      "sha256": "b1991402cb10680b0e2bfb968bef697e159f7405bfed3b1c1bf23429df0bff14"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd-30fps/predictions.parquet",
+      "bytes": 20387213,
+      "sha256": "c4cee711a827f4872d2950f2020a1da1d8567b6ab51046f0534a002b2d87ac07"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd-30fps/RUN.json",
+      "bytes": 52960,
+      "sha256": "158a42d3fd615cc8a0c2496ec08bcb662d399ad76eb0245dacaa309e89ea1f21"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd-30fps/source_run.json",
+      "bytes": 42709,
+      "sha256": "a18528320851fc0484950cbf0155e4acfb83e9ce8c27cee99b536122df3834d6"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd/audit.json",
+      "bytes": 1112,
+      "sha256": "f40ab9356f1fe50ba0a8148042c79fccb0e84bf67b477f43d660c3ec0400e8c2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd/match_losses.csv",
+      "bytes": 104114,
+      "sha256": "c4170e1eb1f4391f4cedaeee9ea52ced132d12dc18858f01d32537a69dc834d5"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd/metrics.csv",
+      "bytes": 5573,
+      "sha256": "3786b8277bd31b1405be2b239aa12fe0f5c744006f3382b968cabc74c0f156e5"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd/paired_intervals.csv",
+      "bytes": 5440,
+      "sha256": "7c3e6c1553fecba189c42556864f5a7c686684b1cb87c309b426b885787fc656"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd/predictions.parquet",
+      "bytes": 20386234,
+      "sha256": "3972340e7e98cf3c71f9037dfd06c318d84f9741e230a8cc9c67576611cdcc41"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd/RUN.json",
+      "bytes": 52941,
+      "sha256": "cbbffe83ea9e109bbd7be9519becfa72345aeb9ac35f4d78906ed8d6975db426"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-abcd/source_run.json",
+      "bytes": 42704,
+      "sha256": "5879501534a2b74e987072487c554d125306f60f757d2a3c6e8f5c34f4ec0ce2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows-30fps/audit.json",
+      "bytes": 1627,
+      "sha256": "e6a5a9d30cce116db94b543ab604768957caad4379d5f1798f228401d3f46391"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows-30fps/match_losses.csv",
+      "bytes": 324285,
+      "sha256": "0c0653cb18eb308ca6469e63cc841548aa917378b5e034d7aeefa109308e23d7"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows-30fps/metrics.csv",
+      "bytes": 16917,
+      "sha256": "28f6285408e30da95bb530d4369bf9fde7ff6c9d597dfee7775f67c55b415a46"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows-30fps/paired_intervals.csv",
+      "bytes": 16572,
+      "sha256": "f5dcbae6dde21f657eb0b6018de12329846495676d0f0e52fde3616d13c1414d"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows-30fps/predictions.parquet",
+      "bytes": 37184822,
+      "sha256": "c35a498945c11b6849f207e5063263b43350291e844e5168ce72d54073934d6f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows-30fps/RUN.json",
+      "bytes": 53142,
+      "sha256": "815a46c5d86bc3321ed1893e250191e5bb62d9e19c829f490403c5512ef35db1"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows-30fps/source_run.json",
+      "bytes": 42872,
+      "sha256": "e67a6c87a9b0824d358809bd9bf41cdc58f2025a1e9fd5dac682d689cfea6dc2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows/audit.json",
+      "bytes": 1642,
+      "sha256": "30c7d534900c2089b4df904fceeccbbc5cddda262e334ffd97eeb73db8173f54"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows/match_losses.csv",
+      "bytes": 324304,
+      "sha256": "6c5a28db2d202ccd5d111b2f8a0dd719b37035f4a48cd4fa33d9100da6f9f7d4"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows/metrics.csv",
+      "bytes": 16929,
+      "sha256": "83aced88ed758786b725c91883f1e16fcc38a2f6240af741f479593dff9313d6"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows/paired_intervals.csv",
+      "bytes": 16558,
+      "sha256": "c98f2735680ace58803ebfb714c61357499f3628da7316266f610724ca7ea0cd"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows/predictions.parquet",
+      "bytes": 37184556,
+      "sha256": "d1b0a74b9f71087b69d59eaa55ab95b41fcbe69de089977767f53396fc55eb5b"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows/RUN.json",
+      "bytes": 53123,
+      "sha256": "858f16507580c58102acfe870d18bbd0e1f4b49efb7cea62c207705509ce036c"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-prior-movement-time-windows/source_run.json",
+      "bytes": 42867,
+      "sha256": "fb4cd628a3a87dd3d4f347834910c6d78165d8bcea632281d4a24fdaef635616"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/audit.json",
+      "bytes": 1111,
+      "sha256": "e6d5883c753f81106a755ed10ee7aa0bd19789f8e8c4cfcc6a083727c4527069"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/by_dataset.csv",
+      "bytes": 7592,
+      "sha256": "de8586edbf87592d0369ca70932c624501ee547e054b88276a71c69e792f1a0b"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/calibration_by_length.csv",
+      "bytes": 17146,
+      "sha256": "075636062f7781405b9181001384da6b22e463b03cbf90940c9c8bd250721575"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/cause_metrics.csv",
+      "bytes": 22077,
+      "sha256": "c5de782df55ac9e8a55a1ee13b3ddbb2fb8609e7ee91872688425e9e887cc1ff"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/match_losses.csv",
+      "bytes": 83228,
+      "sha256": "7931f95f8ebf722be5dae72219f37016ebdbcdbd7e94442779fd1ffa94e4a39d"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/metrics.csv",
+      "bytes": 5823,
+      "sha256": "a1ae79a5ad822284d260ec5ef8afb3943257f351028609a54b27767802e79d81"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/observed_by_recent_distance.csv",
+      "bytes": 2307,
+      "sha256": "da2a4581768c384d4c13e7d33c6158d122913fdfdabc93ae7d49afb3ea377e34"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/outer_folds.csv",
+      "bytes": 2853,
+      "sha256": "753d65ff2fd85425defbb55adb15c72e122e0ea3de5bd7358267f13d86cee2c9"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/paired_intervals.csv",
+      "bytes": 27779,
+      "sha256": "06074ce6017b282e7a474bc23b2b6bd241698737e6c00b11fb10130b003bc4b4"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/predictions_nested_dev.parquet",
+      "bytes": 44527152,
+      "sha256": "77bbb26b97495976f56421da783c94498c128b69bffd8d12e1051fc3eb776124"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/predictions_out_of_scope_matches.parquet",
+      "bytes": 1652910,
+      "sha256": "341acdab0c1ab2a8d6e8f3f61186f041bd8ab8a8f21caa4134a4ad6d402322cb"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/predictions_published_test.parquet",
+      "bytes": 10235376,
+      "sha256": "52bc71b744f0bdd0fbda7be80efed55c6179b1b72c3f8d8757ecd09e2a198c73"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/RUN.json",
+      "bytes": 54002,
+      "sha256": "fcdccb0e0e79f1de4998cc4c7b5e0313c80a9333cd4040d4d61f9466174b68fd"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/selection.csv",
+      "bytes": 105732,
+      "sha256": "d2167d196a7a4b79320cc7d8da32120b495633ebab5e118ea352cae72a6df494"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-30fps-v2/source_run.json",
+      "bytes": 43844,
+      "sha256": "083fc61486e6bb0104647ec7020be3c8eb2f75e218697f90df08b662ace33eae"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/audit.json",
+      "bytes": 1112,
+      "sha256": "f40ab9356f1fe50ba0a8148042c79fccb0e84bf67b477f43d660c3ec0400e8c2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/by_dataset.csv",
+      "bytes": 7003,
+      "sha256": "9c38753de13e2e19f6c10f01b0876ba14f019a317101a499ae19ad826d6782eb"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/calibration_by_length.csv",
+      "bytes": 15853,
+      "sha256": "4f69b12718c90a204f51407f05027c2025139e6be772d158e91f14dbfe91204e"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/cause_metrics.csv",
+      "bytes": 22079,
+      "sha256": "a53894d75b71c7eed48f2c404c430cbc17008337ff487bd02fdea3db5c082762"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/match_losses.csv",
+      "bytes": 79801,
+      "sha256": "0cdd097647c6b939fb6c36824a27229cd3a058927727457ec9514bbf2caccab3"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/metrics.csv",
+      "bytes": 5441,
+      "sha256": "5958aed6acc7d45c8ee036f9446c07d62712191c5cca0f31267635154595bce4"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/observed_by_recent_distance.csv",
+      "bytes": 2299,
+      "sha256": "f76458bcecd058dad6e54375650564863860d38b28f7c5a63076e27bc5abd371"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/outer_folds.csv",
+      "bytes": 2853,
+      "sha256": "753d65ff2fd85425defbb55adb15c72e122e0ea3de5bd7358267f13d86cee2c9"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/paired_intervals.csv",
+      "bytes": 25621,
+      "sha256": "f792614300d292c93b56f57e4ea0c229408dd57052bab4e186cb37f7a9380e10"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/predictions_nested_dev.parquet",
+      "bytes": 44527008,
+      "sha256": "7f1b4884fd31f852e0b226ded4d12db70003cbe1a005b88348c98914ce7398cf"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/predictions_out_of_scope_matches.parquet",
+      "bytes": 1653023,
+      "sha256": "37cc8f25edfefa230153c221a03d926905ee6fd24583f7b7b1745e1e756fea72"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/predictions_published_test.parquet",
+      "bytes": 9514442,
+      "sha256": "55af7ba673d5a3684023341da7843830d67274313fad0a3aa23d5ee02c90e9aa"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/RUN.json",
+      "bytes": 53349,
+      "sha256": "10253bf6f9c0d31b62592b7e1248749804cafeb6ba3859b5ed183dc798f54833"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/selection.csv",
+      "bytes": 105764,
+      "sha256": "f97a44d50e7ec444c20efc9fc1c3a73de97dfbec264c06d6fcc78103b65b856a"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/source_run.json",
+      "bytes": 43302,
+      "sha256": "b8d8337ee056d8245292a2390ff5143da8dbf1ebdccfe1c14547c5bc4d19d7f3"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/stroke_fatigue_log_loss.png",
+      "bytes": 118406,
+      "sha256": "81a741a812b7ea228314cdfe64e333ed2ca37564e4be868a57cccf3d83ff852f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/terminal_movement_comparison.csv",
+      "bytes": 745,
+      "sha256": "0e852e4d2c13ec2a2395221d24597f8e81fa74354f557adea785e405cfdbf7f1"
+    },
+    {
+      "path": "14_stamina_policy_integration/stroke_fatigue.md",
+      "bytes": 15088,
+      "sha256": "6ada12d68826ea36ca925051ccb2a4f1e35f557fb057f00a2e7118feda214786"
+    },
+    {
       "path": "AGENTS.md",
       "bytes": 4605,
       "sha256": "0ce2627da4c793966340b27b936a53e39f40f3808064ab0072f5aeeaba3f1de8"
@@ -10237,5 +10607,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 1795519972
+  "uploaded_content_bytes": 2025059498
 }
