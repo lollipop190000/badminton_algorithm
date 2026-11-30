@@ -1,0 +1,61 @@
+{
+  "run_id": "20261201-bellman-natural-end-v1",
+  "status": "completed",
+  "seed": 20261201,
+  "python": "3.13.5",
+  "args": {
+    "run_id": "20261201-bellman-natural-end-v1",
+    "grid": 32,
+    "coarse_grid": 16,
+    "load_grid": 32,
+    "coarse_load_grid": 16,
+    "trials": 32
+  },
+  "command": [
+    "experiments/bellman_natural_end/run.py",
+    "20261201-bellman-natural-end-v1"
+  ],
+  "evaluation_matches": 15,
+  "evaluation_events": 6967,
+  "inputs": {
+    "experiments\\bellman_natural_end\\PROTOCOL.md": "a01cb8c317e6a9ff11cb5fd9b9249034eca936b3c016247ff82dc5d5c48d4b0f",
+    "experiments\\bellman_natural_end\\run.py": "76c18a03c1de291f3debe8e7529a48ba55db48e0b33c441208c0694d3dce6ef5",
+    "experiments\\bellman_natural_end\\solver.py": "95db21bc5080173a732c9724d5b410d6804ad292e8846250fb8aea8492bc083d",
+    "github_publish\\.runtime\\outputs\\budget_cql\\runs\\20261104-budget-cql-integrated-M0-codex\\common_mask.npy": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277",
+    "github_publish\\.runtime\\outputs\\budget_cql\\runs\\20261104-budget-cql-integrated-M0-codex\\costs.npz": "22deb9d2c71fecc9ed616dc129f1905ff976200d7692930d4a8c1e6dba414af1",
+    "github_publish\\.runtime\\outputs\\budget_cql\\runs\\20261104-budget-cql-integrated-M3-codex\\common_mask.npy": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277",
+    "github_publish\\.runtime\\outputs\\budget_cql\\runs\\20261104-budget-cql-integrated-M3-codex\\costs.npz": "bcfb856d5dc2406d249477e270d27fdf0c67a5e92f1055d7b61b3e228009626e",
+    "github_publish\\.runtime\\outputs\\fatigue_terminal\\baseline_train.npz": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db",
+    "github_publish\\.runtime\\src\\budget_cql_contract.py": "e25582770cc887a38848aaee4d22c211848b389de7f22081bae551eef955000e",
+    "github_publish\\.runtime\\src\\budget_policy_comparison.py": "b0ea696149c547b0a9965286ab276b5a9977ab254236c88cecfa1c6024acb4e4",
+    "github_publish\\.runtime\\src\\energy_strategy.py": "9913e0ad0366a67c75d97acd92e7cded3ca0ad5ab745f240634f6958e6b07ef8",
+    "github_publish\\.runtime\\src\\estimate_markov_q.py": "a67abb264412de34aa388e0b248d904abf06e0ea03ca04cd5c0db2f50daba0d2",
+    "github_publish\\.runtime\\src\\estimate_parity_markov.py": "d12aaa466c38e903fd861e02a071be58e33519978d2fa81b8b6d7677ed8849a8",
+    "github_publish\\.runtime\\src\\fatigue_baseline.py": "209a80428ae8bbad53230f029023a2e95c1514c911f5087208fe044121e9afd1",
+    "github_publish\\.runtime\\src\\ledger.py": "af66df5bcdb83bebd1f676678d7c0cab120d5099a226bced26d2673fda532e1c",
+    "github_publish\\.runtime\\src\\research_frontier.py": "3c4c4bdd948d85b11acad00e29d2d06c478185d86e7d1f1bcf0612d25e1c4487",
+    "github_publish\\.runtime\\src\\stamina_bellman.py": "ae3efb6ea6a61bc2668267df5dff41ccd265e996e694f3cf8ba58beffe7ae401",
+    "github_publish\\.runtime\\src\\stamina_bellman_validate.py": "e099e9ee1625cecca2eed43d39eecfa5fa410f6f9f3fe1faa54331147efc4cc7",
+    "github_publish\\.runtime\\src\\stamina_environment.py": "d503e9384c3a02d736f379cc37b9abd8f0854996783d4efad535faa07e5d35e5",
+    "github_publish\\01_data_16zone\\results\\splits\\test.csv": "ced8a328b9d66c382cea434a2471f76a184a1859407569feb6d31d1b25ff411c",
+    "github_publish\\01_data_16zone\\results\\splits\\train.csv": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc",
+    "github_publish\\01_data_16zone\\results\\splits\\validation.csv": "36297a5ca55d0481e286386b7fa7f0755cf7d6693b49b43952f7cd4ad720c7b3",
+    "github_publish\\03_cql_v2_policy\\results\\budget_cql\\runs\\20261104-budget-cql-integrated-M0-codex\\dataset_contract.json": "fb1dc595e4c5b490eff4d2247a7578dce0bc5d74d21193949f9ad6d9ba37694c",
+    "github_publish\\03_cql_v2_policy\\results\\budget_cql\\runs\\20261104-budget-cql-integrated-M3-codex\\dataset_contract.json": "31a8e6e3d4d713b0aea859e99b79cad7f36bd10521608a07b7748a96af0d474f",
+    "github_publish\\11_integrated_transition_energy\\results\\runs\\20261104-integrated-v2-kinggoddowon\\C_M0_v2.parquet": "611808b619d69560cf1a9a5aa60500c88768be75e41c14a155cd54dc547b8fa0",
+    "github_publish\\11_integrated_transition_energy\\results\\runs\\20261104-integrated-v2-kinggoddowon\\C_M3_v2.parquet": "0f82a7016bace6703007ac7011c4383db4837264f026f9bec8b4cc4083dd2dad",
+    "github_publish\\11_integrated_transition_energy\\results\\runs\\20261104-integrated-v2-kinggoddowon\\shot_costs.csv": "9b4f1a9cebd91c890127d8cf27eb1df7a37b9103118aed47e80ae575ae501796",
+    "github_publish\\11_integrated_transition_energy\\results\\runs\\20261104-integrated-v2-kinggoddowon\\terminal_lookup.parquet": "737ee318e40f08ffbc792980fbac915b6b4370461d96c1542cc85259702a2987",
+    "github_publish\\12_integrated_stamina_refit\\results\\runs\\20261104-integrated-cost-fixed-q-refit\\coefficients.csv": "186c0b31e26a9ca89f62cdb70ad1eab6e0a2db83845fd826cd75e07f9d9e5dd5",
+    "github_publish\\12_integrated_stamina_refit\\results\\runs\\20261104-integrated-cost-fixed-q-refit\\config.json": "b12bdbd7100ca054dcbb830a736759ed6377c0799dec9e2b56647592f2bbe588",
+    "github_publish\\12_integrated_stamina_refit\\results\\runs\\20261104-integrated-cost-fixed-q-refit\\pre_shot_load.parquet": "cee56e60dabc045ec38d5f1b6c0c312fc247194b043481d8ba58dc3dbb5fbaee",
+    "github_publish\\12_integrated_stamina_refit\\results\\runs\\20261104-integrated-cost-fixed-q-refit\\RUN.json": "2e9dbf2fd43c85dc117e2978158a29fda43d558c0629852c8bcd7bdc5ccf9f65"
+  },
+  "outputs": {
+    "cost_frontier.csv": "1efbec5d1e56537fe4461e8948dc343efcb3e29796c41d8f1c1470b69d761715",
+    "first_actions.parquet": "4b89d83d229b9b62fc6d112a5475b7512feb17b306555b7f86adb50c336a40be",
+    "sensitivity.csv": "5c6e04e32422b20de45de77ec98fff81ba0951e866dda30dc99f4c78d9d13362",
+    "solver_checks.csv": "76a92ca8559eee73ec408ce0d1409e461a752b77349f17d12e275790f0b54025",
+    "summary.csv": "6933ba88b79d497216ced01cb0d57478fdba1ea4ef9d6f8248449ef573cc0c34"
+  }
+}

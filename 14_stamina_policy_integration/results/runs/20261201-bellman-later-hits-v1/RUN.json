@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "run_id": "20261201-bellman-later-hits-v1",
+  "status": "completed",
+  "code_commit": "18bbaeec0c1151f3b075dc1f309498f9e9f94942",
+  "command": "python -B 14_stamina_policy_integration/code/experiments/bellman_natural_end/late.py <new-id>",
+  "seed": 20261201,
+  "environment": {
+    "original": {}
+  },
+  "inputs": [
+    {
+      "path": "experiments/bellman_natural_end/late.py",
+      "sha256": "eaaf5e1e84bb6cd25fb59de9fb461f4e979153cc07f239b19cfd57c88a5a0d4a"
+    },
+    {
+      "path": "experiments/bellman_natural_end/run.py",
+      "sha256": "76c18a03c1de291f3debe8e7529a48ba55db48e0b33c441208c0694d3dce6ef5"
+    },
+    {
+      "path": "github_publish/.runtime/outputs/fatigue_terminal/baseline_train.npz",
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db"
+    },
+    {
+      "path": "github_publish/01_data_16zone/results/splits/test.csv",
+      "sha256": "ced8a328b9d66c382cea434a2471f76a184a1859407569feb6d31d1b25ff411c"
+    },
+    {
+      "path": "github_publish/01_data_16zone/results/splits/train.csv",
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path": "github_publish/01_data_16zone/results/splits/validation.csv",
+      "sha256": "36297a5ca55d0481e286386b7fa7f0755cf7d6693b49b43952f7cd4ad720c7b3"
+    },
+    {
+      "path": "github_publish/03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/dataset_contract.json",
+      "sha256": "fb1dc595e4c5b490eff4d2247a7578dce0bc5d74d21193949f9ad6d9ba37694c"
+    },
+    {
+      "path": "github_publish/03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/dataset_contract.json",
+      "sha256": "31a8e6e3d4d713b0aea859e99b79cad7f36bd10521608a07b7748a96af0d474f"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M0_v2.parquet",
+      "sha256": "611808b619d69560cf1a9a5aa60500c88768be75e41c14a155cd54dc547b8fa0"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M3_v2.parquet",
+      "sha256": "0f82a7016bace6703007ac7011c4383db4837264f026f9bec8b4cc4083dd2dad"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/shot_costs.csv",
+      "sha256": "9b4f1a9cebd91c890127d8cf27eb1df7a37b9103118aed47e80ae575ae501796"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/terminal_lookup.parquet",
+      "sha256": "737ee318e40f08ffbc792980fbac915b6b4370461d96c1542cc85259702a2987"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/coefficients.csv",
+      "sha256": "186c0b31e26a9ca89f62cdb70ad1eab6e0a2db83845fd826cd75e07f9d9e5dd5"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/config.json",
+      "sha256": "b12bdbd7100ca054dcbb830a736759ed6377c0799dec9e2b56647592f2bbe588"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/pre_shot_load.parquet",
+      "sha256": "cee56e60dabc045ec38d5f1b6c0c312fc247194b043481d8ba58dc3dbb5fbaee"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/RUN.json",
+      "sha256": "2e9dbf2fd43c85dc117e2978158a29fda43d558c0629852c8bcd7bdc5ccf9f65"
+    }
+  ],
+  "config": {
+    "path": "source_run.json",
+    "sha256": "0c6ba0e2ff7cbf73e49b9591c2290a99ac4b58ef28e81037a5f124ba896109ff"
+  },
+  "split": "62 train and 15 test matches (Bellman/archived evaluation); 76 development, 15 previously held-out and 3 group-stage matches (stroke prediction).",
+  "metrics": {
+    "hard_grid_check.csv": "See hard_grid_check.csv",
+    "later_summary.csv": "See later_summary.csv"
+  },
+  "outputs": [
+    {
+      "path": "hard_grid_check.csv",
+      "sha256": "c0748ff0b0246051eb07d58f952587be86dd07e472483a86f06b73b48b0ff95e"
+    },
+    {
+      "path": "later_actions.parquet",
+      "sha256": "259714bb0bb9bcb7ac07bf5c41e76aea9ff057e37a44c86152771b641ceddcbb"
+    },
+    {
+      "path": "later_summary.csv",
+      "sha256": "b360d08ff2a2d620033d2a53c9bdd8067663fa80438fa9883bf3620425ea97eb"
+    },
+    {
+      "path": "source_run.json",
+      "sha256": "0c6ba0e2ff7cbf73e49b9591c2290a99ac4b58ef28e81037a5f124ba896109ff"
+    }
+  ],
+  "limitations": [
+    "Original run paths and executed bytes are recorded in source_run.json.",
+    "The code commit identifies the portable publication version used to check the archive.",
+    "The held-out matches were also used in previous analyses."
+  ]
+}
