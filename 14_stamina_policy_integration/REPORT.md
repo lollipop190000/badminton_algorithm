@@ -198,6 +198,10 @@ python run.py stamina-bellman-validate --run-id GRID_P50 --pair 50 50 --coarse-s
 
 격차는 Bellman에서 CQL 5개 시드 평균을 뺀 값이다. 두 최초 차례에서의 값을 동일 가중으로 평균했다. 이 표는 낮거나 중간인 동등 예산만 포함한다. 앞의 32개 조건 평균과 적용 범위가 다르다. 구간은 지정한 경기 표본에서 환경을 다시 추정한 변동을 나타내며 각 평가에는 유한한 시행 오차가 남아 있다. [요약](results/runs/20261130-cluster-refits-codex/bootstrap_summary.csv) · [시행별 격차](results/runs/20261130-cluster-refits-codex/bootstrap_cases.csv) · [재표집과 폴드](results/runs/20261130-cluster-refits-codex/match_folds.csv) · [실행 기록](results/runs/20261130-cluster-refits-codex/RUN.json)
 
+### 직전 이동 및 이전 부하의 관측 예측
+
+동일한 종료 타구 816개에서 종료 승패 로그손실은 타구별 경험 빈도 0.5514, 같은 전술 변수의 A 0.5455, 직전 이동을 추가한 B 0.5449였다. B−A는 −0.00059이고 경기 단위 95% 구간은 [−0.00243, +0.00151]이다. 기존 연구와 같은 학습 경기 62개만 사용하면 A 0.5460, B 0.5454였다. 5·10·20초의 앞선 이동을 더한 모형 D는 전체 타구 시험에서 B의 손실을 낮추지 못했다. 스매시 실책에서는 5초 창의 탐색적 개선이 남았다. [종료 조건부 평가](results/terminal_movement_comparison.csv) · [부하 후보 비교](stroke_fatigue.md) · [직전·이전 부하 비교](prior_movement.md)
+
 ### 양측 정책, 스매시 특화 상대 및 착지 오차
 
 공통 지원 집합을 사용하는 경험 정책, 동결 Bellman, 53차원 CQL을 양쪽 타구 차례에서 각각 실행했다. 동등 P25와 P50, 첫 타구자 A/B, 비용 모형 두 가지에서 조건·조합당 4,096회 시행했다. CQL 양측 조합에서는 각각의 5개 시드를 모두 짝짓고, 같은 시드 대결과 다른 시드 대결을 별도로 집계했다. 양쪽의 이름, 도입부 비용, 첫 타구 차례를 함께 바꾼 검사에서 동일 정책의 시행별 값이 일치했다.
@@ -229,6 +233,17 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 ```
 
 [실행 기록](results/runs/20261130-tactics-comparison-codex/RUN.json)
+
+#### 같은 비용 가중치에서의 정책 비교
+
+학습 전이와 고정 상대에서 각 비용 모형의 무가중 정책을 기준으로, 자기 비용 가중치 0.0002를 적용한 정책의 차이를 계산했다.
+
+| 비용 모형 | 자연 승리 가치 변화 | 자기 비용 변화 | 상대 비용 변화 |
+| --- | ---: | ---: | ---: |
+| M0_v2 | −0.209%p | −24.59 J/kg | −33.31 J/kg |
+| M3_v2 | −0.207%p | −25.58 J/kg | −36.01 J/kg |
+
+이 표는 기존 교차 대전·착지 오차 시험과 함께 학습 전이에서 수행한 보완 분석이다. 시험 전이로 재평가한 후속 Bellman 실험은 동결 정책과 평가 시작점이 따로 정의되어 있으므로 각 실행의 비교 범위에 맞추어 해석한다. [기존 가중치별 결과](results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv)
 
 ### 강제 소진 패배를 제외한 Bellman 비교
 
