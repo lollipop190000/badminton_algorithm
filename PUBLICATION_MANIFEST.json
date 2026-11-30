@@ -6078,8 +6078,8 @@
     },
     {
       "path": "14_stamina_policy_integration/code/src/research_paper_figures.py",
-      "bytes": 13616,
-      "sha256": "ce53ee9d5fbed7ce2a042bc4eae43090d2a34030355af3fdfe268d084a9839c4"
+      "bytes": 28370,
+      "sha256": "0854744049f35c4987ae2451a8e156397dbbee4228349c109699345022107fb0"
     },
     {
       "path": "14_stamina_policy_integration/code/src/research_tactics.py",
@@ -6157,6 +6157,11 @@
       "sha256": "625ccbf176a31d6e5ffc5af69191611190eb6778f1df70a3c5eca17a7e80c968"
     },
     {
+      "path": "14_stamina_policy_integration/code/tests/test_research_paper_figures.py",
+      "bytes": 839,
+      "sha256": "059943e3d5eecf38e2036c57a9b682df1ff3895541d97b3b553fc3af512c168e"
+    },
+    {
       "path": "14_stamina_policy_integration/code/tests/test_research_tactics.py",
       "bytes": 873,
       "sha256": "6bd411b173acd25aa1e72da06d42a00f6965eb408d50bf1d89d3305161e90918"
@@ -6193,13 +6198,13 @@
     },
     {
       "path": "14_stamina_policy_integration/manuscript_figures.md",
-      "bytes": 4749,
-      "sha256": "36bca5bbc20c8f02daf15c837d64377f8247f9f5d7928ee8d17faf8e8bd45167"
+      "bytes": 7471,
+      "sha256": "fe5ca2203e2bf60d8cd4123874c9f8ab3b69898cd724892cc0633540cb57e74b"
     },
     {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 31965,
-      "sha256": "b2a9dfaa93a45af4d03ce3459187d3d2822e22b5c1b1123e04984999af761f75"
+      "bytes": 32165,
+      "sha256": "966fc7ed125f7d8a51b4379ad927b2566ed10579cecfc8dfa75a1378c0ee3e54"
     },
     {
       "path": "14_stamina_policy_integration/results/runs/20261125-frozen-rollout-equivalence-codex/config.json",
@@ -10132,6 +10137,161 @@
       "sha256": "63da830dec4c7aafa0bb7e752f68345d9620e56d96646a4d5ffee54bf0bfa329"
     },
     {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/budget_gap.pdf",
+      "bytes": 23995,
+      "sha256": "0c0e8ca8132ef3879162b15bd8a6c88f4aafd53b4367b57a32aea31cd91a8bfe"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/budget_gap.png",
+      "bytes": 127236,
+      "sha256": "29215a26c4eeb0c0cbd6e69b63004a8ef6c25eecc8eb308e6fef78dd9a63b029"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/conditional_response.pdf",
+      "bytes": 28955,
+      "sha256": "958eceb56dbfaf9ed17efff7a172034bd8e4f28c54629fdfc3737feb34eb7497"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/conditional_response.png",
+      "bytes": 173204,
+      "sha256": "70888aadb6cb3a667da3d9bbfcf48e1281ba71feebcdf8eac271de438e98597d"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/config.json",
+      "bytes": 359,
+      "sha256": "e7cb0b1a783a82a5f4e55267c5270a3d63f4eea5537f0e23eaf18ed10fe17639"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/cost_accounting.pdf",
+      "bytes": 18003,
+      "sha256": "8711dd2e023c6788dc2b313e439491223f82da4933ee63770df7043496f10471"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/cost_accounting.png",
+      "bytes": 72355,
+      "sha256": "de9e6658cceda5f8538d5e5e6b0ce17490b245369bb0cab49516941fc2831496"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/cost_by_shot.pdf",
+      "bytes": 18790,
+      "sha256": "b81df6985b382449867bbd077dec78d658bbaf68f43c77baf519db52036f9b2a"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/cost_by_shot.png",
+      "bytes": 136888,
+      "sha256": "7e17475b7411f4512e1e4486a5e10ac3ae8e47223e19f175dd3816713952fa9e"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/forecast_calibration.pdf",
+      "bytes": 20612,
+      "sha256": "43fe7f44676c00d7df68c9cdf842f49de0172a7ba635b6b5f93a094b3102cbdd"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/forecast_calibration.png",
+      "bytes": 172654,
+      "sha256": "0bc490607d0228c9c7647f2452ac4ac3d2c081610e5643555fc10c3b793a5502"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/manuscript_tables.md",
+      "bytes": 1515,
+      "sha256": "a4793a3d752a2d05a5b12c3ab0c21fafe1233717f984abeede133d642724d861"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/match_resampling.pdf",
+      "bytes": 21126,
+      "sha256": "683570ba5021744c7d09dd15ac088eee59f51cbf9e0345d8424b0813480c7587"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/match_resampling.png",
+      "bytes": 129103,
+      "sha256": "c6fe9c7c2af88611eb585ad03317359c3bb641c4abaff14ebbaa43c3f70b11d1"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/path_error.pdf",
+      "bytes": 21091,
+      "sha256": "a49d69f086f1af740339075eebf4c1226aebec4894331a0dc16969418c8ef0a2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/path_error.png",
+      "bytes": 97756,
+      "sha256": "bc66567e96c2191468ff6cb9a722f66ca423a6b87b8759e1ee4b45c54cb67049"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/placement_sensitivity.pdf",
+      "bytes": 18234,
+      "sha256": "faf1913fc6aec5b5d2f8b9f2d969de2f3874ae4d0d629d0a21762fc0cfe96be1"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/placement_sensitivity.png",
+      "bytes": 102749,
+      "sha256": "df8ec8907b97550162cee872fb23b1b8c53d57a09a2e03b031915fc6cd47eae8"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/policy_matchups.pdf",
+      "bytes": 23420,
+      "sha256": "cb9a997f7621b295dbcb234c1d51f5546f8ca3cb4cf8345593bea4dfd3403779"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/policy_matchups.png",
+      "bytes": 110913,
+      "sha256": "cd38da279d16251276e8bc132d8230e7db9c856397480a0cadf0e4100fe8ae2f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/rally_example.pdf",
+      "bytes": 19950,
+      "sha256": "f557348f3418f85e1d5aae2381529179f3943f590bb370ff5d8f67f5d25661dd"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/rally_example.png",
+      "bytes": 92119,
+      "sha256": "df498c31c633aee9e7f648e2f9b73e0a94aacfcab0ca1f8595c4741ae46f44d4"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/rally_outcomes.pdf",
+      "bytes": 18006,
+      "sha256": "7fa628dde02939740b5bb2e19368f05a1a3850f0dcfcbb163fc7aa0fa28d53db"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/rally_outcomes.png",
+      "bytes": 70955,
+      "sha256": "32aec6d2c80dd1a80f6a40a71e2c5f2b9f84f424b454419991761f13cd06035c"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/rally_state.pdf",
+      "bytes": 22102,
+      "sha256": "dfd7aa24d37192ea0fac64c8a9ebca69d66af1c9f71bbeb77cf949589a2dcd5f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/rally_state.png",
+      "bytes": 98140,
+      "sha256": "be4b3d70e344f3dff30289547cd7bb08dbcf9dcb3982a8dc3c3796388e39a2ce"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/recommended_zones.pdf",
+      "bytes": 19632,
+      "sha256": "599181427a185382557df8f53cef217c8058459875b399d8d996a148bd3df1d0"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/recommended_zones.png",
+      "bytes": 52621,
+      "sha256": "37ed94b10177be9855251112eb06694ff6864e3b5dd4d4efdbe73dc75925360f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/RUN.json",
+      "bytes": 12133,
+      "sha256": "eadec7c39effb8a5b59f18bcc154339913a11a4371bbb67b912493f69f0b860f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/scoring_and_cost.pdf",
+      "bytes": 13304,
+      "sha256": "350bd6a51eb80ee0ea99ed7744890d8e23770a47241eb9777e52ad7794116c78"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261130-manuscript-layout-codex/scoring_and_cost.png",
+      "bytes": 104423,
+      "sha256": "116039768bff43b712591a81efc27d8335c91863551365211b519445fdb6c6a9"
+    },
+    {
       "path": "14_stamina_policy_integration/results/runs/20261130-paper-figures-codex/config.json",
       "bytes": 359,
       "sha256": "e7cb0b1a783a82a5f4e55267c5270a3d63f4eea5537f0e23eaf18ed10fe17639"
@@ -10337,5 +10497,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 1796533405
+  "uploaded_content_bytes": 1798394263
 }

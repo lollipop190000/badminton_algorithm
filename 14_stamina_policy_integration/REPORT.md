@@ -232,4 +232,4 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 
 ### 제출용 시각 자료
 
-[그림·사진 목록](manuscript_figures.md)에 본문과 부록의 그림, 영문 축과 제목, 캡션, 사용한 결과의 경로를 정리했다. 그래프는 검증된 실행 표에서 재생성하며 이동 추적 사진의 출처는 별도로 기록했다.
+[제출용 그림과 표](manuscript_figures.md)에 반코트와 상태 전이, 거리 검증, 비용 집계, 예산별 정책 차이, 대표 4타 사례를 포함한 본문 그림 8개와 상세 비교 그림 6개를 정리했다. 재표집 그림은 0%p 기준을 두고 물결 표시로 관측값이 없는 축 구간을 줄였다. [실행 기록](results/runs/20261130-manuscript-layout-codex/RUN.json)에 재생성 명령과 입력·출력 해시를 남겼다.
