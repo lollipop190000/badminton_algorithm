@@ -153,3 +153,47 @@ C0에서도 위의 헤어핀에서 스매시로의 변화가 나타났다. C와 
 ### 해석 범위
 
 종료 재적합에서 소모량을 넣은 모형은 보존된 시험 자료에서 조건부 종료 예측을 개선하지 못했다. 여기서 에너지의 단위는 이동 및 타격 비용 대리량에 적용한다. 정책 평가의 분모는 지정한 예산으로 네 번째 타구에 진입한 시작 상태다. 결과는 이 추정 환경과 고정 상대에서의 전술 비교에 적용된다. 동일 경기 안의 회복, 선수를 바꾸었을 때의 대응, 종료 계수를 다시 적합했을 때의 안정성은 별도의 검증 과제로 남는다.
+
+### 분석 모집단과 관측 반응 검증
+
+원자료 91경기의 5,888랠리·63,410타구에서 승자 미기록 11랠리·146타구를 제외하면 분할표의 5,877랠리·63,264타구가 된다. 사건 비용 원장에는 이 11랠리의 비용 기록이 남아 있으며, 모두 네 번째 타구 평가 후보에서 제외된다. 두 비용에서 학습 3,392랠리, 검증 753랠리, 시험 816랠리가 완전한 네 번째 타구 후보를 구성했다. 개별 예산 조건에서는 이 후보에 양측 잔량 및 정책 입력 범위를 적용한다. 공통 입력 범위 C의 비교표를 다시 집계하니 새 Bellman과 53차원 CQL의 차이는 +13.108 및 +13.252%p, 새 Bellman과 기존 Bellman의 차이는 +1.218 및 +1.226%p였다. 동시 소진에 절반을 부여한 종료 원인 합계가 각 정책의 승리 가치와 일치했다. [모집단](results/runs/20261130-confirmed-validation-codex/populations.csv) · [제외 랠리](results/runs/20261130-confirmed-validation-codex/split_excluded_rallies.csv) · [원장 집계](results/runs/20261130-confirmed-validation-codex/ledger_membership.csv) · [정책 표 검산](results/runs/20261130-confirmed-validation-codex/comparison_recheck.csv)
+
+훈련 경기에서 빈도 기준과 Markov 확률을 추정했다. 보존 시험 경기의 6,967건에서 관측 샷의 즉시 종료를 예측하고, 이어진 6,149건에서 관측 도착 구획을 입력해 상대의 다음 샷을 예측했다. 그중 상대 샷도 랠리를 이어 간 5,420건에서는 상대 샷 종류가 주어진 조건의 도착 구획 분포를 평가했다. 종료 818건 중 프레임 순서가 불확실한 2건은 소모량을 사용하는 득점 예측에서 제외했다. 같은 기준으로 학습 종료 3,392건에서 타구별 득점 빈도를 계산했다.
+
+| 시험 항목 | 관측 수 | 빈도 기준 로그 손실 | Markov 또는 타구 절편 | 소모량 추가 |
+|---|---:|---:|---:|---:|
+| 랠리 종료 | 6,967 | 0.3485 | 0.3425 | — |
+| 상대의 다음 타구 종류 | 6,149 | 1.9761 | 1.2707 | — |
+| 계속된 상대 타구의 도착 구획 | 5,420 | 2.0128 | 1.8641 | — |
+| 종료 조건부 타구자 득점 | 816 | 0.5514 | 0.5612 | M0 0.5653, M3 0.5660 |
+
+최근 구획 이력은 상대 타구와 도착 예측의 로그 손실을 줄였다. 조건부 득점에서는 타구별 빈도의 손실이 가장 작았다. 시험 분할은 기존 연구에서도 평가에 사용했다. [시험 점수 및 Brier 점수](results/runs/20261130-confirmed-validation-codex/heldout_scores.csv) · [보정표](results/runs/20261130-confirmed-validation-codex/calibration.csv) · [실행 기록](results/runs/20261130-confirmed-validation-codex/RUN.json)
+
+### 경기 단위 환경 재추정
+
+학습 62경기 전체를 단위로 100회 복원추출했다. 재표집마다 3구획 조건부 전이와 행동 분포를 기존 평활 모수로 다시 계산했다. 자연 종료의 조건부 득점 모형에는 기존 5개 경기 폴드를 유지한 교차적합 오프셋을 사용했다. 한 경기가 여러 번 뽑혀도 그 경기의 행은 모두 같은 폴드에 속한다. 모든 경기의 가중치를 1로 두었을 때 원래 전이 질량, 오프셋 및 소모량 계수가 재현되는지 확인했다. 비용표, 행동 지원 집합, Bellman 정책과 CQL 체크포인트 5개는 고정했다. 두 비용의 양측 P25 및 P50 예산에서 첫 타구 차례별 2,048개 공통 시작 상태와 시행별 공통 난수로 평가했다.
+
+```powershell
+python run.py exec -m src.research_validation --run-id VALIDATION_RUN
+python run.py exec -m src.research_bootstrap --run-id RESAMPLING_RUN --repeats 100 --trials 2048 --seed 20261130
+```
+
+기본 격자의 크기와 해시는 [M0 P25](results/runs/20261125-stamina-bellman-m0-p25-codex/stamina_bellman_grid_artifacts.json), [M3 P25](results/runs/20261125-stamina-bellman-m3-p25-boundary-codex/stamina_bellman_grid_artifacts.json), [P50](results/runs/20261125-stamina-bellman-tier1-codex/stamina_bellman_grid_artifacts.json)에 있다. 격자가 없는 체크아웃은 새 실행 ID로 아래 세 명령을 실행하고 대체 ID를 `--bellman-run MODEL:PERCENTILE=RUN`으로 넘긴다. P50 명령은 두 비용을 모두 생성한다. 이전 전체 묶음에서 일부 다른 예산 방향이 미통과했더라도 이 검증은 P50 동등 예산의 통과한 두 차례만 읽는다.
+
+```powershell
+python run.py stamina-bellman-validate --run-id GRID_M0_P25 --cost M0_v2 --pair 25 25
+python run.py stamina-bellman-validate --run-id GRID_M3_P25 --cost M3_v2 --pair 25 25 --coarse-step 2.5 --fine-step 1.25 --query-mode exact-boundary
+python run.py stamina-bellman-validate --run-id GRID_P50 --pair 50 50 --coarse-step 10 --fine-step 5 --max-refinements 2
+# 재생성한 격자 사용 시 두 실행 명령에 추가하는 인수
+# --bellman-run M0_v2:25=GRID_M0_P25 --bellman-run M3_v2:25=GRID_M3_P25
+# --bellman-run M0_v2:50=GRID_P50 --bellman-run M3_v2:50=GRID_P50
+```
+
+| 비용 | 동등 예산 | 기준 환경 격차 | 재추정 중앙값 | 재추정 2.5–97.5 백분위수 | 순위 역전 |
+|---|---:|---:|---:|---:|---:|
+| M0_v2 | P25 | +30.24%p | +30.10%p | [28.83, 31.12]%p | 0/100 |
+| M0_v2 | P50 | +32.17%p | +31.85%p | [29.11, 34.11]%p | 0/100 |
+| M3_v2 | P25 | +30.39%p | +30.60%p | [29.36, 31.77]%p | 0/100 |
+| M3_v2 | P50 | +31.36%p | +31.36%p | [28.78, 33.56]%p | 0/100 |
+
+격차는 Bellman에서 CQL 5개 시드 평균을 뺀 값이다. 두 최초 차례에서의 값을 동일 가중으로 평균했다. 이 표는 낮거나 중간인 동등 예산만 포함한다. 앞의 32개 조건 평균과 적용 범위가 다르다. 구간은 지정한 경기 표본에서 환경을 다시 추정한 변동을 나타내며 각 평가에는 유한한 시행 오차가 남아 있다. [요약](results/runs/20261130-cluster-refits-codex/bootstrap_summary.csv) · [시행별 격차](results/runs/20261130-cluster-refits-codex/bootstrap_cases.csv) · [재표집과 폴드](results/runs/20261130-cluster-refits-codex/match_folds.csv) · [실행 기록](results/runs/20261130-cluster-refits-codex/RUN.json)

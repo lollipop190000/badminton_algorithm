@@ -131,8 +131,8 @@ def assess_observations(events, components, environments, train, loads, train_lo
 
 
 def verify_load_rows(events, archive, keys, split):
-    known = archive.loc[archive.split.eq(split)].merge(keys, on='source_stroke_key', validate='one_to_one')
-    observed = events.loc[events.terminal.eq(1)].merge(known, on=KEY, suffixes=('_observed', ''))
+    known = archive.loc[archive.split.eq(split)].merge(keys, on=['source_stroke_key', 'match_id'], validate='one_to_one')
+    observed = events.loc[events.terminal.eq(1)].merge(known, on=KEY, suffixes=('_observed', ''), validate='one_to_one')
     if len(observed) != len(known) or len(known) != events.loc[events.terminal.eq(1) & ~events.frame_chronology_uncertain].shape[0]:
         raise ValueError(f'{split}: terminal rows and observed events failed to align')
     y = observed.hitter_observed.eq(np.where(observed.focal_player_win, 'A', 'B'))
