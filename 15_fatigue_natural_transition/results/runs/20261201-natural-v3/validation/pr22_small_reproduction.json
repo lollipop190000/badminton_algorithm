@@ -1,0 +1,7 @@
+{
+  "source_commit": "efe443cff00d233d662b0cac44a3e56bc7621c34",
+  "command": "python -m unittest discover -s reference_audit/14_stamina_policy_integration/code/experiments/bellman_natural_end -p test_*.py -v",
+  "tests": 3,
+  "status": "passed",
+  "scope": "Pinned small solver and logged policy tests; no expensive budget grids rebuilt"
+}

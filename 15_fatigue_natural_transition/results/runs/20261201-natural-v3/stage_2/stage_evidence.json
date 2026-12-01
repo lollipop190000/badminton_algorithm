@@ -1,0 +1,17 @@
+{
+  "stage": 2,
+  "stage_status": "BLOCKED",
+  "interpretation": "실패한 타구의 가용시간·3D 궤적·최대 이동능력 정답이 없어 물리 수신 확률 실증 피팅 불가. 계산기·단조성 테스트는 통과.",
+  "shared_artifacts": [
+    {
+      "path": "inter_contact_times.csv",
+      "bytes": 670,
+      "sha256": "cfa8b561afbaa2da482f31835cb580f94f42678ba7b635066eac1eb2551301ea"
+    },
+    {
+      "path": "bfmd_schema_reference.json",
+      "bytes": 5039,
+      "sha256": "326c277a904c4b4fd7239e75d7343e0e5568f2b05e64028960258ec6a5a1336c"
+    }
+  ]
+}

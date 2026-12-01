@@ -1,0 +1,49 @@
+[
+  {
+    "stage": "protocol",
+    "commit": "50bd360d26e409e434cb1acc138e0a78980ba3eb",
+    "status": "completed",
+    "local_checkpoint_commit": "e5a4e47c9718e227b061301ab79104bf9497c06d"
+  },
+  {
+    "stage": "clock_amendment",
+    "commit": "1658ce9bd0a4855b2eeb3d945d7cbcd0e79da79e",
+    "status": "completed",
+    "local_checkpoint_commit": "ba07006ea76ebfdbf075ffcccd798263e4c35931"
+  },
+  {
+    "stage": "audit_v2",
+    "commit": "85449fa889d8e77ac8b73c4575e4f9d53ebec436",
+    "status": "completed",
+    "local_checkpoint_commit": "60d7d53c74cafbde1aeb340b269c6601b30f9815"
+  },
+  {
+    "stage": "fit_v2",
+    "commit": "c37c38dfb787003170c3c3e72af02896f6b8cc97",
+    "status": "failed_optimizer_iteration_limit",
+    "test_evaluation": false,
+    "local_checkpoint_commit": "7f5446720bc0910d0f67db706282c5c211e9c28d"
+  },
+  {
+    "stage": "fit_v3",
+    "commit": "90d00073d11ea9f64252f7b54131c5dad875f511",
+    "status": "fit_selection_and_test_predictions_completed_postprocessing_failed",
+    "error": "diagnostic F5 vs F5.0 column name",
+    "prediction_refit_after_test": false,
+    "local_checkpoint_commit": "3c7652674cf74d6d827ad0f3f4f304bfcdafbb32"
+  },
+  {
+    "stage": "diagnostics_policy_figures",
+    "commit": "0f30e26d5f07184b1d4e882a50669ac67442e245",
+    "status": "completed",
+    "frozen_predictions_unchanged": true,
+    "local_checkpoint_commit": "b20f5cf8cba28038ebb1528383bc98dbf3e309ef"
+  },
+  {
+    "stage": "packaging_diagnostics_and_reports",
+    "commit": "9c6ded68833462ffcc60e5b063a04b56089789f1",
+    "status": "completed",
+    "prediction_refit_after_test": false,
+    "source": "Source only changed output indexing/reporting; frozen prediction hashes checked"
+  }
+]

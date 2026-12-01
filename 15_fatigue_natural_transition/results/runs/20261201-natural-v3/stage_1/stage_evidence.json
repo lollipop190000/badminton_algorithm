@@ -1,0 +1,27 @@
+{
+  "stage": 1,
+  "stage_status": "PASS_WITH_LIMITATIONS",
+  "interpretation": "전체 유효 계속/종료 타구의 W/L/C 비교; 사전 기준에 따라 F0 채택. 과거 시험 재사용·4타 이후 범위.",
+  "shared_artifacts": [
+    {
+      "path": "metrics.csv",
+      "bytes": 4033,
+      "sha256": "1ed4687179bda8816fc1d2de6ae7bee4221ab57ef8fc2adf6516d83350875a5c"
+    },
+    {
+      "path": "paired_match_intervals.csv",
+      "bytes": 2365,
+      "sha256": "a0204caf69644e971b6e1d8ee94d2c217f2ad002ee6253f8f8b3283b3de0bdc7"
+    },
+    {
+      "path": "fitted_coefficients.json",
+      "bytes": 144040,
+      "sha256": "a45205aca517871170e4842dcec14fda24ee63eec3198873588a5b84a9b6441e"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 2803,
+      "sha256": "86aa2324d374f90f8ccd5e2c554b8408f8420929d0d8114390a3864ede5cbe86"
+    }
+  ]
+}

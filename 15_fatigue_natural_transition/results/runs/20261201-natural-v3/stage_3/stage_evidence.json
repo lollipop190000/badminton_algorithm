@@ -1,0 +1,17 @@
+{
+  "stage": 3,
+  "stage_status": "BLOCKED",
+  "interpretation": "의도 목표와 비간섭 착지 미관측. 경기 위치분산을 실행 오차로 대체하지 않음. Gaussian/Student-t 적분은 시나리오 구현.",
+  "shared_artifacts": [
+    {
+      "path": "scenario_target_risk.csv",
+      "bytes": 368,
+      "sha256": "a6ba007bf80f9ff4b11cc5917c6f5aad19a288e75c9d5f9a7fdbfa1c5897afc1"
+    },
+    {
+      "path": "figure_ledger.csv",
+      "bytes": 5553,
+      "sha256": "e7ae78a8eb37c5118e6fc4e2f10dd6d8e761942a8b0756e491dd578383db9a30"
+    }
+  ]
+}
