@@ -1,0 +1,16 @@
+{
+  "iterations": 137,
+  "residual": 7.956579839429878e-11,
+  "contraction_bound": 0.9723196103176127,
+  "identical_policy_AB_complement_error": 1.2104199864637621e-09,
+  "absorption_lower_bound_per_step": 0.027680389682387285,
+  "expected_strokes": 7.059809208612779,
+  "no_exhaustion": true,
+  "energy_budget_state": false,
+  "control": "shot type only; stochastic observed reception zones; target control blocked",
+  "model_contract": "Predictive model selected separately; Bellman uses reduced state-only F0 and empirical reception K. No fatigue-optimal policy claim.",
+  "cost_tables": "unchanged topic11 M0/M3; identical policies because validated physiological link is absent",
+  "CQL": "BLOCKED: archived exhaustion/budget CQL is incompatible; not evaluated as a natural policy",
+  "max_steps": "censored, never a win/loss assignment",
+  "policy_subset_excluded_rallies": 61
+}

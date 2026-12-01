@@ -1,0 +1,9 @@
+{
+  "reason": "Pre-fit metadata audit found per-video time_s/frame_num slopes near 25, 29.97 and 30 fps, while archived delta_time_s assumes 30 fps.",
+  "timing": "Recorded before first new outcome fit; does not use winner/outcome information.",
+  "clock": "OLS time_s versus frame_num per match, choose nearest of [25,29.97002997002997,30] only when abs difference <=0.02 and median absolute timestamp residual <0.6s; otherwise mark unknown and exclude clock-dependent analysis.",
+  "costs": "Reproduce archived per-shot loads first using original attach_costs/apply_transfer. Then create independently named clock-corrected event loads with the same frozen transfer coefficients and corrected dt. Do not alter or regenerate full C_M0_v2/C_M3_v2 tables.",
+  "history": "Require complete alternating known-winner rallies and finite positive within-rally frame differences. Use n>=4 for common comparison and report early-stroke coverage separately. Continuing events lacking a valid 16-zone observation remain in W/L/C prediction but are excluded as whole rallies from the 16-zone policy subset.",
+  "recovery": "Filters reset at each rally; broadcast gaps cannot distinguish actual rest, replay or editing, so no observed inter-rally recovery claim. Corrected frame rate is video metadata, not a future performance predictor.",
+  "external": "Existing excluded-round matches were already evaluated by PR19 and cannot serve as a new locked test. Independently published laboratory data can test mechanisms only, never the full tactical transition model."
+}

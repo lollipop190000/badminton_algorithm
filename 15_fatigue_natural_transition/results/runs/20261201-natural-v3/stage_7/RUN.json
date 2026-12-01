@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "run_id": "stage_7",
+  "status": "completed",
+  "code_commit": "9c6ded68833462ffcc60e5b063a04b56089789f1",
+  "command": "python 15_fatigue_natural_transition/code/src/natural_report.py --run-id 20261201-natural-v3",
+  "seed": 20261201,
+  "environment": {
+    "purpose": "Stage evidence indexing of already computed shared run; no new fit"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_status.csv",
+      "bytes": 1492,
+      "sha256": "950f78aed8cd02086682370711350d9787b8d9650eb699160fd37c133c5191de"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+    "bytes": 2096,
+    "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+  },
+  "split": "Fixed train/validation/reused-test matches; stage-specific observational/identification scope",
+  "metrics": {
+    "stage": 7,
+    "stage_status": "PASS_WITH_LIMITATIONS",
+    "interpretation": "4정책 동일환경 120만 Monte Carlo와 고정정책 재추정환경 평가. 구예산 CQL/체력기전 정책의 동일계약 비교는 BLOCKED.",
+    "shared_artifacts": [
+      {
+        "path": "policy_summary.csv",
+        "bytes": 1153,
+        "sha256": "ea2cccd364dcb24035259e411e35314333f78278f0bf548b2248f34f2325c42e"
+      },
+      {
+        "path": "policy_mc.csv",
+        "bytes": 1542,
+        "sha256": "ac57e437503687b32554044bd75cfe1510f8a4e108ed57b89b90d4fe6db2c621"
+      },
+      {
+        "path": "policy_paired_mc.csv",
+        "bytes": 1173,
+        "sha256": "4c9002fe5c165f690f4511e4962f4f5ba44e51eb8b38a3627c2ba53ed31314ef"
+      },
+      {
+        "path": "policy_energy.csv",
+        "bytes": 1528,
+        "sha256": "ebb6482cc74435a50041ba43c5a5752470379e6c3558107932170bde7d9e5352"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "path": "REPORT.md",
+      "bytes": 663,
+      "sha256": "d4d0926f38082683c0af5474193152046bdaf72277fb0c0749d0511c22196fb4"
+    },
+    {
+      "path": "stage_evidence.json",
+      "bytes": 868,
+      "sha256": "385a9a68295298d671fcbd800183c674d8e2faf3b0c39cf30650653deb7f8476"
+    }
+  ],
+  "limitations": [
+    "4정책 동일환경 120만 Monte Carlo와 고정정책 재추정환경 평가. 구예산 CQL/체력기전 정책의 동일계약 비교는 BLOCKED.",
+    "Shared computation provenance remains in parent RUN.json and execution_stages.json; BLOCKED means empirical mechanism not run"
+  ]
+}

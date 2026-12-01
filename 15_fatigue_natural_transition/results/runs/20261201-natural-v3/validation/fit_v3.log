@@ -1,0 +1,54 @@
+fit F0 None None best validation 0.368995
+fit F1_M0 None None best validation 0.369383
+fit F1_M3 None None best validation 0.369384
+fit F2 None None best validation 0.368182
+fit F3_M0 5.0 None best validation 0.367933
+fit F4_M0 5.0 120.0 best validation 0.367828
+fit F4_M0 5.0 300.0 best validation 0.36782
+fit F3_M0 20.0 None best validation 0.367903
+fit F4_M0 20.0 120.0 best validation 0.36782
+fit F4_M0 20.0 300.0 best validation 0.36782
+fit F3_M0 60.0 None best validation 0.367857
+fit F4_M0 60.0 120.0 best validation 0.36782
+fit F4_M0 60.0 300.0 best validation 0.36782
+fit F3_M3 5.0 None best validation 0.367993
+fit F4_M3 5.0 120.0 best validation 0.367814
+fit F4_M3 5.0 300.0 best validation 0.367814
+fit F3_M3 20.0 None best validation 0.367897
+fit F4_M3 20.0 120.0 best validation 0.367814
+fit F4_M3 20.0 300.0 best validation 0.367814
+fit F3_M3 60.0 None best validation 0.367815
+fit F4_M3 60.0 120.0 best validation 0.367814
+fit F4_M3 60.0 300.0 best validation 0.367814
+Traceback (most recent call last):
+  File "/workspace/scratch/dc1becc3d463/github_publish/15_fatigue_natural_transition/code/src/natural_transition.py", line 384, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/dc1becc3d463/github_publish/15_fatigue_natural_transition/code/src/natural_transition.py", line 361, in main
+    fit_candidates(f,protocol,out)
+  File "/workspace/scratch/dc1becc3d463/github_publish/15_fatigue_natural_transition/code/src/natural_transition.py", line 325, in fit_candidates
+    diagnostic=f.loc[train,['M0_D_H','M0_D_R','M3_D_H','M3_D_R','M0_F5_H','M0_F20_H','M0_F60_H','M0_F120_H','M0_F300_H']]
+               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1184, in __getitem__
+    return self._getitem_tuple(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1377, in _getitem_tuple
+    return self._getitem_tuple_same_dim(tup)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1020, in _getitem_tuple_same_dim
+    retval = getattr(retval, self.name)._getitem_axis(key, axis=i)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1420, in _getitem_axis
+    return self._getitem_iterable(key, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1360, in _getitem_iterable
+    keyarr, indexer = self._get_listlike_indexer(key, axis)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexing.py", line 1558, in _get_listlike_indexer
+    keyarr, indexer = ax._get_indexer_strict(key, axis_name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['M0_F5_H', 'M0_F20_H', 'M0_F60_H', 'M0_F120_H', 'M0_F300_H'] not in index"

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "run_id": "stage_8",
+  "status": "not_run",
+  "code_commit": "9c6ded68833462ffcc60e5b063a04b56089789f1",
+  "command": "python 15_fatigue_natural_transition/code/src/natural_report.py --run-id 20261201-natural-v3",
+  "seed": 20261201,
+  "environment": {
+    "purpose": "Stage evidence indexing of already computed shared run; no new fit"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_status.csv",
+      "bytes": 1492,
+      "sha256": "950f78aed8cd02086682370711350d9787b8d9650eb699160fd37c133c5191de"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+    "bytes": 2096,
+    "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+  },
+  "split": "Fixed train/validation/reused-test matches; stage-specific observational/identification scope",
+  "metrics": {
+    "stage": 8,
+    "stage_status": "BLOCKED",
+    "interpretation": "새 독립 완전경기 W/L/Q 검증 없음. 독립 실험 보충자료는 표본 불일치로 파라미터 교정 중지. 실전 인과효과 미검증.",
+    "shared_artifacts": [
+      {
+        "path": "external/laboratory_audit.json",
+        "bytes": 1654,
+        "sha256": "3db4981be6be02afb4838cf72a2d16a80bca0f0ab484733327e219e1091cbb81"
+      },
+      {
+        "path": "external/laboratory_paper_discrepancies.csv",
+        "bytes": 293,
+        "sha256": "31e1b7cbc33fa415dd544a29b9c440e038f7c42b0b7d4e0ffd4f8ce3ad1c64fd"
+      },
+      {
+        "path": "stage_status.csv",
+        "bytes": 1492,
+        "sha256": "950f78aed8cd02086682370711350d9787b8d9650eb699160fd37c133c5191de"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "path": "REPORT.md",
+      "bytes": 686,
+      "sha256": "bda5c54b1b64877700d1ee8e26407d5e9f845547fee0d4b2e214836316c157aa"
+    },
+    {
+      "path": "stage_evidence.json",
+      "bytes": 744,
+      "sha256": "18fede78edee78af9c5877e9e83ec6ddec4e17d2ccb370164677d9e622eba348"
+    }
+  ],
+  "limitations": [
+    "새 독립 완전경기 W/L/Q 검증 없음. 독립 실험 보충자료는 표본 불일치로 파라미터 교정 중지. 실전 인과효과 미검증.",
+    "Shared computation provenance remains in parent RUN.json and execution_stages.json; BLOCKED means empirical mechanism not run"
+  ]
+}

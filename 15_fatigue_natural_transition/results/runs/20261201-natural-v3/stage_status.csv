@@ -1,0 +1,10 @@
+stage,status,reason
+0,PASS_WITH_LIMITATIONS,"91경기 자료·분할·시계 감사, 기존63410행 비용 재현. 목표/생리/실패요격 관측 부족을 확인."
+1,PASS_WITH_LIMITATIONS,전체 유효 계속/종료 타구의 W/L/C 비교; 사전 기준에 따라 F0 채택. 과거 시험 재사용·4타 이후 범위.
+2,BLOCKED,실패한 타구의 가용시간·3D 궤적·최대 이동능력 정답이 없어 물리 수신 확률 실증 피팅 불가. 계산기·단조성 테스트는 통과.
+3,BLOCKED,의도 목표와 비간섭 착지 미관측. 경기 위치분산을 실행 오차로 대체하지 않음. Gaussian/Student-t 적분은 시나리오 구현.
+4,PASS_WITH_LIMITATIONS,단기·장기 부하 필터 실제 피팅·검증. F0/F2 대비 추가 채택 기준 불통과. 생리 회복시간과 피로 효과는 식별 불가.
+5,PASS_WITH_LIMITATIONS,확률보존 자연종료 F0+수신구획 K 축소 모형 채택. 피로-실행-요격의 전체 기전 결합은 BLOCKED.
+6,PASS_WITH_LIMITATIONS,"2x4096 이력·차례 Bellman 수렴, 역할대칭·해석해·Monte Carlo 검증. 제어는 구종만, 의도목표·생리격자 제외."
+7,PASS_WITH_LIMITATIONS,4정책 동일환경 120만 Monte Carlo와 고정정책 재추정환경 평가. 구예산 CQL/체력기전 정책의 동일계약 비교는 BLOCKED.
+8,BLOCKED,새 독립 완전경기 W/L/Q 검증 없음. 독립 실험 보충자료는 표본 불일치로 파라미터 교정 중지. 실전 인과효과 미검증.

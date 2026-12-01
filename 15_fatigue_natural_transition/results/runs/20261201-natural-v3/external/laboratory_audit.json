@@ -1,0 +1,63 @@
+{
+  "paper_n": 24,
+  "source_performance_subjects": 25,
+  "source_performance_rows": 100,
+  "source_fatigue_subjects": 24,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "source_performance_times": [
+    0,
+    20,
+    40,
+    60
+  ],
+  "duplicated_subject_time": false,
+  "sources": [
+    {
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337467.s001&type=supplementary",
+      "filename": "s001.xlsx",
+      "bytes": 12252,
+      "sha256": "cb5f7ff924a7b3c1c56ff949c7919023a68554fdb1202cc58dafaf5ac5963c41"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337467.s002&type=supplementary",
+      "filename": "s002.xlsx",
+      "bytes": 15369,
+      "sha256": "a0d887daadbdcedc7f058ca44ef34da87a78fc5876596028e806d627a1c036fc"
+    }
+  ],
+  "parameter_calibration": "BLOCKED",
+  "reasons": [
+    "Article reports n=24, supplementary performance file contains 25 subject IDs; no participant removed to force agreement",
+    "Reported speed means do not exactly match the provided source file; accuracy means do",
+    "Article text says Borg RPE 6-20, but Table2 and supplemental scores use 0-like values",
+    "Accuracy is a target scoring total, not landing covariance; cannot map score reduction to SD inflation",
+    "Mixed physical/mental intervention cannot isolate purely physical fatigue",
+    "Independent laboratory mechanism data do not validate full-match W/L/Q or strategy effects"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "complete_files": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/audited_features.parquet",
+      "bytes": 41216943,
+      "sha256": "d0f99faf8a3a30478b4287d543817a7e10376142fea2764bd561df234393e4ba",
+      "reason": "43MB complete audit intermediate exceeds connector16MiB request envelope; no GitHub file chunk upload",
+      "command": "Superseded unversioned v1 forensic intermediate: restore exact bytes from RnE15_omitted_audit_features.tar.gz. Current audit intentionally generates the versioned v2/v3 schema."
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/audited_features.parquet",
+      "bytes": 43716853,
+      "sha256": "c925840c5fd22f17590f7980d3e80ac98bde6ab218743861eb5b7fae0c6ebe93",
+      "reason": "43MB complete audit intermediate exceeds connector16MiB request envelope; no GitHub file chunk upload",
+      "command": "python run.py natural-transition --run-id NEW_RUN_ID --stage audit"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/audited_features.parquet",
+      "bytes": 43716853,
+      "sha256": "c925840c5fd22f17590f7980d3e80ac98bde6ab218743861eb5b7fae0c6ebe93",
+      "reason": "43MB complete audit intermediate exceeds connector16MiB request envelope; no GitHub file chunk upload",
+      "command": "python run.py natural-transition --run-id NEW_RUN_ID --stage audit"
+    }
+  ],
+  "recovery_archive": {
+    "filename": "RnE15_omitted_audit_features.tar.gz",
+    "bytes": 78949507,
+    "sha256": "d445d0df139ede64032b57a42529220ea880c5fb5a5119036a4c524a7fe6e828"
+  },
+  "policy": "Original files remain intact locally; complete non-sampled predictions and corrected cost/kernel files are published. Only redundant/reproducible large audit features omitted."
+}
