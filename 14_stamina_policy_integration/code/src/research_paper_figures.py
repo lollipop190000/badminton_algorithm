@@ -488,6 +488,7 @@ def excess_distance(frame):
             ('Mean excess (m)', 'Tracked / straight'))):
         ax.set(xticks=x, xticklabels=bins, xlabel='Straight distance (m)', ylabel=unit)
         ax.tick_params(axis='x', labelsize=8)
+        plt.setp(ax.get_xticklabels(), rotation=28, ha='right', rotation_mode='anchor')
         ax.set_ylim(bottom=0)
         panel(ax, 'ab'[index], title)
         grid(ax)
