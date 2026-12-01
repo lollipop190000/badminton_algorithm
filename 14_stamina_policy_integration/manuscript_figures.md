@@ -27,6 +27,14 @@ M0와 M3는 각각 M0_v2와 M3_v2 통합 비용 모형이다. 비용은 이동·
 
 [후속 그림 실행 기록](results/runs/20261201-followup-figures-codex/RUN.json)에 입력 스냅샷과 해시를 기록했다.
 
+### 구종 선택과 외부 검증
+
+| 그림 | 배치와 캡션 | 파일 |
+|---|---|---|
+| Natural Policy Follow-up | A는 Bellman과 즉시 득점 정책의 모형 랠리 승리확률 차이를 비교한다. 전체 정책 비교는 같은 817개 시작 상태를 사용한다. 첫 구종 비교는 지원이 확인된 추천 불일치 215건을 사용한다. B는 구종만 선택할 때의 추정 자기 운동 비용과 모형 승리확률 변화를 보여준다. 강조 표시는 가중치 0.0002다. C는 BFMD 단식 12경기에서 전체 1,736타구와 스매시 236타구의 로그 손실 차이를 보여준다. A와 C의 선은 경기 단위 95% 재표집 구간이다. | [PNG](results/runs/20261201-natural-policy-and-bfmd-codex/natural_policy_followup.png) · [PDF](results/runs/20261201-natural-policy-and-bfmd-codex/natural_policy_followup.pdf) |
+
+본문에는 B와 A의 전체 정책 비교를 우선 배치할 수 있다. BFMD의 스매시 네트 실책은 5건이므로 패널 C의 해석에는 표본 수를 함께 제시한다. [실행 기록](results/runs/20261201-natural-policy-and-bfmd-codex/RUN.json)
+
 ## 분석 근거로 함께 제공하는 그림
 
 | 그림 | 배치와 캡션 | 파일 |
