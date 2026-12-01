@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "run_id": "20261130-confirmed-validation-codex",
+  "status": "completed",
+  "code_commit": "b414b5e87b5d632d1b4a4712b39f41a6ec025864",
+  "command": "python run.py exec -m src.research_validation --run-id 20261130-confirmed-validation-codex",
+  "seed": 0,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.4.4",
+    "pandas": "3.0.1",
+    "torch": "2.9.1+cpu",
+    "device": "CPU"
+  },
+  "inputs": [
+    {
+      "path_or_source": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_totals.parquet",
+      "sha256": "f9086bad383173733f6e8338cc079a391d536158a5b156767af92c1c22845e11"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/stamina_bellman_matched_summary.csv",
+      "sha256": "d16b079c62160d22cbdd145bdfc21adae2be7c8bd43254892d70b0c60dfc6858"
+    },
+    {
+      "path_or_source": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/conditional_predictions.parquet",
+      "sha256": "d2e2a61e39e921b7344abbfdfe2fc27f46dd04347767cc0d5c6437af1e993979"
+    },
+    {
+      "path_or_source": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/config.json",
+      "sha256": "b12bdbd7100ca054dcbb830a736759ed6377c0799dec9e2b56647592f2bbe588"
+    },
+    {
+      "path_or_source": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/coefficients.csv",
+      "sha256": "186c0b31e26a9ca89f62cdb70ad1eab6e0a2db83845fd826cd75e07f9d9e5dd5"
+    },
+    {
+      "path_or_source": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/pre_shot_load.parquet",
+      "sha256": "cee56e60dabc045ec38d5f1b6c0c312fc247194b043481d8ba58dc3dbb5fbaee"
+    },
+    {
+      "path_or_source": "01_data_16zone/results/splits/train.csv",
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path_or_source": "01_data_16zone/results/splits/validation.csv",
+      "sha256": "36297a5ca55d0481e286386b7fa7f0755cf7d6693b49b43952f7cd4ad720c7b3"
+    },
+    {
+      "path_or_source": "01_data_16zone/results/splits/test.csv",
+      "sha256": "ced8a328b9d66c382cea434a2471f76a184a1859407569feb6d31d1b25ff411c"
+    },
+    {
+      "path_or_source": ".runtime/outputs/fatigue_terminal/baseline_train.npz",
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db"
+    }
+  ],
+  "config": {
+    "path": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/config.json",
+    "sha256": "a7e2af1e598582748cffaeca1f923fc03f0a7f14cb687b4e061c4bc927976e35"
+  },
+  "executed_source_hashes": [
+    {
+      "path": "14_stamina_policy_integration/code/src/research_validation.py",
+      "sha256": "fee6f0f8b6058a5d98fd4ec5de2ddb2ed98f4b3f1bff80368074286019d333cb"
+    }
+  ],
+  "split": "Match-level split. Probability models and frequency priors use train; held-out scores use test.",
+  "metrics": {
+    "test_events": 6967,
+    "excluded_split_rallies": 11
+  },
+  "outputs": [
+    {
+      "path": "calibration.csv",
+      "sha256": "a602edf89d114ebd0fc59a4ad8ef344802fea4527408d13f75fb2a8c1f06c263"
+    },
+    {
+      "path": "comparison_recheck.csv",
+      "sha256": "ceea940c1667607d15b5e90a238da47ae7f7a950f057bb1b0d71dea25d60698f"
+    },
+    {
+      "path": "config.json",
+      "sha256": "a7e2af1e598582748cffaeca1f923fc03f0a7f14cb687b4e061c4bc927976e35"
+    },
+    {
+      "path": "heldout_scores.csv",
+      "sha256": "ceb395e414473118ac44988e84dc50332106555363d18906e4efd7d4b45733fa"
+    },
+    {
+      "path": "ledger_membership.csv",
+      "sha256": "2d576aa2ec8d9376fe29696cf1ba552eaba5917bfa89722578a00890f10558cc"
+    },
+    {
+      "path": "ledger_only_rallies.csv",
+      "sha256": "e420fd246f4ee94aef05cc604f46b010447bda78a5dc723cf2f2cce7fdfc0f27"
+    },
+    {
+      "path": "populations.csv",
+      "sha256": "1cd4dfd9fbc8ea92a14a8699bca87ce51da735929d4ac062b107c18c049d0c1c"
+    },
+    {
+      "path": "split_excluded_rallies.csv",
+      "sha256": "63da830dec4c7aafa0bb7e752f68345d9620e56d96646a4d5ffee54bf0bfa329"
+    }
+  ],
+  "limitations": "Scores are conditional on eligible recorded shots, using a previously examined test split. Next-zone scores condition on the observed next shot and its continuation."
+}

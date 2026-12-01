@@ -1,0 +1,1022 @@
+{
+  "schema_version": 1,
+  "run_id": "20261201-prior-movement-abcd",
+  "status": "completed",
+  "code_commit": "f44d8d675029fbda3b9e70d116300b0064d888e5",
+  "command": "python -B 14_stamina_policy_integration/code/experiments/stroke_fatigue/compare_prior_movement.py --run-id <new-id>",
+  "seed": 20261201,
+  "environment": {
+    "original": {}
+  },
+  "inputs": [
+    {
+      "path": "github_publish/01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "data/processed/merged_all_matches.csv",
+      "sha256": "9121f37b841a731ed57bdcc6d63cf4c212613ad0a3c25b36f0e183854aa5c43c"
+    },
+    {
+      "path": "github_publish/01_data_16zone/results/splits/match_split_manifest.csv",
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "github_publish/12_integrated_stamina_refit/code/src/integrated_stamina_refit.py",
+      "sha256": "ce4beefd8ceba12b050f8a51d955b3c3cc6521784d034b9ba5183a06a2a51756"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/transfer_models.json",
+      "sha256": "a4342aef6f8e616d4312410b93ee13bbfd4dad801fdbd70d58df4d9cf9943361"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/shot_costs.csv",
+      "sha256": "9b4f1a9cebd91c890127d8cf27eb1df7a37b9103118aed47e80ae575ae501796"
+    },
+    {
+      "path": "raw/ShuttleSet/set/An_Se_Young_Pornpawee_Chochuwong_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "sha256": "6b1b10ba22e6f1aa83db58034b5af8326330bfb3e1671fa148c34089eb4e3b86"
+    },
+    {
+      "path": "raw/ShuttleSet/set/An_Se_Young_Pornpawee_Chochuwong_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "sha256": "60c460eca8b22f7771366c631a26bca6f488019da41bde0a46cf41e3d4058535"
+    },
+    {
+      "path": "raw/ShuttleSet/set/An_Se_Young_Ratchanok_Intanon_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "sha256": "4bdf2b186e69cd5bec79c122a0551943b6d3021fd756d2b7bd67f32156e1b80e"
+    },
+    {
+      "path": "raw/ShuttleSet/set/An_Se_Young_Ratchanok_Intanon_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "sha256": "7f4c40cdef0a7809d1432c6a1f3a3cb6973f33bcc8ddb421328f2e73ea803ea0"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_ANTONSEN_Jonatan_CHRISTIE Indonesia_Masters_2020_QuarterFinals/set1.csv",
+      "sha256": "1bfb0c65007d3d976f4407801a1240fd6ebdbfe19072708861d151cd9081a38e"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_ANTONSEN_Jonatan_CHRISTIE Indonesia_Masters_2020_QuarterFinals/set2.csv",
+      "sha256": "ba150b04632777cbdcd249876fd36617c30f3810e96bdc75f4bce30a3e021203"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_ANTONSEN_Jonatan_CHRISTIE Indonesia_Masters_2020_QuarterFinals/set3.csv",
+      "sha256": "b5d738f873fbd12881c3848cfcbd5e6f35dc932719bdfd9b6c3ca8927aa052c9"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_Antonsen_Sameer_Verma_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "sha256": "d1862108187626c9b4db2ead5ce4fbe088670a38df94db7dd36cefb23aa6909c"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_Antonsen_Sameer_Verma_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "sha256": "8cf8b4a98cc8d01be8fc795f95a0210708a870db101a47860d6041a66d282847"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_Antonsen_Sameer_Verma_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set3.csv",
+      "sha256": "6618eb2f6b674376c61190bc5b1cbe471f518a93bac08c04852e88b5de2b5f74"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_Antonsen_Viktor_Axelsen_HSBC_BWF_WORLD_TOUR_FINALS_2020_Finals/set1.csv",
+      "sha256": "8e70c9b2a2e4344666c61b94852032228fbe664000b2ba0e080745eeb4a62c85"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_Antonsen_Viktor_Axelsen_HSBC_BWF_WORLD_TOUR_FINALS_2020_Finals/set2.csv",
+      "sha256": "f49e77254804781fe8093677a01ba2299a25b917156a129656f42bb57d4ca55e"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anders_Antonsen_Viktor_Axelsen_HSBC_BWF_WORLD_TOUR_FINALS_2020_Finals/set3.csv",
+      "sha256": "bdaa7758c4ddf814a84dedbd07d66e067bdb48fef93be58304d2541d73076a22"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_GINTING_Anders_ANTONSEN_Indonesia_Masters_2020_Final/set1.csv",
+      "sha256": "aae7737186ad94164dc89d04c0800886a82eb071831e0f17b14e45c7e2e8d673"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_GINTING_Anders_ANTONSEN_Indonesia_Masters_2020_Final/set2.csv",
+      "sha256": "762bc271aeab3c13c0314fd739a8baacb727a56c0453f9d3a91926f81b10f732"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_GINTING_Anders_ANTONSEN_Indonesia_Masters_2020_Final/set3.csv",
+      "sha256": "a58df8f74fc9d55949e67fea39d0256d3b7f9eaab59f1b0e18047d8ef3c7cfb4"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_GINTING_Viktor_AXELSEN _Indonesia_Masters_2020_SemiFinals/set1.csv",
+      "sha256": "0386e3c2b0e8f2932cdfc38e2098f7c97df3032fa9e197d39472a110b3e6659e"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_GINTING_Viktor_AXELSEN _Indonesia_Masters_2020_SemiFinals/set2.csv",
+      "sha256": "d63991e4323585a9e4f77e4103221c34820100e31fc3710c54c9fe31859e88a1"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_Ginting_Lee_Zii_Jia_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "sha256": "0b23987d2ee55a25e0db57db8048add6689bfb624e66b69400ae9d8d08e1ec94"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_Ginting_Lee_Zii_Jia_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "sha256": "c3896db5d1ba074a58fe07977ecf33f4a8d0ece546f12c2948a20731a5a1aa95"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_Ginting_Lee_Zii_Jia_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set3.csv",
+      "sha256": "d2230c6a1aeed059d0e2d437662a8d19061e7b74ad125fa4254374af8b475981"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_Ginting_Rasmus_Gemke_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "sha256": "527acb031fbc853ea01e0188ab6f215b103ab9681369c98bafd8cfc51dcab7de"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_Ginting_Rasmus_Gemke_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "sha256": "ff1d19ff1ce9b830371071a43b46d68d3929feb20919bb235ff41ae45632b616"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Anthony_Sinisuka_Ginting_Rasmus_Gemke_YONEX_Thailand_Open_2021_QuarterFinals/set3.csv",
+      "sha256": "c3cffbb538dc478e4107757b18c881a6447c854a5ea9b7033b294a7e82ab805c"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHEN_Long_CHOU_Tien_Chen_Denmark_Open_2019_QuarterFinal/set1.csv",
+      "sha256": "e1b4cc3dbd6749a0ce51c6264fc1593afd49cd9ee9ae162a67cd7a7c018b476e"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHEN_Long_CHOU_Tien_Chen_Denmark_Open_2019_QuarterFinal/set2.csv",
+      "sha256": "6dfd4e5325b02fa0101a04d099c9088022fde061d113b7bc08b27d3a10da4b4d"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHEN_Long_CHOU_Tien_Chen_World_Tour_Finals_Group_Stage/set1.csv",
+      "sha256": "ae62a7292b0976b6d16bea9bb96e0525f84ee243dc3ff9141db75265e8013fbf"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHEN_Long_CHOU_Tien_Chen_World_Tour_Finals_Group_Stage/set2.csv",
+      "sha256": "d02f94041c876a956461cb883ec5d700c5ef46e5776e831178e75409e0734046"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_Anders_ANTONSEN_Fuzhou_Open_2019_Semi-finals/set1.csv",
+      "sha256": "89f62d786b96b64286c6f8de42d2976eed4ecc00ad9e30bfb997f71b78b80954"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_Anders_ANTONSEN_Fuzhou_Open_2019_Semi-finals/set2.csv",
+      "sha256": "796b94cdd8b8a7b3dd5cff3f32670d3af4366d2cb8ebaec460fa5e730329e798"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Indonesia_Open_2019_Quarter-finals/set1.csv",
+      "sha256": "06d4749d1356a4441c05302286bdc24804e609651c58852bb6b9348013835877"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Indonesia_Open_2019_Quarter-finals/set2.csv",
+      "sha256": "539f632795a977e3fe46f89e076fed987a0715f47544e916ad19655e55982274"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Indonesia_Open_2019_Quarter-finals/set3.csv",
+      "sha256": "a52925376082549878c0e469f6d9385a7c351c166611b11e8058b23b9517969c"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Sudirman_Cup_2019_Quarter-finals/set1.csv",
+      "sha256": "1dad0492421e2899e6d320a3ba79a9a16936d27adfc1e82ad041555a8f87dd7d"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_Jonatan_CHRISTIE_Sudirman_Cup_2019_Quarter-finals/set2.csv",
+      "sha256": "1d3aeffe017c2280f3862607bfe776ffee9c716cf5870f011026ac123470d561"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_NG_Ka_Long_Angus_Sudirman_Cup_2019_Group_Stage/set1.csv",
+      "sha256": "c1f3e9807377d44c9c1c79deed46d8786201e9141e23ec360186b58953855c14"
+    },
+    {
+      "path": "raw/ShuttleSet/set/CHOU_Tien_Chen_NG_Ka_Long_Angus_Sudirman_Cup_2019_Group_Stage/set2.csv",
+      "sha256": "dfa1e7f8c45eea55511e482f068eb8abfe432b4fc5ee4ced65332c8449f2f26b"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_An_Se_Young_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "sha256": "27f90852aa11d5b173d21559f72c849b7b72b208eb14df12892ab054e66b47b4"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_An_Se_Young_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "sha256": "8f5f3636166a2614c7b4d208a11406a08046aef8c4d6571f1f08dcd8ced9d3a2"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_An_Se_Young_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set3.csv",
+      "sha256": "4315c953a183179be76eb7b305e7b213948afe3dbe21d0aa8a5bc1e19b050fec"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_An_Se_Young_TOYOTA_THAILAND_OPEN_2021_SemiFinals/set1.csv",
+      "sha256": "357e2451264b0a4b1da859f4cfe67fd4c9081a26c11758e45287ae56fb3d4164"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_An_Se_Young_TOYOTA_THAILAND_OPEN_2021_SemiFinals/set2.csv",
+      "sha256": "a12a8fe47f4381fc4f6ffbe4b8fe1b18570b4d7e771ee7cb64a8b5cc6b2b1d50"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_Neslihan_Yigit_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "sha256": "ce1cb23850f3d00eddee4cccc98af716593ee2f8ab3429bd324d5f9c30e6cc1a"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_Neslihan_Yigit_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "sha256": "384f531b3e072999c90b4db7c0997a0347a805934bb018c60ee19029dafe680f"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_Pornpawee_Chochuwong_HSBC_BWF_WORLD_TOUR_FINALS_2020_SemiFinals/set1.csv",
+      "sha256": "068ede3f7398705d423acfe9ee425a42acea3b997aee9706c6c071eb5ceef00d"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_Pornpawee_Chochuwong_HSBC_BWF_WORLD_TOUR_FINALS_2020_SemiFinals/set2.csv",
+      "sha256": "85da51111ec77e20cd5291c3ee057ab7a00b975b4fb05085208aab2db808c834"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_Supanida_Katethong_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "sha256": "b5608fca3a4c43656f4b7e4b7f47d28bb3179b7d295705ae222614f82bc464b5"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Carolina_Marin_Supanida_Katethong_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "sha256": "552ac67062a1458d811b1b2d3f58c87e7cb6f35c34191bc324f29f74a9844b31"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Evgeniya_Kosetskaya_Michelle_Li_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "sha256": "4dffb00993e16aff11df633b3e643cdaf7280668782403dd2145216963009f54"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Evgeniya_Kosetskaya_Michelle_Li_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "sha256": "2edd3e5c7ddcf2add091ba0ee1c934dc88a636c330f9a194f1ba5c8070ee6941"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Anders_Antonsen_TOYOTA_THAILAND_OPEN_2021_SemiFinals/set1.csv",
+      "sha256": "e129e4031f4a0ce1a0d15af32da91a0af50fb9bd73b175e7394c5d6b08569cad"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Anders_Antonsen_TOYOTA_THAILAND_OPEN_2021_SemiFinals/set2.csv",
+      "sha256": "f4508b88176bee74870165dc6d402f9542043eb3e604aa2556ac648b646c6ec5"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Lee_Cheuk_Yu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "sha256": "7133fb5d295381ecee4982ec0230d8de73ab95e23bd31e145bffe717b43218df"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Lee_Cheuk_Yu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "sha256": "25113875945bd4b9ad21c29528aeb65e34ad5cd316ee6253c66a6be47b88cdb7"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Hans-Kristian_Solberg_Vittinghus_Lee_Cheuk_Yu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set3.csv",
+      "sha256": "e9ea909532d510465caf97b526e5b88409ea976cc2a620260abe63a771dddca9"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Denmark_Open_2018_Finals/set1.csv",
+      "sha256": "eae755a60b7555c194dd244fcf30b5a2475912d7f2be07256a6dfffaf5cc7370"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Denmark_Open_2018_Finals/set2.csv",
+      "sha256": "e139e9f4ab5f23f3f40e083db81b7c2f091167dd520c60ad95766f22055b6ef8"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Denmark_Open_2018_Finals/set3.csv",
+      "sha256": "8b18f934e6123a98721208e0305ce2d42deac121eac9874586819ffa3a6246c7"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2018_Finals/set1.csv",
+      "sha256": "81309ed714ffa4d53e48ab6e5ca0a318790641ccb4edb9218a916080fcfbf7b0"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2018_Finals/set2.csv",
+      "sha256": "a7afa24dfd2c319205485d48f06a52a36d4193b58d2e3753c64b5bd1de2d173a"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2018_Finals/set3.csv",
+      "sha256": "71e7405fb2ec83c2fbc38434cf8186a05d6566fc99fdb5ac9f89309d7375f16e"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2019_Finals/set1.csv",
+      "sha256": "e3a5670375aef168e6fa006d3de43d74e936f11d2e54c144603ae863c45502e0"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2019_Finals/set2.csv",
+      "sha256": "e41592803d405a79757f1d620a5f715fc070114bcf15a1b890b57cc3fce2cd5e"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Fuzhou_Open_2019_Finals/set3.csv",
+      "sha256": "856d0fd18657a94e09f6563690df7aae301a0ae8ec45745112419ceb89ae4b8a"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_KOREA_OPEN_2019_Final/set1.csv",
+      "sha256": "bb5db58a146075c4c266a21961628cb494d95ffabea35e414a8ce4bfe49fb75d"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_KOREA_OPEN_2019_Final/set2.csv",
+      "sha256": "1af15e2ba3b621d806002a26470b821c3979d877220640c65e9f0da5c5235ce8"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Malaysia_Open_2018_QuarterFinals/set1.csv",
+      "sha256": "f0cb5cb53a08c162682eeed1911f55764534374ce4d3ab87740fb5bc1bf7a7cd"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_CHOU_Tien_Chen_Malaysia_Open_2018_QuarterFinals/set2.csv",
+      "sha256": "ac9a0deaf1603dafb793aadb50ca15c9cd7300a14d743f9fc9ccc4ebc38746d2"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_Viktor_AXELSEN_Malaysia_Masters_2020_Finals/set1.csv",
+      "sha256": "8f18f760b8f24b45688dc4725b28c7b706c0745a99ce7bbdfa31f2ea8f8a5cae"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Kento_MOMOTA_Viktor_AXELSEN_Malaysia_Masters_2020_Finals/set2.csv",
+      "sha256": "8854c137ab2af6da8ad6d5426f13bd53aa0d110c1b92bdef1aae854dc24cc7c8"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Mia_Blichfeldt_Busanan_Ongbamrungphan_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "sha256": "56bed2e4baa3c434ad5335b6f4f03b05c5986ebc69493aec3f7de0f65a15854f"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Mia_Blichfeldt_Busanan_Ongbamrungphan_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "sha256": "a38ab5600f36df1f6a1028fbdef1e5870986efd68ef551dcd111faea5d208de7"
+    },
+    {
+      "path": "raw/ShuttleSet/set/NG_Ka_Long_Angus_Jonatan_CHRISTIE_Malaysia_Masters_2020_QuarterFinals/set1.csv",
+      "sha256": "9e436c60024afe3dc87cf2b7b031e67663f9db23c2b1521ccd3a11ac6ba87b19"
+    },
+    {
+      "path": "raw/ShuttleSet/set/NG_Ka_Long_Angus_Jonatan_CHRISTIE_Malaysia_Masters_2020_QuarterFinals/set2.csv",
+      "sha256": "a2fd7569771ddf7001e85f9f7646f576abc72e25de1cf4d8372769b6fb144b23"
+    },
+    {
+      "path": "raw/ShuttleSet/set/NG_Ka_Long_Angus_Jonatan_CHRISTIE_Malaysia_Masters_2020_QuarterFinals/set3.csv",
+      "sha256": "2dc25bc914dfb7c36aba5450cbd9481bd35274a906f8ddf08ac7f27b73b0bd98"
+    },
+    {
+      "path": "raw/ShuttleSet/set/NG_Ka_Long_Angus_SHI_Yu_Qi_Thailand_Masters_2020_SemiFinals/set1.csv",
+      "sha256": "dd1a7be60f7acae7a0650cdfb47f285f5d6777bfe71bb764aab8ce1e8e463e82"
+    },
+    {
+      "path": "raw/ShuttleSet/set/NG_Ka_Long_Angus_SHI_Yu_Qi_Thailand_Masters_2020_SemiFinals/set2.csv",
+      "sha256": "3a04ceb0c30180f77f0b1ac53a9ba69c775304978222f695d5f67e06c26c6710"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Ng_Ka_Long_Angus_Kidambi_Srikanth_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "sha256": "07868acbb69276fd595518da160981d44fd4d46ba68162fd88019ab71761bc66"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Ng_Ka_Long_Angus_Kidambi_Srikanth_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "sha256": "bfe32b2db4b3aabc826f4c6fc67c10e72b01a340f55571df19c29fc5b7118b6c"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Ng_Ka_Long_Angus_Kidambi_Srikanth_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set3.csv",
+      "sha256": "21499500e16de617d9b1899f5ed2fc8df17f3588ef44d705e8c11e7ca4e7448c"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Ng_Ka_Long_Angus_Lee_Cheuk_Yiu_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "sha256": "bd0852dc567482df61c77fe3446b475004eb06c9c3a8450c7f2825ce5a7937bc"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Ng_Ka_Long_Angus_Lee_Cheuk_Yiu_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "sha256": "7ce1f65a294b7a1e87f1b36aafe38019be450315cb620b74ef01d14e0d06f29e"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Pusarla_V._Sindhu_Pornpawee_Chochuwong_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set1.csv",
+      "sha256": "88d3f386fcf188f971dae89d0965bf6fc46e5f85cff7c89765fc2c773ccc4f19"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Pusarla_V._Sindhu_Pornpawee_Chochuwong_HSBC_BWF_WORLD_TOUR_FINALS_2020_QuarterFinals/set2.csv",
+      "sha256": "3b7445a5d1440c3afdcde0e980b5424c68cdedb5b58af6b79ecd7c0502803a4b"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Ratchanok_Intanon_Pusarla_V._Sindhu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "sha256": "89937bda1f326cf7887f56b17b07f76a4ed17020a7012e75379a70c2a1d6c1f5"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Ratchanok_Intanon_Pusarla_V._Sindhu_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "sha256": "3b1ca45bb5dedd97841669e37f86badb79ceb5aa7f5d2f95c223c6d74ba1343c"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_AXELSEN _SHI_Yu_Qi_All_England_Open_2020_QuarterFinals/set1.csv",
+      "sha256": "52e3a2f43f01dbcfc96c900884c05fee63f2d1bc903559b3256a5ae7f87ac249"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_AXELSEN _SHI_Yu_Qi_All_England_Open_2020_QuarterFinals/set2.csv",
+      "sha256": "1667628afb63ecdb49845032e322b4106cb5dfabaa91ec2680eaa0acf2e39ad6"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_AXELSEN_CHEN_Long_Malaysia_Masters_2020_QuarterFinals/set1.csv",
+      "sha256": "c812774dda2e575db5d1e369096755110641423752b7b2440b68907698db68ea"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_AXELSEN_CHEN_Long_Malaysia_Masters_2020_QuarterFinals/set2.csv",
+      "sha256": "018c19bb04a0da8a72667a8d758ac195cee67a88440c8b4469dbd2d8d0369bc3"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_AXELSEN_CHEN_Long_Malaysia_Masters_2020_QuarterFinals/set3.csv",
+      "sha256": "1110a5ce85a86f5de4afd6825106b61cfe70a24971d89950f6778947f77b2233"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_AXELSEN_NG_Ka_Long_Angus_Malaysia_Masters_2020_SemiFinals/set1.csv",
+      "sha256": "ff251393680c6dc45caa6b172a5d619bcb273e95cf1b4e4cb0ede222d79a351f"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_AXELSEN_NG_Ka_Long_Angus_Malaysia_Masters_2020_SemiFinals/set2.csv",
+      "sha256": "3ba330272ed0b9523c0d4557625154ca36984580f357155273364fad20b8844b"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Anthony_Sinisuka_Ginting_YONEX_Thailand_Open_2021_SemiFinals/set1.csv",
+      "sha256": "c711e699bf84e5fb412adc5e4547ffed62141e83f4fa68a6b098ccd60b01ffec"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Anthony_Sinisuka_Ginting_YONEX_Thailand_Open_2021_SemiFinals/set2.csv",
+      "sha256": "64cc19d935007516c4b04f056059babdd77e24a1dff860bc306cbc0df8843845"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Anthony_Sinisuka_Ginting_YONEX_Thailand_Open_2021_SemiFinals/set3.csv",
+      "sha256": "843c42ae75e4d1ecc2d20cda420463399c8d89de8a3c6b42fccb048ff7d4640a"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Hans-Kristian_Solberg_VIittinghus_TOYOTA_THAILAND_OPEN_2021_Finals/set1.csv",
+      "sha256": "4c7aa484940c281d6381f7c8f9ebe9096d9b7963cadbba35e56751dadc007c17"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Hans-Kristian_Solberg_VIittinghus_TOYOTA_THAILAND_OPEN_2021_Finals/set2.csv",
+      "sha256": "f05a6c2c2d391e7ca085cdd5a43819142f6e08c7f26f59b4cbc2406a90629ad1"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Jonatan_Christie_YONEX_Thailand_Open_2021_QuarterFinals/set1.csv",
+      "sha256": "f9e8f9f1d648bed632c22546789f598719b74fe1b1e5ab2091ee54faf91b30a3"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Jonatan_Christie_YONEX_Thailand_Open_2021_QuarterFinals/set2.csv",
+      "sha256": "ba299d9eaea777a7a7043a9ecc6fd96caf75ce9194278f6daabf85d95f78c0c1"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Liew_Daren_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set1.csv",
+      "sha256": "1a447eaaa77e8eaa823e38ff6cd0ee8557f7b696082c2ef81bba65687febe3ad"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Liew_Daren_TOYOTA_THAILAND_OPEN_2021_QuarterFinals/set2.csv",
+      "sha256": "08da371edff89632fa71d2d3a16430871d5b004abfc9067a909b6afea42f018c"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Ng_Ka_Long_Angus_YONEX_Thailand_Open_2021_Finals/set1.csv",
+      "sha256": "54dfe9db40e4cd4a9594e4d5e3a2e40e35cc02ea9eaa8a785fe35d8bd25b00e8"
+    },
+    {
+      "path": "raw/ShuttleSet/set/Viktor_Axelsen_Ng_Ka_Long_Angus_YONEX_Thailand_Open_2021_Finals/set2.csv",
+      "sha256": "d219677000c2d69745254ceb74945a1d2ac80d2141ec97665594cc2528e48cbc"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Se_Young_Akane_YAMAGUCHI_TotalEnergies_BWF_Thomas_and_Uber_Cup_Finals_2022_Semifinals/set1.csv",
+      "sha256": "5470784436ab82b4903acf7683592ceabd31b9005c3ff29f4380260037fe08a5"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Se_Young_Akane_YAMAGUCHI_TotalEnergies_BWF_Thomas_and_Uber_Cup_Finals_2022_Semifinals/set2.csv",
+      "sha256": "3d959464800530a9fb5d77409f76dc515c8427bc5f9ab1bfde1df8c79ad1ccdb"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Se_Young_Akane_YAMAGUCHI_TotalEnergies_BWF_Thomas_and_Uber_Cup_Finals_2022_Semifinals/set3.csv",
+      "sha256": "b5ff97a4d36bc1e1db38dc53cc389337e8b36f4e4545ca7a585aed55b1ffbd0a"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Se_Young_Gregoria_Mariska_TUNJUNG_Malaysia_Masters_2022_SemiFinals/set1.csv",
+      "sha256": "386f26e4eec9bcbd572513606c88176f3cdc5e5e7cc0b67d7413d3a908e382ae"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Se_Young_Gregoria_Mariska_TUNJUNG_Malaysia_Masters_2022_SemiFinals/set2.csv",
+      "sha256": "d07a2e775aae4fadb1e065cf5cbffbdecdbd278dfcde9a5928a86f1ad7ea6d01"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Se_Young_Gregoria_Mariska_TUNJUNG_Malaysia_Masters_2022_SemiFinals/set3.csv",
+      "sha256": "6e1d885bd948afd6f22cd1ddf4015d253a7dfa9f7ac05ba12ed479ed1a6528ad"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Se_Young_Pornpawee_CHOCHUWONG_Korea_Open_Badminton_Championships_2022_Finals/set1.csv",
+      "sha256": "fbe5b8203f7912259a886527ab6f443ed7f81de4bca34c8c27e0a758ded5878a"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Se_Young_Pornpawee_CHOCHUWONG_Korea_Open_Badminton_Championships_2022_Finals/set2.csv",
+      "sha256": "8590643757c5ae57fa71fc2daf0490b2e715e0ca2c7526a68f23736d24f4c83c"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Seyoung_PUSARLA_V._Sindhu_Korea_Open_Badminton_Championships_2022_Semi_Final/set1.csv",
+      "sha256": "4ff09c0a301260ec6f17ead741f6fbac447e797b08dcbb2c48ed090fe7d25992"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/AN_Seyoung_PUSARLA_V._Sindhu_Korea_Open_Badminton_Championships_2022_Semi_Final/set2.csv",
+      "sha256": "f5a14e3c3326d602c3d5fe94fd1a4290dc321b5a821cc3cfb86e3014bb750ec0"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_AN_Se_Young_BWF_World_Championships_2022_Semi_finals/set1.csv",
+      "sha256": "668df0eba9a4b2a10e00dbf0ea7e6dd8c0eadebff489434f09a2019f35e2728f"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_AN_Se_Young_BWF_World_Championships_2022_Semi_finals/set2.csv",
+      "sha256": "85fe8bff0a41455fd982bdf2f91219f7d4881afc84fab140ef3a95eda3dcacc5"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_AN_Se_Young_DAIHATSU_YONEX_Japan_Open_2022_Finals/set1.csv",
+      "sha256": "595dd63d26ab413b465047fb27c77523f0de0a9c92aa545eb9313235d0cea90a"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_AN_Se_Young_DAIHATSU_YONEX_Japan_Open_2022_Finals/set2.csv",
+      "sha256": "644c4c516735a0b0d33e2e5822e17c03ddd6c92e0d5d89a533c35f8888b6a035"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_AN_Seyoung_YONEX_All_England_Open_Badminton_Championships_2022_Finals/set1.csv",
+      "sha256": "667eef8a6c60c902e0e76af73056474abb6bc246773c381b746048f9715248a3"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_AN_Seyoung_YONEX_All_England_Open_Badminton_Championships_2022_Finals/set2.csv",
+      "sha256": "e46f6a53b7175e221e147eb1fe98ba1defd9640052b3d6809d72cc50db2a16d6"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_CHEN_Yu_Fei_BWF_World_Championships_2022_Finals/set1.csv",
+      "sha256": "844af689bd7308ef72426016e8c8ffec4ce3b65d47cb59ae4ac6e429b3d59b17"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_CHEN_Yu_Fei_BWF_World_Championships_2022_Finals/set2.csv",
+      "sha256": "9840a9b34f9baae83eb5ddb9191dec364a1f8043efa7412b9e79f4e3f3a4eca7"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_CHEN_Yu_Fei_BWF_World_Championships_2022_Finals/set3.csv",
+      "sha256": "a9e07aee35b86ea7e082612cbea2fd8006109f71988922a6f9e40df99085ef35"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_CHEN_Yu_Fei_England_Open_2022_Semi_finals/set1.csv",
+      "sha256": "78da3634bc24d87e876317144196bd1f9af7b220283fd975a20036dd9ee106f3"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Akane_YAMAGUCHI_CHEN_Yu_Fei_England_Open_2022_Semi_finals/set2.csv",
+      "sha256": "c9e012e5423c6f8f6ab1449704ba47db5631160e92a82ea8d52b492e2d57b21f"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/An_Se_Young_Chen_Yu_Fei_PERODUA_Malaysia_Masters_2022_Finals/set1.csv",
+      "sha256": "436ed9a7118cd3ae7717f813ff92d97afc55cbd93a5a2968fe6f630d2da3ed7a"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/An_Se_Young_Chen_Yu_Fei_PERODUA_Malaysia_Masters_2022_Finals/set2.csv",
+      "sha256": "71c7db511352d0b2048a968ac00d8fc675e60bdb3b3346b5a31c24c537b9f288"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Busanan_ONGBAMRUNGPHAN_Aakarshi_KASHYAP_YONEX_SUNRISE_India_Open_2022_Semifinals/set1.csv",
+      "sha256": "408905e1beab609e0d60ca34bc0325ae3ccb35f12851cc92c8346a8b041aaefa"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Busanan_ONGBAMRUNGPHAN_Aakarshi_KASHYAP_YONEX_SUNRISE_India_Open_2022_Semifinals/set2.csv",
+      "sha256": "f65a3cbff0b5704ee8ca3e28b3e5e4f61b64f7270fe84f26e30192ad7e5e9705"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Busanan_ONGBAMRUNGPHAN_Supanida_KATETHONG_India_Open_2022_Finals/set1.csv",
+      "sha256": "ec8277db3493d8e57eeb223e20c95741b34b0047b4138db0252654a4dbdb0693"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Busanan_ONGBAMRUNGPHAN_Supanida_KATETHONG_India_Open_2022_Finals/set2.csv",
+      "sha256": "7354ffe0c8de10ae7dd436fff1c5946093e0ef281be25d57981baddccb3c0fb7"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Busanan_ONGBAMRUNGPHAN_Supanida_KATETHONG_India_Open_2022_Finals/set3.csv",
+      "sha256": "3da35e9e860327aefbb7859746c57e1b2162b7ba3abdb55f695cf0f0e55d3f95"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/CHEN_Yu_Fei_HE_Bing_Jiao_DAIHATSU_Indonesia_Masters_2022_Semifinals/set1.csv",
+      "sha256": "f30dad680676861743b3439deda26ae5729b22d6f6c4d65e6d77e656e0d967b3"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/CHEN_Yu_Fei_HE_Bing_Jiao_DAIHATSU_Indonesia_Masters_2022_Semifinals/set2.csv",
+      "sha256": "768ee8f2edee34e3e5a3a84914de790da8531c21675b17bd2726875e48bf0b87"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/CHEN_Yu_Fei_PUSARLA_V._Sindhu_Thailand_Open_2022_SemiFinals/set1.csv",
+      "sha256": "159886158f6ff8adb435e52d8cd7c23fb96efb726bb7918eee5037b47a7bf7da"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/CHEN_Yu_Fei_PUSARLA_V._Sindhu_Thailand_Open_2022_SemiFinals/set2.csv",
+      "sha256": "5b538b4db433560c35fa1e1692c8ddc370668c97cf3792d3439affd3e495338e"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/CHEN_Yu_Fei_Ratchanok_INTANON_Denmark_Open_2022_SemiFinals/set1.csv",
+      "sha256": "ad9816531fc665660bae6d607178b8ccd0b51e10e80c7cbcfac1be884880a45c"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/CHEN_Yu_Fei_Ratchanok_INTANON_Denmark_Open_2022_SemiFinals/set2.csv",
+      "sha256": "3b35f2f2c8df3f8f166c63757c7a39f4fdf00aaadbaf521bfc5f16c87e2b722d"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/CHEN_Yu_Fei_Ratchanok_INTANON_Denmark_Open_2022_SemiFinals/set3.csv",
+      "sha256": "873d69939411f0b50531e004893761a165a61da60769b65c0768937e7102d8d3"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Carolina_MARIN_Akane_YAMAGUCHI_French_Open_2022_SemiFinals/set1.csv",
+      "sha256": "c9afc6e9c551d85f12c840293cd9a6ba02271b844847a4438d2d5f1a13e301b5"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Carolina_MARIN_Akane_YAMAGUCHI_French_Open_2022_SemiFinals/set2.csv",
+      "sha256": "6407ae842c97a71c713c7a649242bf8b22d437fa9fc12523576dcbe99d68cf61"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Chico_Aura_DWI_WARDOYO_LU_Guang_Zu_PERODUA_Malaysia_Masters_2022_Semifinals/set1.csv",
+      "sha256": "7d7d2ccc1b9e23e6490ed0819514e109c1bc1fa130adf923467ceabbd9a6333e"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Chico_Aura_DWI_WARDOYO_LU_Guang_Zu_PERODUA_Malaysia_Masters_2022_Semifinals/set2.csv",
+      "sha256": "50246f60184e17d9d3aa7604350c17c9dae29fe24b7406b73a2706ff159e476d"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Chico_Aura_DWI_WARDOYO_LU_Guang_Zu_PERODUA_Malaysia_Masters_2022_Semifinals/set3.csv",
+      "sha256": "826223caefb95c3d1db867780898dc2d8c8f9ccc4e3104b828be97822468ea28"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Chico_Aura_DWI_WARDOYO_NG_Ka_Long_Angus_Malaysia_Masters_2022_Finals/set1.csv",
+      "sha256": "c68f0292ae486a39b0b661c275e0c1da085e260a3bff18c6464b137fc964af59"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Chico_Aura_DWI_WARDOYO_NG_Ka_Long_Angus_Malaysia_Masters_2022_Finals/set2.csv",
+      "sha256": "f3fb3a312abdea772bf9bc1c46a018272ca07394ae76e8b731f8b433eddfeb92"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/EAST_VENTURES_Indonesia_Open_2022_Zhao_Jun_Peng_PRANNOY_H._S._Semifinals/set1.csv",
+      "sha256": "1ae1b80b4af7173b5003354afc17b4d6cad7e9ea33feee82e0ffd2c53b0264c3"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/EAST_VENTURES_Indonesia_Open_2022_Zhao_Jun_Peng_PRANNOY_H._S._Semifinals/set2.csv",
+      "sha256": "67a6ae1b0f968c63321901a29d8bf459466537c6fbeb17df0a08885308e37a34"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/HE_Bing_Jiao_CHEN_Yu_Fei_Denmark_Open_2022_Final/set1.csv",
+      "sha256": "48221adc9cebaacbf585f52dce0bcdb8d1209d607b1a634d26e7a1f641233d94"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/HE_Bing_Jiao_CHEN_Yu_Fei_Denmark_Open_2022_Final/set2.csv",
+      "sha256": "ccf5122e603f70e672acadfde7ef3914687ea6e35a949df555fba9dce40f9707"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/HE_Bing_Jiao_CHEN_Yu_Fei_Denmark_Open_2022_Final/set3.csv",
+      "sha256": "d761780b785ae191f9062ed980da4f79dfc0ac5a8fe7c1e20d65597a2b260783"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/HE_Bing_Jiao_Carolina_MARIN_French_Open_2022_Final/set1.csv",
+      "sha256": "d5db36bcdc62f91f4e53630a36887d8f57e2ada867ab0fe2ae5ba40d85997894"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/HE_Bing_Jiao_Carolina_MARIN_French_Open_2022_Final/set2.csv",
+      "sha256": "d38392d9203009cc51162fa36c288764d35f47cd39e46101b8ee7657767b5d14"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/HE_Bing_Jiao_Carolina_MARIN_French_Open_2022_Final/set3.csv",
+      "sha256": "5a33c75fbc1f894065c31a7e8864c4cf77f051e3cc2f5f170972ce3b95d3a30e"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/He_Bing_Jiao_Chen_Yu_Fei_GWANGJU_YONEX_Korea_Masters_2022_Final/set1.csv",
+      "sha256": "72e3e19c866fd4727d67d9fc099de8a47802d84c6c4383b2b9ed3641476dd516"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/He_Bing_Jiao_Chen_Yu_Fei_GWANGJU_YONEX_Korea_Masters_2022_Final/set2.csv",
+      "sha256": "ea8ccb490791367faf0eba5b546274f2de3cee0a5424cf8484f116ff849f6c44"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/He_Bing_Jiao_Chen_Yu_Fei_GWANGJU_YONEX_Korea_Masters_2022_Final/set3.csv",
+      "sha256": "b7212d5bb4df1a71a41193ee611fff4a02d391abb955edea7d30a9ed656c744d"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Jonatan_CHRISTIE_KIDAMBI_Srikanth_Korea_Open_Badminton_Championships_2022_SemiFinals/set1.csv",
+      "sha256": "88094a1c317ec9adf495cd2203f01348089f8e6abbf8ff4e452f32dccf7bea3d"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Jonatan_CHRISTIE_KIDAMBI_Srikanth_Korea_Open_Badminton_Championships_2022_SemiFinals/set2.csv",
+      "sha256": "71eb35b803408ca0a628a77615d9ed5e396338869a96cc5e26a528f57feee86f"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Kenta_NISHIMOTO_Anders_ANTONSEN_Japan_Open_2022_SemiFinals/set1.csv",
+      "sha256": "a5678a7110eb679384bbaa6ea482da02089a4e54452a49453d12ed2d0749e89c"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Kenta_NISHIMOTO_Anders_ANTONSEN_Japan_Open_2022_SemiFinals/set2.csv",
+      "sha256": "664fda6ff9abbbbf9eaddf721fe144de472460a3ac90ec5e3663903fb22fb718"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Kento_MOMOTA_Kunlavut_VITIDSARN_Malaysia_Open_2022_ Semi_finals/set1.csv",
+      "sha256": "df40f95d8a9f32f3db72ab65ed3e916d69dda51e7c933dfcf57fbb46b08f69db"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Kento_MOMOTA_Kunlavut_VITIDSARN_Malaysia_Open_2022_ Semi_finals/set2.csv",
+      "sha256": "9544c0bc11ddec22168d4401719e524aa2ace36d666e35cbf2658b947889f119"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Kunlavut_VITIDSARN_LEE_Zii_Jia_YONEX_GAINWARD_German_Open_2022_SemiFinals/set1.csv",
+      "sha256": "ca52222dfbaa4c42e664b2853ea56160fe9397c254d5ca6737c383e891d97f1f"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Kunlavut_VITIDSARN_LEE_Zii_Jia_YONEX_GAINWARD_German_Open_2022_SemiFinals/set2.csv",
+      "sha256": "15edffb314d41240d6c407b99a118f2e57c9e63bb124a6822dff92c2ca407e4a"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Kunlavut_VITIDSARN_ZHAO_Jun_ Peng_BWF_World_Championships_2022_SemiFinals/set1.csv",
+      "sha256": "cdf3654d3349fa9ec68379afbecc8553807e6169c0086c25c370af8bf2f318e4"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Kunlavut_VITIDSARN_ZHAO_Jun_ Peng_BWF_World_Championships_2022_SemiFinals/set2.csv",
+      "sha256": "3946d257738417d98515d2a3d0ccc90c255915c7a18c06b9c39b31e30d099070"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/LEE_Zii_Jia_Kento_MOMOTA_Tota_Energies_BWF_Thomas_and_Uber_Cup_Finals_2022_Group D_Trim/set1.csv",
+      "sha256": "7ac2263594858a71d391614bac68e81e08e4823ebbb874f32e528e254bb2692d"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/LEE_Zii_Jia_Kento_MOMOTA_Tota_Energies_BWF_Thomas_and_Uber_Cup_Finals_2022_Group D_Trim/set2.csv",
+      "sha256": "72987b6b6d240af658a8f8b05006bac2f7014f8e0df315f3906600581d2bd0da"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/LEE_Zii_Jia_LIEW_Daren_Thailand_Open_2022_SemiFinals_Trim/set1.csv",
+      "sha256": "4787b5991abe782eb489a79eddf35b3ae642b0e6087cd448a6bb27eed005184f"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/LEE_Zii_Jia_LIEW_Daren_Thailand_Open_2022_SemiFinals_Trim/set2.csv",
+      "sha256": "9b77e699e5446091da222614adefab9707d60298095692bd62c363d5d9de9858"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/LEE_Zii_Jia_LIEW_Daren_Thailand_Open_2022_SemiFinals_Trim/set3.csv",
+      "sha256": "51e87276fe9f41ea7ad25dc02b909e5299183e90c7a8858aeb54d264e8f45539"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/LI_Shi_Feng_Kodai_NARAOKAGR_Thailand_Open_2022_Semi_finals/set1.csv",
+      "sha256": "b8312755b209afaf724ee804cbebd791af94df46d8f0b09eafc76ca532839e93"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/LI_Shi_Feng_Kodai_NARAOKAGR_Thailand_Open_2022_Semi_finals/set2.csv",
+      "sha256": "b5764c5ff79c6750f2886aa8167247ec79e944d8b51a0471c7f79bf8e584bd70"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/LI_Shi_Feng_Kodai_NARAOKAGR_Thailand_Open_2022_Semi_finals/set3.csv",
+      "sha256": "06f2b6c9f5e692a59a103cb80dbe6724dbea03ccf821c6667fc51172dbdd1f74"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lakshya_SEN_LEE_Zii_Jia_All_England_Open_2022_SemiFinals/set1.csv",
+      "sha256": "35331e6df456636f9d3def80d147549c17ed5fe78324c3e2e755779c651ed219"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lakshya_SEN_LEE_Zii_Jia_All_England_Open_2022_SemiFinals/set2.csv",
+      "sha256": "4fb73bfff0b3ce75ebc411e3d22d0f5d6b498a8322ecafe12f38ac2d1aa09465"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lakshya_SEN_LEE_Zii_Jia_All_England_Open_2022_SemiFinals/set3.csv",
+      "sha256": "ff4b421e684223694a1d7e0cedc9d7422690e52bfddc13af759fe6a68fbd557b"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lakshya_SEN_LOH_Kean_Yew_YONEX_SUNRISE_India_Open_2022_ Finals/set1.csv",
+      "sha256": "920f5e18885c38a00b2c0d78c84a3942272328ae3d0573bc26f21b358854e49c"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lakshya_SEN_LOH_Kean_Yew_YONEX_SUNRISE_India_Open_2022_ Finals/set2.csv",
+      "sha256": "a3e65349572ed69291ad4b4b3e5a37fa17b26703637ea30f1ada2472be501fab"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lee_Zii_Jia_Li_Shi_Feng_GR_TOYOTA_GAZOO_RACING_Thailand_Open_2022_Finals/set1.csv",
+      "sha256": "1f53f3c6fc8cdb77ad3848dc9c2c21002a7ac4aa0e8a09709b05bc642ffdf15d"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lee_Zii_Jia_Li_Shi_Feng_GR_TOYOTA_GAZOO_RACING_Thailand_Open_2022_Finals/set2.csv",
+      "sha256": "6b2fc46bf19afc386f02e085205c94803f030ec4563e2a25312e641429ef784d"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lee_Zii_Jia_Li_Shi_Feng_GR_TOYOTA_GAZOO_RACING_Thailand_Open_2022_Finals/set3.csv",
+      "sha256": "7a6d9f15395fbafc33584c6b0d75f290e44ef3355e13b13e56f5f1644b0638a6"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lee_Zii_Jia_Loh_Kean_Yew_Denmark_Open_2022_Semifinals/set1.csv",
+      "sha256": "2616d6a2fbd3894158754ab2a442d3ccbc8f3d7c2e953739afb9c5091855da8d"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Lee_Zii_Jia_Loh_Kean_Yew_Denmark_Open_2022_Semifinals/set2.csv",
+      "sha256": "6bb94b0d217c686949d8bca8ad9afed8fb959c01e90d51a28814cd1ab6f3be71"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Rasmus_GEMKE_LEE_Cheuk_Yiu_French_Open_2022_SemiFinals/set1.csv",
+      "sha256": "952ccc9f0f5875ea873be15dd2237ce68332f91c00269d696be3fbf330e5d7eb"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Rasmus_GEMKE_LEE_Cheuk_Yiu_French_Open_2022_SemiFinals/set2.csv",
+      "sha256": "fd46f30274a1469495798a29cbf6b16a2ff005b53898bd01cd794c418f72928c"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Ratchanok_INTANON_CHEN_Yu_Fei_PETRONAS_Malaysia_Open_2022_Finals/set1.csv",
+      "sha256": "13cdc53d9b14b32ac01e3dde42afd66f0631f97e7ae81f2bd04649f64013bc32"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Ratchanok_INTANON_CHEN_Yu_Fei_PETRONAS_Malaysia_Open_2022_Finals/set2.csv",
+      "sha256": "f5ba363fbb157a85d358d7a0401f3d6dbdf9ca63283fc89996f6f2deccc5c0c2"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Ratchanok_INTANON_CHEN_Yu_Fei_PETRONAS_Malaysia_Open_2022_Finals/set3.csv",
+      "sha256": "1094a08900ec5332d0096a689b1a7df8b82bf45dd34f15a3a12c1c80289160c3"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Ratchanok_INTANON_WANG_Zhi_Yi_Malaysia_Open_2022_SemiFinals/set1.csv",
+      "sha256": "3c65cf23dd1719389c6b42571709a9332b569945b411f7027755413f73408528"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Ratchanok_INTANON_WANG_Zhi_Yi_Malaysia_Open_2022_SemiFinals/set2.csv",
+      "sha256": "85223b25747f20327dd1fae03e481dc94d4fa7d75f4bc80863b354925c9b61bf"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/SHI_Yu Qi_LEE_Zii_Jia_Denmark_Open_2022_Final/set1.csv",
+      "sha256": "b15fb01f37ef8f05e30414609c3945d6bae2b4d26205a83177e89b6a1f89667f"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/SHI_Yu Qi_LEE_Zii_Jia_Denmark_Open_2022_Final/set2.csv",
+      "sha256": "d470f922f2d97e59e66478bbdd87c3f93b2ea1dba2f907e812d426d436be8e88"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/SHI_Yu Qi_LEE_Zii_Jia_Denmark_Open_2022_Final/set3.csv",
+      "sha256": "006b0abe9b96a5404955e1aafbb7b278e324cb010729e75d36661ca09e053154"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/SHI_Yu_Qi_Kodai_NARAOKA_Denmark_Open_2022_SemiFinals/set1.csv",
+      "sha256": "09d774e4bd73f1648a934aa627302970f4a47f9be5dd6947d70f8988f4faa953"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/SHI_Yu_Qi_Kodai_NARAOKA_Denmark_Open_2022_SemiFinals/set2.csv",
+      "sha256": "3403ad98ed2bc9aab9b8a2442e761c87226b38ee05bd3d305a7d064ba37f950e"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/SHI_Yu_Qi_Kodai_NARAOKA_Denmark_Open_2022_SemiFinals/set3.csv",
+      "sha256": "4552d5c1f9aaf7c205ab83ec28b27f86314a7d4a61a8ab6d3f8150408a7c340b"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Supanida_KATETHONG_PUSARLA_V._Sindhu_India_Open_2022_SemiFinals/set1.csv",
+      "sha256": "deaf60ef9eb1c6f450d6b8a07355fa2f7a5650bdcc364ddae7d560d07088fbf7"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Supanida_KATETHONG_PUSARLA_V._Sindhu_India_Open_2022_SemiFinals/set2.csv",
+      "sha256": "c5432acf99d2db9159639165406fa024f6ab0293ed1b0ef37f14c8edfc610b1a"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Supanida_KATETHONG_PUSARLA_V._Sindhu_India_Open_2022_SemiFinals/set3.csv",
+      "sha256": "c1d306d463df0b683717a10a378f326aedd39b7a285b91ea52866e3ae200a832"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Anthony_Sinisuka_GINTING_DAIHATSU_INDONESIA_MASTERS_2022_Semifinals/set1.csv",
+      "sha256": "4cd478d616902efef61ae99263e088f3794957153eb4a452f793495edd75d1d9"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Anthony_Sinisuka_GINTING_DAIHATSU_INDONESIA_MASTERS_2022_Semifinals/set2.csv",
+      "sha256": "972f2fec26d790aec9fbbd24029afb3947644e8457ea2d3f679e629171f8d712"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Jonatan_CHRISTIE_Malaysia_Open_2022_SemiFinals/set1.csv",
+      "sha256": "d3da59353bb0a1e73efe582aac212e3d67f2d522b3d6e024c3350c702c91c677"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Jonatan_CHRISTIE_Malaysia_Open_2022_SemiFinals/set2.csv",
+      "sha256": "7bbc28a404296af9d7ea492b841e995408d3cef45c91a57d47107734722fbd56"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Jonatan_CHRISTIE_Malaysia_Open_2022_SemiFinals/set3.csv",
+      "sha256": "195f3d8763c0341175cc7af316d70d75f3ff59a6063abc281d2d91522bf023c4"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Kento_MOMOTA_PETRONAS_Malaysia_Open_2022_Finals/set1.csv",
+      "sha256": "b0cd1a37f8e3c3ae767fee693cd96672bbfd6c9f576e3cc373d8decc351f7769"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Kento_MOMOTA_PETRONAS_Malaysia_Open_2022_Finals/set2.csv",
+      "sha256": "5124ef85b1df135165ed8c974a0055f457abcc09e0f4e8900cb6af8c17b6bf07"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Kodai_NARAOKA_YONEX_French_Open_2022_Semifinals/set1.csv",
+      "sha256": "8e8cac5f823935f216efb5e74537bbfbaabaecf955bd7a461b84d75488b02d6b"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Kodai_NARAOKA_YONEX_French_Open_2022_Semifinals/set2.csv",
+      "sha256": "f2648abafe258e050343b75a90e29f6e7d471931ad659e2a423919607477b845"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_LEE_Zii_Jia_EAST_VENTURES_Indonesia_Open_2022_Semifinals/set1.csv",
+      "sha256": "fef7dc6c19b1d0549ea70a097454f81064b86c329e308aaa864573f95fc2ad88"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_LEE_Zii_Jia_EAST_VENTURES_Indonesia_Open_2022_Semifinals/set2.csv",
+      "sha256": "08f5ddc6d9ce28bdd23fb7ceae028e1fa20d7779d834764d11a4d489bc74edab"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_LEE_Zii_Jia_EAST_VENTURES_Indonesia_Open_2022_Semifinals/set3.csv",
+      "sha256": "8a22b22a0c50bb8367bb34b32639895c9931d8ae403f05c20cc79ecdd3b10dc2"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Lakshya_SEN_YONEX_All_England_Open_2022_Finals/set1.csv",
+      "sha256": "8ccdb16a9baa25f745528d10296d75f2e207fcbee4aa7e461bb7adbb142e7920"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Lakshya_SEN_YONEX_All_England_Open_2022_Finals/set2.csv",
+      "sha256": "242b3da5c9cc3f1def562b3ab4a982e41bd44d3658d289895b3854ac7b5ec28b"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Rasmus_GEMKE_French_Open_2022 _Finals/set1.csv",
+      "sha256": "8f0253f6b64f2e01d9b085b460acdcbfad16c328de28b40aa8a4b20593f113a2"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_Rasmus_GEMKE_French_Open_2022 _Finals/set2.csv",
+      "sha256": "a134c3a180068deeae9e2e9714d128cf829ca8969b20dd148022503f1154cfea"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_ZHAO_Jun_Peng_Indonesia_Open_2022_Final/set1.csv",
+      "sha256": "7d58082a7e4280e22cb6e90358150532e185b43c87d6cc984121611e9dad50f1"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_AXELSEN_ZHAO_Jun_Peng_Indonesia_Open_2022_Final/set2.csv",
+      "sha256": "2d1e514d22fc8577931140245c80f1b05040ca39d4091c2ea3588360f21f0702"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_Axelsen_Kunlavut_Vitidsarn_BWF_World_Championships_2022_Finals/set1.csv",
+      "sha256": "cd6e76d9d697ac0a9766183d453972c4499212a4e18cd1023c7c8e06051f6ad8"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Viktor_Axelsen_Kunlavut_Vitidsarn_BWF_World_Championships_2022_Finals/set2.csv",
+      "sha256": "1d27945030883e184b01885ddc23e458c4895fb0df4c59b554700ae2f71a3c24"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Wang_Zhi_Yi_He_Bing_Jiao_Indonesia_Open_2022_Semi_finals/set1.csv",
+      "sha256": "8387a1aaa1bdecc4561904e6c6ab058e6df1836569248e4f32e7ed6edce12a97"
+    },
+    {
+      "path": "raw/ShuttleSet22/set/Wang_Zhi_Yi_He_Bing_Jiao_Indonesia_Open_2022_Semi_finals/set2.csv",
+      "sha256": "d58721dc4c728774e445a4ea5bd0bfd23e406b5386312e30421506415e8ff842"
+    },
+    {
+      "path": "src/fatigue_baseline.py",
+      "sha256": "209a80428ae8bbad53230f029023a2e95c1514c911f5087208fe044121e9afd1"
+    },
+    {
+      "path": "src/estimate_markov_q.py",
+      "sha256": "a67abb264412de34aa388e0b248d904abf06e0ea03ca04cd5c0db2f50daba0d2"
+    },
+    {
+      "path": "src/estimate_parity_markov.py",
+      "sha256": "d12aaa466c38e903fd861e02a071be58e33519978d2fa81b8b6d7677ed8849a8"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/code/src/integrated_energy/__init__.py",
+      "sha256": "b50fa95a9294a719a820a738f29943eda7c2313fd374e2c00374d4a190f73428"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/code/src/integrated_energy/aggregate.py",
+      "sha256": "beafc3ec28a4ec8e8cbbffab51934dad895352b9afbf4268d2514f165674445e"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/code/src/integrated_energy/data.py",
+      "sha256": "a74516206267dd3d251192437539b82bacfcb79a2b90f178dae625442bb49d64"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/code/src/integrated_energy/models.py",
+      "sha256": "923dd346b81790f387e2bebccfc1c88a7cb00d515011feed9cf2ff8c6a588176"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/code/src/integrated_energy/pipeline.py",
+      "sha256": "4092198b455e99b2abd05fd16c0a0e7df81aa51e08307473ea485fdb1f535083"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/code/src/integrated_energy/training.py",
+      "sha256": "1fcf86e4e1bbb98d287cca0233702dd0cdda178bbf7c61e04bad25d69ba9f79c"
+    },
+    {
+      "path": "github_publish/11_integrated_transition_energy/code/src/integrated_energy/verification.py",
+      "sha256": "9fc3d99fdad27f380a775153a7d625ea0411e11343b7efa86b68a2c3169a5938"
+    },
+    {
+      "path": "experiments/stroke_fatigue/compare_prior_movement.py",
+      "sha256": "dd21c383ec09e923afcfc218ada6d7a9eed498db82e9ade3685562334f4352d4"
+    },
+    {
+      "path": "experiments/stroke_fatigue/features.py",
+      "sha256": "f810b940edd8e526ed43fb57a7e4ebe66551107da528a6d5371c49bddf847a29"
+    },
+    {
+      "path": "experiments/stroke_fatigue/run.py",
+      "sha256": "cdf7c4bacaf636a2d233564d5027aa8ce23e419ee3d87c1817c75d62c6ce4468"
+    }
+  ],
+  "config": {
+    "path": "source_run.json",
+    "sha256": "5879501534a2b74e987072487c554d125306f60f757d2a3c6e8f5c34f4ec0ce2"
+  },
+  "split": "62 train and 15 test matches (Bellman/archived evaluation); 76 development, 15 previously held-out and 3 group-stage matches (stroke prediction).",
+  "metrics": {
+    "match_losses.csv": "See match_losses.csv",
+    "metrics.csv": "See metrics.csv",
+    "paired_intervals.csv": "See paired_intervals.csv"
+  },
+  "outputs": [
+    {
+      "path": "audit.json",
+      "sha256": "f40ab9356f1fe50ba0a8148042c79fccb0e84bf67b477f43d660c3ec0400e8c2"
+    },
+    {
+      "path": "match_losses.csv",
+      "sha256": "c4170e1eb1f4391f4cedaeee9ea52ced132d12dc18858f01d32537a69dc834d5"
+    },
+    {
+      "path": "metrics.csv",
+      "sha256": "3786b8277bd31b1405be2b239aa12fe0f5c744006f3382b968cabc74c0f156e5"
+    },
+    {
+      "path": "paired_intervals.csv",
+      "sha256": "7c3e6c1553fecba189c42556864f5a7c686684b1cb87c309b426b885787fc656"
+    },
+    {
+      "path": "predictions.parquet",
+      "sha256": "3972340e7e98cf3c71f9037dfd06c318d84f9741e230a8cc9c67576611cdcc41"
+    },
+    {
+      "path": "source_run.json",
+      "sha256": "5879501534a2b74e987072487c554d125306f60f757d2a3c6e8f5c34f4ec0ce2"
+    }
+  ],
+  "limitations": [
+    "Original run paths and executed bytes are recorded in source_run.json.",
+    "The code commit identifies the portable publication version used to check the archive.",
+    "The held-out matches were also used in previous analyses."
+  ]
+}

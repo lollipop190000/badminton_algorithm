@@ -1,0 +1,23 @@
+{
+  "seed": 20261130,
+  "repeats": 100,
+  "trials": 2048,
+  "percentiles": [
+    25,
+    50
+  ],
+  "cql_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "weights": "uniform over the two initial turns",
+  "grid_runs": {
+    "M0_v2:25": "20261125-stamina-bellman-m0-p25-codex",
+    "M3_v2:25": "20261125-stamina-bellman-m3-p25-boundary-codex",
+    "M0_v2:50": "20261125-stamina-bellman-tier1-codex",
+    "M3_v2:50": "20261125-stamina-bellman-tier1-codex"
+  }
+}
