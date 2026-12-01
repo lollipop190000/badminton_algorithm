@@ -183,7 +183,7 @@ def build_estimator(numeric, C, categories=CAT):
     if numeric:
         components.append(('num', Pipeline([('impute',SimpleImputer(strategy='median')),('scale',StandardScaler())]),numeric))
     return Pipeline([('features',ColumnTransformer(components)),
-                     ('model',LogisticRegression(C=C, solver='lbfgs', max_iter=1200, tol=1e-7))])
+                     ('model',LogisticRegression(C=C, solver='lbfgs', max_iter=6000, tol=1e-7))])
 
 
 def per_row_loss(y, p):
@@ -258,6 +258,10 @@ def fit_candidates(frame, protocol, out):
                 best_losses[name]=loss;models[name]=est
                 coefficients[name]=serialize_estimator(est,numeric)
                 picked[name]=dict(C=C,numeric=numeric,tau_fast=fast,tau_slow=slow)
+            # Preserve completed fits before the next candidate; predictions do not use test labels.
+            pd.DataFrame(grid).to_csv(out/'development_grid.partial.csv',index=False)
+            write_json(out/'fit_checkpoint.json',dict(last_candidate=dict(model=name,C=C,fast=fast,slow=slow),
+                       choices=picked,coefficients=coefficients,best_losses=best_losses))
         print('fit',name,fast,slow,'best validation',round(best_losses[name],6),flush=True)
     for name,est in models.items():all_predictions[name]=est.predict_proba(f)
     # Competing-risk factorization; labels are mutually exclusive L/W/C, not duplicated next-shot faults.
@@ -328,10 +332,22 @@ def fit_candidates(frame, protocol, out):
 
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--run-id',required=True);parser.add_argument('--stage',choices=['audit','fit','policy','figures','all'],default='all')
+    parser=argparse.ArgumentParser();parser.add_argument('--run-id',required=True);parser.add_argument('--resume-from');parser.add_argument('--stage',choices=['audit','fit','policy','figures','all'],default='all')
     args=parser.parse_args()
     if not __import__('re').fullmatch('[A-Za-z0-9_-]{1,90}',args.run_id):raise ValueError('Invalid run ID')
     out=TOPIC/'results/runs'/args.run_id
+    if args.resume_from:
+        import shutil
+        if out.exists():raise FileExistsError('Resume destination must be a new run ID')
+        if not __import__('re').fullmatch('[A-Za-z0-9_-]{1,90}',args.resume_from):raise ValueError('Invalid checkpoint ID')
+        prior=TOPIC/'results/runs'/args.resume_from
+        out.mkdir(parents=True)
+        allowed=['audited_features.parquet','clock_corrected_pre_shot_load.parquet','baseline_reproduction.json','clock_audit.csv','excluded_rallies.csv','coverage.csv','event_counts_all_strokes.csv','split_manifest.csv','data_audit.json','baseline_document_audit.json']
+        for name in allowed:
+            if (prior/name).is_file():shutil.copyfile(prior/name,out/name)
+        if (prior/'external').exists():shutil.copytree(prior/'external',out/'external')
+        write_json(out/'resumed_audit.json',dict(source_run=args.resume_from,input=record(prior/'audited_features.parquet'),
+                   reason='Reuse audited clock/cost features after optimizer iteration-limit failure; no held-test selection occurred'))
     protocol_path=TOPIC/'code/configs/natural_protocol.json'; protocol=json.loads(protocol_path.read_text())
     if args.stage in ['audit','all']:
         out.mkdir(parents=True,exist_ok=False)
