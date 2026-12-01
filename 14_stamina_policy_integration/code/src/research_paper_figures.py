@@ -13,25 +13,20 @@ import numpy as np
 import pandas as pd
 
 from src.budget_cql_contract import digest
+from src.manuscript_figure_style import (
+    BLUE, GRAY, INK, ORANGE, TEAL, cell_text_color, diagram_arrow, grid, legend_below, panel,
+    reference_line, save, set_style, subplots,
+)
+from src.manuscript_followup_figures import conditional, frontier, natural_end
 from src.research_validation import COMPARISON, DATA
 from src.stamina_environment import REPO, TOPIC
 from src.stamina_historical import finish_run, new_run, write_json
 
 
-INK, BLUE, ORANGE, GRAY, TEAL = '#202735', '#2C5B88', '#B45A34', '#A4AAB4', '#238378'
 MODELS = ('M0_v2', 'M3_v2')
 MODEL_TITLE = {'M0_v2': 'M0', 'M3_v2': 'M3'}
 ESTIMATORS = {'energy': 'Previous Bellman', 'bellman53': 'Bellman', 'CQL': 'CQL'}
 GALLERY = 'https://github.com/Dsadd4/AgentFigureGallery/tree/main/examples/plot_type_examples'
-
-
-def set_style():
-    plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9, 'axes.labelsize': 9,
-                         'axes.titlesize': 10, 'axes.titleweight': 'medium', 'axes.titlepad': 7,
-                         'axes.edgecolor': INK, 'axes.labelcolor': INK, 'text.color': INK,
-                         'xtick.color': INK, 'ytick.color': INK, 'axes.linewidth': .65,
-                         'axes.spines.top': False, 'axes.spines.right': False,
-                         'legend.frameon': False, 'legend.fontsize': 8, 'pdf.fonttype': 42})
 
 
 def table(directory, filename, inputs):
@@ -45,28 +40,9 @@ def table(directory, filename, inputs):
     return pd.read_csv(source)
 
 
-def subplots(width=7.05, height=3.1):
-    return plt.subplots(1, 2, figsize=(width, height), layout='constrained')
-
-
-def panel(ax, label, title):
-    ax.set_title(title, loc='left')
-    ax.text(-.12, 1.07, label, transform=ax.transAxes, ha='left', va='bottom', weight='bold')
-
-
-def grid(ax, axis='y'):
-    ax.set_axisbelow(True)
-    ax.grid(axis=axis, color='#DDE2E8', linewidth=.6)
-
-
-def save(fig, out, stem):
-    for extension in ('png', 'pdf'):
-        fig.savefig(out / f'{stem}.{extension}', dpi=320, bbox_inches='tight', pad_inches=.08, facecolor='white')
-    plt.close(fig)
-
-
 def rally_outcomes(frame):
     fig, axs = subplots(height=3.25)
+    fig.get_layout_engine().set(wspace=.065)
     fields = ['natural_win', 'opponent_exhaustion', 'both_exhaustion', 'self_exhaustion', 'natural_loss']
     causes = ['Natural win', 'Opponent exhausted', 'Both exhausted', 'Self exhausted', 'Natural loss']
     colors = [BLUE, '#80A6C5', '#D1D4DB', '#E8B098', ORANGE]
@@ -110,7 +86,7 @@ def match_resampling(cases, summary):
         raise ValueError('The broken-axis view must retain every draw and interval beyond its zero panel')
     origin.set(xlim=(-.65, 1), xticks=[0], yticks=np.arange(len(summary)),
                yticklabels=[f'{MODEL_TITLE[m]}  |  P{p}' for m, p in zip(summary.model, summary.percentile)])
-    origin.axvline(0, color=GRAY, linewidth=.85, linestyle='--')
+    reference_line(origin, x=0)
     ax.set(xlim=(lo-margin, hi+margin))
     ax.xaxis.set_major_locator(MaxNLocator(6, integer=True))
     ax.spines['left'].set_visible(False)
@@ -139,7 +115,8 @@ def matchups(frame):
         data = values.loc[model].unstack().loc[order, order].to_numpy()
         im = ax.imshow(data, cmap=cmap, norm=norm)
         for (row, col), value in np.ndenumerate(data):
-            ax.text(col, row, f'{value:.1f}', va='center', ha='center', color='white' if abs(value-50) > extent*.65 else INK)
+            ax.text(col, row, f'{value:.2f}', va='center', ha='center',
+                    color=cell_text_color(im.cmap(im.norm(value))))
         ax.set(xticks=range(3), xticklabels=order, yticks=range(3), yticklabels=order if j == 0 else [],
                xlabel='Opponent policy', ylabel='Focal policy' if j == 0 else '')
         ax.tick_params(length=0)
@@ -156,8 +133,8 @@ def cost_and_scoring(frame):
         data = group.sort_values('cost')
         ax.plot(data.cost, data.win*100, marker='o' if model == 'M0_v2' else 's', markersize=4,
                 color=BLUE if model == 'M0_v2' else TEAL, linewidth=1.4, label=MODEL_TITLE[model])
-    ax.set(xlabel='Mean cost (J/kg)', ylabel='Natural win (%)', title='Scoring and rally cost')
-    ax.legend()
+    ax.set(xlabel='Expected own cost (J/kg)', ylabel='Natural win (%)', title='Scoring and rally cost')
+    legend_below(fig, ax, ncols=2)
     grid(ax)
     return fig
 
@@ -169,14 +146,15 @@ def calibration(frame):
     selected = frame[(frame.model == 'M0_v2') & (frame.n >= 10)]
     for j, (endpoint, title, ax) in enumerate(zip(['rally_ends', 'hitter_win_given_end'],
                                                  ['Rally ends', 'Hitter wins given termination'], axs)):
-        ax.plot([0, 1], [0, 1], linestyle='--', linewidth=.85, color=GRAY)
+        ax.plot([0, 1], [0, 1], linestyle='--', linewidth=.85, color=GRAY, zorder=.8)
         rows = selected[selected.endpoint == endpoint]
         for name, group in rows.groupby('estimator', sort=False):
             ax.plot(group.predicted, group.observed, color=colors[name], linewidth=1.1, marker='o',
                     markersize=3.3, label=name)
-        ax.set(xlim=(0, 1), ylim=(0, 1), xlabel='Predicted probability',
+        ax.set(xlim=(-.025, 1.025), ylim=(-.025, 1.025),
+               xticks=np.linspace(0, 1, 6), yticks=np.linspace(0, 1, 6), xlabel='Predicted probability',
                ylabel='Observed frequency' if j == 0 else '')
-        ax.legend(loc='upper left', fontsize=7.5)
+        ax.legend(loc='upper center', bbox_to_anchor=(.5, -.23), fontsize=8)
         panel(ax, 'ab'[j], title)
     return fig
 
@@ -188,7 +166,7 @@ def placement_plot(frame):
         for name, data in grouped[grouped.model == model].groupby('policy'):
             ax.plot(100*data.accuracy, 100*data.difference_vs_exact, marker='o' if name == 'Bellman' else 's',
                     color=BLUE if name == 'Bellman' else ORANGE, label=name, linewidth=1.4, markersize=4.2)
-        ax.axhline(0, color=GRAY, linestyle='--', linewidth=.85)
+        reference_line(ax, y=0)
         ax.set(xticks=[100, 90, 80], xlim=(102, 78), xlabel='Target accuracy (%)',
                ylabel='Change in model win value (pp)' if j == 0 else '')
         grid(ax)
@@ -196,7 +174,7 @@ def placement_plot(frame):
     bounds = [ax.get_ylim() for ax in axs]
     for ax in axs:
         ax.set_ylim(min(lo for lo, hi in bounds), max(hi for lo, hi in bounds))
-    axs[0].legend(loc='best')
+    legend_below(fig, axs[0], ncols=2)
     return fig
 
 
@@ -212,7 +190,8 @@ def draw_court(ax, highlights=None, dimensions=False, numbers=True):
                               facecolor=face, edgecolor=BLUE, linewidth=.7)
             ax.add_patch(patch)
             if numbers or zone in highlights:
-                ax.text(*patch.get_center(), f'Z{zone}', ha='center', va='center', color=label_color, fontsize=8)
+                ax.text(*patch.get_center(), f'Z{zone}', ha='center', va='center',
+                        color=label_color, fontsize=7 if x in (0, 3) else 8)
     ax.plot([0, width], [length, length], color=INK, linewidth=1.25)
     ax.text(width/2, length+.16, 'Net', ha='center', va='bottom')
     ax.text(width/2, -.16, 'Baseline', ha='center', va='top')
@@ -246,17 +225,16 @@ def rally_state():
             ax.add_patch(Rectangle((left, y-.055), .26, .115, facecolor=face,
                                    edgecolor='none'))
             ax.text(left+.13, y, symbol, ha='center', va='center', fontsize=11)
-    ax.annotate('', (.15, .37), (.15, .66), arrowprops={'arrowstyle':'->', 'lw':.95, 'color':BLUE})
-    ax.text(.18, .51, 'Continues', va='center', color=BLUE)
-    ax.annotate('', (.47, .49), (.47, .67),
-                arrowprops={'arrowstyle':'->', 'lw':.85, 'color':ORANGE})
-    ax.text(.50, .54, 'Ends: A wins or loses', ha='left', va='center', color=ORANGE)
+    diagram_arrow(ax, (.15, .66), (.15, .43))
+    ax.text(.19, .55, 'Continues', va='center', color=BLUE)
+    diagram_arrow(ax, (.57, .66), (.57, .47), color=ORANGE)
+    ax.text(.61, .55, 'Ends: A wins\nor loses', ha='left', va='center', color=ORANGE)
     return fig
 
 
 def cost_accounting():
     fig, ax = plt.subplots(figsize=(7.05, 2.35), layout='constrained')
-    ax.set(xlim=(-.6, 3.5), ylim=(-.85, 1))
+    ax.set(xlim=(-.6, 3.6), ylim=(-1.00, 1))
     ax.axis('off')
     ax.set_title('Rally cost accounting', loc='left')
     ax.plot([0, 3], [.12, .12], color=GRAY, lw=1.2)
@@ -271,8 +249,9 @@ def cost_accounting():
             ax.annotate('', (index+.87, -.22), (index+.13, -.22),
                         arrowprops={'arrowstyle':'<->', 'lw':.75, 'color':BLUE})
             ax.text(index+.5, -.41, 'Both players move', ha='center', fontsize=8)
-    ax.text(1.5, -.73, 'Remaining budget at shot 4 = starting budget − cost of shots 1–3 and intervening movement',
-            ha='center', fontsize=8.5)
+    ax.text(1.5, -.68, 'Remaining budget at shot 4 = starting budget', ha='center', fontsize=9)
+    ax.text(1.5, -.83, '− shot costs 1–3 − movement between shots 1 and 4',
+            ha='center', fontsize=9)
     return fig
 
 
@@ -280,7 +259,7 @@ def path_error(metrics):
     fig, axs = subplots(height=2.75)
     ax = axs[0]
     ax.axis('off')
-    ax.set(xlim=(-.1, 1.04), ylim=(-.03, .84))
+    ax.set(xlim=(-.12, 1.04), ylim=(-.15, .84))
     panel(ax, 'a', 'Straight and traveled paths')
     x = np.array([.02, .12, .27, .42, .55, .71, .89])
     y = np.array([.12, .39, .51, .56, .43, .42, .22])
@@ -290,7 +269,7 @@ def path_error(metrics):
     ax.text(x[0], .025, 'Start', ha='center')
     ax.text(x[-1], .115, 'End', ha='center')
     ax.text(.46, .68, 'Traveled path, $L$', ha='center', color=BLUE)
-    ax.text(.44, .12, 'Straight distance, $d$', ha='center')
+    ax.text(.46, -.055, 'Straight distance, $d$', ha='center', va='center')
     ax = axs[1]
     base = metrics.loc[metrics.model_id.eq('straight_ridge_0.0')].squeeze(axis=0)
     selected = metrics.loc[metrics.selected].squeeze(axis=0)
@@ -300,7 +279,7 @@ def path_error(metrics):
         ax.scatter(selected[key], i, color=BLUE, label='Selected model' if i == 0 else None, s=34)
     ax.set(yticks=[0, 1], yticklabels=['MAE', 'RMSE'], xlim=(0, .77), ylim=(1.55, -.55),
            xlabel='Error (m)')
-    ax.legend(loc='lower left', fontsize=8)
+    ax.legend(loc='upper center', bbox_to_anchor=(.5, -.27), ncols=2, fontsize=8)
     grid(ax, 'x')
     panel(ax, 'b', 'Held-out path length error')
     return fig
@@ -330,7 +309,7 @@ def budget_gap(frame):
             if data.index[row] == data.columns[col]:
                 ax.add_patch(Rectangle((col-.48, row-.48), .96, .96, fill=False, lw=.8, edgecolor=INK))
             ax.text(col, row, f'{value:.1f}', ha='center', va='center',
-                    color='white' if value > .62*maximum else INK)
+                    color=cell_text_color(img.cmap(img.norm(value))))
         ax.set(xticks=range(4), yticks=range(4),
                xticklabels=[f'P{x}' for x in data.columns],
                yticklabels=[f'P{x}' for x in data.index] if j == 0 else [],
@@ -368,14 +347,15 @@ def load_by_shot(frame):
     for j, (model, ax) in enumerate(zip(MODELS, axs)):
         for player, color in [('A', BLUE), ('B', ORANGE)]:
             sub = frame[(frame.model_id == model) & (frame.player == player) & frame.stroke_no.between(1, 20)]
-            ax.plot(sub.stroke_no, sub['median'], color=color, linewidth=1.4, label=f'Player {player}')
+            ax.plot(sub.stroke_no, sub['median'], color=color, linewidth=1.4,
+                    linestyle='-' if player == 'A' else (0, (3, 2)), label=f'Player {player}')
             ax.fill_between(sub.stroke_no, sub.p25, sub.p75, color=color, alpha=.11, linewidth=0)
-        ax.axvline(4, color=GRAY, linestyle='--', lw=.8)
+        reference_line(ax, x=4)
         ax.set(xticks=[1, 4, 8, 12, 16, 20], xlabel='Shot number',
                ylabel='Cost before shot (J/kg)' if j == 0 else '')
         grid(ax)
         panel(ax, 'ab'[j], MODEL_TITLE[model])
-    axs[0].legend()
+    legend_below(fig, axs[0], ncols=2)
     axs[0].set_ylim(0, max(ax.get_ylim()[1] for ax in axs))
     axs[1].set_ylim(axs[0].get_ylim())
     return fig
@@ -460,14 +440,82 @@ def recommended_zones(frame):
     for index, (values, (policy, title), ax) in enumerate(zip(zones, policies, axs)):
         img = ax.pcolormesh(edges*5.18, edges*6.7, values.to_numpy().reshape(4, 4), cmap='Blues',
                             vmin=0, vmax=maximum, edgecolors='white', linewidth=.6)
-        ax.set(aspect='equal', xticks=[], yticks=[])
-        ax.text(2.59, 6.85, 'Net', ha='center', fontsize=7)
+        ax.set(aspect='equal', xticks=[], yticks=[], ylim=(0, 7.33))
+        ax.spines['left'].set_visible(False)
+        ax.spines['bottom'].set_visible(False)
+        ax.text(2.59, 6.99, 'Net', ha='center', va='center', fontsize=8)
         panel(ax, 'abc'[index], title)
     fig.colorbar(img, ax=axs, fraction=.05, shrink=.84, label='Recommended targets (%)')
     return fig
 
 
-def run(run_id, validation_id, bootstrap_id, tactics_id):
+
+def research_flow():
+    fig, ax = plt.subplots(figsize=(7.05, 3.2), layout='constrained')
+    ax.set(xlim=(0, 1), ylim=(0, 1))
+    ax.axis('off')
+    boxes = [
+        (.25, .85, 'Match records', '#EAF0F7'),
+        (.75, .85, 'Video trajectories\nRacket rotation model', '#EAF0F7'),
+        (.25, .59, 'Rally transitions\nand terminal prediction', '#EAF0F7'),
+        (.75, .59, 'Movement and\nshot costs', '#EAF0F7'),
+        (.25, .145, 'Budget exhaustion\nBellman and CQL', '#EAF0F7'),
+        (.75, .145, 'Natural endings\nBellman and immediate scoring', '#D8E9E5'),
+    ]
+    for x, y, label, color in boxes:
+        ax.add_patch(Rectangle((x-.209, y-.081), .418, .162, facecolor=color, edgecolor='none'))
+        ax.text(x, y, label, ha='center', va='center')
+    for x in (.25, .75):
+        diagram_arrow(ax, (x, .76), (x, .678))
+        ax.plot([x, x], [.503, .43], color=GRAY, lw=.9)
+        diagram_arrow(ax, (x, .345), (x, .234), color=TEAL if x == .75 else BLUE)
+    ax.plot([.25, .75], [.43, .43], color=GRAY, lw=.9)
+    ax.plot([.5, .5], [.43, .345], color=GRAY, lw=.9)
+    ax.plot([.25, .75], [.345, .345], color=GRAY, lw=.9)
+    return fig
+
+
+def excess_distance(frame):
+    fig, axes = subplots(height=2.8)
+    bins = ['0–0.25', '0.25–0.5', '0.5–1', '1–1.5', '1.5–2', '2–3', '>3']
+    x = np.arange(len(bins))
+    if len(frame) != len(bins):
+        raise ValueError('Expected seven audited distance bins')
+    axes[0].bar(x, frame.mean_excess_m, color=BLUE, width=.58)
+    axes[1].plot(x, frame.sum_L_over_sum_d, color=TEAL, marker='o', ms=4, lw=1.35)
+    for index, (ax, title, unit) in enumerate(zip(
+            axes, ('Mean extra path length', 'Ratio of total paths'),
+            ('Mean excess (m)', 'Tracked / straight'))):
+        ax.set(xticks=x, xticklabels=bins, xlabel='Straight distance (m)', ylabel=unit)
+        ax.tick_params(axis='x', labelsize=8)
+        ax.set_ylim(bottom=0)
+        panel(ax, 'ab'[index], title)
+        grid(ax)
+    return fig
+
+
+def shot_mix(frame):
+    fig, axes = subplots(height=3.55)
+    fields = [('bellman_regular', 'Bellman, regular', BLUE),
+              ('bellman_specialist', 'Bellman, smash specialist', TEAL),
+              ('cql_frozen', 'CQL', ORANGE)]
+    for index, (ax, model) in enumerate(zip(axes, ('M0', 'M3'))):
+        data = frame[frame.model.eq(model)]
+        y = np.arange(len(data))
+        for offset, (key, label, color) in enumerate(fields):
+            ax.barh(y+(offset-1)*.23, data[key]*100, height=.20, label=label, color=color)
+        labels = [shot.replace('_', ' ').capitalize() for shot in data.shot]
+        ax.set(yticks=y, yticklabels=labels if index == 0 else [], xlim=(0, 50),
+               xlabel='Fourth-shot recommendations (%)')
+        ax.invert_yaxis()
+        ax.tick_params(axis='y', length=0)
+        grid(ax, 'x')
+        panel(ax, 'ab'[index], model)
+    legend_below(fig, axes[0], ncols=3)
+    return fig
+
+
+def run(run_id, validation_id, bootstrap_id, tactics_id, followup_id=None):
     out = new_run(run_id)
     root = TOPIC / 'results/runs'
     val, boot, tactics = [root / name for name in (validation_id, bootstrap_id, tactics_id)]
@@ -494,17 +542,36 @@ def run(run_id, validation_id, bootstrap_id, tactics_id):
         'conditional_response': conditional_response(table(COMPARISON, 'stamina_fixed_q_response.csv', inputs)),
         'recommended_zones': recommended_zones(table(COMPARISON, 'stamina_recommendations.csv', inputs)),
     }
+    if followup_id:
+        followup = root / followup_id
+        excess = REPO / '09_cost_transfer_method/results/runs/20261014-bfmd-excess-distance-claude'
+        shot_audit = REPO / '03_cql_v2_policy/results/runs/20261126-smash-initial-action-audit'
+        plots.update(
+            natural_end_budget=natural_end(table(followup, 'natural_end_summary.csv', inputs)),
+            natural_end_cost=frontier(table(followup, 'natural_end_frontier.csv', inputs)),
+            conditional_movement=conditional(table(followup, 'terminal_movement_comparison.csv', inputs)),
+            research_flow=research_flow(),
+            excess_distance=excess_distance(table(excess, 'excess_by_distance_bin.csv', inputs)),
+            shot_mix=shot_mix(table(shot_audit, 'shot_comparison.csv', inputs)),
+        )
     for name, fig in plots.items():
         save(fig, out, name)
     manuscript_tables(out, val, ledger, inputs)
     write_json(out / 'config.json', dict(style_reference=GALLERY, dpi=320, file_types=['png', 'pdf'],
                                         validation=validation_id, bootstrap=bootstrap_id, tactics=tactics_id,
-                                        matplotlib=matplotlib.__version__))
+                                        followup=followup_id, matplotlib=matplotlib.__version__))
     finish_run(out, f'python run.py exec -m src.research_paper_figures --run-id {run_id} '
-                    f'--validation {validation_id} --bootstrap {bootstrap_id} --tactics {tactics_id}', 42,
-               inputs, [TOPIC / 'code/src/research_paper_figures.py'], dict(figures=list(plots)),
+                    f'--validation {validation_id} --bootstrap {bootstrap_id} --tactics {tactics_id}'
+               + (f' --followup {followup_id}' if followup_id else ''), 42,
+               inputs, [TOPIC / 'code/src' / name for name in (
+                   'research_paper_figures.py', 'manuscript_figure_style.py', 'manuscript_followup_figures.py')],
+               dict(figures=list(plots)),
                'All panels use archived recorded or model results as described in the figure captions. '
-               'Plate images and video stills are referenced by the captions and are not simulation outputs.')
+               'Plot styling and diagrams do not change the archived numerical results.',
+               split='Panel-specific archived evaluations: BFMD movement segments for distance, '
+               'ShuttleSet test matches for observed prediction, training-match fourth-hit entries '
+               'for the budget comparisons, and transition tables re-estimated from the previously '
+               'used test matches for the follow-up natural-end panels.')
 
 
 if __name__ == '__main__':
@@ -513,5 +580,6 @@ if __name__ == '__main__':
     p.add_argument('--validation', required=True)
     p.add_argument('--bootstrap', required=True)
     p.add_argument('--tactics', required=True)
+    p.add_argument('--followup', help='Archived follow-up figure inputs to include')
     a = p.parse_args()
-    run(a.run_id, a.validation, a.bootstrap, a.tactics)
+    run(a.run_id, a.validation, a.bootstrap, a.tactics, a.followup)

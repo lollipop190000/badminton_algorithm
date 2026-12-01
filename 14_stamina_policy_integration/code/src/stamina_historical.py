@@ -46,7 +46,8 @@ def source_snapshot(sources):
     return commit, [record(p) for p in dict.fromkeys(sources)]
 
 
-def finish_run(out, command, seed, inputs, sources, metrics, limits, status='completed', device='CPU', snapshot=None):
+def finish_run(out, command, seed, inputs, sources, metrics, limits, status='completed', device='CPU', snapshot=None,
+               split='Match-level split held fixed. Evaluation entries are fourth hits from training matches.'):
     config = out / 'config.json'
     files = sorted(p for p in out.rglob('*') if p.is_file() and p.name != 'RUN.json')
     commit, source_hashes = snapshot or source_snapshot(sources)
@@ -56,7 +57,7 @@ def finish_run(out, command, seed, inputs, sources, metrics, limits, status='com
                                 torch=str(torch.__version__), device=device),
                inputs=[record(p, 'path_or_source') for p in dict.fromkeys(inputs)], config=record(config),
                executed_source_hashes=source_hashes,
-               split='Match-level split held fixed. Evaluation entries are fourth hits from training matches.',
+               split=split,
                metrics=metrics, outputs=[dict(path=p.relative_to(out).as_posix(), sha256=digest(p)) for p in files],
                limitations=limits))
 
