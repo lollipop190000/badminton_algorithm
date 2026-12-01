@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-manuscript-figure-layout-codex",
+  "status": "completed",
+  "code_commit": "bc3995d840bae16138ec697e682964a30f3c9fde",
+  "command": "python run.py exec -m src.research_paper_figures --run-id 20261202-manuscript-figure-layout-codex --validation 20261130-confirmed-validation-codex --bootstrap 20261130-cluster-refits-codex --tactics 20261130-tactics-comparison-codex --followup 20261201-followup-figures-codex",
+  "seed": 42,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.4.4",
+    "pandas": "3.0.1",
+    "torch": "2.9.1+cpu",
+    "device": "CPU"
+  },
+  "inputs": [
+    {
+      "path_or_source": "01_data_16zone/code/scripts/build_processed_dataset.py",
+      "sha256": "fb14fb3602883454327bdfc1507d1aea49236dcba9b3bcda1648788324343fd1"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/RUN.json",
+      "sha256": "e1121502d3a4b476a867ec909bdd30c7b18bfd83767595fa5e746317985a4000"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/stamina_bellman_matched_summary.csv",
+      "sha256": "d16b079c62160d22cbdd145bdfc21adae2be7c8bd43254892d70b0c60dfc6858"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-cluster-refits-codex/RUN.json",
+      "sha256": "189731d2a2159758c589a5b9d844ed21a1c9eccb2ed328e5514f7a762fd54b26"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-cluster-refits-codex/bootstrap_cases.csv",
+      "sha256": "5f0e2f88099c89ec955cdf980e4700d534d89190dbb56a55a345c31431b7c215"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-cluster-refits-codex/bootstrap_summary.csv",
+      "sha256": "743de2ddf104404cfc8f8a4b598f26ee768e2105c8fa91a0448b9f8768e25ccd"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/RUN.json",
+      "sha256": "e5c04e617fe05bbcf808592dcf86302ebd8781175fb7c1131d8f01c301aa58a4"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/cross_play.csv",
+      "sha256": "44e589c4ab0450c7b7b8d6da936c172700227cc232fe538a12abe048a848f7ef"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv",
+      "sha256": "b6936866ceacec4ddb92f1d5053b0f8d2b2892f81fc0196854de980bbe40595c"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/RUN.json",
+      "sha256": "c3387c30fbb4520dadbedc95c47df9d7a0116a8b06aecea788ef6dc9bd91873d"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/calibration.csv",
+      "sha256": "a602edf89d114ebd0fc59a4ad8ef344802fea4527408d13f75fb2a8c1f06c263"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/shot_placement.csv",
+      "sha256": "ce9d94ef3d495f85f9ba0b8117cd28982fc0106e9f9a5d76ad6ba5ac0dceb68d"
+    },
+    {
+      "path_or_source": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/RUN.json",
+      "sha256": "dfb13fdfffa879ef4be7a7bf4342c00f3fd1beea3ad629e65cb0487ee371977a"
+    },
+    {
+      "path_or_source": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/distance_test_metrics.csv",
+      "sha256": "0400e9fbd6ca02fe2bae4aabe6d3dbb7aacc1d92c431de821cdec8c428df4ca4"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/stamina_paired_cases.csv",
+      "sha256": "2cc8fc6d69eece1f471da3981b961d0bebb1cc065e65d2265523d423285e0ced"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-tactical-cases-codex/RUN.json",
+      "sha256": "7109f359af70f45d3c61d3f9cba3781b06575300b688f1a9889e88c7239184a5"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-tactical-cases-codex/representative_recommendations.csv",
+      "sha256": "cdd414b0ec0fe71a1751038e084eae9d8fd52057c2c819c7d7564a39952a8a1e"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-tactical-cases-codex/representative_action_values.csv",
+      "sha256": "1b04c8537526c60c9ae59a1b171fc15e397239271fdb1c2abbbb6c2fb8baefca"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/RUN.json",
+      "sha256": "037b5a2a34a95c15f26b114984748b8b83a31cdf6c65cf3f6e80f0ae17b95059"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_load_by_hit.csv",
+      "sha256": "f45258f689fc22e4a89d82da389c34a3810948b4ab98284cf09e08100a1a0367"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/stamina_fixed_q_response.csv",
+      "sha256": "b2a7df52c2ec12e9bfbb8d245c30abf9d7ff4094704ecb0d69f46b44786454e1"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/stamina_recommendations.csv",
+      "sha256": "30347325e395078000634d13b54d3b30b8447249c9d9a9777c16300bae1a19ae"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261201-followup-figures-codex/RUN.json",
+      "sha256": "d841ce0803e005e061e211d13a0e681b75bfdbd3c923675d7fbfa387e3ab95ed"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261201-followup-figures-codex/natural_end_summary.csv",
+      "sha256": "b360d08ff2a2d620033d2a53c9bdd8067663fa80438fa9883bf3620425ea97eb"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261201-followup-figures-codex/natural_end_frontier.csv",
+      "sha256": "1efbec5d1e56537fe4461e8948dc343efcb3e29796c41d8f1c1470b69d761715"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261201-followup-figures-codex/terminal_movement_comparison.csv",
+      "sha256": "0e852e4d2c13ec2a2395221d24597f8e81fa74354f557adea785e405cfdbf7f1"
+    },
+    {
+      "path_or_source": "09_cost_transfer_method/results/runs/20261014-bfmd-excess-distance-claude/RUN.json",
+      "sha256": "f60bb01f91dcfe2e9869bd9a2a3d84b8094c7df238b8f24842a8177dd405e08a"
+    },
+    {
+      "path_or_source": "09_cost_transfer_method/results/runs/20261014-bfmd-excess-distance-claude/excess_by_distance_bin.csv",
+      "sha256": "e3ff6bd9c9e2a488df777deb5409407894579b43c984639d80bc98562784dff5"
+    },
+    {
+      "path_or_source": "03_cql_v2_policy/results/runs/20261126-smash-initial-action-audit/RUN.json",
+      "sha256": "05d4724898158d9dc7dee63a726b79e77164acffe7ac9e9baf7b387f23f4d0c2"
+    },
+    {
+      "path_or_source": "03_cql_v2_policy/results/runs/20261126-smash-initial-action-audit/shot_comparison.csv",
+      "sha256": "c634723cf5e5868e97b1a43c0338e02161fde8cd2b6efc0a6f8021546e71ecd1"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/populations.csv",
+      "sha256": "1cd4dfd9fbc8ea92a14a8699bca87ce51da735929d4ac062b107c18c049d0c1c"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/ledger_membership.csv",
+      "sha256": "2d576aa2ec8d9376fe29696cf1ba552eaba5917bfa89722578a00890f10558cc"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_budget_table.csv",
+      "sha256": "12d0a91854f9c83576f2367bb6d5fff7e2ba57f26dfa4941ffc00fa20a06e468"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/heldout_scores.csv",
+      "sha256": "ceb395e414473118ac44988e84dc50332106555363d18906e4efd7d4b45733fa"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/comparison_recheck.csv",
+      "sha256": "ceea940c1667607d15b5e90a238da47ae7f7a950f057bb1b0d71dea25d60698f"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/stamina_paired_summary.csv",
+      "sha256": "1bfc8bd71c91b28548e837b66e380160a3f3ea003c82038deca7e704b2b1e365"
+    }
+  ],
+  "config": {
+    "path": "14_stamina_policy_integration/results/runs/20261202-manuscript-figure-layout-codex/config.json",
+    "sha256": "ae64669d19bfb58b724fdc8b30069865c64f44113c5dbc239c194c0452a1126a"
+  },
+  "executed_source_hashes": [
+    {
+      "path": "14_stamina_policy_integration/code/src/research_paper_figures.py",
+      "sha256": "374a03444388688b3d1d051fb53defb73a49ddeee3134b3953b4a4dd5844f59e"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/manuscript_figure_style.py",
+      "sha256": "b6ed0c4a231149bf2244f3215df1d5981b3c43561de101718ad25a568e96e645"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/manuscript_followup_figures.py",
+      "sha256": "8ea5334c96e9ced7c7b13a805a532a4e21b6f3b32266f89b3401f74e74c4d073"
+    }
+  ],
+  "split": "Panel-specific archived evaluations: BFMD movement segments for distance, ShuttleSet test matches for observed prediction, training-match fourth-hit entries for the budget comparisons, and transition tables re-estimated from the previously used test matches for the follow-up natural-end panels.",
+  "metrics": {
+    "figures": [
+      "rally_outcomes",
+      "match_resampling",
+      "policy_matchups",
+      "scoring_and_cost",
+      "forecast_calibration",
+      "placement_sensitivity",
+      "rally_state",
+      "cost_accounting",
+      "path_error",
+      "budget_gap",
+      "rally_example",
+      "cost_by_shot",
+      "conditional_response",
+      "recommended_zones",
+      "natural_end_budget",
+      "natural_end_cost",
+      "conditional_movement",
+      "research_flow",
+      "excess_distance",
+      "shot_mix"
+    ]
+  },
+  "outputs": [
+    {
+      "path": "budget_gap.pdf",
+      "sha256": "1cbdd576a5a5877b73e45f08736a3bfbf9ba3855400dcdf8bf18f1ac52b65949"
+    },
+    {
+      "path": "budget_gap.png",
+      "sha256": "9ec059538b0e1598326e8e9264e5b00b17ad8fee4a81ca8d783c144b3341561d"
+    },
+    {
+      "path": "conditional_movement.pdf",
+      "sha256": "83405d6cb16bcecad75bb7d5a59c286662c6ab6dbaccac6e1fbba72f215dc054"
+    },
+    {
+      "path": "conditional_movement.png",
+      "sha256": "083f40a12cad82ca3b005577f0a7d5ddf0f232bd8b87117d00e99ed44766d633"
+    },
+    {
+      "path": "conditional_response.pdf",
+      "sha256": "c473e608e5e84d9b749dd3e717c332237bfbbdb17f6dac974c305e69eae4ddd2"
+    },
+    {
+      "path": "conditional_response.png",
+      "sha256": "a1742658857ea7a54b2cf42b14e8525db0da2550e99377d4eafff6efb858dccf"
+    },
+    {
+      "path": "config.json",
+      "sha256": "ae64669d19bfb58b724fdc8b30069865c64f44113c5dbc239c194c0452a1126a"
+    },
+    {
+      "path": "cost_accounting.pdf",
+      "sha256": "8b1baf100c23e96181405616dfdebf1b9701d0b74a4daa9704abd2efc5364dce"
+    },
+    {
+      "path": "cost_accounting.png",
+      "sha256": "7ee7a5d9846a9f7f2a7a1d707c325ce4bcf2260673543f96424d30f48d77a20a"
+    },
+    {
+      "path": "cost_by_shot.pdf",
+      "sha256": "9d85f4d80c4940119f50a9a123a7381ab05c4d01792b7619c5b5f63300127547"
+    },
+    {
+      "path": "cost_by_shot.png",
+      "sha256": "d435e017578651cce80dccfad9e0ff3df37d3c6ff93ebab4dc43385e58438d86"
+    },
+    {
+      "path": "excess_distance.pdf",
+      "sha256": "e7ae04dd42b76aa5d8dccf8bc9d5ec45fdea10844fbea034920692460b012ae5"
+    },
+    {
+      "path": "excess_distance.png",
+      "sha256": "158ff40b1ec87210855cdd4ed4236ed642927a87c98eb42ba61fb89dd4bcd3cf"
+    },
+    {
+      "path": "forecast_calibration.pdf",
+      "sha256": "45754115d539376c9bfa68cd407c4aec6a71bf2d08aa774db9cf988f38fc2b02"
+    },
+    {
+      "path": "forecast_calibration.png",
+      "sha256": "e8a5a30b8c31ecc19f64acb6fa47361b261b2045abbcdb4f2be4acc368a2d395"
+    },
+    {
+      "path": "manuscript_tables.md",
+      "sha256": "a4793a3d752a2d05a5b12c3ab0c21fafe1233717f984abeede133d642724d861"
+    },
+    {
+      "path": "match_resampling.pdf",
+      "sha256": "0faed9ad2d08255f12645482a70d81a6beb5995d1f3ad17be332a0c2bde01d50"
+    },
+    {
+      "path": "match_resampling.png",
+      "sha256": "d57262a99e1077a09c44a7fddde9c683259a68537feaa3fd3fb76c9506dbe786"
+    },
+    {
+      "path": "natural_end_budget.pdf",
+      "sha256": "e2303a754f4c49095711fd8a922cb9a4d824cd1d4a6d52313178eac9de909131"
+    },
+    {
+      "path": "natural_end_budget.png",
+      "sha256": "5d923dfe25cca42984fe1e59d6ad98b7c750ab5cbd0fb656ca95a00386821a4f"
+    },
+    {
+      "path": "natural_end_cost.pdf",
+      "sha256": "c2d011c6a7f702724533d88568c0d19f354f31952a1e13b52448c1def0269467"
+    },
+    {
+      "path": "natural_end_cost.png",
+      "sha256": "903dc9a7c78d7f11bee71960c7613943353557e4786c22237fa2dc68e5366e55"
+    },
+    {
+      "path": "path_error.pdf",
+      "sha256": "040487b426417b2a2bf9e9444380fe2e3236c98e9ab224d20c638ed94498f50d"
+    },
+    {
+      "path": "path_error.png",
+      "sha256": "e406cd041e6ecd3e5cde905b3f38ae353c79ee75a362218da677cc8d4eb84e8b"
+    },
+    {
+      "path": "placement_sensitivity.pdf",
+      "sha256": "4c16801d81874f26bc76c09c802520336a002223631775c0740f26a4b2aff9c7"
+    },
+    {
+      "path": "placement_sensitivity.png",
+      "sha256": "e25f2b9d889321234fa2a718dbf8d9a6fab95d85483e3c096947d389b459aa96"
+    },
+    {
+      "path": "policy_matchups.pdf",
+      "sha256": "9efe475a00ea656b5569d4f2c158ee5701fe63945907507289ece41780c1cbb4"
+    },
+    {
+      "path": "policy_matchups.png",
+      "sha256": "be95ac2e1e93cd6207f9d1581cd4fa811a53b1a3ff85f3d3a1f3f606fb5bed31"
+    },
+    {
+      "path": "rally_example.pdf",
+      "sha256": "8f1655d2f6404fe6b85e49cb0bf3497ad60ef480cdc7339dfd30a3d260faff3d"
+    },
+    {
+      "path": "rally_example.png",
+      "sha256": "db3fd417f5285d8e03a364c2f3c3661c843cf07b9a31f1322dce27c40a40df84"
+    },
+    {
+      "path": "rally_outcomes.pdf",
+      "sha256": "cd351fff43b85b0e1c9b883218c27f74cb413f1cc03da05533eb425911789a3f"
+    },
+    {
+      "path": "rally_outcomes.png",
+      "sha256": "95d8ba829b14eed05cef6cb95a55800c0549bd934cf30a846cb09c50cd57da4e"
+    },
+    {
+      "path": "rally_state.pdf",
+      "sha256": "443c81b2d02abbb5579df356bfedf8cf876c00c3c5ebad144b36e015d131d008"
+    },
+    {
+      "path": "rally_state.png",
+      "sha256": "49296f160a0ee760af994870ee51230c05147aeb654b02889b1dcb95fed529d8"
+    },
+    {
+      "path": "recommended_zones.pdf",
+      "sha256": "be09d8a3afc6cb769379bae1c939455509b92e65f5600b3312d37fdd0856d553"
+    },
+    {
+      "path": "recommended_zones.png",
+      "sha256": "cdc7190e1de27ec8d3ea3bb8d187a112cc03c29c9e7f689dba00d52fe7dfcf6a"
+    },
+    {
+      "path": "research_flow.pdf",
+      "sha256": "5da111c0dd14d208c22d1e780817a0a362a0c5ba2de575ff45b3c4817ec25866"
+    },
+    {
+      "path": "research_flow.png",
+      "sha256": "e1ca09b9054421a16d14c7b41de30815b54b454c6a9a86722336e2abc22082fb"
+    },
+    {
+      "path": "scoring_and_cost.pdf",
+      "sha256": "8a5e8c537ae899bc904d6c437914b3c1035320f96e31232d3cc449c5823e246f"
+    },
+    {
+      "path": "scoring_and_cost.png",
+      "sha256": "32864cb9c6f5912d2d3c9a09acc68993c2757447d26e75d75539d17e16bd4720"
+    },
+    {
+      "path": "shot_mix.pdf",
+      "sha256": "929ccb496aaf4153c7811e14c5620eefd1afe4ea956a0bbf3155bdef47b345ef"
+    },
+    {
+      "path": "shot_mix.png",
+      "sha256": "962dfd894d9a167dbc71363bf8fcf77214950673d03e5a9dbfc1f01279c80ab7"
+    }
+  ],
+  "limitations": "All panels use archived recorded or model results as described in the figure captions. Plot styling and diagrams do not change the archived numerical results."
+}
