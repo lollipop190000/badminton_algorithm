@@ -1,0 +1,115 @@
+{
+  "source": "10_transition_energy/results/runs/20261014-complete-c-v2-kinggoddowon/shuttle_schema_audit.json",
+  "sha256": "e5cc34324869660c7fa8708eaa45b79d9b137d04478f5c9f67c4792fbf09e0a9",
+  "matches": [
+    {
+      "match_name": "KAPAL-API-Indonesia-Open-2025-Anders-Antonsen-DEN-3-vs.-Chou-Tien-Chen-TPE-6-F",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 26028,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "KAPAL-API-Indonesia-Open-2025-Chou-Tien-Chen-TPE-6-vs.-Kunlavut-Vitidsarn-THA-2-SF",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 26227,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "KAPAL-API-Indonesia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Anders-Antonsen-DEN-3-SF",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 29269,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "PETRONAS-Malaysia-Open-2025-Kodai-Naraok-JPN-8-vs.-Anders-Antonsen-DEN-2-SF",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 36076,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "PETRONAS-Malaysia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Anders-Antonsen-DEN-2-F",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 21055,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "PETRONAS-Malaysia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Li-Shi-Feng-CHN-7-SF",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 32045,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "VICTOR-China-Open-2025-Chou-Tien-Chen-TPE-6-vs.-Shi-Yu-Qi-CHN-3-SF",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 17123,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "VICTOR-China-Open-2025-Shi-Yu-Qi-CHN-3-vs.-Wang-Zheng-Xing-CHN-F",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 25559,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "VICTOR-China-Open-2025-Wang-Zheng-Xing-CHN-vs.-Anders-Antonsen-DEN-2-SF",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 18185,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "YONEX-All-England-Open-2025-Lee-Chia-Hao-TPE-vs.-Alex-Lanier-FRA-SF",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 24540,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "YONEX-All-England-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Lee-Chia-Hao-TPE-F",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 22135,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    },
+    {
+      "match_name": "YONEX-All-England-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Li-Shi-Feng-CHN-6-SF",
+      "schema": "predictions[0].result[0].value.sequence",
+      "source_model": "tracknet",
+      "coordinate_units": "percent; box centre",
+      "n_records": 36291,
+      "confidence_field_present": false,
+      "contact_height_method": "bbox-relative_1.8m_player_height_assumption"
+    }
+  ],
+  "scope": "Previous original schema audit reviewed; not newly reconstructed 3D or outcome labels"
+}

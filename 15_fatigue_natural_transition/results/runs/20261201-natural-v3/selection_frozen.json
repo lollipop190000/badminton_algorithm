@@ -1,0 +1,137 @@
+{
+  "selected": "F0",
+  "choices": {
+    "shot_frequency": {
+      "alpha": 1.0
+    },
+    "markov_backoff": {
+      "alpha": 200.0
+    },
+    "F0": {
+      "C": 1.0,
+      "numeric": [],
+      "tau_fast": null,
+      "tau_slow": null
+    },
+    "F1_M0": {
+      "C": 1.0,
+      "numeric": [
+        "M0_D_H",
+        "M0_D_R"
+      ],
+      "tau_fast": null,
+      "tau_slow": null
+    },
+    "F1_M3": {
+      "C": 1.0,
+      "numeric": [
+        "M3_D_H",
+        "M3_D_R"
+      ],
+      "tau_fast": null,
+      "tau_slow": null
+    },
+    "F2": {
+      "C": 0.1,
+      "numeric": [
+        "actor_x",
+        "actor_y",
+        "receiver_x",
+        "receiver_y",
+        "incoming_distance_H",
+        "incoming_distance_R",
+        "previous_speed_H",
+        "previous_speed_R",
+        "dt_previous",
+        "elapsed"
+      ],
+      "tau_fast": null,
+      "tau_slow": null
+    },
+    "F3_M0": {
+      "C": 0.1,
+      "numeric": [
+        "actor_x",
+        "actor_y",
+        "receiver_x",
+        "receiver_y",
+        "incoming_distance_H",
+        "incoming_distance_R",
+        "previous_speed_H",
+        "previous_speed_R",
+        "dt_previous",
+        "elapsed",
+        "M0_F60.0_H",
+        "M0_F60.0_R"
+      ],
+      "tau_fast": 60.0,
+      "tau_slow": null
+    },
+    "F4_M0": {
+      "C": 0.1,
+      "numeric": [
+        "actor_x",
+        "actor_y",
+        "receiver_x",
+        "receiver_y",
+        "incoming_distance_H",
+        "incoming_distance_R",
+        "previous_speed_H",
+        "previous_speed_R",
+        "dt_previous",
+        "elapsed",
+        "M0_F5.0_H",
+        "M0_F5.0_R",
+        "M0_F300.0_H",
+        "M0_F300.0_R"
+      ],
+      "tau_fast": 5.0,
+      "tau_slow": 300.0
+    },
+    "F3_M3": {
+      "C": 0.1,
+      "numeric": [
+        "actor_x",
+        "actor_y",
+        "receiver_x",
+        "receiver_y",
+        "incoming_distance_H",
+        "incoming_distance_R",
+        "previous_speed_H",
+        "previous_speed_R",
+        "dt_previous",
+        "elapsed",
+        "M3_F60.0_H",
+        "M3_F60.0_R"
+      ],
+      "tau_fast": 60.0,
+      "tau_slow": null
+    },
+    "F4_M3": {
+      "C": 0.1,
+      "numeric": [
+        "actor_x",
+        "actor_y",
+        "receiver_x",
+        "receiver_y",
+        "incoming_distance_H",
+        "incoming_distance_R",
+        "previous_speed_H",
+        "previous_speed_R",
+        "dt_previous",
+        "elapsed",
+        "M3_F5.0_H",
+        "M3_F5.0_R",
+        "M3_F120.0_H",
+        "M3_F120.0_R"
+      ],
+      "tau_fast": 5.0,
+      "tau_slow": 120.0
+    },
+    "sequential_F0": {
+      "C": 1.0
+    }
+  },
+  "physiological_fatigue_identified": false,
+  "reason": "Outcome-independent filters are workload proxies; no physiological measurements, target intent or failed-shot trajectories."
+}

@@ -178,6 +178,27 @@
         "test_stamina_paired_rollout.py",
         "test_stamina_policy_compare.py"
       ]
+    },
+    "15_fatigue_natural_transition": {
+      "title": "시계 감사·자연 W/L/C·피로 식별 및 자연 종료 전략",
+      "code": [
+        "src/natural_physics.py",
+        "src/natural_transition.py",
+        "src/natural_policy.py",
+        "src/natural_external.py",
+        "src/natural_figures.py",
+        "scripts/run_natural_transition.py",
+        "configs/natural_protocol.json",
+        "configs/clock_amendment.json",
+        "configs/pr_dependencies.json",
+        "src/verify_natural_results.py",
+        "src/natural_report.py",
+        "configs/published_checkpoint_mapping.json",
+        "configs/stage_status.csv"
+      ],
+      "tests": [
+        "test_natural_transition.py"
+      ]
     }
   },
   "schema_version": 1,
@@ -10992,6 +11013,856 @@
       "sha256": "440f18f4b44ce93ff6cd47ccea71fb4dc60a69c696cb8e3b49a4d634edc667ec"
     },
     {
+      "path": "15_fatigue_natural_transition/.gitignore",
+      "bytes": 40,
+      "sha256": "b01720f774d2168465f3b84a49836d23e5488c769ee624b934e4dabc58b4806e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/configs/clock_amendment.json",
+      "bytes": 1557,
+      "sha256": "015dc28d45fe86edcc3b249347151b923c43fe6ea1bb6bf4929eba51dcc826b0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+      "bytes": 2096,
+      "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/configs/pr_dependencies.json",
+      "bytes": 37934,
+      "sha256": "d586838609461b4d28de43cfc616082e167616358ff452287a51d8619e12c219"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/configs/published_checkpoint_mapping.json",
+      "bytes": 1277,
+      "sha256": "63f76b3cc3001b5d7c03118ac26ccc94e2974310e142887bbdee3426deb871b0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/configs/stage_status.csv",
+      "bytes": 1504,
+      "sha256": "48911be92165dda06445a50caf51a4eb40b97d22696ca36d58bf3b9b42360083"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/requirements-reproduce.txt",
+      "bytes": 112,
+      "sha256": "90407d46c8c9bbb7c9283bfe733f9132fb5a7cb51a180cb6ab86c53e2653c5e5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/scripts/run_natural_transition.py",
+      "bytes": 240,
+      "sha256": "61993e386a67b3aa50d3df26d4334f1b75f095481280a8d9a2270637d48236cb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_external.py",
+      "bytes": 4294,
+      "sha256": "3f8448ea1108f09629442faab9130fb3249a3d33591da35540237ded24362022"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_figures.py",
+      "bytes": 12274,
+      "sha256": "71e23487f30cc15eb70c9f8415ec70447895a7f8bd0711aeea1a54a727c9408d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_physics.py",
+      "bytes": 5877,
+      "sha256": "56b7a7c0dca1e8c587cfa0277c1d3be3c17a9800ea5effc85bdcb68d6062c8ba"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_policy.py",
+      "bytes": 15349,
+      "sha256": "ada95ce7745d577c66cc54283a1435ff8304b9adcaf03eb8521cce96098f817b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_report.py",
+      "bytes": 18399,
+      "sha256": "0dcb688600132348f399e31e9fa572d860295d289e3cd597bcb9279d7e846816"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_transition.py",
+      "bytes": 25321,
+      "sha256": "effcaca8c507940139ab4b717aa41afe52241875af00c97a956d3c3431b19f84"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/verify_natural_results.py",
+      "bytes": 5604,
+      "sha256": "157da721a428f6f5368dd425d96888946fafbaa46f8c4dce27496d01fa739d59"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/tests/test_natural_transition.py",
+      "bytes": 3946,
+      "sha256": "6643992006e5e594231c53c132cb63d3dd148b8b790f6a7d92b9eb08de8426ee"
+    },
+    {
+      "path": "15_fatigue_natural_transition/DATA_LIMITATIONS.md",
+      "bytes": 3588,
+      "sha256": "67cbf3b56e7ec61d903fa04cef9053bcc5c990fb55128a779f1828c5f2660224"
+    },
+    {
+      "path": "15_fatigue_natural_transition/LITERATURE_REVIEW.md",
+      "bytes": 11667,
+      "sha256": "b844ae2f3dc7b00ec3e6285506ae3585f438bbebc22d6bdb8b046e7d3e1a6d1f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/MODEL_DEFINITION.md",
+      "bytes": 7135,
+      "sha256": "1d9c8d47bca89b620d7e07c1f46ff03a2f80d988a64d0db0b870a34385e4c86d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/OMITTED_ARTIFACTS.json",
+      "bytes": 1820,
+      "sha256": "a3cd6c75251a686a64c6fc46e0548e05cfa7684638a7eaed22da13c950bff3a3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/PARAMETER_JUSTIFICATION.md",
+      "bytes": 2546,
+      "sha256": "663ebdad720bb013fca2882e5236b7d62812174a520d62d3d7f017c6ea81e4ef"
+    },
+    {
+      "path": "15_fatigue_natural_transition/PARAMETER_REGISTRY.csv",
+      "bytes": 8388,
+      "sha256": "c44da6214e9c7092b74ca56570df862fb744ad57d78b2dcf4af134f7b12c6536"
+    },
+    {
+      "path": "15_fatigue_natural_transition/PROJECT_STATUS.md",
+      "bytes": 2054,
+      "sha256": "950c0c84165b4f4010aacae7a434457841837ce13312d3304d06febabe89afa8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/REPORT.md",
+      "bytes": 15718,
+      "sha256": "e4577c328ff10981e506fd819be45dfb5621be509158506517a8c2b4cefb02c0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/baseline_reproduction.json",
+      "bytes": 481,
+      "sha256": "06fe5f19e9ce14e59e83f63b03580c4adacf0709f040351d75100b65ab7fb9e5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/clock_corrected_pre_shot_load.parquet",
+      "bytes": 4770613,
+      "sha256": "8de4a2df3bfe59ab3a739e6bbfe7589ca5dda582343031ab97f99908814540ef"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/coverage.csv",
+      "bytes": 175,
+      "sha256": "8e251e9c5bb39ff82a38399a1cfb1574082e8e392b80565aafbca1730edccb45"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/data_audit.json",
+      "bytes": 517,
+      "sha256": "872c6ec14131aa76c8746fef57b994570ba3f4d364e03e1d957a4950bfbdce86"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/event_counts_all_strokes.csv",
+      "bytes": 140,
+      "sha256": "384ffac323e1f8a8ac6ca8c94d041b14622867b1e6f03106af2d22c17dcfc41c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/RUN.json",
+      "bytes": 5612,
+      "sha256": "a6ec69e3fb5b534239b79460a3d6938effa24aa100dea9a730279e7073e01f4b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/split_manifest.csv",
+      "bytes": 16558,
+      "sha256": "449bf48826686e47ad51c657f9442a7fddad4651327f2baaa751d6880cdb0a99"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/baseline_document_audit.json",
+      "bytes": 7998,
+      "sha256": "4fccb50e07b6c30c578915a945b7657258471f96b666232afe3880b6933f1a1e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/baseline_reproduction.json",
+      "bytes": 481,
+      "sha256": "06fe5f19e9ce14e59e83f63b03580c4adacf0709f040351d75100b65ab7fb9e5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/clock_corrected_pre_shot_load.parquet",
+      "bytes": 4770613,
+      "sha256": "8de4a2df3bfe59ab3a739e6bbfe7589ca5dda582343031ab97f99908814540ef"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/coverage.csv",
+      "bytes": 175,
+      "sha256": "8e251e9c5bb39ff82a38399a1cfb1574082e8e392b80565aafbca1730edccb45"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/data_audit.json",
+      "bytes": 517,
+      "sha256": "872c6ec14131aa76c8746fef57b994570ba3f4d364e03e1d957a4950bfbdce86"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/event_counts_all_strokes.csv",
+      "bytes": 140,
+      "sha256": "384ffac323e1f8a8ac6ca8c94d041b14622867b1e6f03106af2d22c17dcfc41c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/external/laboratory_audit.json",
+      "bytes": 1654,
+      "sha256": "3db4981be6be02afb4838cf72a2d16a80bca0f0ab484733327e219e1091cbb81"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/external/laboratory_paired_changes.csv",
+      "bytes": 1123,
+      "sha256": "fbdaaa2cc0169f98299fac3af083b06469012f74000c060551d5bc770bf2c0d3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/external/laboratory_paper_discrepancies.csv",
+      "bytes": 293,
+      "sha256": "31e1b7cbc33fa415dd544a29b9c440e038f7c42b0b7d4e0ffd4f8ce3ad1c64fd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/external/laboratory_recomputed_summary.csv",
+      "bytes": 322,
+      "sha256": "a30a958a5ee581dbac9b40310fdc47f2658b35ced6d1cb54813645f7aa791087"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/RUN.json",
+      "bytes": 5625,
+      "sha256": "eb4ab50162c8092667b50833ce81fb7084635af31166e196d75d87b1a67b7271"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v2/split_manifest.csv",
+      "bytes": 16558,
+      "sha256": "449bf48826686e47ad51c657f9442a7fddad4651327f2baaa751d6880cdb0a99"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/baseline_document_audit.json",
+      "bytes": 7998,
+      "sha256": "4fccb50e07b6c30c578915a945b7657258471f96b666232afe3880b6933f1a1e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/baseline_reproduction.json",
+      "bytes": 481,
+      "sha256": "06fe5f19e9ce14e59e83f63b03580c4adacf0709f040351d75100b65ab7fb9e5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/bfmd_schema_reference.json",
+      "bytes": 5039,
+      "sha256": "326c277a904c4b4fd7239e75d7343e0e5568f2b05e64028960258ec6a5a1336c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/calibration.csv",
+      "bytes": 29228,
+      "sha256": "d63c16577a7854425092d8037185732c3b35818450f72584d7d3f8b957c9b76f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/calibration_ece.csv",
+      "bytes": 81,
+      "sha256": "071348f8c4d139a5fc10f06cce9ca19807412ad55536f00f5cd1251d3c123ff3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/calibration_match_uncertainty.csv",
+      "bytes": 1142,
+      "sha256": "6771449ae9a4c5f04dbc29bf0b6507e575f71bf16dd5ef02df5e617ae56c0696"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/classification_diagnostics.csv",
+      "bytes": 5350,
+      "sha256": "5a6ac6d1d8c6e56a703884fc5e21ec066783711d2f4bfda735a19a31ea3d1d00"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_corrected_pre_shot_load.parquet",
+      "bytes": 4770613,
+      "sha256": "8de4a2df3bfe59ab3a739e6bbfe7589ca5dda582343031ab97f99908814540ef"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/coverage.csv",
+      "bytes": 175,
+      "sha256": "8e251e9c5bb39ff82a38399a1cfb1574082e8e392b80565aafbca1730edccb45"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/data_audit.json",
+      "bytes": 517,
+      "sha256": "872c6ec14131aa76c8746fef57b994570ba3f4d364e03e1d957a4950bfbdce86"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/development_grid.csv",
+      "bytes": 3803,
+      "sha256": "011d7d620e55f122f44b6f0f0e24ca01c95a647445c3ce02c0fe451470dc2a08"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/development_grid.partial.csv",
+      "bytes": 3644,
+      "sha256": "466eb300b441532a8b079db09ff99371ce13f88034cfe1f137df0970c72bebaa"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/empirical_hazard.csv",
+      "bytes": 1448,
+      "sha256": "03b87608032565b1c8decd6f7af9d0af89d523e83949ab190632caa6490eebef"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/event_counts_all_strokes.csv",
+      "bytes": 140,
+      "sha256": "384ffac323e1f8a8ac6ca8c94d041b14622867b1e6f03106af2d22c17dcfc41c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/execution_stages.json",
+      "bytes": 1708,
+      "sha256": "d27d9509b9c72b8093ba1e9aa71382daf586f738577db543f62aaf48024108d3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/existing_research_integrity.json",
+      "bytes": 163,
+      "sha256": "927e1c380a41a071c350f24d0715bff756162dd4528ad469fd93d95426e0ef43"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/external/laboratory_audit.json",
+      "bytes": 1654,
+      "sha256": "3db4981be6be02afb4838cf72a2d16a80bca0f0ab484733327e219e1091cbb81"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/external/laboratory_paired_changes.csv",
+      "bytes": 1123,
+      "sha256": "fbdaaa2cc0169f98299fac3af083b06469012f74000c060551d5bc770bf2c0d3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/external/laboratory_paper_discrepancies.csv",
+      "bytes": 293,
+      "sha256": "31e1b7cbc33fa415dd544a29b9c440e038f7c42b0b7d4e0ffd4f8ce3ad1c64fd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/external/laboratory_recomputed_summary.csv",
+      "bytes": 322,
+      "sha256": "a30a958a5ee581dbac9b40310fdc47f2658b35ced6d1cb54813645f7aa791087"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figure_ledger.csv",
+      "bytes": 5553,
+      "sha256": "e7ae78a8eb37c5118e6fc4e2f10dd6d8e761942a8b0756e491dd578383db9a30"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/01_model_structure_and_identification_limits.pdf",
+      "bytes": 13663,
+      "sha256": "473cc10a12f58fd136b359fef714c7324ba3dc8b0cdcae24f437e07c9d5e15dd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/01_model_structure_and_identification_limits.png",
+      "bytes": 127918,
+      "sha256": "57a81cbc6b619db3f9edef0f07f8713ad26ada013248e6c89cc969b3dfdf282a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/02_variable_continuation_probability_by_shot.pdf",
+      "bytes": 14781,
+      "sha256": "eb800b0b40430c193634deea14bf3e76ebcb2d660b6e355e42ba3f01421f2d5c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/02_variable_continuation_probability_by_shot.png",
+      "bytes": 136853,
+      "sha256": "ad96920a0ab7db96ece70cc4ec4b89f76d8aa70e767454588704faa2a430bfe3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/03_observed_conditional_rally_termination_hazard.pdf",
+      "bytes": 14305,
+      "sha256": "6b258cb171c70bf0383109c610107870d49cdf59b8fd76a38ee6ca4730115b28"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/03_observed_conditional_rally_termination_hazard.png",
+      "bytes": 114797,
+      "sha256": "2d023d525171c79703ab9b35bbdcdf160c812e66db130720e093ae82e14845a5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/05_scenario_covariance_and_standard_deviation_scaling.pdf",
+      "bytes": 15172,
+      "sha256": "058e4fb918ce48b23709c19eb1e4ef7dd2e604cd41330aee9dbdfa757af92bc7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/05_scenario_covariance_and_standard_deviation_scaling.png",
+      "bytes": 121154,
+      "sha256": "e170c8b92553cb1c0c3b3e8b0a110499a6f8d474b5d2b9c6719247e4c13b659a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/06_scenario_gaussian_potential_landing_risk.pdf",
+      "bytes": 15356,
+      "sha256": "f55acf02b245bc6a35606fdd0b9f1b08d40eab817f0cbacd76605f4e66677fa5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/06_scenario_gaussian_potential_landing_risk.png",
+      "bytes": 86988,
+      "sha256": "e61ea0c9a14589d8f7517ff6d1db8986463b91733baa8fcb2e6dc61c1a5f12a3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/08_scenario_reception_as_a_time_competition.pdf",
+      "bytes": 28905,
+      "sha256": "d809f66dc6184197365b938386d999c526f54f1e9c7120b60293151d5795da1f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/08_scenario_reception_as_a_time_competition.png",
+      "bytes": 118415,
+      "sha256": "6e7bdcdd48865f4490404c6adca51c214a14152791cdffefd5eb094a63d52bdc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/09_scenario_lower_movement_capacity_reduces_reachable_range.pdf",
+      "bytes": 18757,
+      "sha256": "45e63a60ddfd49f9cd823515e1063522c3e3428a91e0807e923a2cb0071b652d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/09_scenario_lower_movement_capacity_reduces_reachable_range.png",
+      "bytes": 188396,
+      "sha256": "a189267c2edbf21d694e89f41f6237b6a40f227c7422c8b98e6ac3585ae15799"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/10_successful_interception_times_by_shot_type.pdf",
+      "bytes": 14146,
+      "sha256": "33fc96bf6450a961932eda7b95bd0b2cd2a560bedaaab9d246bb832880f4553f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/10_successful_interception_times_by_shot_type.png",
+      "bytes": 161763,
+      "sha256": "fbf2f993dd729421611c0918a0dddc1691c12865a7bf0ca0437b078ac1ee0196"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/11_observed_interval_workload_filters_at_two_time_scales.pdf",
+      "bytes": 18388,
+      "sha256": "b89c469aefa46c3f35c241ad7573613b6d9a86c9b6b74ca3f1e85903e398d8f1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/11_observed_interval_workload_filters_at_two_time_scales.png",
+      "bytes": 186646,
+      "sha256": "1451fa0608ad29b8ec1cee12ea48f4b9a6cc207ff363e0b4049c3b6a53e692d1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/12_both_players_workload_in_longest_valid_observed_rally.pdf",
+      "bytes": 18996,
+      "sha256": "3bd387487dcd0a5c7554d575fcd4366d73ab7ad9213291d87e7104ea02495cff"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/12_both_players_workload_in_longest_valid_observed_rally.png",
+      "bytes": 202189,
+      "sha256": "ee4bef975e88695f164402b1068ad52827ab6889c741c9a61d578f07190a9ab7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/13_reused_test_predictive_loss_and_brier_score.pdf",
+      "bytes": 15336,
+      "sha256": "9bf9d94f5fc9bf8e201b0963ae0cb4b96e3bd6457a95de10f9494680fabeb214"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/13_reused_test_predictive_loss_and_brier_score.png",
+      "bytes": 130680,
+      "sha256": "4d30f1ea97b25a8445ed0fd67f3599d565a443973214dea5d2543b512f197a6e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/14_class_wise_calibration_on_reused_test_matches.pdf",
+      "bytes": 15530,
+      "sha256": "a1649e1475963427c9b5c035f6832f78d1a172346d8bd1ef7c53fd5c631212f9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/14_class_wise_calibration_on_reused_test_matches.png",
+      "bytes": 134807,
+      "sha256": "5b19003187d84feb217daad9bbfbdf168b774a0ee4244860af3c12b32e93bb67"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/15_development_ablations_with_match_uncertainty.pdf",
+      "bytes": 14903,
+      "sha256": "80fa7fd35ec83cc7deadf72279f8953ce37af9a5d0b16d1ef7b9bc699d5f4cf3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/15_development_ablations_with_match_uncertainty.png",
+      "bytes": 112894,
+      "sha256": "c0388e3993d925b626209427aab585c4675d005a1091c09201bff9e1cba5899b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/16_m0_and_m3_accounting_under_the_same_natural_policies.pdf",
+      "bytes": 14280,
+      "sha256": "7f616993e740bf714396d569bbd3cfc35169ad00a140548516838c715ecf889b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/16_m0_and_m3_accounting_under_the_same_natural_policies.png",
+      "bytes": 179541,
+      "sha256": "de573acef0e252d626f9e0b3bb7897866bae938243c58c3668b556aa7f668547"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/18_representative_observed_rally_state_and_workload.pdf",
+      "bytes": 19442,
+      "sha256": "48f93a1f57c4180cfebb5de1085c148be86e6b81892268818a0a966f8cea672c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/18_representative_observed_rally_state_and_workload.png",
+      "bytes": 330884,
+      "sha256": "5ddd34feb67aac2d9b64e7a47df6ec2ccdc04075765f69cda7701e72d2661794"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/19_own_and_opponent_costs_in_natural_rallies.pdf",
+      "bytes": 13462,
+      "sha256": "be0f73931bf5ae60da698653f0a7ac5a2923802d7c9f9cbb20c660adf9980d1d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/19_own_and_opponent_costs_in_natural_rallies.png",
+      "bytes": 140362,
+      "sha256": "ad5b5b83c463ba8e9d947e5f1a6816b4f2d4b9829bb9e500d6be4bbcd1544e75"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/20_natural_policy_values_across_estimated_environments.pdf",
+      "bytes": 13568,
+      "sha256": "b38047d26c4e96a1cd3b0766cb6a13092c4af81cd390fae98fcbfeb29916c407"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/20_natural_policy_values_across_estimated_environments.png",
+      "bytes": 173017,
+      "sha256": "be5d5d2ef6ed5c6286289287bb4e6b0723152775797e9cd3137f9e2255df3ffb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/21_independent_laboratory_source_audit___sample_discrepancy.pdf",
+      "bytes": 15125,
+      "sha256": "a8404f8298114ab069e0fd55bae2ed19a913bbd407f32ae4901da2fd35cf3c0c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/21_independent_laboratory_source_audit___sample_discrepancy.png",
+      "bytes": 145554,
+      "sha256": "325f523812174fb8c44dfe4b681582c4dd1d30facdcb63dca225f00c7e710f72"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/22_workload_time_scale_sensitivity_before_test_evaluation.pdf",
+      "bytes": 18093,
+      "sha256": "ed21555712c231c2a9db81100283d1f0c392ca805a3023831c3197c762c46bc2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/figures/22_workload_time_scale_sensitivity_before_test_evaluation.png",
+      "bytes": 206922,
+      "sha256": "b6e57202a453182e779e1df580c56425872528a21a861aa430292b35b7b39d88"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/fit_checkpoint.json",
+      "bytes": 148210,
+      "sha256": "0f4ce012612c671362e82c9dcdb5f19c331caf97d093e710147c764239cc90be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/fitted_coefficients.json",
+      "bytes": 144040,
+      "sha256": "a45205aca517871170e4842dcec14fda24ee63eec3198873588a5b84a9b6441e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/identifiability.json",
+      "bytes": 315,
+      "sha256": "6c9f55c3b88d8894d9a5df709a31a9f24a39a9df8ebad6cd48ae48816a869b83"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/inter_contact_times.csv",
+      "bytes": 670,
+      "sha256": "cfa8b561afbaa2da482f31835cb580f94f42678ba7b635066eac1eb2551301ea"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/mechanism_ablation_status.csv",
+      "bytes": 731,
+      "sha256": "2907a5ef2d9e8f2a3bc1668302ddd5f09955c0f315d7baac8a037b7a2d8b24a1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/metrics.csv",
+      "bytes": 4033,
+      "sha256": "1ed4687179bda8816fc1d2de6ae7bee4221ab57ef8fc2adf6516d83350875a5c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_policy_grid.csv",
+      "bytes": 241073,
+      "sha256": "9a1633ff4637b5deb4f7f8e2bed4022d14b45ab6a3f2ddb861d7b0f47d893034"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/paired_match_intervals.csv",
+      "bytes": 2365,
+      "sha256": "a0204caf69644e971b6e1d8ee94d2c217f2ad002ee6253f8f8b3283b3de0bdc7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/player_metrics.csv",
+      "bytes": 3374,
+      "sha256": "6d22def92d768a49f1b9284f180c8b75931e0ae555154b37a9509d20939c9d04"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/policy_energy.csv",
+      "bytes": 1528,
+      "sha256": "ebb6482cc74435a50041ba43c5a5752470379e6c3558107932170bde7d9e5352"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/policy_mc.csv",
+      "bytes": 1542,
+      "sha256": "ac57e437503687b32554044bd75cfe1510f8a4e108ed57b89b90d4fe6db2c621"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/policy_paired_mc.csv",
+      "bytes": 1173,
+      "sha256": "4c9002fe5c165f690f4511e4962f4f5ba44e51eb8b38a3627c2ba53ed31314ef"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/policy_shot_distribution.csv",
+      "bytes": 8259,
+      "sha256": "19aa306aa46f979af4098615dfe26f6f057e9cf6176e8f8d7acb1659c56e2fb1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/policy_summary.csv",
+      "bytes": 1153,
+      "sha256": "ea2cccd364dcb24035259e411e35314333f78278f0bf548b2248f34f2325c42e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/policy_validation.json",
+      "bytes": 885,
+      "sha256": "b1310b67a6c3c4dad6bc88810530d4293b9c8011c259e921b3d2be4e807bd12b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/resumed_audit.json",
+      "bytes": 389,
+      "sha256": "1b40160e5b4ba22ffc30380ebac8ecf0aeee9dc28ce1d5d97d3b019bd5da8322"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/RUN.json",
+      "bytes": 24941,
+      "sha256": "0253a62e56f49390055c9b41754d4fb67854049df0be78b84da5acf6f565fb28"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/scenario_target_risk.csv",
+      "bytes": 368,
+      "sha256": "a6ba007bf80f9ff4b11cc5917c6f5aad19a288e75c9d5f9a7fdbfa1c5897afc1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/selection_frozen.json",
+      "bytes": 2803,
+      "sha256": "86aa2324d374f90f8ccd5e2c554b8408f8420929d0d8114390a3864ede5cbe86"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/shot_metrics.csv",
+      "bytes": 991,
+      "sha256": "d5bd9f0b81a046580ff18f2558a32be208547c5c122824a2fcf9fa7744079cdc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/simulated_length_distribution.csv",
+      "bytes": 6850,
+      "sha256": "2e9fc271304cc99bbbf26a67d75058e0fb703ef225b021a6ea7a3514579dc648"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/solver_checks.csv",
+      "bytes": 688,
+      "sha256": "aa4ba611de49177e111b8404c3117eec7fa8d23d1b383d6ccdbaf853f955d374"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/split_manifest.csv",
+      "bytes": 16558,
+      "sha256": "449bf48826686e47ad51c657f9442a7fddad4651327f2baaa751d6880cdb0a99"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_0/REPORT.md",
+      "bytes": 682,
+      "sha256": "1bbb2c66824e8b0c41c106db941015f6a2cbc2e894eec0b1bebfe9714df71a71"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_0/RUN.json",
+      "bytes": 2579,
+      "sha256": "a87ccf1e9c5fe9e583a7f74438d33ca015e1cda77755e80a0a87dc359bf2dac4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_0/stage_evidence.json",
+      "bytes": 992,
+      "sha256": "24d7edb9a60abc7c90a1cbe9cd37c38ff95cd71c410859c685a3d12caefbf928"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_1/REPORT.md",
+      "bytes": 674,
+      "sha256": "153bcad4e628f6ac5767f523ae62c9829bf29ef2ed7871e89a9dbc1afba52df8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_1/RUN.json",
+      "bytes": 2454,
+      "sha256": "d1068a921da6b919152e34c3d803956280b52c2991a8961b60deabd9294a3b63"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_1/stage_evidence.json",
+      "bytes": 867,
+      "sha256": "cd10521e4371d49a28809c833a326c0172117490b7e9a18d8839b598eae35e84"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_2/REPORT.md",
+      "bytes": 609,
+      "sha256": "dee4c5440381e5d6a9f43e87b52b9fe9613e740511812551f297bfc4e8d8ee6b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_2/RUN.json",
+      "bytes": 2182,
+      "sha256": "7f9c0f1c3c6f20e89150cf6d8abdaf4b70d4cf29f9e0a0553f11910ae294ba56"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_2/stage_evidence.json",
+      "bytes": 582,
+      "sha256": "09e0aa34ff902765430e46fe3369e9f8779c6c329fdd5846c99750a0308a22e4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_3/REPORT.md",
+      "bytes": 582,
+      "sha256": "088b2533c5655fa28cbc359625fb0d1902430662316e34e98841eaf9d95f7996"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_3/RUN.json",
+      "bytes": 2152,
+      "sha256": "c5fe48fc8b35c21fea1af2f649969d87f2f363d29b1e5f05e2d66717fd067d13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_3/stage_evidence.json",
+      "bytes": 563,
+      "sha256": "01d03d7eac70e004b2c4c54dd491a998c9bb98cff9e6f7e8c8e01cd06579fd0a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_4/REPORT.md",
+      "bytes": 650,
+      "sha256": "21c9c4dae980f93df358232a3e1dc704e339ebc11b448d870185d690daba2d3b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_4/RUN.json",
+      "bytes": 2329,
+      "sha256": "5e301cf37c7f44d542d3acc418c8f3969f672a969898f694e48ceeb1dd6e583d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_4/stage_evidence.json",
+      "bytes": 732,
+      "sha256": "a1d6e21cae21d447b50e62151701648468672471be5d702c4d08e6b95736614d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_5/REPORT.md",
+      "bytes": 573,
+      "sha256": "6496014e6fb05a31c3b781a8ba756c054fb2d001971d0733c786eddf9adae5be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_5/RUN.json",
+      "bytes": 2106,
+      "sha256": "3ba3e3906600f0701dbe99bd54c5f56a35f0db0c8b9e7a9f7d7ef0e0e67e56c4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_5/stage_evidence.json",
+      "bytes": 548,
+      "sha256": "d3ec80ff52e5709f83be951d1311c3a5919fadbfb14f1ca08e0218cb8a19ba1f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_6/REPORT.md",
+      "bytes": 631,
+      "sha256": "8009bcd87b8573261a9725d89a6a49e7fc538c363026b331d63c086689629819"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_6/RUN.json",
+      "bytes": 2301,
+      "sha256": "967aa70bde5bdde24c683c59f92881ba6fea436e556309e1759438b649138633"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_6/stage_evidence.json",
+      "bytes": 717,
+      "sha256": "432235f667d9ac8f694c9512fb31d89dc649d020d81954c04d6743f8872addd3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_7/REPORT.md",
+      "bytes": 663,
+      "sha256": "d4d0926f38082683c0af5474193152046bdaf72277fb0c0749d0511c22196fb4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_7/RUN.json",
+      "bytes": 2472,
+      "sha256": "276354fc80b70b4d3066d8bd3805863c692839e53958597e7d80e11124890c04"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_7/stage_evidence.json",
+      "bytes": 868,
+      "sha256": "385a9a68295298d671fcbd800183c674d8e2faf3b0c39cf30650653deb7f8476"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_8/REPORT.md",
+      "bytes": 686,
+      "sha256": "bda5c54b1b64877700d1ee8e26407d5e9f845547fee0d4b2e214836316c157aa"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_8/RUN.json",
+      "bytes": 2341,
+      "sha256": "404a1038e491645da2604f57600e8ca3b145ee6e8858920716cc52d5d6dfd49b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_8/stage_evidence.json",
+      "bytes": 744,
+      "sha256": "18fede78edee78af9c5877e9e83ec6ddec4e17d2ccb370164677d9e622eba348"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_status.csv",
+      "bytes": 1492,
+      "sha256": "950f78aed8cd02086682370711350d9787b8d9650eb699160fd37c133c5191de"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/validation/figures_v3.log",
+      "bytes": 128,
+      "sha256": "463aa788013dc7cf0a30e48213ccafb9a75a41429149d7f3ad2ae56cd3153fec"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/validation/fit_v3.log",
+      "bytes": 3882,
+      "sha256": "645c79090ed37e6c1b7f85f0c39d7074aee7070c5c745e675b29959ffe14d6e0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/validation/policy_v3.log",
+      "bytes": 127,
+      "sha256": "058c44d1bae814b54a4d11aced64b0bad3d468c488595a5e7473bf0454b5c2be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/validation/pr22_small_reproduction.json",
+      "bytes": 341,
+      "sha256": "5b18680eb1905effd75b17f81050a6e5f215d1d334185984fa935a704babbaf6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/validation/repository_tests.log",
+      "bytes": 1020,
+      "sha256": "202885d7f95039beefef688cea0705604aa667d37fb9b708babc360ebf9e9ddc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/validation/research_tests.log",
+      "bytes": 28148,
+      "sha256": "f3e0904f481245009d0596977098e29b0043edcd77aa54217f4f6514ac61ed39"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/verification.json",
+      "bytes": 482,
+      "sha256": "c0d875bda8dc1d57a094940b1b3c520567b5d07706f13888cf3b31d092bec145"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/workload_correlations.csv",
+      "bytes": 1561,
+      "sha256": "aac6a753765678ebc6af30c8a0adb21f69baa8cc13759a945178b85ba5944054"
+    },
+    {
+      "path": "15_fatigue_natural_transition/VALIDATION_PROTOCOL.md",
+      "bytes": 3695,
+      "sha256": "4b33ad274d88e55029b932141a65c2b765c9afa09327dafffd9e31c17cd5156e"
+    },
+    {
       "path": "AGENTS.md",
       "bytes": 4605,
       "sha256": "0ce2627da4c793966340b27b936a53e39f40f3808064ab0072f5aeeaba3f1de8"
@@ -11023,23 +11894,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 8593,
-      "sha256": "14e59b7296aa34a6c2099fdf46d750d6fec8f1360ffba8670b84a553ec46ca7b"
+      "bytes": 8751,
+      "sha256": "76a71714d643a4da8a9d66f3bdab6e679616073b251ab8c2cc20950f406cf757"
     },
     {
       "path": "requirements-ci.txt",
-      "bytes": 390,
-      "sha256": "7e4b3f2b69280e975e2931f9e7e399487b50517f23fa7ebc6344a787f115e304"
+      "bytes": 473,
+      "sha256": "e47a55ab86df595317f85bdd7138f5ecef080463b849b4cf8ca892e654f42ec2"
     },
     {
       "path": "requirements.txt",
-      "bytes": 247,
-      "sha256": "032bf1f49d8762b3b1e9286b912f4bfbfd2a2bdcad99645d7bf3f3dfd52b22d2"
+      "bytes": 330,
+      "sha256": "9ce9761762f8b3a9f7bd300d945f659ffa3e6ef648b200d3173c5ccf0abcbeb3"
     },
     {
       "path": "run.py",
-      "bytes": 7861,
-      "sha256": "a5cbad3befcc985254a57261bb316572bfcb846a09a615757097e09d4ead0848"
+      "bytes": 7923,
+      "sha256": "03f43830edbcdf28b478446a850da7e89df49c1ee80082b85bac93d25784e3a0"
     },
     {
       "path": "tools/check_github_settings.py",
@@ -11062,5 +11933,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2031917321
+  "uploaded_content_bytes": 2064548280
 }

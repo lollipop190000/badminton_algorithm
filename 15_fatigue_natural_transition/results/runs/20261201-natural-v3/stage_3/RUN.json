@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "run_id": "stage_3",
+  "status": "not_run",
+  "code_commit": "9c6ded68833462ffcc60e5b063a04b56089789f1",
+  "command": "python 15_fatigue_natural_transition/code/src/natural_report.py --run-id 20261201-natural-v3",
+  "seed": 20261201,
+  "environment": {
+    "purpose": "Stage evidence indexing of already computed shared run; no new fit"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_status.csv",
+      "bytes": 1492,
+      "sha256": "950f78aed8cd02086682370711350d9787b8d9650eb699160fd37c133c5191de"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+    "bytes": 2096,
+    "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+  },
+  "split": "Fixed train/validation/reused-test matches; stage-specific observational/identification scope",
+  "metrics": {
+    "stage": 3,
+    "stage_status": "BLOCKED",
+    "interpretation": "의도 목표와 비간섭 착지 미관측. 경기 위치분산을 실행 오차로 대체하지 않음. Gaussian/Student-t 적분은 시나리오 구현.",
+    "shared_artifacts": [
+      {
+        "path": "scenario_target_risk.csv",
+        "bytes": 368,
+        "sha256": "a6ba007bf80f9ff4b11cc5917c6f5aad19a288e75c9d5f9a7fdbfa1c5897afc1"
+      },
+      {
+        "path": "figure_ledger.csv",
+        "bytes": 5553,
+        "sha256": "e7ae78a8eb37c5118e6fc4e2f10dd6d8e761942a8b0756e491dd578383db9a30"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "path": "REPORT.md",
+      "bytes": 582,
+      "sha256": "088b2533c5655fa28cbc359625fb0d1902430662316e34e98841eaf9d95f7996"
+    },
+    {
+      "path": "stage_evidence.json",
+      "bytes": 563,
+      "sha256": "01d03d7eac70e004b2c4c54dd491a998c9bb98cff9e6f7e8c8e01cd06579fd0a"
+    }
+  ],
+  "limitations": [
+    "의도 목표와 비간섭 착지 미관측. 경기 위치분산을 실행 오차로 대체하지 않음. Gaussian/Student-t 적분은 시나리오 구현.",
+    "Shared computation provenance remains in parent RUN.json and execution_stages.json; BLOCKED means empirical mechanism not run"
+  ]
+}

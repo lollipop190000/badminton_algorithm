@@ -1,0 +1,22 @@
+{
+  "stage": 6,
+  "stage_status": "PASS_WITH_LIMITATIONS",
+  "interpretation": "2x4096 이력·차례 Bellman 수렴, 역할대칭·해석해·Monte Carlo 검증. 제어는 구종만, 의도목표·생리격자 제외.",
+  "shared_artifacts": [
+    {
+      "path": "policy_validation.json",
+      "bytes": 885,
+      "sha256": "b1310b67a6c3c4dad6bc88810530d4293b9c8011c259e921b3d2be4e807bd12b"
+    },
+    {
+      "path": "natural_policy_grid.csv",
+      "bytes": 241073,
+      "sha256": "9a1633ff4637b5deb4f7f8e2bed4022d14b45ab6a3f2ddb861d7b0f47d893034"
+    },
+    {
+      "path": "solver_checks.csv",
+      "bytes": 688,
+      "sha256": "aa4ba611de49177e111b8404c3117eec7fa8d23d1b383d6ccdbaf853f955d374"
+    }
+  ]
+}

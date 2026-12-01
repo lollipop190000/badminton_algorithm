@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "run_id": "stage_2",
+  "status": "not_run",
+  "code_commit": "9c6ded68833462ffcc60e5b063a04b56089789f1",
+  "command": "python 15_fatigue_natural_transition/code/src/natural_report.py --run-id 20261201-natural-v3",
+  "seed": 20261201,
+  "environment": {
+    "purpose": "Stage evidence indexing of already computed shared run; no new fit"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_status.csv",
+      "bytes": 1492,
+      "sha256": "950f78aed8cd02086682370711350d9787b8d9650eb699160fd37c133c5191de"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+    "bytes": 2096,
+    "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+  },
+  "split": "Fixed train/validation/reused-test matches; stage-specific observational/identification scope",
+  "metrics": {
+    "stage": 2,
+    "stage_status": "BLOCKED",
+    "interpretation": "실패한 타구의 가용시간·3D 궤적·최대 이동능력 정답이 없어 물리 수신 확률 실증 피팅 불가. 계산기·단조성 테스트는 통과.",
+    "shared_artifacts": [
+      {
+        "path": "inter_contact_times.csv",
+        "bytes": 670,
+        "sha256": "cfa8b561afbaa2da482f31835cb580f94f42678ba7b635066eac1eb2551301ea"
+      },
+      {
+        "path": "bfmd_schema_reference.json",
+        "bytes": 5039,
+        "sha256": "326c277a904c4b4fd7239e75d7343e0e5568f2b05e64028960258ec6a5a1336c"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "path": "REPORT.md",
+      "bytes": 609,
+      "sha256": "dee4c5440381e5d6a9f43e87b52b9fe9613e740511812551f297bfc4e8d8ee6b"
+    },
+    {
+      "path": "stage_evidence.json",
+      "bytes": 582,
+      "sha256": "09e0aa34ff902765430e46fe3369e9f8779c6c329fdd5846c99750a0308a22e4"
+    }
+  ],
+  "limitations": [
+    "실패한 타구의 가용시간·3D 궤적·최대 이동능력 정답이 없어 물리 수신 확률 실증 피팅 불가. 계산기·단조성 테스트는 통과.",
+    "Shared computation provenance remains in parent RUN.json and execution_stages.json; BLOCKED means empirical mechanism not run"
+  ]
+}

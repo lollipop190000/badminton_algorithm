@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "run_id": "stage_0",
+  "status": "completed",
+  "code_commit": "9c6ded68833462ffcc60e5b063a04b56089789f1",
+  "command": "python 15_fatigue_natural_transition/code/src/natural_report.py --run-id 20261201-natural-v3",
+  "seed": 20261201,
+  "environment": {
+    "purpose": "Stage evidence indexing of already computed shared run; no new fit"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_status.csv",
+      "bytes": 1492,
+      "sha256": "950f78aed8cd02086682370711350d9787b8d9650eb699160fd37c133c5191de"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+    "bytes": 2096,
+    "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+  },
+  "split": "Fixed train/validation/reused-test matches; stage-specific observational/identification scope",
+  "metrics": {
+    "stage": 0,
+    "stage_status": "PASS_WITH_LIMITATIONS",
+    "interpretation": "91경기 자료·분할·시계 감사, 기존63410행 비용 재현. 목표/생리/실패요격 관측 부족을 확인.",
+    "shared_artifacts": [
+      {
+        "path": "data_audit.json",
+        "bytes": 517,
+        "sha256": "872c6ec14131aa76c8746fef57b994570ba3f4d364e03e1d957a4950bfbdce86"
+      },
+      {
+        "path": "baseline_reproduction.json",
+        "bytes": 481,
+        "sha256": "06fe5f19e9ce14e59e83f63b03580c4adacf0709f040351d75100b65ab7fb9e5"
+      },
+      {
+        "path": "clock_audit.csv",
+        "bytes": 6235,
+        "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+      },
+      {
+        "path": "coverage.csv",
+        "bytes": 175,
+        "sha256": "8e251e9c5bb39ff82a38399a1cfb1574082e8e392b80565aafbca1730edccb45"
+      },
+      {
+        "path": "split_manifest.csv",
+        "bytes": 16558,
+        "sha256": "449bf48826686e47ad51c657f9442a7fddad4651327f2baaa751d6880cdb0a99"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "path": "REPORT.md",
+      "bytes": 682,
+      "sha256": "1bbb2c66824e8b0c41c106db941015f6a2cbc2e894eec0b1bebfe9714df71a71"
+    },
+    {
+      "path": "stage_evidence.json",
+      "bytes": 992,
+      "sha256": "24d7edb9a60abc7c90a1cbe9cd37c38ff95cd71c410859c685a3d12caefbf928"
+    }
+  ],
+  "limitations": [
+    "91경기 자료·분할·시계 감사, 기존63410행 비용 재현. 목표/생리/실패요격 관측 부족을 확인.",
+    "Shared computation provenance remains in parent RUN.json and execution_stages.json; BLOCKED means empirical mechanism not run"
+  ]
+}

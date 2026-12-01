@@ -1,0 +1,22 @@
+{
+  "stage": 4,
+  "stage_status": "PASS_WITH_LIMITATIONS",
+  "interpretation": "단기·장기 부하 필터 실제 피팅·검증. F0/F2 대비 추가 채택 기준 불통과. 생리 회복시간과 피로 효과는 식별 불가.",
+  "shared_artifacts": [
+    {
+      "path": "workload_correlations.csv",
+      "bytes": 1561,
+      "sha256": "aac6a753765678ebc6af30c8a0adb21f69baa8cc13759a945178b85ba5944054"
+    },
+    {
+      "path": "identifiability.json",
+      "bytes": 315,
+      "sha256": "6c9f55c3b88d8894d9a5df709a31a9f24a39a9df8ebad6cd48ae48816a869b83"
+    },
+    {
+      "path": "development_grid.csv",
+      "bytes": 3803,
+      "sha256": "011d7d620e55f122f44b6f0f0e24ca01c95a647445c3ce02c0fe451470dc2a08"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "run_id": "stage_6",
+  "status": "completed",
+  "code_commit": "9c6ded68833462ffcc60e5b063a04b56089789f1",
+  "command": "python 15_fatigue_natural_transition/code/src/natural_report.py --run-id 20261201-natural-v3",
+  "seed": 20261201,
+  "environment": {
+    "purpose": "Stage evidence indexing of already computed shared run; no new fit"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/stage_status.csv",
+      "bytes": 1492,
+      "sha256": "950f78aed8cd02086682370711350d9787b8d9650eb699160fd37c133c5191de"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+    "bytes": 2096,
+    "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+  },
+  "split": "Fixed train/validation/reused-test matches; stage-specific observational/identification scope",
+  "metrics": {
+    "stage": 6,
+    "stage_status": "PASS_WITH_LIMITATIONS",
+    "interpretation": "2x4096 이력·차례 Bellman 수렴, 역할대칭·해석해·Monte Carlo 검증. 제어는 구종만, 의도목표·생리격자 제외.",
+    "shared_artifacts": [
+      {
+        "path": "policy_validation.json",
+        "bytes": 885,
+        "sha256": "b1310b67a6c3c4dad6bc88810530d4293b9c8011c259e921b3d2be4e807bd12b"
+      },
+      {
+        "path": "natural_policy_grid.csv",
+        "bytes": 241073,
+        "sha256": "9a1633ff4637b5deb4f7f8e2bed4022d14b45ab6a3f2ddb861d7b0f47d893034"
+      },
+      {
+        "path": "solver_checks.csv",
+        "bytes": 688,
+        "sha256": "aa4ba611de49177e111b8404c3117eec7fa8d23d1b383d6ccdbaf853f955d374"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "path": "REPORT.md",
+      "bytes": 631,
+      "sha256": "8009bcd87b8573261a9725d89a6a49e7fc538c363026b331d63c086689629819"
+    },
+    {
+      "path": "stage_evidence.json",
+      "bytes": 717,
+      "sha256": "432235f667d9ac8f694c9512fb31d89dc649d020d81954c04d6743f8872addd3"
+    }
+  ],
+  "limitations": [
+    "2x4096 이력·차례 Bellman 수렴, 역할대칭·해석해·Monte Carlo 검증. 제어는 구종만, 의도목표·생리격자 제외.",
+    "Shared computation provenance remains in parent RUN.json and execution_stages.json; BLOCKED means empirical mechanism not run"
+  ]
+}

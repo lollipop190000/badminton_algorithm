@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "run_id": "20261201-natural-v1",
+  "status": "failed",
+  "code_commit": "1658ce9bd0a4855b2eeb3d945d7cbcd0e79da79e",
+  "command": "python 15_fatigue_natural_transition/code/src/natural_transition.py --run-id 20261201-natural-v1 --stage audit",
+  "seed": 20261201,
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/pre_shot_load.parquet",
+      "bytes": 7133329,
+      "sha256": "cee56e60dabc045ec38d5f1b6c0c312fc247194b043481d8ba58dc3dbb5fbaee"
+    },
+    {
+      "path": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/transfer_models.json",
+      "bytes": 3938,
+      "sha256": "a4342aef6f8e616d4312410b93ee13bbfd4dad801fdbd70d58df4d9cf9943361"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/configs/clock_amendment.json",
+      "bytes": 1557,
+      "sha256": "015dc28d45fe86edcc3b249347151b923c43fe6ea1bb6bf4929eba51dcc826b0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+      "bytes": 2096,
+      "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/configs/pr_dependencies.json",
+      "bytes": 37445,
+      "sha256": "dfbc9c662aceed0ba07373631a53e194b680e6c573c232420e3e511b14f60ee2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_transition.py",
+      "bytes": 22887,
+      "sha256": "3814e35072c1ab90c099cac92bbab528c875c209f9079ba17a3b71b338b1cabb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_physics.py",
+      "bytes": 5877,
+      "sha256": "56b7a7c0dca1e8c587cfa0277c1d3be3c17a9800ea5effc85bdcb68d6062c8ba"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_policy.py",
+      "bytes": 15347,
+      "sha256": "dc26393f8bddb695a5cc73f5a285a674ccc5b53b9881fd9cbc82d4df95bf0737"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/tests/test_natural_transition.py",
+      "bytes": 3946,
+      "sha256": "6643992006e5e594231c53c132cb63d3dd148b8b790f6a7d92b9eb08de8426ee"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/configs/natural_protocol.json",
+    "bytes": 2096,
+    "sha256": "3bebab6360bfdfc967804483fd651563c7540cbf8f472b246adae726604fb4c7"
+  },
+  "split": "Published match splits: train/validation/reused_test. No claim of a new locked final test.",
+  "metrics": "metrics.csv; policy_summary.csv; data_audit.json; stage_status.csv",
+  "outputs": [
+    {
+      "path": "baseline_reproduction.json",
+      "bytes": 481,
+      "sha256": "06fe5f19e9ce14e59e83f63b03580c4adacf0709f040351d75100b65ab7fb9e5"
+    },
+    {
+      "path": "clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "clock_corrected_pre_shot_load.parquet",
+      "bytes": 4770613,
+      "sha256": "8de4a2df3bfe59ab3a739e6bbfe7589ca5dda582343031ab97f99908814540ef"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 175,
+      "sha256": "8e251e9c5bb39ff82a38399a1cfb1574082e8e392b80565aafbca1730edccb45"
+    },
+    {
+      "path": "data_audit.json",
+      "bytes": 517,
+      "sha256": "872c6ec14131aa76c8746fef57b994570ba3f4d364e03e1d957a4950bfbdce86"
+    },
+    {
+      "path": "event_counts_all_strokes.csv",
+      "bytes": 140,
+      "sha256": "384ffac323e1f8a8ac6ca8c94d041b14622867b1e6f03106af2d22c17dcfc41c"
+    },
+    {
+      "path": "excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "split_manifest.csv",
+      "bytes": 16558,
+      "sha256": "449bf48826686e47ad51c657f9442a7fddad4651327f2baaa751d6880cdb0a99"
+    }
+  ],
+  "limitations": [
+    "Repeatedly used historical test; no new locked final test",
+    "Workload proxy is not observed physiological fatigue",
+    "Intended target and failed-shot available-time distributions are unidentified",
+    "Natural Markov shot policy is observational, not causal",
+    "No forced exhaustion; simulation limit is censoring",
+    "Legacy CQL/exhaustion comparisons not claimed under incompatible state/action contracts",
+    "Preliminary uncommitted working-tree audit; source-hash capture overlapped an actor-coordinate edit. Superseded by versioned v2 audit; not used for inference or final validation. Exact intermediate retained for forensic recovery only."
+  ],
+  "omitted_outputs": [
+    {
+      "path": "audited_features.parquet",
+      "bytes": 41216943,
+      "sha256": "d0f99faf8a3a30478b4287d543817a7e10376142fea2764bd561df234393e4ba"
+    }
+  ],
+  "local_checkpoint_commit": "ba07006ea76ebfdbf075ffcccd798263e4c35931",
+  "publication_provenance": "GitHub app-created checkpoint has identical Git tree to the local source checkpoint; mapping preserves source trees and chronology."
+}
