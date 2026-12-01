@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "run_id": "20261130-paper-figures-codex",
+  "status": "completed",
+  "code_commit": "b414b5e87b5d632d1b4a4712b39f41a6ec025864",
+  "command": "python run.py exec -m src.research_paper_figures --run-id 20261130-paper-figures-codex --validation 20261130-confirmed-validation-codex --bootstrap 20261130-cluster-refits-codex --tactics 20261130-tactics-comparison-codex",
+  "seed": 42,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.4.4",
+    "pandas": "3.0.1",
+    "torch": "2.9.1+cpu",
+    "device": "CPU"
+  },
+  "inputs": [
+    {
+      "path_or_source": "01_data_16zone/code/scripts/build_processed_dataset.py",
+      "sha256": "fb14fb3602883454327bdfc1507d1aea49236dcba9b3bcda1648788324343fd1"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/RUN.json",
+      "sha256": "e1121502d3a4b476a867ec909bdd30c7b18bfd83767595fa5e746317985a4000"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-domain-figures-codex/stamina_bellman_matched_summary.csv",
+      "sha256": "d16b079c62160d22cbdd145bdfc21adae2be7c8bd43254892d70b0c60dfc6858"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-cluster-refits-codex/RUN.json",
+      "sha256": "189731d2a2159758c589a5b9d844ed21a1c9eccb2ed328e5514f7a762fd54b26"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-cluster-refits-codex/bootstrap_cases.csv",
+      "sha256": "5f0e2f88099c89ec955cdf980e4700d534d89190dbb56a55a345c31431b7c215"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-cluster-refits-codex/bootstrap_summary.csv",
+      "sha256": "743de2ddf104404cfc8f8a4b598f26ee768e2105c8fa91a0448b9f8768e25ccd"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/RUN.json",
+      "sha256": "e5c04e617fe05bbcf808592dcf86302ebd8781175fb7c1131d8f01c301aa58a4"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/cross_play.csv",
+      "sha256": "44e589c4ab0450c7b7b8d6da936c172700227cc232fe538a12abe048a848f7ef"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv",
+      "sha256": "b6936866ceacec4ddb92f1d5053b0f8d2b2892f81fc0196854de980bbe40595c"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/RUN.json",
+      "sha256": "c3387c30fbb4520dadbedc95c47df9d7a0116a8b06aecea788ef6dc9bd91873d"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-confirmed-validation-codex/calibration.csv",
+      "sha256": "a602edf89d114ebd0fc59a4ad8ef344802fea4527408d13f75fb2a8c1f06c263"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/shot_placement.csv",
+      "sha256": "ce9d94ef3d495f85f9ba0b8117cd28982fc0106e9f9a5d76ad6ba5ac0dceb68d"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-tactical-cases-codex/RUN.json",
+      "sha256": "7109f359af70f45d3c61d3f9cba3781b06575300b688f1a9889e88c7239184a5"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-tactical-cases-codex/representative_paths.csv",
+      "sha256": "8438a5d71a29e3c1bf77fa4178972e3a53f034ea4e566ac14c37de89a138cdea"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-tactical-cases-codex/representative_recommendations.csv",
+      "sha256": "cdd414b0ec0fe71a1751038e084eae9d8fd52057c2c819c7d7564a39952a8a1e"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-tactical-cases-codex/representative_action_values.csv",
+      "sha256": "1b04c8537526c60c9ae59a1b171fc15e397239271fdb1c2abbbb6c2fb8baefca"
+    }
+  ],
+  "config": {
+    "path": "14_stamina_policy_integration/results/runs/20261130-paper-figures-codex/config.json",
+    "sha256": "e7cb0b1a783a82a5f4e55267c5270a3d63f4eea5537f0e23eaf18ed10fe17639"
+  },
+  "executed_source_hashes": [
+    {
+      "path": "14_stamina_policy_integration/code/src/research_paper_figures.py",
+      "sha256": "ce53ee9d5fbed7ce2a042bc4eae43090d2a34030355af3fdfe268d084a9839c4"
+    }
+  ],
+  "split": "Match-level split held fixed. Evaluation entries are fourth hits from training matches.",
+  "metrics": {
+    "figures": [
+      "rally_outcomes",
+      "match_resampling",
+      "policy_matchups",
+      "scoring_and_cost",
+      "forecast_calibration",
+      "placement_sensitivity",
+      "court_zones",
+      "rally_example"
+    ]
+  },
+  "outputs": [
+    {
+      "path": "config.json",
+      "sha256": "e7cb0b1a783a82a5f4e55267c5270a3d63f4eea5537f0e23eaf18ed10fe17639"
+    },
+    {
+      "path": "court_zones.pdf",
+      "sha256": "e56f98b6a3b27c490668fb7c69808f1ecbca77915b2a5341cc6978f336dcdf10"
+    },
+    {
+      "path": "court_zones.png",
+      "sha256": "c31abbd12e5e34ea1cf32bdfc7ec0f59bd5fb2f7375438a262903c148b72aa11"
+    },
+    {
+      "path": "forecast_calibration.pdf",
+      "sha256": "82c0f99058c7c169ec1f411550e48b7c49b75b56f774eab2e8a1c7dc400c5802"
+    },
+    {
+      "path": "forecast_calibration.png",
+      "sha256": "0bc490607d0228c9c7647f2452ac4ac3d2c081610e5643555fc10c3b793a5502"
+    },
+    {
+      "path": "match_resampling.pdf",
+      "sha256": "60895f0218417755c84b6ac074d988c194f637829b01df30bacbb27d025186b6"
+    },
+    {
+      "path": "match_resampling.png",
+      "sha256": "d47ec4e11c7f0e2264da59b3299b74c92844d05464e83ddf5c072a018205214d"
+    },
+    {
+      "path": "placement_sensitivity.pdf",
+      "sha256": "f08ac564b334554264aabf90345288f9e9f6e46aab11a8fa3c58be724e03275b"
+    },
+    {
+      "path": "placement_sensitivity.png",
+      "sha256": "df8ec8907b97550162cee872fb23b1b8c53d57a09a2e03b031915fc6cd47eae8"
+    },
+    {
+      "path": "policy_matchups.pdf",
+      "sha256": "5a98957f7a129ca592514be8df7977617a4e6dbd75617f24a51c544de9c4890d"
+    },
+    {
+      "path": "policy_matchups.png",
+      "sha256": "cd38da279d16251276e8bc132d8230e7db9c856397480a0cadf0e4100fe8ae2f"
+    },
+    {
+      "path": "rally_example.pdf",
+      "sha256": "8d8504759219c3d146611288fd58232e478c18c69b0da69d8fe3d44ea4cc2084"
+    },
+    {
+      "path": "rally_example.png",
+      "sha256": "91344348c597d338cf34cdb488bf2ae38e0fb50c83645d5aa449a101815b8640"
+    },
+    {
+      "path": "rally_outcomes.pdf",
+      "sha256": "36fffb1926a525f156a67d814e21d6ef4be01c1564dc812f26918a3aa71c6062"
+    },
+    {
+      "path": "rally_outcomes.png",
+      "sha256": "32aec6d2c80dd1a80f6a40a71e2c5f2b9f84f424b454419991761f13cd06035c"
+    },
+    {
+      "path": "scoring_and_cost.pdf",
+      "sha256": "0c4e6692c5c4edb60d459f4ac9bebd7c9a46a9513da9beccb071f57f4d767a04"
+    },
+    {
+      "path": "scoring_and_cost.png",
+      "sha256": "116039768bff43b712591a81efc27d8335c91863551365211b519445fdb6c6a9"
+    }
+  ],
+  "limitations": "All panels use archived recorded or model results as described in the figure captions. Plate images and video stills are referenced by the captions and are not simulation outputs."
+}

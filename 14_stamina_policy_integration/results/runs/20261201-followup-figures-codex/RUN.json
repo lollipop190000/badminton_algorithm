@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "run_id": "20261201-followup-figures-codex",
+  "status": "completed",
+  "code_commit": "e1d58179a7afed3109239118aa10a36d511c0b75",
+  "command": "python -B 14_stamina_policy_integration/code/experiments/followup_figures.py 14_stamina_policy_integration/results/runs/20261201-followup-figures-codex <output-directory>",
+  "seed": 20261201,
+  "environment": {
+    "render": "matplotlib / DejaVu Sans"
+  },
+  "inputs": [
+    {
+      "path": "natural_end_summary.csv",
+      "sha256": "b360d08ff2a2d620033d2a53c9bdd8067663fa80438fa9883bf3620425ea97eb"
+    },
+    {
+      "path": "natural_end_frontier.csv",
+      "sha256": "1efbec5d1e56537fe4461e8948dc343efcb3e29796c41d8f1c1470b69d761715"
+    },
+    {
+      "path": "terminal_movement_comparison.csv",
+      "sha256": "0e852e4d2c13ec2a2395221d24597f8e81fa74354f557adea785e405cfdbf7f1"
+    }
+  ],
+  "config": {
+    "path": "source_manifest.json",
+    "sha256": "3ad05ba70760e0e648dd3f008f4f863070aed8a603316419e2f4bb3c1dce1dc8"
+  },
+  "split": "Held-out ShuttleSet terminal shots; training and held-out transition evaluations.",
+  "metrics": {
+    "figures": 3
+  },
+  "outputs": [
+    {
+      "path": "conditional_movement.pdf",
+      "sha256": "f803fd8a8cef1b23592e6c9c7756dcd73b1c1b8431d615deaedf2d0c674b6032"
+    },
+    {
+      "path": "conditional_movement.png",
+      "sha256": "58e7fdc85659839a70747d9d815170610678e3f194c35e2a7cbc6e5380865b74"
+    },
+    {
+      "path": "natural_end_budget.pdf",
+      "sha256": "cb074897c7f4a82be732a95a8aadbd17f7b44ebf08574fa09ef4b9ba3b8f39f5"
+    },
+    {
+      "path": "natural_end_budget.png",
+      "sha256": "dfb6f8a7e7ad5639b5ee7ba7b92a78790f8d145c5ccd492893526b33186e5c29"
+    },
+    {
+      "path": "natural_end_cost.pdf",
+      "sha256": "cd7647a48f9701f65b6cdb2595c267b30a860b7bc78d6017264285f5c268b95f"
+    },
+    {
+      "path": "natural_end_cost.png",
+      "sha256": "2eb9b7d45f78d9d99c872ffd5d8ff2136e3fc30c8a62b1975f8faf8c84c8f0a7"
+    },
+    {
+      "path": "natural_end_frontier.csv",
+      "sha256": "1efbec5d1e56537fe4461e8948dc343efcb3e29796c41d8f1c1470b69d761715"
+    },
+    {
+      "path": "natural_end_summary.csv",
+      "sha256": "b360d08ff2a2d620033d2a53c9bdd8067663fa80438fa9883bf3620425ea97eb"
+    },
+    {
+      "path": "source_manifest.json",
+      "sha256": "3ad05ba70760e0e648dd3f008f4f863070aed8a603316419e2f4bb3c1dce1dc8"
+    },
+    {
+      "path": "terminal_movement_comparison.csv",
+      "sha256": "0e852e4d2c13ec2a2395221d24597f8e81fa74354f557adea785e405cfdbf7f1"
+    }
+  ],
+  "limitations": [
+    "Archive snapshots refer to the distinct prediction and natural-end research runs.",
+    "Intervals describe the model or the fixed predictions."
+  ]
+}

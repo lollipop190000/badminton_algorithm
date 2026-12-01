@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "run_id": "20261130-tactics-comparison-codex",
+  "status": "completed",
+  "code_commit": "b414b5e87b5d632d1b4a4712b39f41a6ec025864",
+  "command": "python run.py exec -m src.research_tactics --run-id 20261130-tactics-comparison-codex --trials 4096 --seed 20261130",
+  "seed": 20261130,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.4.4",
+    "pandas": "3.0.1",
+    "torch": "2.9.1+cpu",
+    "device": "CPU"
+  },
+  "inputs": [
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_opening.parquet",
+      "sha256": "1165bd54a1ad0fbcf979413ee78a4660a4d627a89e8bacf4683f73bf7925b7cf"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_budget_table.csv",
+      "sha256": "12d0a91854f9c83576f2367bb6d5fff7e2ba57f26dfa4941ffc00fa20a06e468"
+    },
+    {
+      "path_or_source": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/config.json",
+      "sha256": "b12bdbd7100ca054dcbb830a736759ed6377c0799dec9e2b56647592f2bbe588"
+    },
+    {
+      "path_or_source": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/coefficients.csv",
+      "sha256": "186c0b31e26a9ca89f62cdb70ad1eab6e0a2db83845fd826cd75e07f9d9e5dd5"
+    },
+    {
+      "path_or_source": ".runtime/outputs/fatigue_terminal/baseline_train.npz",
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db"
+    },
+    {
+      "path_or_source": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/dataset_contract.json",
+      "sha256": "fb1dc595e4c5b490eff4d2247a7578dce0bc5d74d21193949f9ad6d9ba37694c"
+    },
+    {
+      "path_or_source": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/costs.npz",
+      "sha256": "22deb9d2c71fecc9ed616dc129f1905ff976200d7692930d4a8c1e6dba414af1"
+    },
+    {
+      "path_or_source": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
+      "sha256": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-m0-p25-codex/RUN.json",
+      "sha256": "23d3271d7bdf8cb5af1cf41dfd1febc9fa5d7a5a09d7d51de310d74419b427d5"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-m0-p25-codex/stamina_bellman_validation.csv",
+      "sha256": "66cf6d8485c6fd9e0f8a038536d0919cfd48c4f0398fc275f8760c166c5bb554"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-m0-p25-codex/stamina_bellman_grid_artifacts.json",
+      "sha256": "a4b27aa00eed89af77c54fffbb8417d078783782cebbdc7082ddcf1fbb7b4801"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/RUN.json",
+      "sha256": "c148623237b9608e95cc53608caa48f1a39aedeab4f38f8ef5740641cf43c706"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed42.pt",
+      "sha256": "14885825b6438a8a895733d950f40a6d5c2c21a13447a455c987821cccdc1471"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed43.pt",
+      "sha256": "547ed9474488c383d4a945e078b9042ebd18a7c03dc9152c41c31729d1288a57"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed44.pt",
+      "sha256": "f9199926eb9ac2f7171491bfd7c1807193871c0463810a6eb0c544a63528931a"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed45.pt",
+      "sha256": "daeb369420d309e95c57fff1d4c78f2ed137f977215686fbad8781ec86882b38"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed46.pt",
+      "sha256": "e2424afa84c9db9970674a56ba41f00152ec6077a40a1eec1de21506ce4a1f99"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-tier1-codex/RUN.json",
+      "sha256": "7de198872d6537d8bbb380ee6b680feb32f56c464fb57eea107c50c7c828a21c"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-tier1-codex/stamina_bellman_validation.csv",
+      "sha256": "77cb93d3351f72d597f504b50ac2e3aa5483d5da0ca96af8eeca4a56c8bf8a2a"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-tier1-codex/stamina_bellman_grid_artifacts.json",
+      "sha256": "b31d51870c8604b4f4d34570125ed358e7e27401d7a207d970f3684cd585a993"
+    },
+    {
+      "path_or_source": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/dataset_contract.json",
+      "sha256": "31a8e6e3d4d713b0aea859e99b79cad7f36bd10521608a07b7748a96af0d474f"
+    },
+    {
+      "path_or_source": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/costs.npz",
+      "sha256": "bcfb856d5dc2406d249477e270d27fdf0c67a5e92f1055d7b61b3e228009626e"
+    },
+    {
+      "path_or_source": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/common_mask.npy",
+      "sha256": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-m3-p25-boundary-codex/RUN.json",
+      "sha256": "d08bd9192035ebe1a1545fb163f527054d74361f18beb87320b069d980455e6d"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-m3-p25-boundary-codex/stamina_bellman_validation.csv",
+      "sha256": "5b625958f2650925b31164ad92693b556a91d911847ee5b327a2ccb12583f862"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-bellman-m3-p25-boundary-codex/stamina_bellman_grid_artifacts.json",
+      "sha256": "d2c526ea4c100aab6ba157871e2c4985590a486038f1cdbf223ca7b3245c4d5f"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/RUN.json",
+      "sha256": "140a9c3831dfa0dfc1889ac5e9ff80bde18e3126bff74d82dfa9c31d85676af1"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed42.pt",
+      "sha256": "af93e6bafec3f3b550245771c04fcd3ecbee3ad2f156b80fb509ca682ef489a9"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed43.pt",
+      "sha256": "ef215620606f078cd568020870ab6464cd798fbb5f556a5e8e5a3643dfbf66e8"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed44.pt",
+      "sha256": "d0d3fd44d5264a89184ff0ffb60254afb9f5f7eb5b491909539832b72f59678c"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed45.pt",
+      "sha256": "b301a82e45065dbf1a2f862e873e822db698fd9a698ab59324daa6ddd931ac08"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed46.pt",
+      "sha256": "ddc1d58b2287b1892076e814f7ff4b70071f5b0c14ea596c0d135ddad6cdf0c3"
+    }
+  ],
+  "config": {
+    "path": "14_stamina_policy_integration/results/runs/20261130-tactics-comparison-codex/config.json",
+    "sha256": "cbdb2bfbaf078ae7f2520deb3f5d68500137e22a54f06b411ed996815d10e7a5"
+  },
+  "executed_source_hashes": [
+    {
+      "path": "14_stamina_policy_integration/code/src/research_tactics.py",
+      "sha256": "98e468e702e4dcf882505da04217656b5797cc1ba76747fb4d4b41ae486e82b9"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/research_frontier.py",
+      "sha256": "3c4c4bdd948d85b11acad00e29d2d06c478185d86e7d1f1bcf0612d25e1c4487"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/research_dual_rollout.py",
+      "sha256": "0088abeaf2ba829a6408b073c1719b3249cdfee93383fc88d7822fdfde98a856"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/stamina_environment.py",
+      "sha256": "d503e9384c3a02d736f379cc37b9abd8f0854996783d4efad535faa07e5d35e5"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/research_bootstrap.py",
+      "sha256": "bdba3a24af6f8fde1b3c6735810b433be979534042906ac57b269b7cb9196d11"
+    }
+  ],
+  "split": "Match-level split held fixed. Evaluation entries are fourth hits from training matches.",
+  "metrics": {
+    "cross_play": 392,
+    "placement": 144,
+    "specialist": 28,
+    "natural_end_policies": 28
+  },
+  "outputs": [
+    {
+      "path": "action_support.csv",
+      "sha256": "10af04d9448d014ad83a699184dd7b08542916f174d2c9b246a7c3c9960b55a2"
+    },
+    {
+      "path": "config.json",
+      "sha256": "cbdb2bfbaf078ae7f2520deb3f5d68500137e22a54f06b411ed996815d10e7a5"
+    },
+    {
+      "path": "cost_win_frontier.csv",
+      "sha256": "b6936866ceacec4ddb92f1d5053b0f8d2b2892f81fc0196854de980bbe40595c"
+    },
+    {
+      "path": "cross_play.csv",
+      "sha256": "44e589c4ab0450c7b7b8d6da936c172700227cc232fe538a12abe048a848f7ef"
+    },
+    {
+      "path": "cross_play_seed_groups.csv",
+      "sha256": "cce08ea827c864d933fcfaf79e0d596bfd40732a5ac7aa76639b7c6600c60229"
+    },
+    {
+      "path": "examples.csv",
+      "sha256": "dc6fd828cd6952225e94dfa49470a23a74c55d312d1581228b13a0b35040bff6"
+    },
+    {
+      "path": "shot_placement.csv",
+      "sha256": "ce9d94ef3d495f85f9ba0b8117cd28982fc0106e9f9a5d76ad6ba5ac0dceb68d"
+    },
+    {
+      "path": "smash_specialist.csv",
+      "sha256": "b6a7e426b9df4cb9f19717a6fc4ebfc0579bc59295a59c2d2ca29a9af3042e1b"
+    }
+  ],
+  "limitations": "Cross-play compares frozen policies at p25 and p50. Specialist uses p25 equal budgets and hypothetical weights. Placement uses an assumed four-neighbor kernel on focal continuations. The natural-end frontier uses stationary strict hazards and reports nondominated evaluated deterministic candidates."
+}

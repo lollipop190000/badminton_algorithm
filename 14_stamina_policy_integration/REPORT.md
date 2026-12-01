@@ -153,3 +153,100 @@ C0에서도 위의 헤어핀에서 스매시로의 변화가 나타났다. C와 
 ### 해석 범위
 
 종료 재적합에서 소모량을 넣은 모형은 보존된 시험 자료에서 조건부 종료 예측을 개선하지 못했다. 여기서 에너지의 단위는 이동 및 타격 비용 대리량에 적용한다. 정책 평가의 분모는 지정한 예산으로 네 번째 타구에 진입한 시작 상태다. 결과는 이 추정 환경과 고정 상대에서의 전술 비교에 적용된다. 동일 경기 안의 회복, 선수를 바꾸었을 때의 대응, 종료 계수를 다시 적합했을 때의 안정성은 별도의 검증 과제로 남는다.
+
+### 분석 모집단과 관측 반응 검증
+
+원자료 91경기의 5,888랠리·63,410타구에서 승자 미기록 11랠리·146타구를 제외하면 분할표의 5,877랠리·63,264타구가 된다. 사건 비용 원장에는 이 11랠리의 비용 기록이 남아 있으며, 모두 네 번째 타구 평가 후보에서 제외된다. 두 비용에서 학습 3,392랠리, 검증 753랠리, 시험 816랠리가 완전한 네 번째 타구 후보를 구성했다. 개별 예산 조건에서는 이 후보에 양측 잔량 및 정책 입력 범위를 적용한다. 공통 입력 범위 C의 비교표를 다시 집계하니 새 Bellman과 53차원 CQL의 차이는 +13.108 및 +13.252%p, 새 Bellman과 기존 Bellman의 차이는 +1.218 및 +1.226%p였다. 동시 소진에 절반을 부여한 종료 원인 합계가 각 정책의 승리 가치와 일치했다. [모집단](results/runs/20261130-confirmed-validation-codex/populations.csv) · [제외 랠리](results/runs/20261130-confirmed-validation-codex/split_excluded_rallies.csv) · [원장 집계](results/runs/20261130-confirmed-validation-codex/ledger_membership.csv) · [정책 표 검산](results/runs/20261130-confirmed-validation-codex/comparison_recheck.csv)
+
+훈련 경기에서 빈도 기준과 Markov 확률을 추정했다. 보존 시험 경기의 6,967건에서 관측 샷의 즉시 종료를 예측하고, 이어진 6,149건에서 관측 도착 구획을 입력해 상대의 다음 샷을 예측했다. 그중 상대 샷도 랠리를 이어 간 5,420건에서는 상대 샷 종류가 주어진 조건의 도착 구획 분포를 평가했다. 종료 818건 중 프레임 순서가 불확실한 2건은 소모량을 사용하는 득점 예측에서 제외했다. 같은 기준으로 학습 종료 3,392건에서 타구별 득점 빈도를 계산했다.
+
+| 시험 항목 | 관측 수 | 빈도 기준 로그 손실 | Markov 또는 타구 절편 | 소모량 추가 |
+|---|---:|---:|---:|---:|
+| 랠리 종료 | 6,967 | 0.3485 | 0.3425 | — |
+| 상대의 다음 타구 종류 | 6,149 | 1.9761 | 1.2707 | — |
+| 계속된 상대 타구의 도착 구획 | 5,420 | 2.0128 | 1.8641 | — |
+| 종료 조건부 타구자 득점 | 816 | 0.5514 | 0.5612 | M0 0.5653, M3 0.5660 |
+
+최근 구획 이력은 상대 타구와 도착 예측의 로그 손실을 줄였다. 조건부 득점에서는 타구별 빈도의 손실이 가장 작았다. 시험 분할은 기존 연구에서도 평가에 사용했다. [시험 점수 및 Brier 점수](results/runs/20261130-confirmed-validation-codex/heldout_scores.csv) · [보정표](results/runs/20261130-confirmed-validation-codex/calibration.csv) · [실행 기록](results/runs/20261130-confirmed-validation-codex/RUN.json)
+
+### 경기 단위 환경 재추정
+
+학습 62경기 전체를 단위로 100회 복원추출했다. 재표집마다 3구획 조건부 전이와 행동 분포를 기존 평활 모수로 다시 계산했다. 자연 종료의 조건부 득점 모형에는 기존 5개 경기 폴드를 유지한 교차적합 오프셋을 사용했다. 한 경기가 여러 번 뽑혀도 그 경기의 행은 모두 같은 폴드에 속한다. 모든 경기의 가중치를 1로 두었을 때 원래 전이 질량, 오프셋 및 소모량 계수가 재현되는지 확인했다. 비용표, 행동 지원 집합, Bellman 정책과 CQL 체크포인트 5개는 고정했다. 두 비용의 양측 P25 및 P50 예산에서 첫 타구 차례별 2,048개 공통 시작 상태와 시행별 공통 난수로 평가했다.
+
+```powershell
+python run.py exec -m src.research_validation --run-id VALIDATION_RUN
+python run.py exec -m src.research_bootstrap --run-id RESAMPLING_RUN --repeats 100 --trials 2048 --seed 20261130
+```
+
+기본 격자의 크기와 해시는 [M0 P25](results/runs/20261125-stamina-bellman-m0-p25-codex/stamina_bellman_grid_artifacts.json), [M3 P25](results/runs/20261125-stamina-bellman-m3-p25-boundary-codex/stamina_bellman_grid_artifacts.json), [P50](results/runs/20261125-stamina-bellman-tier1-codex/stamina_bellman_grid_artifacts.json)에 있다. 격자가 없는 체크아웃은 새 실행 ID로 아래 세 명령을 실행하고 대체 ID를 `--bellman-run MODEL:PERCENTILE=RUN`으로 넘긴다. P50 명령은 두 비용을 모두 생성한다. 이전 전체 묶음에서 일부 다른 예산 방향이 미통과했더라도 이 검증은 P50 동등 예산의 통과한 두 차례만 읽는다.
+
+```powershell
+python run.py stamina-bellman-validate --run-id GRID_M0_P25 --cost M0_v2 --pair 25 25
+python run.py stamina-bellman-validate --run-id GRID_M3_P25 --cost M3_v2 --pair 25 25 --coarse-step 2.5 --fine-step 1.25 --query-mode exact-boundary
+python run.py stamina-bellman-validate --run-id GRID_P50 --pair 50 50 --coarse-step 10 --fine-step 5 --max-refinements 2
+# 재생성한 격자 사용 시 두 실행 명령에 추가하는 인수
+# --bellman-run M0_v2:25=GRID_M0_P25 --bellman-run M3_v2:25=GRID_M3_P25
+# --bellman-run M0_v2:50=GRID_P50 --bellman-run M3_v2:50=GRID_P50
+```
+
+| 비용 | 동등 예산 | 기준 환경 격차 | 재추정 중앙값 | 재추정 2.5–97.5 백분위수 | 순위 역전 |
+|---|---:|---:|---:|---:|---:|
+| M0_v2 | P25 | +30.24%p | +30.10%p | [28.83, 31.12]%p | 0/100 |
+| M0_v2 | P50 | +32.17%p | +31.85%p | [29.11, 34.11]%p | 0/100 |
+| M3_v2 | P25 | +30.39%p | +30.60%p | [29.36, 31.77]%p | 0/100 |
+| M3_v2 | P50 | +31.36%p | +31.36%p | [28.78, 33.56]%p | 0/100 |
+
+격차는 Bellman에서 CQL 5개 시드 평균을 뺀 값이다. 두 최초 차례에서의 값을 동일 가중으로 평균했다. 이 표는 낮거나 중간인 동등 예산만 포함한다. 앞의 32개 조건 평균과 적용 범위가 다르다. 구간은 지정한 경기 표본에서 환경을 다시 추정한 변동을 나타내며 각 평가에는 유한한 시행 오차가 남아 있다. [요약](results/runs/20261130-cluster-refits-codex/bootstrap_summary.csv) · [시행별 격차](results/runs/20261130-cluster-refits-codex/bootstrap_cases.csv) · [재표집과 폴드](results/runs/20261130-cluster-refits-codex/match_folds.csv) · [실행 기록](results/runs/20261130-cluster-refits-codex/RUN.json)
+
+### 직전 이동 및 이전 부하의 관측 예측
+
+동일한 종료 타구 816개에서 종료 승패 로그손실은 타구별 경험 빈도 0.5514, 같은 전술 변수의 A 0.5455, 직전 이동을 추가한 B 0.5449였다. B−A는 −0.00059이고 경기 단위 95% 구간은 [−0.00243, +0.00151]이다. 기존 연구와 같은 학습 경기 62개만 사용하면 A 0.5460, B 0.5454였다. 5·10·20초의 앞선 이동을 더한 모형 D는 전체 타구 시험에서 B의 손실을 낮추지 못했다. 스매시 실책에서는 5초 창의 탐색적 개선이 남았다. [종료 조건부 평가](results/terminal_movement_comparison.csv) · [부하 후보 비교](stroke_fatigue.md) · [직전·이전 부하 비교](prior_movement.md)
+
+### 양측 정책, 스매시 특화 상대 및 착지 오차
+
+공통 지원 집합을 사용하는 경험 정책, 동결 Bellman, 53차원 CQL을 양쪽 타구 차례에서 각각 실행했다. 동등 P25와 P50, 첫 타구자 A/B, 비용 모형 두 가지에서 조건·조합당 4,096회 시행했다. CQL 양측 조합에서는 각각의 5개 시드를 모두 짝짓고, 같은 시드 대결과 다른 시드 대결을 별도로 집계했다. 양쪽의 이름, 도입부 비용, 첫 타구 차례를 함께 바꾼 검사에서 동일 정책의 시행별 값이 일치했다.
+
+| 비용 모형 | Bellman 대 지원 제한 경험 | Bellman 대 CQL | CQL 대 Bellman | Bellman 대 Bellman |
+|---|---:|---:|---:|---:|
+| M0_v2 | 73.39% | 71.30% | 24.79% | 49.25% |
+| M3_v2 | 75.58% | 73.47% | 26.28% | 51.88% |
+
+행렬의 행에 놓인 정책을 적용하는 선수가 네 번째 타구를 친다. 이 조건에서는 전치 항을 비교할 때 네 번째 타구를 먼저 치는 정책도 바뀐다. 경험 정책에는 공통 마스크를 적용했다. [교차 대전](results/runs/20261130-tactics-comparison-codex/cross_play.csv) · [시드 조합](results/runs/20261130-tactics-comparison-codex/cross_play_seed_groups.csv)
+
+동등 P25에서 가상 상대의 스매시 선택 가중치와 종료 시 타구자 득점 오즈를 각각 1.5배로 높였다. 이 상대에 맞춰 다시 계산한 Bellman은 일반 상대에서 계산한 동결 Bellman보다 M0_v2에서 +0.62%p, M3_v2에서 +0.15%p 높았다. 새 격자의 독립 잔차와 평균 진입 가치의 세분화 차이 및 비용을 반올림하지 않은 모의실험 차이를 함께 기록했다. 개별 상태의 격자 차이가 더 클 수 있어 평균과 최대를 함께 제공한다. 기존 51차원 CQL 비교와는 시작 상태, 정책 입력이 다른 실험이다. [스매시 특화 비교](results/runs/20261130-tactics-comparison-codex/smash_specialist.csv)
+
+네 방향 인접 구획으로 균등하게 벗어나는 타구를 가정했다. 타구 종류와 자연 종료 확률은 유지하고, 계속 전이에서는 실제 도착 구획으로 양측 이동 비용과 다음 상태를 갱신했다. 목표 정확도가 80%일 때 완전 도착 조건 대비 Bellman의 모형 승리 가치는 -3.52%p 및 -3.95%p, CQL은 -0.08%p 및 -0.24%p 변했다. 이동 후 계속 전이의 실행 구획 중 학습에서 해당 이력·행동을 한 번도 보지 못한 비율은 Bellman 5.76% 및 5.31%, CQL 6.34% 및 6.22%였다. 추천 행동의 지원 건수와 실행 구획의 지원 건수는 별도로 집계했다. 예시의 한 타구 오차 계산에서는 후속 정책을 고정하고, 관측이 10건 이상인 추천 중 변동이 있는 경우와 없는 경우를 보여 준다. [착지 오차](results/runs/20261130-tactics-comparison-codex/shot_placement.csv) · [관측 지원](results/runs/20261130-tactics-comparison-codex/action_support.csv) · [대표 추천](results/runs/20261130-tactics-comparison-codex/examples.csv)
+
+### 자연 득점과 기대 소비량
+
+고정 상대와 시간에 따라 변하지 않는 strict 종료확률을 사용했다. 정책의 목적은 자연 득점 확률에서 자기의 기대 비용에 가중치를 곱한 값을 뺀 것으로 정의했다. 종료 타구에는 타격비용, 계속 타구에는 관측된 전이 구조에 대응하는 타격·이동 비용을 적용했다. 공통 학습 도입부의 첫 세 타구 비용을 최종 기대비용에 포함했다. 각 비용 모형에서 가중치 14개가 생성한 결정론적 후보를 평가했다. 득점률은 자연 종료에서 얻은 득점으로 계산했다.
+
+| 비용 모형 | 비용을 가장 중시한 후보 | 자연 득점을 최대화한 후보 |
+|---|---:|---:|
+| M0_v2 | 246.37 J/kg, 65.20% | 324.43 J/kg, 67.84% |
+| M3_v2 | 249.21 J/kg, 65.19% | 328.37 J/kg, 67.84% |
+
+각 후보의 득점과 소비량은 고정 정책 방정식으로 평가했다. 조건마다 4,096회의 독립 시행에서 양측 비용과 승리 가치 오차가 표준오차의 1.78배 이내였다. 비용 축은 타격·이동 비용 대리량이며, 기대 비용 기준에서는 개별 랠리의 소비량이 평균보다 클 수 있다. [정책별 득점·자기와 상대의 비용·길이](results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv)
+
+```powershell
+python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --seed 20261130
+```
+
+[실행 기록](results/runs/20261130-tactics-comparison-codex/RUN.json)
+
+#### 같은 비용 가중치에서의 정책 비교
+
+학습 전이와 고정 상대에서 각 비용 모형의 무가중 정책을 기준으로, 자기 비용 가중치 0.0002를 적용한 정책의 차이를 계산했다.
+
+| 비용 모형 | 자연 승리 가치 변화 | 자기 비용 변화 | 상대 비용 변화 |
+| --- | ---: | ---: | ---: |
+| M0_v2 | −0.209%p | −24.59 J/kg | −33.31 J/kg |
+| M3_v2 | −0.207%p | −25.58 J/kg | −36.01 J/kg |
+
+이 표는 기존 교차 대전·착지 오차 시험과 함께 학습 전이에서 수행한 보완 분석이다. 시험 전이로 재평가한 후속 Bellman 실험은 동결 정책과 평가 시작점이 따로 정의되어 있으므로 각 실행의 비교 범위에 맞추어 해석한다. [기존 가중치별 결과](results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv)
+
+### 제출용 시각 자료
+
+[제출용 그림과 표](manuscript_figures.md)에 반코트와 상태 전이, 거리 검증, 비용 집계, 예산별 정책 차이, 대표 4타 사례를 포함한 본문 그림 8개와 상세 비교 그림 6개를 정리했다. 재표집 그림은 0%p 기준을 두고 물결 표시로 관측값이 없는 축 구간을 줄였다. [실행 기록](results/runs/20261130-manuscript-layout-codex/RUN.json)에 재생성 명령과 입력·출력 해시를 남겼다.
+
+후속 본문 그림에는 종료 승패 816타구의 로그손실, 강제 소진 규칙 제거에 따른 첫 타구 추천과 자연 승리 가치, 학습·시험 전이에서의 자기 비용과 승리 가치를 넣었다. [후속 그림 실행](results/runs/20261201-followup-figures-codex/RUN.json)에서 각 그림의 입력 표를 확인할 수 있다.
