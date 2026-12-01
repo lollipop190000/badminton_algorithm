@@ -18,7 +18,7 @@
 | 10_transition_energy | [셔틀 상태 복원·전체 전이별 양 선수 C](10_transition_energy/REPORT.md) |
 | 11_integrated_transition_energy | [BFMD 거리·운동학 전달 학습과 M0/M3 v2 전체 비용](11_integrated_transition_energy/REPORT.md) |
 | 12_integrated_stamina_refit | [통합 타구별 소모량과 고정 Q 승패 재적합](12_integrated_stamina_refit/REPORT.md) |
-| 14_stamina_policy_integration | [첫 타구부터의 소모량과 체력 의존 전술 정책](14_stamina_policy_integration/REPORT.md) |
+| 14_stamina_policy_integration | [첫 타구부터의 소모량과 체력 의존 전술 정책, 자연 종료 전술과 BFMD 외부 검증](14_stamina_policy_integration/REPORT.md) |
 
 ## 실행
 

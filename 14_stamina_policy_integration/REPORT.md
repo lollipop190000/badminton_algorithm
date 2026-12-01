@@ -250,3 +250,20 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 [제출용 그림과 표](manuscript_figures.md)에 반코트와 상태 전이, 거리 검증, 비용 집계, 예산별 정책 차이, 대표 4타 사례를 포함한 본문 그림 8개와 상세 비교 그림 6개를 정리했다. 재표집 그림은 0%p 기준을 두고 물결 표시로 관측값이 없는 축 구간을 줄였다. [실행 기록](results/runs/20261130-manuscript-layout-codex/RUN.json)에 재생성 명령과 입력·출력 해시를 남겼다.
 
 후속 본문 그림에는 종료 승패 816타구의 로그손실, 강제 소진 규칙 제거에 따른 첫 타구 추천과 자연 승리 가치, 학습·시험 전이에서의 자기 비용과 승리 가치를 넣었다. [후속 그림 실행](results/runs/20261201-followup-figures-codex/RUN.json)에서 각 그림의 입력 표를 확인할 수 있다.
+
+### 자연 종료에서 구종 선택과 이동 부하의 외부 검증
+
+PR #24의 F0 전이 및 경험 상대를 고정했다. 정책은 구종을 선택하고 도달 구획은 관측된 확률분포를 따르게 했다. 자연 득실을 승패 기준으로 삼았다. ShuttleSet 계열 시험 15경기의 817개 시작 상태에서 Bellman과 즉시 득점 확률을 최대화하는 정책을 평가했다. 첫 구종만 비교할 때는 이후 양쪽 비교 조건에 같은 정책을 적용했다.
+
+| 비교 | 조건 | 결과 |
+| --- | --- | --- |
+| Bellman − 즉시 득점 | 시험 15경기 중 평가 대상 경기를 빼고 전이 재추정, 817개 시작 | +0.062%p, 경기 재표집 95% 구간 [+0.012, +0.107]%p |
+| Bellman 첫 구종 − 즉시 득점 첫 구종 | 두 추천이 다르고 양쪽 구종이 정확한 학습 상태에서 각각 5회 이상 관측된 215타구 | +0.203%p, 95% 구간 [−0.281, +0.689]%p |
+| 비용 가중 Bellman − 승리확률 최대화 Bellman | 자기 비용 가중치 0.0002, 시험 재추정 전이, M0/M3 | 자기 총비용 −5.73/−6.26 J/kg, 모형 승리확률 −0.029/−0.035%p |
+| 즉시 득점 − 승리확률 최대화 Bellman | 시험 재추정 전이, M0/M3 | 자기 총비용 −8.00/−8.53 J/kg, 모형 승리확률 −0.068%p |
+
+비용 가중 정책의 절감분 대부분은 이동 성분이었다. 상대 비용과 예상 남은 타구 수도 함께 감소했다. 보고한 승리확률은 추정 전이와 고정 상대를 조건으로 계산한 랠리 값이다. J/kg는 전이된 운동 비용 모형의 단위다. [비교 표](results/runs/20261201-natural-policy-and-bfmd-codex/policy_comparison.csv) · [비용 가중치별 결과](results/runs/20261201-natural-policy-and-bfmd-codex/cost_frontier.csv)
+
+이동 부하의 외부 검증은 ShuttleSet 계열의 개발 76경기에서 공통 변수를 사용한 A, B, D를 학습하고 2025년 BFMD 단식 12경기에 적용했다. B는 A에 직전 이동거리와 평균 속도를 더했고, D는 B에 직전 구간을 뺀 앞선 5초의 이동을 더했다. 전체 득점·실점·지속 예측의 로그 손실은 각각 0.321049, 0.322935, 0.322761이었다(1,736타구). 스매시 네트 실책에서는 각각 0.102267, 0.102050, 0.102608이었다(236타구, 실책 5건). 두 지표에서 B−A와 D−B의 경기 재표집 95% 구간은 모두 0을 포함했다. BFMD에서 착지 인·아웃 주석을 확인할 수 없어 기존의 네트·아웃 합산과는 평가 대상이 다르다. 이동 부하 변수의 추가 예측력은 이번 외부 검증에서 확인되지 않았다. [예측 지표](results/runs/20261201-natural-policy-and-bfmd-codex/metrics.csv) · [경기 단위 구간](results/runs/20261201-natural-policy-and-bfmd-codex/intervals.csv) · [BFMD](https://github.com/Ning-D/BFMD)
+
+[재현 절차](code/experiments/natural_policy_followup/README.md) · [실행 기록](results/runs/20261201-natural-policy-and-bfmd-codex/RUN.json) · [종합 그림](results/runs/20261201-natural-policy-and-bfmd-codex/natural_policy_followup.pdf)
