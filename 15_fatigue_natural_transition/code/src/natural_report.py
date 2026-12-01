@@ -1,6 +1,8 @@
 """Write research reports only from computed artifacts, preserving blocked mechanisms."""
 import argparse
 import json
+import hashlib
+import subprocess
 from pathlib import Path
 import pandas as pd
 from natural_transition import ROOT,TOPIC
@@ -8,6 +10,12 @@ from natural_transition import ROOT,TOPIC
 
 def render(run_id):
     out=TOPIC/'results/runs'/run_id
+    if not (out/'stage_status.csv').exists():
+        (out/'stage_status.csv').write_bytes((TOPIC/'code/configs/stage_status.csv').read_bytes())
+    if not (out/'bfmd_schema_reference.json').exists():
+        schema=ROOT/'10_transition_energy/results/runs/20261014-complete-c-v2-kinggoddowon/shuttle_schema_audit.json'
+        source=json.loads(schema.read_text())
+        (out/'bfmd_schema_reference.json').write_text(json.dumps(dict(source=str(schema.relative_to(ROOT)),sha256=hashlib.sha256(schema.read_bytes()).hexdigest(),matches=[{k:x.get(k) for k in ['match_name','schema','source_model','coordinate_units','n_records','confidence_field_present','contact_height_method']} for x in source],scope='Existing schema audit reviewed, not new 3D reconstruction'),ensure_ascii=False,indent=2)+'\n')
     metrics=pd.read_csv(out/'metrics.csv');stages=pd.read_csv(out/'stage_status.csv')
     audit=json.loads((out/'data_audit.json').read_text());selection=json.loads((out/'selection_frozen.json').read_text())
     check=json.loads((out/'policy_validation.json').read_text());verified=json.loads((out/'verification.json').read_text())
@@ -187,6 +195,18 @@ Wang의 실험 본문은24명, 피로표는24명, 수행표는25명/100행이다
         dest=out/f'stage_{stage}';dest.mkdir(exist_ok=True)
         links='\n'.join(f'- [{p}](../{p})' for p in artifacts[stage])
         (dest/'REPORT.md').write_text(f'# Stage {stage}: {status}\n\n## 1. 원인 / 하는 이유 / 개요\n\n{reason}\n\n## 2. 과정\n\n상위 검증 계획과 동일한 고정 분할·선택 기준을 사용한다. 실제 수행 범위와 BLOCKED 범위를 구별한다.\n\n## 3. 결과\n\n{links}\n\n상위 RUN.json의 입력·설정·코드·출력 해시와 실행 이력을 함께 확인한다.\n',encoding='utf-8')
+        from natural_transition import record,write_json
+        evidence=dict(stage=stage,stage_status=status,interpretation=reason,
+                      shared_artifacts=[record(out/p,out) for p in artifacts[stage] if (out/p).is_file()])
+        write_json(dest/'stage_evidence.json',evidence)
+        write_json(dest/'RUN.json',dict(schema_version=1,run_id=dest.name,status='not_run' if status=='BLOCKED' else 'completed',
+            code_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
+            command=f'python 15_fatigue_natural_transition/code/src/natural_report.py --run-id {run_id}',
+            seed=20261201,environment={'purpose':'Stage evidence indexing of already computed shared run; no new fit'},
+            inputs=[record(out/'stage_status.csv')],config=record(TOPIC/'code/configs/natural_protocol.json'),
+            split='Fixed train/validation/reused-test matches; stage-specific observational/identification scope',
+            metrics=evidence,outputs=[record(dest/'REPORT.md',dest),record(dest/'stage_evidence.json',dest)],
+            limitations=[reason,'Shared computation provenance remains in parent RUN.json and execution_stages.json; BLOCKED means empirical mechanism not run']))
 
 
 if __name__=='__main__':
