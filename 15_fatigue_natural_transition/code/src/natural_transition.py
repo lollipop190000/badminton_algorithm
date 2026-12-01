@@ -322,17 +322,24 @@ def fit_candidates(frame, protocol, out):
     chosen=all_predictions[selected]; f['loss']=per_row_loss(y,chosen)
     f.groupby(['split','shot_type_standardized']).agg(n=('loss','size'),log_loss=('loss','mean')).reset_index().to_csv(out/'shot_metrics.csv',index=False)
     f.groupby(['split','actor']).agg(n=('loss','size'),log_loss=('loss','mean')).reset_index().to_csv(out/'player_metrics.csv',index=False)
-    diagnostic=f.loc[train,['M0_D_H','M0_D_R','M3_D_H','M3_D_R','M0_F5_H','M0_F20_H','M0_F60_H','M0_F120_H','M0_F300_H']]
+    save_diagnostics(f,protocol,out)
+    return f,selected
+
+
+def save_diagnostics(frame,protocol,out):
+    f=frame[frame.analysis_eligible].copy() if 'analysis_eligible' in frame else frame
+    train=f.split.eq('train')
+    filtered=[f'M0_F{float(tau)}_H' for tau in sorted(set(protocol['fast_tau_seconds']+protocol['slow_tau_seconds']))]
+    diagnostic=f.loc[train,['M0_D_H','M0_D_R','M3_D_H','M3_D_R',*filtered]]
     diagnostic.corr().to_csv(out/'workload_correlations.csv')
     a=StandardScaler().fit_transform(diagnostic)
     write_json(out/'identifiability.json',dict(condition_number=float(np.linalg.cond(a)),
         interpretation='Collinearity diagnostic only; workload->physiology scale and intended-target/execution decomposition are structurally unidentified',
         physiological_parameter_recovery='BLOCKED: no observed fatigue response or calibrated independent measurement'))
-    return f,selected
 
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--run-id',required=True);parser.add_argument('--resume-from');parser.add_argument('--stage',choices=['audit','fit','policy','figures','all'],default='all')
+    parser=argparse.ArgumentParser();parser.add_argument('--run-id',required=True);parser.add_argument('--resume-from');parser.add_argument('--stage',choices=['audit','fit','diagnostics','policy','figures','all'],default='all')
     args=parser.parse_args()
     if not __import__('re').fullmatch('[A-Za-z0-9_-]{1,90}',args.run_id):raise ValueError('Invalid run ID')
     out=TOPIC/'results/runs'/args.run_id
@@ -359,6 +366,7 @@ def main():
     if args.stage in ['fit','all']:
         if (out/'selection_frozen.json').exists():raise FileExistsError('Fit is already frozen; use a new run ID')
         fit_candidates(f,protocol,out)
+    if args.stage=='diagnostics':save_diagnostics(f,protocol,out)
     if args.stage in ['policy','all']:
         from natural_policy import run_policy
         run_policy(f,protocol,out)

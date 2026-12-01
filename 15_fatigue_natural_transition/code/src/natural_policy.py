@@ -192,7 +192,7 @@ def run_policy(frame,protocol,out):
             v,_,check=solve(environment,pi,support,policy=policy,tolerance=protocol['bellman_tolerance'])
             win=float(v[roles,start].mean())
             rows.append(dict(environment=env_name,policy=name,n_start_rallies=len(starts),value=win,
-                 support_backoff_fraction=float(np.mean(levels[start]<3)),unobserved_action_fraction=float(np.mean(kernel['counts_exact'][start,policy[start].argmax(axis=1)]==0)),
+                 support_backoff_fraction=float(np.mean(levels[start]<3)),unobserved_action_fraction=float(np.mean(np.sum(policy[start]*(kernel['counts_exact'][start]==0),axis=1))),
                  physiological_fatigue=False,model_status='observational_reduced_F0'))
             checks.append(dict(environment=env_name,policy=name,**check))
     n=protocol['mc_samples']; samples=np.random.default_rng(protocol['seed']).integers(len(starts),size=n)

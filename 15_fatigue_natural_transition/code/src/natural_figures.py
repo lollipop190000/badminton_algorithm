@@ -59,7 +59,7 @@ def make_figures(frame,out):
     # Representative choice fixed by maximum valid rally length, no outcome-based selection.
     key=full.groupby('rally_id').size().idxmax();r=full[full.rally_id==key]
     fig,ax=plt.subplots(figsize=(8,4))
-    for tau in [5,20,60,120,300]:ax.plot(r.elapsed,r[f'M0_F{tau}_A'],label=f'tau={tau}s')
+    for tau in [5,20,60,120,300]:ax.plot(r.elapsed,r[f'M0_F{float(tau)}_A'],label=f'tau={tau}s')
     ax.set(xlabel='Elapsed rally time (s)',ylabel='Filtered workload (J/kg)');ax.legend(ncol=3);save(fig,11,'Observed-interval workload filters at two time scales','workload proxy','audited_features.parquet; tau values are exploratory filters, not physiology')
     fig,axes=plt.subplots(1,2,figsize=(10,4))
     for ax,mode in zip(axes,['M0','M3']):
@@ -80,7 +80,7 @@ def make_figures(frame,out):
     fig,ax=plt.subplots(figsize=(9,4));energy.pivot(index='policy',columns=['cost_model','player'],values='expected_J_per_kg').plot.bar(ax=ax);ax.tick_params(axis='x',rotation=20);ax.set_ylabel('Expected continuation cost (J/kg)');save(fig,16,'M0 and M3 accounting under the same natural policies','conditional model accounting','policy_energy.csv; no identified fatigue means policies do not change with cost model')
     blocked(17,'Fatigue-dependent intended-target recommendation heatmaps','Intended-target action kernel and physiological link unidentified; shot-only policy_grid.csv provided separately')
     fig,axes=plt.subplots(2,1,figsize=(10,6),sharex=True);axes[0].plot(r.elapsed,r.shot_target_zone,'o-',label='Observed receiving-zone proxy');axes[0].set_ylabel('Zone (0 means invalid/terminal)');axes[0].legend()
-    for player in ['A','B']:axes[1].plot(r.elapsed,r[f'M0_F20_{player}'],label=player)
+    for player in ['A','B']:axes[1].plot(r.elapsed,r[f'M0_F20.0_{player}'],label=player)
     axes[1].legend();axes[1].set(xlabel='Elapsed time (s)',ylabel='Filtered workload J/kg');save(fig,18,'Representative observed rally state and workload','observed-derived example','Longest valid rally; no fabricated recommendations for unidentified physical state')
     fig,ax=plt.subplots(figsize=(8,4));cost=energy[energy.cost_model=='M0'].pivot(index='policy',columns='player',values='expected_J_per_kg');cost.plot.bar(ax=ax);ax.set_ylabel('Expected J/kg');ax.tick_params(axis='x',rotation=20);save(fig,19,'Own and opponent costs in natural rallies','conditional model accounting','policy_energy.csv; table is transferred cost not measured expenditure')
     summary=pd.read_csv(out/'policy_summary.csv');fig,ax=plt.subplots(figsize=(9,4));summary.pivot(index='policy',columns='environment',values='value').plot.bar(ax=ax);ax.set_ylabel('Conditional model win probability');ax.set_ylim(0,1);ax.tick_params(axis='x',rotation=20);save(fig,20,'Natural policy values across estimated environments','model comparison','policy_summary.csv; not a causal match effect')
