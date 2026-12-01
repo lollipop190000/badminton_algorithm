@@ -1,0 +1,22 @@
+{
+  "trials": 4096,
+  "seed": 20261130,
+  "placement": [
+    1.0,
+    0.9,
+    0.8
+  ],
+  "cross_play_budgets": [
+    25,
+    50
+  ],
+  "specialist_budget": 25,
+  "grid_runs": {
+    "M0_v2:25": "20261125-stamina-bellman-m0-p25-codex",
+    "M3_v2:25": "20261125-stamina-bellman-m3-p25-boundary-codex",
+    "M0_v2:50": "20261125-stamina-bellman-tier1-codex",
+    "M3_v2:50": "20261125-stamina-bellman-tier1-codex"
+  },
+  "specialist_smash_weight": 1.5,
+  "specialist_win_odds": 1.5
+}
