@@ -381,7 +381,8 @@ def main():
        packages={m:importlib.metadata.version(m) for m in ['numpy','pandas','scipy','scikit-learn','pyarrow','matplotlib']}),
        inputs=[record(MERGED),record(SPLITS),record(ARCHIVE/'pre_shot_load.parquet'),record(ENERGY/'transfer_models.json'),*map(record,sources)],
        config=record(protocol_path),split=protocol['split'],metrics='metrics.csv; policy_summary.csv; data_audit.json; stage_status.csv',
-       outputs=[record(p,out) for p in sorted(out.rglob('*')) if p.is_file() and p.name!='RUN.json'],
+       outputs=[record(p,out) for p in sorted(out.rglob('*')) if p.is_file() and p.name not in ['RUN.json','audited_features.parquet']],
+       omitted_outputs=[record(out/'audited_features.parquet',out)] if (out/'audited_features.parquet').exists() else [],
        limitations=['Repeatedly used historical test; no new locked final test','Workload proxy is not observed physiological fatigue',
         'Intended target and failed-shot available-time distributions are unidentified','Natural Markov shot policy is observational, not causal',
         'No forced exhaustion; simulation limit is censoring','Legacy CQL/exhaustion comparisons not claimed under incompatible state/action contracts'])
