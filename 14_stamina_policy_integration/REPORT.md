@@ -244,3 +244,9 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 | M3_v2 | −0.207%p | −25.58 J/kg | −36.01 J/kg |
 
 이 표는 기존 교차 대전·착지 오차 시험과 함께 학습 전이에서 수행한 보완 분석이다. 시험 전이로 재평가한 후속 Bellman 실험은 동결 정책과 평가 시작점이 따로 정의되어 있으므로 각 실행의 비교 범위에 맞추어 해석한다. [기존 가중치별 결과](results/runs/20261130-tactics-comparison-codex/cost_win_frontier.csv)
+
+### 제출용 시각 자료
+
+[제출용 그림과 표](manuscript_figures.md)에 반코트와 상태 전이, 거리 검증, 비용 집계, 예산별 정책 차이, 대표 4타 사례를 포함한 본문 그림 8개와 상세 비교 그림 6개를 정리했다. 재표집 그림은 0%p 기준을 두고 물결 표시로 관측값이 없는 축 구간을 줄였다. [실행 기록](results/runs/20261130-manuscript-layout-codex/RUN.json)에 재생성 명령과 입력·출력 해시를 남겼다.
+
+후속 본문 그림에는 종료 승패 816타구의 로그손실, 강제 소진 규칙 제거에 따른 첫 타구 추천과 자연 승리 가치, 학습·시험 전이에서의 자기 비용과 승리 가치를 넣었다. [후속 그림 실행](results/runs/20261201-followup-figures-codex/RUN.json)에서 각 그림의 입력 표를 확인할 수 있다.

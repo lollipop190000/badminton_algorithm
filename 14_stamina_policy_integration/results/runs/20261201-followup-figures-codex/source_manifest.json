@@ -1,0 +1,17 @@
+{
+  "natural_end_summary.csv": {
+    "source": "later_summary.csv",
+    "parent_run": "20261201-bellman-later-hits-v1",
+    "sha256": "b360d08ff2a2d620033d2a53c9bdd8067663fa80438fa9883bf3620425ea97eb"
+  },
+  "natural_end_frontier.csv": {
+    "source": "cost_frontier.csv",
+    "parent_run": "20261201-bellman-natural-end-v1",
+    "sha256": "1efbec5d1e56537fe4461e8948dc343efcb3e29796c41d8f1c1470b69d761715"
+  },
+  "terminal_movement_comparison.csv": {
+    "source": "terminal_movement_comparison.csv",
+    "parent_run": "results",
+    "sha256": "0e852e4d2c13ec2a2395221d24597f8e81fa74354f557adea785e405cfdbf7f1"
+  }
+}
