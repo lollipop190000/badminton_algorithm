@@ -44,7 +44,7 @@ def figure(budgets, history, out):
         right.hlines(pos, row.lower_pct, row.upper_pct, color=color, lw=1.5, zorder=3)
         right.plot([row.lower_pct, row.upper_pct], [pos, pos], "|", color=color, markersize=7)
         right.scatter(row.gain_pct, pos, color=color, zorder=4, s=35)
-        right.text(1.025, pos, f"{row.gain_pct:+.2f}%", va="center", color=color, ha="right",
+        right.text(1.025, pos, f"{row.gain_pct:+.3f}%", va="center", color=color, ha="right",
                    transform=right.get_yaxis_transform(), fontsize=9,
                    bbox={"facecolor": "white", "edgecolor": "none", "pad": 1})
     style_axis(right)
@@ -53,8 +53,8 @@ def figure(budgets, history, out):
               xlabel="Relative reduction in per-stroke log loss (%)")
     right.set_xlim(min(-.28, history.lower_pct.min()-.12), max(2.4,history.upper_pct.max()+.35))
     right.tick_params(axis="y", labelsize=8)
-    fig.text(.045, .087, "A   Same rallies across budgets within each cost model; natural outcomes take precedence. "
-             "B   Full model versus its matched no-work model; 2% threshold dashed.", fontsize=9, color=MUTED)
+    fig.text(.045, .087, "A   Natural endings take precedence. B   Each pair uses the same strokes and current context. "
+             "The dashed line marks the 2% target.", fontsize=9, color=MUTED)
     fig.text(.045, .037, "Intervals resample whole matches. The replay uses observed paths. Physiological fatigue was not measured in these matches.",
              fontsize=9, color=MUTED)
     save_formats(fig, out, "fatigue_budget_and_prediction")

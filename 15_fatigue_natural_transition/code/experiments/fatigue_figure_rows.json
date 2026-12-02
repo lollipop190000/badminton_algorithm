@@ -1,5 +1,6 @@
 [
   {"label": "Shuttle · selection", "predictions": "20261202-fatigue-reserve-comparison/development_predictions.parquet", "cohort": "validation", "reference": "critical_work_no_load", "full": "critical_work"},
   {"label": "Shuttle · earlier test", "predictions": "20261202-fatigue-reserve-comparison/confirmation/predictions.parquet", "cohort": "shuttle_reused_test", "reference": "critical_work_no_load", "full": "critical_work"},
-  {"label": "BFMD · earlier test", "predictions": "20261202-fatigue-reserve-comparison/confirmation/predictions.parquet", "cohort": "bfmd_reused_context", "reference": "critical_work_no_load", "full": "critical_work"}
+  {"label": "BFMD · earlier test", "predictions": "20261202-fatigue-reserve-comparison/confirmation/predictions.parquet", "cohort": "bfmd_reused_context", "reference": "critical_work_no_load", "full": "critical_work"},
+  {"label": "Shuttle · measured work\nwith tactical controls", "predictions": "20261202-fatigue-context-factorial/predictions.parquet", "cohort": "shuttle_test:measured", "reference": "tactics", "full": "tactics_dose"}
 ]

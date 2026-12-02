@@ -1,0 +1,294 @@
+{
+  "run_id": "20261202-fatigue-context-factorial",
+  "schema_version": 1,
+  "status": "completed",
+  "code_commit": "489432f18747b385bea499d58d1fe0a1be2bbc75",
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/fatigue_context/PROTOCOL.md",
+    "bytes": 8153,
+    "sha256": "06212b3f6ea1dfd27dce64aea5dec514d3a6783b9c17090123eb58d6c44264ae"
+  },
+  "dose_variant": "critical_work",
+  "reserve_selection_sha256": "956599ae187dab8b2c53ffd695b47890ce78b8a8cd088064da0201601c823fc3",
+  "tactics": "integrated_exchange",
+  "arms": [
+    "context",
+    "tactics",
+    "dose",
+    "tactics_dose"
+  ],
+  "channels": [
+    "portable",
+    "portable_matched_measured",
+    "measured"
+  ],
+  "seed": 20261202,
+  "event_order": [
+    "L0",
+    "W1",
+    "C2"
+  ],
+  "training_anchor_reconstruction_max_error": 4.4469061766250206e-10,
+  "split": "Original 62 training, 14 reused validation and 15 reused historical test matches.",
+  "metrics": "metrics.csv; paired_intervals.csv; interaction.csv; dose_dashboard.csv",
+  "command": "python \"15_fatigue_natural_transition/code/experiments/fatigue_context/evaluate_context.py\" --reserve-selection \"15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/selection_frozen.json\" --reserve-sha256 956599ae187dab8b2c53ffd695b47890ce78b8a8cd088064da0201601c823fc3 --output \"15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial\"",
+  "environment": {
+    "pandas": "3.0.1",
+    "numpy": "2.4.4",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.8.0",
+    "pyarrow": "26.0.1"
+  },
+  "source": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/evaluate_offset.py",
+      "bytes": 30457,
+      "sha256": "0a513013a416f9fd752f072680af174980c0c3a7d99a9cb50fb753e7425e4ac7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/historical_anchor.py",
+      "bytes": 2892,
+      "sha256": "6a5d154481561dbf22709f5fbcf7972010d8fd3f19ded01db95ee983e965ca19"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/evaluate_contact_zone.py",
+      "bytes": 26090,
+      "sha256": "16d53f7f7b85d767a00597c61e4a94b38576a522d1fe6b26f0ba6a09672e8573"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/fine_data.py",
+      "bytes": 16881,
+      "sha256": "39d3100ec236d804513725b80da56a26e12aae498db0359acbd021e689d4a503"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/zone_features.py",
+      "bytes": 15740,
+      "sha256": "cda9625b993cd5d6024dee766f45f42cdb7221058b5b8de67fc8126a7b4fa115"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_context/PROTOCOL.md",
+      "bytes": 8153,
+      "sha256": "06212b3f6ea1dfd27dce64aea5dec514d3a6783b9c17090123eb58d6c44264ae"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_context/evaluate_context.py",
+      "bytes": 19134,
+      "sha256": "c8a7075a71a65d6dc27d77e0310588b6ebd9da251897761672c91ee1e0dd2f57"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_context/test_evaluate_context.py",
+      "bytes": 3191,
+      "sha256": "d051575b4fe41435cae7d9af972b2f2144b31c67fa3776144213b331e7fa048e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/evaluate_reserve.py",
+      "bytes": 39305,
+      "sha256": "56bd04c985af4fae85e639cc3d0cf5822cfd81401089d22221e5b0c7f5aec76b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/reserve_data.py",
+      "bytes": 16132,
+      "sha256": "ebc68c6b1c587be567f01c69a7696f59c4951ce2055ade596ef923b1a50b5415"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/reserve_features.py",
+      "bytes": 13947,
+      "sha256": "3b29a7488492b5666d5d287e44d9b98df721d9990e82a7201125ecc7d499a825"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/data.py",
+      "bytes": 5721,
+      "sha256": "67d6fb6ea453e45ec96d7b34e27b5c10e81acc7f12b584a62f00260467576bc9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/evaluate.py",
+      "bytes": 28138,
+      "sha256": "9b719e74512e671d60c3a88a7c4e64a46a77ff1332e42250bf1a64557d2e7dca"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/evaluate_portable.py",
+      "bytes": 27203,
+      "sha256": "30135c14cd0b539c140b20faab4f0ecd3117df1c188fe5e34cb64ce9e7757026"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/portable_features.py",
+      "bytes": 23215,
+      "sha256": "e597da3fba13b689f686e53a5e9dc8582a05b6f33d5a9dab77b8acae01732fb1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/mechanics_data.py",
+      "bytes": 22841,
+      "sha256": "df8cb47751afa1ec7b538171343c71a8fc254dfda4543ddbd4f3dea2b6692ad7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/mechanics_features.py",
+      "bytes": 10995,
+      "sha256": "0601bd6a728b0e77c92801abf4576e7405d2c28bafd956d05dea7a48cefe4f98"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_transition.py",
+      "bytes": 25321,
+      "sha256": "effcaca8c507940139ab4b717aa41afe52241875af00c97a956d3c3431b19f84"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/shuttle_contact_inputs/shuttle_contact_zones.parquet",
+      "bytes": 325302,
+      "sha256": "c83379dc51ffd8f6eee2a044a909ec995e38494bc08bacf574471ba3d23fdaa8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/shuttle_contact_inputs/source_hashes.csv",
+      "bytes": 36062,
+      "sha256": "3304aca75c97275d92e3d46e1caa3b40ebd5dc1a3331a5b6851d9574195b69be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/shuttle_mechanics.parquet",
+      "bytes": 154263,
+      "sha256": "15f3d8539fc6656a6cd512488326c5dbc8905ee5f48a28fa6f9e10f3cc07e06e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/shuttle_source_hashes.csv",
+      "bytes": 38079,
+      "sha256": "ad0b0d6822e1781d8867650dd90d3bec950247d5a25860936e015250c5f7f082"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/mechanics_provenance.json",
+      "bytes": 2793,
+      "sha256": "845f5fd7984190cd88c8e5e2c24f4b672fbd395027514612fb88342ae624ca89"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/selection_frozen.json",
+      "bytes": 137680,
+      "sha256": "956599ae187dab8b2c53ffd695b47890ce78b8a8cd088064da0201601c823fc3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/selection_frozen.json",
+      "bytes": 305522,
+      "sha256": "9ea5ff2b7f6f8d4fdd2928d88e250d82c0802d90d3dd346fd8ed7c647edb61c8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/selection_frozen.json",
+      "bytes": 2803,
+      "sha256": "86aa2324d374f90f8ccd5e2c554b8408f8420929d0d8114390a3864ede5cbe86"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/RUN.json",
+      "bytes": 11284,
+      "sha256": "cde6d094cfb74cc04bc7094c3f2203fd9e8342b071ef58aea55ec2a5e022f80d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/predictions.parquet",
+      "bytes": 942836,
+      "sha256": "e79ccad95234d545a7514d022e098509ae19604a680aec92032842430bba4b1f"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "calibration.csv",
+      "bytes": 13222,
+      "sha256": "fe9c3ae53efe47119a9f3f9bae5f6a55029cbae39b5be3b4e4e04856bdc3fd20"
+    },
+    {
+      "path": "calibration_bins.csv",
+      "bytes": 59847,
+      "sha256": "12788bba8d94dfe939114b0d8408570da537f6ead8956baae4ce7a3f2a67bd0e"
+    },
+    {
+      "path": "coefficients.json",
+      "bytes": 631637,
+      "sha256": "578b75ef323de28d55322e3b17037212a8b5af8184a4111f615e8520a05fc5ae"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 2566,
+      "sha256": "4d07895f4704b927021d9253c0a7f710328864084ba4aaad0cfb29fa9d5c72c8"
+    },
+    {
+      "path": "dose_dashboard.csv",
+      "bytes": 5552,
+      "sha256": "f17199b6966148fd0939840e1e6d9d4dbab7dab9fc00ada9b017abd6f6d3044b"
+    },
+    {
+      "path": "dose_support.csv",
+      "bytes": 1453,
+      "sha256": "fe5ff0bdd5ce2f959e35a1e5df4237e6f8ab2067732b3a2ff1eafefd26d73464"
+    },
+    {
+      "path": "interaction.csv",
+      "bytes": 2593,
+      "sha256": "40783f2e37b653187f98d5df98aa541d89c9a709b1d661a856d6c2bbcfe97059"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 4196,
+      "sha256": "3c34e2823fc5aeb49fdf32cd9c2592a1ef5cbbff217ea5c7ef438f8f7c73bc83"
+    },
+    {
+      "path": "paired_intervals.csv",
+      "bytes": 29686,
+      "sha256": "dd021b3762e70bacc72cc163118917378efab991ec5bf469c3c9b86b45589c82"
+    },
+    {
+      "path": "paired_matches.csv",
+      "bytes": 234914,
+      "sha256": "28210ae103d101cca32a3f584f5dc0c62d5f9e148fae6055744f266fe3809dc8"
+    },
+    {
+      "path": "per_class.csv",
+      "bytes": 12397,
+      "sha256": "bc166e1453e84a60b31f4ea5e1238a8ffd0f2b815e163d4b20de45785a5136ed"
+    },
+    {
+      "path": "per_match_metrics.csv",
+      "bytes": 46300,
+      "sha256": "d5c6f3356c3a38e52a11adc7fbab651c0604df3cb7ed64c2ec2212610312a877"
+    },
+    {
+      "path": "predictions.parquet",
+      "bytes": 4762418,
+      "sha256": "34380de38609453e08b535281db110d790f702f250e55fd27069d56de2f73626"
+    },
+    {
+      "path": "training_folds.csv",
+      "bytes": 1556,
+      "sha256": "5463c7580b5d1f70cf7c55985b16412f340d29093a43736b77a3a38cd39d60c7"
+    }
+  ],
+  "limitations": [
+    "The reused splits cannot confirm adoption or causal effects.",
+    "The R5 contextual covariates are from the Shuttle adaptation. The archived R5 refit is an extra test-only reference, distinct from the factorized tactics arm.",
+    "Measured work uses calibrated contact-to-contact displacement and a fixed work proxy. The broadcast gaps do not identify physiological rest, and the work proxy does not measure metabolism.",
+    "The original Shuttle 16-zone anchor and complete R5 contextual fields are unavailable for BFMD."
+  ]
+}
