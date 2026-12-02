@@ -206,3 +206,14 @@ Wang의 실험 본문은24명, 피로표는24명, 수행표는25명/100행이다
 5차에서는 현재 타구자가 점프·슬라이스·짧은 스윙·네트 공격 중 어떤 동작을 했는지, 상대의 직전 타구가 어떤 구종으로 어디까지 얼마나 빨리 왔는지를 기록했다. 이 정보를 결합한 후보를 선택 대진에서 고정한 뒤, 앞선 실험에서 점수를 한 번도 구하지 않은 24대진 4,457타에서 확인했다. 구종과 접촉 구획을 쓴 기준의 로그손실 0.43240이 0.40298로 **6.80%** 줄었다. 24대진 중 23대진에서 후보의 손실이 더 낮았다. Brier 점수는 0.21789에서 0.20355로 줄었다. 이 모형에는 누적 운동 부하나 회복 상태가 들어가지 않는다. [후보 10개의 관측 시점과 기전](code/experiments/stroke_mechanics/PROTOCOL.md) · [새 대진 결과](results/runs/20261202-stroke-mechanics-comparison/confirmation/metrics.csv) · [대진별 차이](results/runs/20261202-stroke-mechanics-comparison/confirmation/paired_dyads.csv)
 
 같은 새 대진에서 기록 여부만 반영한 대조의 손실은 0.41996, 세부 동작과 직전 비행의 범주까지 반영한 대조는 0.40973이었다. 후보에서 마지막 일곱 상호작용을 뺀 모형은 0.40389였다. 이들 상호작용으로 생긴 추가 감소 0.00091은 사전 기준에 미달했다. 과거 Shuttle 15경기 6,304타에서 그 자료가 기록한 동작에 맞춰 계수를 다시 적합하면 16구획 F0의 로그손실은 0.39440에서 0.38492로 2.40% 줄었다. Shuttle에는 일부 동작 표지가 없어 FineBadminton의 전체 계수를 검증할 수 없다. [확인구간과 기전별 대조](results/runs/20261202-stroke-mechanics-comparison/confirmation/paired_intervals.csv) · [Shuttle 원래 F0와의 비교](results/runs/20261202-stroke-mechanics-shuttle/metrics.csv) · [실행 기록](results/runs/20261202-stroke-mechanics-comparison/RUN.json)
+
+### 실제 랠리가 모형의 체력 예산을 넘긴 경우
+
+학습 자료의 중앙값으로 두 선수의 예산을 정하고 과거 시험 15경기의 실제 타구 순서에 기존 규칙을 적용했다. 비교 조건 중 가장 작은 25분위 예산으로도 네 번째 타구를 시작할 수 있었던 랠리를 대상으로 삼았다. 중간에 한쪽 예산만 먼저 바닥난 경우에도 그 선수가 실제로 랠리를 이긴 비율은 M0에서 135/277, M3에서 143/300이었다. 조기 종료로 잘린 랠리에서는 이후 실제로 타구가 중앙값 6번 더 오갔다.
+
+| 모형 | 양쪽의 시작 예산 | 예산이 실제 종료를 앞당긴 랠리 | 경기 단위 95% 구간 |
+|---|---:|---:|---:|
+| M0_v2 | 348.26 J/kg | 402/816 (49.3%) | 45.9–52.4% |
+| M3_v2 | 353.97 J/kg | 403/813 (49.6%) | 46.5–52.7% |
+
+원래 순서에 따라 타구에서 실제 득실이 먼저 정해지면 이를 우선하고, 계속된 타구에서 이동 비용을 낸 뒤 처음 0에 닿은 시점만 셌다. 25분위 예산으로는 약 77~78%, 90분위 예산으로는 약 10~11%의 랠리가 일찍 끝났다. 이는 정해 놓은 예산이 실제 경기 경로와 얼마나 자주 충돌하는지를 나타낸다. [재생 기준과 출처](code/experiments/budget_replay/PROTOCOL.md) · [두 비용 모형의 전체 결과](results/runs/20261202-fixed-budget-replay/summary.csv) · [랠리별 최초 소진 시점과 실제 승자](results/runs/20261202-fixed-budget-replay/rallies.parquet) · [1~5차의 예측 변화 그림](results/runs/20261202-tactical-comparison-figures/round_comparison.png)

@@ -10,7 +10,8 @@ class RallyEndExperimentTests(unittest.TestCase):
     def test_experiment_suites(self):
         relative = Path("15_fatigue_natural_transition/code/experiments")
         root = next(path for path in Path(__file__).resolve().parents if (path / relative).is_dir())
-        for folder in ("movement_end", "portable_end", "contact_zone", "contact_offset", "stroke_mechanics"):
+        for folder in ("movement_end", "portable_end", "contact_zone", "contact_offset",
+                       "stroke_mechanics", "budget_replay", "fatigue_reserve"):
             with self.subTest(experiment=folder):
                 result = subprocess.run(
                     [sys.executable, "-m", "unittest", "discover", "-v"],
