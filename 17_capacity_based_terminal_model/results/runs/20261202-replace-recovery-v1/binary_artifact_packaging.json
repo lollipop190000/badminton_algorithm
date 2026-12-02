@@ -1,19 +1,6 @@
 {
   "lossless": true,
-  "newly_split": [
-    {
-      "filename": "combined_4x9_value_role0.npz",
-      "bytes": 29564083,
-      "sha256": "1025343c8074b5322f1a2935cd498d3855fefa95658264a93eb247c7a3469de9",
-      "parts": 4
-    },
-    {
-      "filename": "combined_4x9_value_role1.npz",
-      "bytes": 33144974,
-      "sha256": "d16e86e924a5d21a25443db073ce387608a072a2641d652cd06f4c14c52b8117",
-      "parts": 4
-    }
-  ],
+  "newly_split": [],
   "part_bytes": 8388608,
   "reconstruct_command": "python run.py capacity-terminal --run-id 20261202-replace-recovery-v1 --stage unpack"
 }
