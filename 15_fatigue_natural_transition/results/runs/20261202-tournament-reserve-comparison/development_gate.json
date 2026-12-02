@@ -1,0 +1,72 @@
+{
+  "met": false,
+  "absolute_and_relative": [
+    {
+      "cohort": "validation",
+      "model": "paired_tournament_reserve",
+      "reference": "B_schedule",
+      "metric": "nll",
+      "delta": 7.018566419998315e-05,
+      "ci_low": -9.851738580487383e-05,
+      "ci_high": 0.00020598731712537693,
+      "upper_quantile": 0.975,
+      "strokes": 9003,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 20261202,
+      "sign_p_one_sided": 0.96484375,
+      "sign_flip_p_one_sided": 0.7890625,
+      "sign_flip_assignments": 256,
+      "tournaments": 8,
+      "tournament_wins": 2,
+      "tournament_ties": 0,
+      "tournament_mean_delta": 6.868051075767725e-05,
+      "matches": 13,
+      "cluster": "tournament_edition",
+      "reference_nll": 0.32171858314068996,
+      "relative_gain": -0.00021815856427942314,
+      "relative_minimum": 0.02,
+      "absolute_minimum": 0.001,
+      "met": false
+    },
+    {
+      "cohort": "validation",
+      "model": "paired_tournament_reserve",
+      "reference": "B0",
+      "metric": "nll",
+      "delta": 0.0006135016742463548,
+      "ci_low": 1.5744822785472587e-05,
+      "ci_high": 0.001385402383062334,
+      "upper_quantile": 0.975,
+      "strokes": 9003,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 20261202,
+      "sign_p_one_sided": 0.96484375,
+      "sign_flip_p_one_sided": 0.95703125,
+      "sign_flip_assignments": 256,
+      "tournaments": 8,
+      "tournament_wins": 2,
+      "tournament_ties": 0,
+      "tournament_mean_delta": 0.000894918870470758,
+      "matches": 13,
+      "cluster": "tournament_edition",
+      "reference_nll": 0.32117526713064354,
+      "relative_gain": -0.001910177205509422,
+      "relative_minimum": 0.02,
+      "absolute_minimum": 0.001,
+      "met": false
+    }
+  ],
+  "observed_history_support": {
+    "met": true,
+    "n_matches": 13,
+    "n_distinct_tournaments": 8,
+    "n_matches_measured_prior_minutes": 13,
+    "n_matches_with_abs_role_excess_above_0_01": 11,
+    "tournaments_with_measured_asymmetry": 8,
+    "support_without_coefficient_met": true,
+    "estimated_coefficients_per_training_sd": {
+      "actor_history": 0.0,
+      "receiver_history": 0.029727908637179983
+    }
+  }
+}
