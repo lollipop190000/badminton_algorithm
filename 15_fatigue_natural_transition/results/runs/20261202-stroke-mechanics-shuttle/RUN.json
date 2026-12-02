@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-stroke-mechanics-shuttle",
+  "status": "completed",
+  "code_commit": "83ee2667bea514411e81f8bfae489b28a7d1c239",
+  "command": "python 15_fatigue_natural_transition/code/experiments/stroke_mechanics/shuttle_mechanics.py --selection 15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/selection_frozen.json --sha256 9ea5ff2b7f6f8d4fdd2928d88e250d82c0802d90d3dd346fd8ed7c647edb61c8 --output 15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle",
+  "seed": 20261202,
+  "split": "Original 62 training and 15 previously analyzed test matches.",
+  "environment": {
+    "python": "3.13.5",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.16.3",
+      "pyarrow": "26.0.1"
+    }
+  },
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/PROTOCOL.md",
+    "bytes": 18730,
+    "sha256": "568c54676647a28addcc0e3796d62f38e9390e2b674ab1c6a1893365393e57f3"
+  },
+  "selected": "integrated_exchange",
+  "selection_sha256": "9ea5ff2b7f6f8d4fdd2928d88e250d82c0802d90d3dd346fd8ed7c647edb61c8",
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/shuttle_contact_inputs/shuttle_contact_zones.parquet",
+      "bytes": 325302,
+      "sha256": "c83379dc51ffd8f6eee2a044a909ec995e38494bc08bacf574471ba3d23fdaa8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/shuttle_contact_inputs/source_hashes.csv",
+      "bytes": 36062,
+      "sha256": "3304aca75c97275d92e3d46e1caa3b40ebd5dc1a3331a5b6851d9574195b69be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/shuttle_mechanics.parquet",
+      "bytes": 154263,
+      "sha256": "15f3d8539fc6656a6cd512488326c5dbc8905ee5f48a28fa6f9e10f3cc07e06e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/shuttle_source_hashes.csv",
+      "bytes": 38079,
+      "sha256": "ad0b0d6822e1781d8867650dd90d3bec950247d5a25860936e015250c5f7f082"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/mechanics_provenance.json",
+      "bytes": 2793,
+      "sha256": "845f5fd7984190cd88c8e5e2c24f4b672fbd395027514612fb88342ae624ca89"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/selection_frozen.json",
+      "bytes": 2803,
+      "sha256": "86aa2324d374f90f8ccd5e2c554b8408f8420929d0d8114390a3864ede5cbe86"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/selection_frozen.json",
+      "bytes": 305522,
+      "sha256": "9ea5ff2b7f6f8d4fdd2928d88e250d82c0802d90d3dd346fd8ed7c647edb61c8"
+    }
+  ],
+  "source": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/evaluate_offset.py",
+      "bytes": 30457,
+      "sha256": "0a513013a416f9fd752f072680af174980c0c3a7d99a9cb50fb753e7425e4ac7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/offset_features.py",
+      "bytes": 14828,
+      "sha256": "a5e6f24bfe6156c240f1833ee9ca45913c8b47ba8df47b59e889c6cd9981cc94"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/PROTOCOL.md",
+      "bytes": 19631,
+      "sha256": "661b3fd660592fd4aa29e5b914708ff1ce327d38d3163eadc826f15c5ea25f32"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/build_fine_cohort.py",
+      "bytes": 7328,
+      "sha256": "db0db195e470a2c025ecf68465f4d6cd902da011133e72c4327742172e268887"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/evaluate_contact_zone.py",
+      "bytes": 26090,
+      "sha256": "16d53f7f7b85d767a00597c61e4a94b38576a522d1fe6b26f0ba6a09672e8573"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/fetch_finebadminton.py",
+      "bytes": 5865,
+      "sha256": "1a2998293cc173d858e708bc7e8f06adac330dd7c67fe294b734ee18f5615989"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/fine_data.py",
+      "bytes": 16881,
+      "sha256": "39d3100ec236d804513725b80da56a26e12aae498db0359acbd021e689d4a503"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/finebadminton_aliases.json",
+      "bytes": 1051,
+      "sha256": "75e323c296f0b14a17d966ed2d6ce847cbbafad8efe3256be29dbaddd45804f3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/finebadminton_cohort.csv",
+      "bytes": 29712,
+      "sha256": "4add08e5937813c97180709f7f186e7339c3d0d61617b091ded2017029a5a121"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/shuttle_contacts.py",
+      "bytes": 5347,
+      "sha256": "525c6219f652921d7b7ede0e4905e4ec92a22999d116368253d558f5f053ca52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/zone_features.py",
+      "bytes": 15740,
+      "sha256": "cda9625b993cd5d6024dee766f45f42cdb7221058b5b8de67fc8126a7b4fa115"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/data.py",
+      "bytes": 5721,
+      "sha256": "67d6fb6ea453e45ec96d7b34e27b5c10e81acc7f12b584a62f00260467576bc9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/evaluate.py",
+      "bytes": 28138,
+      "sha256": "9b719e74512e671d60c3a88a7c4e64a46a77ff1332e42250bf1a64557d2e7dca"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/evaluate_portable.py",
+      "bytes": 27203,
+      "sha256": "30135c14cd0b539c140b20faab4f0ecd3117df1c188fe5e34cb64ce9e7757026"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/PROTOCOL.md",
+      "bytes": 18730,
+      "sha256": "568c54676647a28addcc0e3796d62f38e9390e2b674ab1c6a1893365393e57f3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/evaluate_mechanics.py",
+      "bytes": 25220,
+      "sha256": "c50af5977fd093aec93ca802800d9499c657ceddffc7db698fdc2271cb3a5784"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/mechanics_data.py",
+      "bytes": 22841,
+      "sha256": "df8cb47751afa1ec7b538171343c71a8fc254dfda4543ddbd4f3dea2b6692ad7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/mechanics_features.py",
+      "bytes": 10995,
+      "sha256": "0601bd6a728b0e77c92801abf4576e7405d2c28bafd956d05dea7a48cefe4f98"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/shuttle_mechanics.py",
+      "bytes": 6674,
+      "sha256": "96020818f3fa9aca82cd8c52f02a19a9cadb21694d92b9ba4f6dd75e4931064c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/test_evaluate_mechanics.py",
+      "bytes": 1705,
+      "sha256": "a7af8189a8c2df5ffe743a637daa852687a47ca6b6d2fd2841349f5f4b6a5e71"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/test_mechanics_data.py",
+      "bytes": 5983,
+      "sha256": "d0faf775d285daadd40669e47825d7784303e9436b520b8d9a9b0890da467ae5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/test_mechanics_features.py",
+      "bytes": 4409,
+      "sha256": "fc7dce371c5375ce9869a0372d2f5d3597e0e7a499f57cdb3055ea2389543634"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/historical_anchor.py",
+      "bytes": 2892,
+      "sha256": "6a5d154481561dbf22709f5fbcf7972010d8fd3f19ded01db95ee983e965ca19"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/src/natural_transition.py",
+      "bytes": 25321,
+      "sha256": "effcaca8c507940139ab4b717aa41afe52241875af00c97a956d3c3431b19f84"
+    }
+  ],
+  "training_anchor_reconstruction_max_error": 4.4469061766250206e-10,
+  "outputs": [
+    {
+      "path": "coverage.csv",
+      "bytes": 416,
+      "sha256": "facd4863f835ad594a376c6e4e948e8e075fd691ea19972c2d602d76d04c0033"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 786,
+      "sha256": "c33d724104e8743d65dc50ca2b30741fd14d53bcb40a06eb2e0aa14a45cec8b2"
+    },
+    {
+      "path": "paired_intervals.csv",
+      "bytes": 2002,
+      "sha256": "63249227375b33e99080d63a2314e9d6b944352db6c7efc8ad70b03a9c5a15cd"
+    },
+    {
+      "path": "paired_matches.csv",
+      "bytes": 21803,
+      "sha256": "766dea7ea1f061d5bd1f47b474986066453dae59564780a5429316e87384d7ca"
+    },
+    {
+      "path": "per_class.csv",
+      "bytes": 2256,
+      "sha256": "e07eb5c6a01e7eb99dc2100191fe1f6ea27e2028774243af8773323952f1e71f"
+    },
+    {
+      "path": "per_match.csv",
+      "bytes": 8263,
+      "sha256": "f7c658a8adfd22c5d8b71ca9dee704e993b1eadd2707873fdcc1ed9335873b08"
+    },
+    {
+      "path": "predictions.parquet",
+      "bytes": 942836,
+      "sha256": "e79ccad95234d545a7514d022e098509ae19604a680aec92032842430bba4b1f"
+    },
+    {
+      "path": "refit_coefficients.json",
+      "bytes": 16005,
+      "sha256": "80b9d7e877429e93b1d0cc2703d473111baeb6b776513c0fb3e7a40370a06d16"
+    },
+    {
+      "path": "training_folds.csv",
+      "bytes": 1556,
+      "sha256": "5f205c345fa711267f61edad809ac977b2e0b114529bd30841b019525073c037"
+    }
+  ],
+  "metrics": "metrics.csv and paired_intervals.csv",
+  "limitations": [
+    "This historic test is descriptive. The fresh Fine dyads decide adoption.",
+    "Missing Shuttle swing or flight descriptors indicate no matching source annotation. Jump, slice, and unrecorded flight details cannot be validated on Shuttle.",
+    "The correction is fitted on the 62 original matches, using the Shuttle-native annotation vocabulary and exactly the archived 16-zone F0 at test time. The complete Fine correction is unobservable on these matches.",
+    "Neither source measures physiological fatigue or the real effect of a policy."
+  ]
+}
