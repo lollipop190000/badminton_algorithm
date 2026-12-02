@@ -41,6 +41,10 @@ def run(out):
         for start in range(0,4096,512):
             q=np.load(array_path(out,label+f'_actions_{start:04d}.npz'))['action_value'];error=max(error,float(np.max(abs(q.max(1)-v0[start:start+512]))));policy_ok &= np.array_equal(q.argmax(1),policy['policy'][start:start+512])
         check(label+'_action_value_consistency',error<2e-8,error);check(label+'_argmax_policy',policy_ok)
+    raw=json.loads((out/'raw_field_audit_completed.json').read_text())
+    check('public_raw_all_frames_matched',raw['rows_matched']==63410)
+    ex=pd.read_parquet(out/'coordinate_terminal_extension.parquet')
+    check('coordinate_proxy_all_failure_candidates',len(ex)==1825 and ex.coordinate_B_req.notna().all())
     coverage=pd.read_csv(out/'figure_coverage.csv');check('44_required_panels',set(coverage.required_panel)==set(range(1,45)))
     for number in range(1,12):
         for suffix in ['png','pdf']:check(f'figure_{number:02d}_{suffix}',(out/f'figures/figure_{number:02d}.{suffix}').is_file())
@@ -48,6 +52,15 @@ def run(out):
     for filename in ['continuous_grid_mc.csv','finest_continuous_grid_mc.csv']:
         if (out/filename).exists():
             m=pd.read_csv(out/filename);check(filename+'_grid_MC_pass',m.grid_MC_pass.all());check(filename+'_no_censor',m.censored.eq(0).all())
+    import hashlib
+    for manifest in sorted(out.glob('*.npz.parts.json')):
+        spec=json.loads(manifest.read_text());whole=hashlib.sha256()
+        for part in spec['parts']:
+            source=out/part['path']
+            check('binary_part_'+part['path'],digest(source)==part['sha256'])
+            with source.open('rb') as stream:
+                for block in iter(lambda:stream.read(4*1024*1024),b''):whole.update(block)
+        check('binary_reconstruction_'+spec['filename'],whole.hexdigest()==spec['sha256'])
     run=json.loads((out/'RUN.json').read_text())
     for row in run['outputs']:check('output_sha_'+row['path'],digest(out/row['path'])==row['sha256'])
     source=json.loads((out/'executed_code_snapshot.json').read_text())

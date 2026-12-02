@@ -3,14 +3,14 @@ from dataclasses import asdict
 import gc,json,time
 import numpy as np
 import pandas as pd
-from numba import set_num_threads
+from numba import set_num_threads,config as numba_config
 from . import TOPIC,ENERGY,write_json
 from .fitting import load
 from .model import Parameters
-from .numerics import gridpoints,transition_cache,solve,save_solution,load_solution,starts,queries
+from .numerics import gridpoints,transition_cache,solve,save_solution,load_solution,starts,queries,warm_value
 
 def run(out):
-    set_num_threads(6);f,k,d,dest,base=load(out);fr=json.loads((out/'C_selection_frozen.json').read_text());p=Parameters(**fr['choices']['long_short']['parameters'])
+    set_num_threads(min(6,numba_config.NUMBA_NUM_THREADS));f,k,d,dest,base=load(out);fr=json.loads((out/'C_selection_frozen.json').read_text());p=Parameters(**fr['choices']['long_short']['parameters'])
     cfg=json.loads((TOPIC/'code/configs/capacity_terminal.json').read_text());sc=pd.read_csv(ENERGY/'shot_costs.csv').set_index('s').C_shot_J_per_kg.reindex(k['shots']).to_numpy();initial=starts(f,p)
     write_json(out/'numerical_refinement_protocol.json',dict(reason='4x9 vs3x7 mean absolute start-value difference0.0011389; refine without changing tolerance or capacity selection',
       tol=cfg['bellman_tolerance'],value_tolerance=cfg['grid_value_tolerance'],specs=['adaptive_3x7','combined_5x11','combined_3x5_d1','combined_3x5_d5','combined_3x5_d9'],uses_test_for_parameter_selection=False))
@@ -26,7 +26,9 @@ def run(out):
                 sg=np.sort(np.r_[sg,(sg[top]+sg[top+1])/2]);del bv,bq
             else:eg,sg=gridpoints(f,p,d['loads'],ne,ns,kind)
             tr=transition_cache(d['loads'],float(d['sigma']),p,eg,sg,sc,nd)
-            v,q,diag=solve(k,dest,tr,2,out,label,cfg['bellman_tolerance']);save_solution(out,label,v,q,eg,sg,diag,p,nd);del tr;gc.collect()
+            warm=warm_value(out,'combined_4x9' if ne>3 else 'combined_3x5',p,eg,sg)
+            v,q,diag=solve(k,dest,tr,2,out,label,cfg['bellman_tolerance'],initial=warm);del warm
+            save_solution(out,label,v,q,eg,sg,diag,p,nd);del tr;gc.collect()
         vals,acts,qs=queries(v,q,initial,p,eg,sg)
         pd.DataFrame(dict(row=[r['index'] for r in initial],value=vals,action=acts)).to_csv(out/(label+'_start_values.csv'),index=False)
         rows.append(dict(grid=label,kind=kind,ne=len(eg),ns=len(sg),donors=nd,states=2*4096*(len(eg)*len(sg))**2,value=vals.mean(),residual=diag['residual'],seconds=diag['seconds'],iterations=diag['iterations'],peak_RSS_MiB=diag['peak_RSS_MiB']))

@@ -36,4 +36,27 @@ def run(out):
     f[f['class'].eq('U')&f.B_req.isna()].assign(detailed_reason=lambda g:np.where(g.action.lt(0),'unsupported_service_action','destination_zone_missing_or_invalid')).groupby('detailed_reason').size().rename('n').reset_index().to_csv(out/'failure_exclusion_detail.csv',index=False)
     write_json(out/'supplement_completed.json',dict(no_refitting=True,ambiguity_inclusion=3,legacy_donors=3,bfmd_unknown_shots=8))
 
-if __name__=='__main__':run(TOPIC/'results/runs/20261202-replace-v1')
+
+def coordinate_extension(out):
+    """Coordinate proxies for invalid zone keys, outside the primary frozen fit."""
+    if (out/'coordinate_terminal_extension.parquet').exists():return
+    f,k,d,dest,base=load(out);train=f[f.split.eq('train')&f.interval_valid]
+    by_shot=train.groupby('shot_type_standardized').dt.mean()
+    dt=f.dt_req.fillna(f.shot_type_standardized.map(by_shot))
+    distance=np.maximum(0,f.landing_distance_m.to_numpy()-.5)
+    L,B=transfer(distance,dt.to_numpy(),np.repeat('receiver',len(f)),f.shot_type_standardized)
+    use=f['class'].eq('U');fr=json.loads((out/'C_selection_frozen.json').read_text())
+    p=Parameters(**fr['choices']['long_short']['parameters']);E,S,m,ar=replay(f,p)
+    h=f.hitter.eq('B').to_numpy(int);sr=S[np.arange(len(f)),1-h]
+    q=f.loc[use,['match_id','set_id','rally_id','stroke_no','split','valid','state','next_zone','shot_type_standardized','B_req','landing_distance_m']].copy()
+    q['coordinate_B_req']=B[use];q['coordinate_L_req']=L[use];q['estimated_dt']=dt[use]
+    q['time_backoff']=np.where(f.loc[use,'dt_req'].notna(),'existing_z3_shot_zone_time','train_shot_mean')
+    q['pattern_available']=q.B_req.notna();q['service_extrapolation']=q.shot_type_standardized.str.contains('service')
+    q['valid_zone']=q.next_zone.between(1,16);q['available_receiver_S']=sr[use];q['coordinate_margin']=sr[use]-B[use]
+    q['scope']='terminal coordinate proxy; prior common-pattern resource path; not refit; invalid-zone/service extrapolation flagged'
+    q.to_parquet(out/'coordinate_terminal_extension.parquet',index=False,compression='zstd')
+    write_json(out/'coordinate_extension_summary.json',dict(n=len(q),coordinate_estimated=int(q.coordinate_B_req.notna().sum()),additional_beyond_pattern=int((~q.pattern_available&q.coordinate_B_req.notna()).sum()),service_extrapolations=int(q.service_extrapolation.sum()),invalid_zone=int((~q.valid_zone).sum()),primary_fit_changed=False))
+
+
+if __name__=='__main__':
+    out=TOPIC/'results/runs/20261202-replace-v1';run(out);coordinate_extension(out)

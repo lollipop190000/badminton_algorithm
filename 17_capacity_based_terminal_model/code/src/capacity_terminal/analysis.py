@@ -3,7 +3,7 @@ from dataclasses import asdict,replace
 import json,gc,time
 import numpy as np
 import pandas as pd
-from numba import njit,set_num_threads
+from numba import njit,set_num_threads,config as numba_config
 from . import TOPIC,ENERGY,RALLY,write_json
 from .model import Parameters,DemandCDF,ceiling,replay
 from .fitting import load
@@ -105,7 +105,7 @@ def sim(event,K,dest,support,pi,loads,cdf,loggrid,q,eg,sg,Aq,heuristics,initial,
     return wins,length,kind
 
 def run(out):
-    set_num_threads(6);cfg=json.loads((TOPIC/'code/configs/capacity_terminal.json').read_text());f,k,d,dest,base=load(out)
+    set_num_threads(min(6,numba_config.NUMBA_NUM_THREADS));cfg=json.loads((TOPIC/'code/configs/capacity_terminal.json').read_text());f,k,d,dest,base=load(out)
     ch=json.loads((out/'C_selection_frozen.json').read_text());p=Parameters(**ch['choices']['long_short']['parameters'])
     sc=pd.read_csv(ENERGY/'shot_costs.csv').set_index('s').C_shot_J_per_kg.reindex(k['shots']).to_numpy()
     av,aq,adiag=stationary_A(k);np.savez_compressed(out/'stationary_A.npz',value=av,action_value=aq,**adiag)

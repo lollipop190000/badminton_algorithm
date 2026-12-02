@@ -38,6 +38,8 @@ def main():
         if not (out/'raw_field_audit_completed.json').exists():run(out)
         from src.capacity_terminal.supplement import run
         if not (out/'supplement_completed.json').exists():run(out)
+        from src.capacity_terminal.supplement import coordinate_extension
+        coordinate_extension(out)
         from src.capacity_terminal.artifacts import package
         package(out)
         from src.capacity_terminal.reporting import run

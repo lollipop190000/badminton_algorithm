@@ -17,10 +17,19 @@ def md(f):
         return str(x).replace('|','/')
     return '| '+' | '.join(f.columns)+' |\n| '+' | '.join(['---']*len(f.columns))+' |\n'+'\n'.join('| '+' | '.join(val(v) for v in row)+' |' for row in f.itertuples(index=False,name=None))+'\n'
 
+
+def grid_table(out):
+    g=pd.read_csv(out/'grid_convergence.csv')
+    if (out/'numerical_refinement.csv').exists():
+        extra=pd.read_csv(out/'numerical_refinement.csv')
+        g=pd.concat([g,extra],ignore_index=True,sort=False)
+    return g
+
+
 def figure_panels(out):
     f=pd.read_parquet(out/'estimated_stroke_demands.parquet');tr=pd.read_parquet(out/'resource_trajectories.parquet')
     timing=pd.read_csv(out/'failure_timing_metrics.csv');byr=pd.read_parquet(out/'failure_timing_by_rally.parquet')
-    cm=pd.read_csv(out/'classification_metrics.csv');pm=pd.read_csv(out/'predictive_metrics.csv');gc=pd.read_csv(out/'grid_convergence.csv')
+    cm=pd.read_csv(out/'classification_metrics.csv');pm=pd.read_csv(out/'predictive_metrics.csv');gc=grid_table(out)
     cal=pd.read_csv(out/'calibration.csv');don=pd.read_csv(out/'donor_contexts.csv');mask=pd.read_csv(out/'masked_endpoint_metrics.csv')
     bf=pd.read_parquet(out/'bfmd_transfer_comparison.parquet');pred=pd.read_parquet(out/'predictions.parquet')
     cross=pd.read_csv(out/'policy_cross_evaluation.csv');mc=pd.read_csv(out/'continuous_grid_mc.csv');bu=pd.read_csv(out/'representative_buildup.csv')
@@ -48,9 +57,9 @@ def figure_panels(out):
         ax.bar(np.arange(len(y)),y);ax.set_xticks(np.arange(len(x)),[str(s).replace('C_replace_','').replace('combined_','') for s in x],rotation=35,ha='right',fontsize=7)
     def panel(n,ax):
         if n==1:
-            v=pd.read_csv(out/'data_availability.csv');v=v[v.event.isin(['C','U'])&v.field.isin(['table_B_R','donor_B_mean','landing_distance_m','dt'])];q=v.pivot(index='field',columns='event',values='fraction');q.plot.bar(ax=ax,rot=30);ax.set_ylim(0,1.05)
+            v=pd.read_csv(out/'raw_field_availability.csv');v=v[v.event.isin(['C','U'])&v.field.isin(['landing_x','hit_x','hit_height','opponent_location_x'])];q=v.pivot(index='field',columns='event',values='fraction');q.plot.bar(ax=ax,rot=30);ax.set_ylim(0,1.05)
         elif n==2:
-            u=f[f['class'].eq('U')];bar(ax,['estimated','unavailable'],[u.B_req.notna().sum(),u.B_req.isna().sum()])
+            u=f[f['class'].eq('U')];ex=pd.read_parquet(out/'coordinate_terminal_extension.parquet');bar(ax,['pattern','coordinate proxy','pattern unavailable'],[u.B_req.notna().sum(),ex.coordinate_B_req.notna().sum(),u.B_req.isna().sum()])
         elif n==3:
             u=f[f['class'].eq('U')];ax.scatter(u.table_B_R,u.donor_B_mean,s=5,alpha=.25);ax.set_xlabel('Table B (equivalent m)');ax.set_ylabel('Train conditional donor mean')
         elif n==4:
@@ -115,12 +124,12 @@ def figure_panels(out):
         elif n==34:
             ax.plot(gc.states/1e6,gc.seconds,'o-',label='seconds');a2=ax.twinx();a2.plot(gc.states/1e6,gc.peak_RSS_MiB,'s--',c='orange');ax.set_xlabel('Total states (million)');ax.set_ylabel('Seconds');a2.set_ylabel('Peak RSS MiB')
         elif n==35:
-            ref=pd.read_csv(out/'combined_4x9_start_values.csv').value.to_numpy();vals=[];labels=[]
+            ref=pd.read_csv(out/('combined_5x11_start_values.csv' if (out/'combined_5x11_start_values.csv').exists() else 'combined_4x9_start_values.csv')).value.to_numpy();vals=[];labels=[]
             for label in ['uniform_3x5','occupancy_3x5','threshold_3x5','combined_3x5']:
                 vals.append(abs(pd.read_csv(out/(label+'_start_values.csv')).value.to_numpy()-ref).mean());labels.append(label)
             bar(ax,labels,vals);ax.set_ylabel('Mean absolute value error vs 4x9')
         elif n==36:
-            q=mc[['Bellman','grid_MC','continuous_MC']].mean();bar(ax,q.index,q.values);ax.set_ylim(q.min()-.01,q.max()+.01)
+            q=(pd.read_csv(out/'finest_continuous_grid_mc.csv') if (out/'finest_continuous_grid_mc.csv').exists() else mc)[['Bellman','grid_MC','continuous_MC']].mean();bar(ax,q.index,q.values);ax.set_ylim(q.min()-.01,q.max()+.01)
         elif n==37:
             q=cross.pivot_table(index='environment',columns='policy',values='win_lower');im=ax.imshow(q,aspect='auto',vmin=.4,vmax=.7);ax.set_xticks(range(len(q.columns)),q.columns,rotation=40,ha='right',fontsize=7);ax.set_yticks(range(len(q)),q.index);plt.colorbar(im,ax=ax)
         elif n==38:
@@ -149,7 +158,7 @@ def figure_panels(out):
     pd.DataFrame(coverage).to_csv(out/'figure_coverage.csv',index=False)
 
 def run(out):
-    pm=pd.read_csv(out/'predictive_metrics.csv');cm=pd.read_csv(out/'classification_metrics.csv');tim=pd.read_csv(out/'failure_timing_metrics.csv');gc=pd.read_csv(out/'grid_convergence.csv')
+    pm=pd.read_csv(out/'predictive_metrics.csv');cm=pd.read_csv(out/'classification_metrics.csv');tim=pd.read_csv(out/'failure_timing_metrics.csv');gc=grid_table(out)
     freeze=json.loads((out/'C_selection_frozen.json').read_text());p=freeze['choices']['long_short']['parameters'];audit=json.loads((out/'stage0_audit.json').read_text())
     f=pd.read_parquet(out/'estimated_stroke_demands.parquet');cross=pd.read_csv(out/'policy_cross_evaluation.csv');mc=pd.read_csv(out/'continuous_grid_mc.csv');sens=pd.read_csv(out/'sensitivity.csv')
     test=pm[pm.split.eq('test')];c=cm[cm.split.eq('test')&cm.method.eq('common')];t=tim[tim.split.eq('test')&tim.method.eq('common')&tim.terminal_class.eq('U')]
@@ -229,7 +238,27 @@ occupancy/threshold/combined 및 균일 같은 상태 수를 비교합니다. �
       'VALIDATION_PROTOCOL.md':'# 동결 검증 기준\n\n사전 파일 code/configs/capacity_terminal.json을 첫 계산 전 commit했습니다. train/validation/test 경기 분할은 기존 연구와 같습니다. 시험은 여러 과거 연구에서 사용됐으며 신규 독립 시험이 아닙니다.\n\n확률합1, S=B 성공, W0 독립항 제거, 현재 수신 이전 회복 금지, E=0 강제 패배 금지, 최초 세타구 비용, 고정 A 관점,4차원 보간 선형함수 복원, 0확률 공개, Bellman 잔차≤1e-8, 격자 평균가치 변화≤.001, 독립 및 공통 난수 MC4SE 검사를 사용합니다. 검열은 승패에 강제로 배분하지 않습니다.\n\n새 C가 A보다 나쁘거나 종료 재현이 실패해도 수치를 공개합니다. 대리 요구량을 이용한 검증을 수행한 것과 수신 실패의 생리적 원인을 입증한 것은 다릅니다.\n',
       'DATA_LIMITATIONS.md':'# 해석과 접근 범위\n\n'+req+'\n\n'+common+'\n\n1. 기존 비용표는 성공 수행량에서 학습한 수축 전달값이고 착지 구획은 공중 수신의 공간 대리입니다.\n2. 실패 타구의 dt는 학습 donor 추정입니다. 관측된 착지 시간으로 가장하지 않습니다.\n3. 원 M3는 B 전체를 회귀하므로 개별 X 성분을 ShuttleSet에서 따로 복원하지 않았습니다.\n4. BFMD12경기는 이미 비용 전달 개발에 사용됐으며 독립 새 검증이 아닙니다. 추가 원본 Drive 접근은 자동 승인 검토에서 차단돼 게시 자료만 썼습니다.\n5. 과거 시험 재사용, 초기 상태 동일, 준비이동 clipping, 순위 결합, lognormal 오차 및 격자 적분이 결과에 영향을 줍니다.\n6. 작은 Bellman 잔차는 연속 상태 오차나 실제 경기 타당성을 보증하지 않습니다.\n7. 회복 없는 모형의 탐색 경계 및 비유한 우도도 남겼습니다.\n',
     }
+    
+    docs['TERMINAL_DEMAND_ESTIMATION.md']+='\n## 원본 필드와 좌표 기반 확장\n\n'+md(pd.read_csv(out/'raw_field_availability.csv').query("event == 'U'"))+'\n원본238개 CSV를 프레임 번호까지63410타구 전부와 일치시켰습니다. hit_height는 원본 필드의 존재를 뜻하며 실제3D 높이를 새로 측정한 것이 아닙니다.\n'
+    docs['TERMINAL_DEMAND_ESTIMATION.md']+='\n패턴 표 추정1768건 이외의57건은 도착 구획이 유효하지 않은53건과 미지원 서비스4건입니다. 착지 좌표 자체는1825건 전부에 있습니다. 좌표+학습 구종 시간의 별도 proxy는1825건 전부에 부여했으며 서비스 외삽과 구획 계약 이탈을 표시하고 주 피팅에는 섞지 않았습니다.\n'
+    docs['BASELINE_COMPARISON.md']+='\nC_additive는 연구16의 확률식을 같은 새 자원/요구량 분포에 적용한 구조 대조군입니다. 동결된 PR29의 실증 선택 C_static은 A와 같은 예측이며, 이를 새 파라미터의 C_additive 수치와 혼동하지 않습니다.\n'
+    docs['SENSITIVITY_ANALYSIS.md']+='\n'+md(pd.read_csv(out/'ambiguous_label_sensitivity.csv'))+'\n'+md(pd.read_csv(out/'equal_total_different_order.csv'))
+    if (out/'accuracy_vs_finest.csv').exists():
+        docs['GRID_CONVERGENCE.md']+='\n## 5×11 및 donor 정밀화\n\n'+md(pd.read_csv(out/'numerical_refinement.csv'))+'\n'+md(pd.read_csv(out/'accuracy_vs_finest.csv'))
+    if (out/'finest_continuous_grid_mc.csv').exists():
+        fm=pd.read_csv(out/'finest_continuous_grid_mc.csv')
+        docs['GRID_CONVERGENCE.md']+='\n'+md(fm)+'\n연속 상태 MC의 표준오차와 격자 편향은 별개입니다. 0.001 이내의 연속 가치 정확도를 이 표만으로 확인했다고 주장하지 않습니다.\n'
+    if (out/'visited_state_convergence.csv').exists():
+        vs=pd.read_csv(out/'visited_state_convergence.csv')
+        active=vs.role.eq(0)&vs.material_gap.gt(.001)
+        judgement=dict(mean_abs_visited_difference=float(vs.absolute_difference.mean()),material_action_agreement=float(vs.loc[active,'action_finest'].eq(vs.loc[active,'action_4x9']).mean()),visited_strokes=len(vs),continuous_0_001_accuracy='not_confirmed')
+        write_json(out/'numerical_accuracy_judgement.json',judgement)
+        docs['GRID_CONVERGENCE.md']+='\n'+md(pd.DataFrame([judgement]))
+    bu=pd.read_csv(out/'representative_buildup.csv')
+    docs['STRATEGY_ANALYSIS.md']+='\n## 계산된 대표 경로 일부\n\n'+md(pd.concat([bu.head(6),bu.tail(3)])[['stroke','hitter','shot','S_A','S_B','B_R','receiver_failure']])+'\n전체 후보 가치와23타구 등 실제 경로 전체는 run CSV를 확인합니다. 교차 평가는4×9 정책, 추가 수치 검증은5×11로 구분합니다.\n'
+    docs['DATA_LIMITATIONS.md']+='\nWork 실행 환경 중단 후 원 run은 failed checkpoint로 보존하고 새 run에서 누락 파일만 복구했습니다. 416후보 CSV와 동결 파라미터, 완전한3×5 배열을 재사용했습니다. 원5×11은 마지막106회까지만 확인돼 완료로 간주하지 않았습니다.\n'
     for name,text in docs.items():(TOPIC/name).write_text(text,encoding='utf-8')
+
     answers=[
       f'실패 U에서 패턴/구종/착지 구획/현재 양측 위치를 점검했습니다. 실제 다음 타구 위치·시간은 없습니다. data_availability.csv 참조.',
       f'{len(failure)}중 {failure.B_req.notna().sum()}건({failure.B_req.notna().mean():.3%}) 추정. valid 제외는 별도 분모입니다.',
@@ -306,7 +335,11 @@ occupancy/threshold/combined 및 균일 같은 상태 수를 비교합니다. �
 44필수 결과 항목은 [그림 목록](results/runs/{out.name}/figure_coverage.csv)과11개 PNG/PDF의44패널로 제공합니다.
 전체 가치·정책·행동 가치는 이력 구간별 npz로 보존하며 대표 표본만으로 대체하지 않았습니다.
 '''
+    
+    summary+='\n원본 실패 타구의 착지 좌표는1825건 전부 존재하며, 좌표 기반 별도 proxy도1825건에 계산했습니다. 주 패턴 추정은1768건입니다. 5×11 자원 격자24780800상태와 donor1/3/5/9 수치 비교를 추가했지만 연속 가치의0.001 정확도는 별도 미확인으로 남겼습니다.\n'
+    summary+='\nWork 환경 중단의 원 checkpoint는 results/runs/20261202-replace-v1/RUN.json에 보존했습니다. 복구는 새 run ID이며 416후보 탐색을 반복하지 않았습니다. GitHub Actions에서 누락된 큰 배열/궤적만 재구성했습니다.\n'
     (TOPIC/'REPORT.md').write_text(summary,encoding='utf-8')
+
     (TOPIC/'RESUME.md').write_text(f'''# 재개 및 결과 검사
 
 브랜치 research/17-capacity-based-terminal. PR #29 기반, main 직접 병합 금지.

@@ -101,7 +101,8 @@ class BellmanTests(unittest.TestCase):
 class DataContracts(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.out=TOPIC/'results/runs/20261202-replace-v1'
+        cls.out=TOPIC/'results/runs/20261202-replace-recovery-v1'
+        if not cls.out.exists():cls.out=TOPIC/'results/runs/20261202-replace-v1'
         cls.f=pd.read_parquet(cls.out/'estimated_stroke_demands.parquet') if (cls.out/'estimated_stroke_demands.parquet').exists() else None
     def test_frozen_transfer_positive(self):
         L,B=transfer(np.array([1.,2.]),np.array([.5,1.]),np.array(['receiver','hitter']),np.array(['smash','drop']));self.assertTrue(np.all(L>0));self.assertTrue(np.all(B>0))
@@ -151,5 +152,29 @@ class ContinuousSimulationTests(unittest.TestCase):
         w,length,kind=sim(e,K,K,support,pi,loads,cdf,loggrid,q,grid,grid,aq,heur,initial,uniforms,1.,.6,1.,.25,0,2,0)
         F=np.interp(np.log(.6),loggrid,np.exp(loggrid));cont=.8*F;expected=(.8*(1-F)+cont*.2)/(1-cont**2)
         self.assertEqual(int((kind<0).sum()),0);self.assertLess(abs(w.mean()-expected),4*w.std(ddof=1)/np.sqrt(n))
+
+
+class BinaryArtifactTests(unittest.TestCase):
+    def test_split_reconstruct_preserves_every_byte(self):
+        import tempfile
+        from src.capacity_terminal.artifacts import package,array_path
+        with tempfile.TemporaryDirectory(prefix='capacity-array-test-') as directory:
+            out=Path(directory);p=out/'test.npz'
+            np.savez_compressed(p,value=np.arange(1000,dtype=float).reshape(20,50))
+            original=p.read_bytes();package(out,threshold=100,part_size=173)
+            self.assertFalse(p.exists())
+            array_path(out,p.name).unlink()
+            self.assertEqual(array_path(out,p.name).read_bytes(),original)
+    def test_corrupt_part_rejected_after_cache_removal(self):
+        import tempfile
+        from src.capacity_terminal.artifacts import package,array_path
+        with tempfile.TemporaryDirectory(prefix='capacity-corrupt-test-') as directory:
+            out=Path(directory);p=out/'test.npz'
+            np.savez_compressed(p,value=np.arange(1000,dtype=float))
+            package(out,threshold=100,part_size=173)
+            target=array_path(out,p.name);target.unlink()
+            next(out.glob('*.part000')).write_bytes(b'bad')
+            with self.assertRaises(ValueError):array_path(out,p.name)
+
 
 if __name__=='__main__':unittest.main()

@@ -9,7 +9,7 @@ from dataclasses import asdict
 import json,time,resource,gc
 import numpy as np
 import pandas as pd
-from numba import njit,prange,set_num_threads
+from numba import njit,prange,set_num_threads,config as numba_config
 from . import TOPIC,ENERGY,RALLY,write_json
 from .model import Parameters,DemandCDF,advance,ceiling,replay
 from .fitting import load
@@ -172,8 +172,27 @@ def load_solution(out,label):
     v=np.stack([a['value'],b['value']]);q=np.concatenate([np.load(array_path(out,label+f'_actions_{s:04d}.npz'))['action_value'] for s in range(0,4096,512)])
     return v,q,a['Egrid'],a['Sgrid']
 
+
+def warm_value(out,label,p,eg,sg):
+    """Prolong an already completed value, then solve the SAME Bellman operator."""
+    from .artifacts import array_path
+    try:
+        a=np.load(array_path(out,label+'_value_role0.npz'))
+        b=np.load(array_path(out,label+'_value_role1.npz'))
+    except (FileNotFoundError,KeyError):
+        return None
+    old=np.stack([a['value'],b['value']]);oe=a['Egrid'];os=a['Sgrid']
+    ev=np.repeat(eg*p.E0,len(sg));sv=np.tile(sg,len(eg))*ceiling(ev,p)
+    ids,w=project(ev,sv,p,oe,os);nf=len(ev)
+    result=np.zeros((2,4096,nf,nf))
+    for h in range(4):
+        for r in range(4):
+            result+=old[:,:,ids[:,h,None],ids[None,:,r]]*w[:,h,None]*w[None,:,r]
+    return result
+
+
 def run_grids(out):
-    set_num_threads(6);config=json.loads((TOPIC/'code/configs/capacity_terminal.json').read_text())
+    set_num_threads(min(6,numba_config.NUMBA_NUM_THREADS));config=json.loads((TOPIC/'code/configs/capacity_terminal.json').read_text())
     f,k,d,dest,base=load(out);ch=json.loads((out/'C_selection_frozen.json').read_text());p=Parameters(**ch['choices']['long_short']['parameters'])
     sc=pd.read_csv(ENERGY/'shot_costs.csv').set_index('s').C_shot_J_per_kg.reindex(k['shots']).to_numpy()
     initial=starts(f,p);summaries=[];last=None;lastq=None
@@ -184,7 +203,10 @@ def run_grids(out):
             v,q,eg,sg=load_solution(out,label);diag=json.loads((out/(label+'_completed.json')).read_text())
         else:
             tr=transition_cache(d['loads'],float(d['sigma']),p,eg,sg,sc,nd)
-            v,q,diag=solve(k,dest,tr,2,out,label,config['bellman_tolerance'])
+            seed=next((x for x in ['combined_4x9','combined_3x7','combined_3x5','uniform_3x5','uniform_2x3'] if (out/(x+'_completed.json')).exists()),None)
+            warm=warm_value(out,seed,p,eg,sg) if seed else None
+            v,q,diag=solve(k,dest,tr,2,out,label,config['bellman_tolerance'],initial=warm)
+            del warm
             save_solution(out,label,v,q,eg,sg,diag,p,nd);del tr;gc.collect()
         vals,acts,qs=queries(v,q,initial,p,eg,sg)
         if last is None:dv=np.nan;pa=np.nan;qdiff=np.nan;material=np.nan
