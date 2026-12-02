@@ -15,11 +15,43 @@ NAMES = {
     "critical_power": "기준 일률을 넘긴 부하", "direction_repeat": "같은 방향 반복",
     "braking_eccentric": "제동과 방향 전환", "repeated_attack": "반복 공격",
     "individual_capacity": "선수별 체력 용량", "asymmetric_execution_reach": "타격과 수신의 부담",
-    "protective_pacing": "공격 강도 조절", "integrated_capacity": "개인 용량과 현재 운동 요구",
+    "protective_pacing": "공격 강도 조절", "integrated_capacity": "단기·장기 피로와 이동 요구",
     "no_state": "체력 비의존 자연 종료", "hard_M0_P50": "공통 전이 + 고정 예산 M0",
     "hard_M3_P50": "공통 전이 + 고정 예산 M3",
     "archived_hard_M0_P50": "기존 모형 M0", "archived_hard_M3_P50": "기존 모형 M3",
 }
+
+
+def paired_figure(folder, chosen, family):
+    pairs = pd.read_csv(folder / "test/paired.csv")
+    references = ["archived_hard_M0_P50", "archived_hard_M3_P50", "hard_M0_P50",
+                  "hard_M3_P50", "no_state", chosen + "_typical"]
+    y = np.arange(len(references))
+    with plt.rc_context({"font.family": family, "axes.unicode_minus": False, "pdf.fonttype": 42}):
+        fig, axes = plt.subplots(1, 2, figsize=(11, 4.5), sharey=True)
+        fig.subplots_adjust(left=.25, right=.96, top=.72, bottom=.20, wspace=.29)
+        fig.text(.035,.91, f"선택한 모형이 줄인 예측 오차  ·  {NAMES[chosen]}", size=16,weight="bold")
+        fig.text(.035,.825,"점은 같은 랠리에서 계산한 평균 차이, 가로선은 경기 단위 95% 구간이다.",size=11,color="#4F626B")
+        for ax, metric, factor, title in zip(axes, ["brier","length_crps"], [1000.,1.],
+                ["랠리 승자  ·  Brier 점수 차이 × 1,000","남은 타수 분포  ·  CRPS 차이"]):
+            block = pairs.loc[pairs.model.eq(chosen) & pairs.metric.eq(metric)].set_index("reference").loc[references]
+            vals = block.delta.to_numpy() * factor
+            ax.axvline(0.,color="#617B82",lw=1.,linestyle="--")
+            for i, (_, row) in enumerate(block.iterrows()):
+                color = "#31566B" if i < 4 else "#994629"
+                ax.plot([row.lower*factor, row.upper*factor],[i,i],color=color,lw=2)
+                ax.scatter(vals[i], i, s=40, color=color, zorder=3)
+            ax.set_title(title, fontsize=11, loc="left", weight="bold")
+            ax.set_ylim(len(references)-.5,-.5)
+            ax.grid(axis="x",color="#E1E8EA",lw=.6)
+            ax.spines[["top","left","right"]].set_visible(False)
+            ax.tick_params(axis="y",length=0)
+            ax.axhline(3.5,color="#D3DADC",lw=.7)
+        axes[0].set_yticks(y, [NAMES.get(n,"해당 모형의 대표 운동량 대조") for n in references],fontsize=10)
+        fig.text(.035,.065,"가로축은 선택한 모형의 오차에서 비교 모형의 오차를 뺀 값이다. 0보다 작을수록 선택한 모형이 우세하다.",size=10,color="#4F626B")
+        for ext in ("png","pdf"):
+            fig.savefig(folder/f"paired_rally_errors.{ext}",dpi=320,metadata={"CreationDate":None} if ext=="pdf" else {})
+        plt.close(fig)
 
 
 def draw(folder):
@@ -52,8 +84,9 @@ def draw(folder):
         axes[0].set_yticks(y, [NAMES[n]+("  ◀" if n==chosen else "") for n in order],fontsize=10)
         fig.text(.035,.052,"삼각형은 검증 경기의 승자 예측으로 선택한 후보, 세로 점선은 기존 모형 M3의 오차다.",size=10,color="#4F626B")
         for ext in ("png","pdf"):
-            fig.savefig(folder/f"rally_forecasts.{ext}",dpi=220,metadata={"CreationDate":None} if ext=="pdf" else {})
+            fig.savefig(folder/f"rally_forecasts.{ext}",dpi=320,metadata={"CreationDate":None} if ext=="pdf" else {})
         plt.close(fig)
+    paired_figure(folder, chosen, family)
 
 
 if __name__ == "__main__":

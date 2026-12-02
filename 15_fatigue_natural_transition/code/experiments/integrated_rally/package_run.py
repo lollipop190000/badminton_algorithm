@@ -7,6 +7,7 @@ import platform
 import shutil
 import subprocess
 from tempfile import TemporaryDirectory
+import pandas as pd
 
 from assess_rallies import digest
 from legacy_kernel import INPUTS
@@ -42,6 +43,13 @@ def package(staging, output):
         dest.mkdir()
         for split in ("validation","test","service_validation","service_test"):
             shutil.copytree(staging/split,dest/split)
+            loss = pd.read_parquet(dest/split/"rally_losses.parquet",
+                                   columns=["model","predicted_win_a","observed_win_a"])
+            tie = loss.predicted_win_a.eq(.5)
+            correct = loss.predicted_win_a.gt(.5).eq(loss.observed_win_a.astype(bool))
+            loss.assign(tie=tie, credited_correct=correct.astype(float).where(~tie,.5)).groupby("model").agg(
+                rallies=("tie","size"), tied_forecasts=("tie","sum"), credited_correct=("credited_correct","sum"),
+                winner_accuracy=("credited_correct","mean")).to_csv(dest/split/"winner_accuracy.csv")
         for name in ("fit.json","bank.parquet","bank_predictions.parquet","validation_predictions.parquet",
                      "test_predictions.parquet","commands.txt"):
             shutil.copy2(staging/name,dest/name)
@@ -56,8 +64,10 @@ def package(staging, output):
                 raise ValueError(f"Research output requires a lossless partition: {p}")
         inputs=sorted(set([*PROVENANCE,*INPUTS,F0,CALIBRATION,LEDGER/"ledger_totals.parquet",
                            *(SPLITS/f"{split}.csv" for split in ("train","validation","test"))]))
+        training = json.loads((dest/"fit.json").read_text(encoding="utf-8"))
         run={
-            "schema_version":1, "run_id":dest.name, "status":"completed", "code_commit":code_rev,
+            "schema_version":1, "run_id":dest.name, "status":"completed", "code_commit":training["code_commit"],
+            "packaging_commit":code_rev,
             "command":(dest/"commands.txt").read_text(encoding="utf-8-sig").strip(),
             "seed":20261202, "environment":{"python":platform.python_version(),"platform":platform.platform(),
                   "packages":{k:version(k) for k in ("numpy","pandas","scipy","pyarrow","matplotlib")}},
