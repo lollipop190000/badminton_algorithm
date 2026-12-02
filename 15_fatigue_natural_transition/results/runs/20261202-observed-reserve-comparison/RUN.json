@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-observed-reserve-comparison",
+  "status": "completed",
+  "code_commit": "6e9b5c70e5ca9f3442dc4b100c2c2349c3d0d102",
+  "command": "python 15_fatigue_natural_transition/code/experiments/observed_reserve/evaluate_observed.py develop --output 15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison && python 15_fatigue_natural_transition/code/experiments/observed_reserve/evaluate_observed.py retrospective --output 15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison --freeze-sha256 be31c7c425572d7260ae90d8cdca6c719aee01620db4a8e7518c4e86291e8373",
+  "seed": 20261202,
+  "reproduction": "Use a new output directory and the SHA printed by its own develop stage.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_corrected_pre_shot_load.parquet",
+      "bytes": 4770613,
+      "sha256": "8de4a2df3bfe59ab3a739e6bbfe7589ca5dda582343031ab97f99908814540ef"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_budget_table.csv",
+      "bytes": 1872,
+      "sha256": "12d0a91854f9c83576f2367bb6d5fff7e2ba57f26dfa4941ffc00fa20a06e468"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/observed_reserve/PROTOCOL.md",
+    "bytes": 26494,
+    "sha256": "9fbd2dc8225fe53aebd7c011fd11700ac2dab7ecaabb622584a68ad3918ab68c"
+  },
+  "metrics": "development_metrics.csv; development_paired_intervals.csv; development_p50_stratum_metrics.csv; transport_computability.json",
+  "split": "Official 62 train and 14 reused validation Shuttle matches. Optional 15 reused Shuttle test matches are retrospective; no fresh source outcomes were accessed.",
+  "outputs": [
+    {
+      "path": "anchor_crossfit_matches.csv",
+      "bytes": 1556,
+      "sha256": "5463c7580b5d1f70cf7c55985b16412f340d29093a43736b77a3a38cd39d60c7"
+    },
+    {
+      "path": "development_calibration.csv",
+      "bytes": 9813,
+      "sha256": "07e3667bd67ad9348d4c4b58de8debcfdb773e18062627f59bbab8eb99696427"
+    },
+    {
+      "path": "development_calibration_bins.csv",
+      "bytes": 47633,
+      "sha256": "c175603a8c9f08266730ee107186a6b18f7cd154d89ba0413ed32ac906151c84"
+    },
+    {
+      "path": "development_conditional_head_metrics.csv",
+      "bytes": 7565,
+      "sha256": "7045c354c136c2d50d7d96771c733ddbc8530f76f2020f69471967dcde58899b"
+    },
+    {
+      "path": "development_coverage.csv",
+      "bytes": 446,
+      "sha256": "0e0eda6075af9f56a9331cf299801822df7bcaba0bcaaf7c7cbe1e792b8e6095"
+    },
+    {
+      "path": "development_first_at_risk_contacts.csv",
+      "bytes": 51235,
+      "sha256": "a3dbf7904c0d28ce7263362a9cb41cc0f2ad18ea4236d965ff5b1651f260e079"
+    },
+    {
+      "path": "development_history_support.csv",
+      "bytes": 3263,
+      "sha256": "87f03f107ddf0ce67da88ad957fd2fdde271f87cb194f5729f9a0d0c1a7d0158"
+    },
+    {
+      "path": "development_metrics.csv",
+      "bytes": 3164,
+      "sha256": "2593aea62d312d4253bd5619db2588b7b47f5f6773622c0d0c7a4fbbad97354b"
+    },
+    {
+      "path": "development_movement_ledger_support.csv",
+      "bytes": 277,
+      "sha256": "b6ad7a10a2f04635b0895df1dee281b6ae21c7171f14c020b44b8daf20e85fb8"
+    },
+    {
+      "path": "development_p50_stratum_conditional_head_metrics.csv",
+      "bytes": 33034,
+      "sha256": "c537a5c0ac319d9feabbc7f8a806ed9d73321c8fab3177c814af503d6d5ef2d7"
+    },
+    {
+      "path": "development_p50_stratum_coverage.csv",
+      "bytes": 255,
+      "sha256": "f1968ed1a26aeeeecf522a8a0937154f7e80bebeae806852c10987a97fef5a1a"
+    },
+    {
+      "path": "development_p50_stratum_metrics.csv",
+      "bytes": 9642,
+      "sha256": "f9fbe3c40e429ac9117bf173bcf2a172874e108b0e5af64ac3981e8dbe09b9a6"
+    },
+    {
+      "path": "development_paired_intervals.csv",
+      "bytes": 15438,
+      "sha256": "28354f95c16d01306b5fddbb194be854c55bc67b618221a9fba8aafb368e938b"
+    },
+    {
+      "path": "development_paired_matches.csv",
+      "bytes": 132389,
+      "sha256": "bea3119c7b897956468ddc6ff20476e290623587da88c176fdb5ddc6ed9c488f"
+    },
+    {
+      "path": "development_per_class.csv",
+      "bytes": 9196,
+      "sha256": "f4d80c60adde918289b6343f595463160a4c634cb30e528bfe4a5bd646f7e737"
+    },
+    {
+      "path": "development_per_match_metrics.csv",
+      "bytes": 32244,
+      "sha256": "bc423297b5c34e6d83d6de48fa9bc3e4ea00a4615f82d799848086557398c03b"
+    },
+    {
+      "path": "development_predictions.parquet",
+      "bytes": 5582512,
+      "sha256": "2d170aa54f633e1b5a0a4bc7bb37396f53127c33b7768ab873bbd2e7da0f8c7b"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 1159808,
+      "sha256": "be31c7c425572d7260ae90d8cdca6c719aee01620db4a8e7518c4e86291e8373"
+    },
+    {
+      "path": "transport_computability.json",
+      "bytes": 585,
+      "sha256": "3787472b3858f4d9431d0a33bda62c915ef764063f18c82b8aea668c7f5fa61e"
+    },
+    {
+      "path": "retrospective/calibration.csv",
+      "bytes": 3233,
+      "sha256": "6377af21e147b8807a52345d7711fdf84c99a4727718a0891522b82e870c6104"
+    },
+    {
+      "path": "retrospective/calibration_bins.csv",
+      "bytes": 16436,
+      "sha256": "17572cb1e3f3349cb12c0dec875f517f05f5709be2007fda389b79fbeea373bf"
+    },
+    {
+      "path": "retrospective/conditional_head_metrics.csv",
+      "bytes": 2457,
+      "sha256": "4c1b1314020ae26371b86beb08461a135d2f2170ec4b2640debd2298287b73fb"
+    },
+    {
+      "path": "retrospective/coverage.csv",
+      "bytes": 282,
+      "sha256": "78a848c77429c793b6bbfec660ec721be551d22ed2d3894290c1e527a98b1e42"
+    },
+    {
+      "path": "retrospective/first_at_risk_contacts.csv",
+      "bytes": 55637,
+      "sha256": "a9939f9d3f25c14594a684a89091828a4ef9de083d1460ba121ad09a1c41b222"
+    },
+    {
+      "path": "retrospective/history_support.csv",
+      "bytes": 407,
+      "sha256": "bb29d3a56452687c958be959aeb815b245f7181660d0687530d1326c92a7897d"
+    },
+    {
+      "path": "retrospective/metrics.csv",
+      "bytes": 1049,
+      "sha256": "06817e542a678581678eb047e45bb73ea164376486d34b97678f167fa3f63fbf"
+    },
+    {
+      "path": "retrospective/movement_ledger_support.csv",
+      "bytes": 244,
+      "sha256": "cdc83b051cb2c7b60b93218b0b9cfff25536eb29313d5b6022b722117c77a283"
+    },
+    {
+      "path": "retrospective/p50_stratum_conditional_head_metrics.csv",
+      "bytes": 10557,
+      "sha256": "f81e400856d2adec3ec0a5b3e0ffba15389c6917833aa7150f8c2634327a44d5"
+    },
+    {
+      "path": "retrospective/p50_stratum_coverage.csv",
+      "bytes": 292,
+      "sha256": "7bf54ce7fa222b346240192b9357d733d5c4b87209c74df9061a1de255f4d2dd"
+    },
+    {
+      "path": "retrospective/p50_stratum_metrics.csv",
+      "bytes": 3185,
+      "sha256": "190d3975036558d9dc7a2e80befa958a0304c3d9b667b5ffb35eec891f408241"
+    },
+    {
+      "path": "retrospective/paired_intervals.csv",
+      "bytes": 4448,
+      "sha256": "6a1578f31f37a58e4ecc8c80e66d4f19bcdcda66eadeff1bf2e1c1b80414c0e2"
+    },
+    {
+      "path": "retrospective/paired_matches.csv",
+      "bytes": 40083,
+      "sha256": "42d3021a3bd75e59226f7d784b5d81009442d80249b5da41edc40dc5a99368ef"
+    },
+    {
+      "path": "retrospective/per_class.csv",
+      "bytes": 3029,
+      "sha256": "556ec8c8a0d09212a2344b71543282c77257a5c7edd108b10cad40078e6e3abe"
+    },
+    {
+      "path": "retrospective/per_match_metrics.csv",
+      "bytes": 11271,
+      "sha256": "7385a9bf160a63e75ce30968caa92f3e6e9f961d34b48cc848fbbf3d9a981284"
+    },
+    {
+      "path": "retrospective/predictions.parquet",
+      "bytes": 1598224,
+      "sha256": "084dc8ef3ca9e10cafac1f6eb3ce97a385e21f5b09fa0ddf709a9a0df94bc8ce"
+    },
+    {
+      "path": "retrospective/status.json",
+      "bytes": 762,
+      "sha256": "c6074ef01e4b0068cb2c3f224e75ff85fc2bfbc4cb48120c23e1537bc8c45119"
+    }
+  ],
+  "limitations": [
+    "Movement is measured endpoint displacement, direction and elapsed time, not a maximal motor test.",
+    "Archived M0/M3 are modeled work, not observed metabolic expenditure or physiological fatigue.",
+    "Comparators and candidates share the same exact archived F0, observed current work and prior movement signals.",
+    "No global external substitute for observed coordinates, original cost or archived F0 was imputed."
+  ]
+}

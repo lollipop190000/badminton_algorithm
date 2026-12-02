@@ -237,4 +237,10 @@ Wang의 실험 본문은24명, 피로표는24명, 수행표는25명/100행이다
 
 예산을 바꾸어 조기 종료 비율이 얼마나 변하는지, 체력 이력만으로 실제 타구 예측이 얼마나 개선되는지를 한 그림에 나타냈다. [체력 예산과 예측력 그림](results/runs/20261202-fatigue-budget-figures/fatigue_budget_and_prediction.png) · [벡터 PDF](results/runs/20261202-fatigue-budget-figures/fatigue_budget_and_prediction.pdf) · [상대 감소율과 경기별 불확실성](results/runs/20261202-fatigue-budget-figures/history_panel.csv)
 
+### 같은 이동을 한 선수에게 과거 제동 부담이 남는가
+
+7차에서는 양 선수의 실제 코트 위치와 타구 시각을 연결했다. 이전에 얼마만큼 방향을 바꿨는지, 같은 방향으로 반복 이동한 부담이 남는지, 평소와 비교해 중앙 복귀가 느려졌는지를 서로 다른 열 가지 모형으로 표현했다. 구간별 이동 비용은 기존 M0와 M3에서 각각 계산했고 예산에 도달한 뒤에도 랠리가 계속될 수 있게 했다. 각 후보에는 이전 타구 수·시각·동작을 같게 두고 구간별 운동량을 학습 자료의 대표값으로 바꾼 대조가 있다. [모형별 수식과 시점](code/experiments/observed_reserve/PROTOCOL.md)
+
+선택 14경기 7,454타의 1위는 빠르게 움직이던 선수가 반대 방향으로 돌아설 때 쌓인 제동 부담을 이후 90초의 시간상수로 줄인 모형이었다. 과거 시험 15경기 7,138타에서 현재 위치·동작을 아는 기준의 로그손실은 0.384401, 제동 부담을 더하면 0.384751이었다. 타구당 손실이 0.000350 증가했다(경기 단위 95% 구간 +0.000033~+0.000635). 과거 운동량을 대표값으로 바꾼 제동 모형의 손실은 0.384739였다. 어느 한 선수라도 M3 중앙값 예산의 75% 이상을 쓴 뒤 맞은 랠리별 첫 적격 타구 542개 중 481개는 상대의 다음 타구로 이어졌다. 이 타구들에서도 실제 부하를 쓴 제동 모형의 손실(0.385075)은 대표 운동량을 쓴 대조(0.385060)보다 높았다. [선택 단계의 전체 후보](results/runs/20261202-observed-reserve-comparison/development_metrics.csv) · [과거 시험의 동일 타구 비교](results/runs/20261202-observed-reserve-comparison/retrospective/paired_intervals.csv) · [예산 경계의 결과](results/runs/20261202-observed-reserve-comparison/retrospective/p50_stratum_coverage.csv) · [실행 기록](results/runs/20261202-observed-reserve-comparison/RUN.json)
+
 **원고 연결 위치.** §7.4 ‘체력 의존 종료 모형의 검증’에는 같은 전술 조건에서 과거 운동량을 더한 비교가 대응한다. §7.12 ‘타구로 정해지는 득실과 이동 비용’ 끝에는 관측 랠리에 예산을 적용한 재생 결과와 실제 타구별 확률 예측을 연결할 수 있다. §7.10~7.11의 정책·첫 타구 모의실험은 별도로 해석한다.
