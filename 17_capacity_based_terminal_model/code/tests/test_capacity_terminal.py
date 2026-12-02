@@ -180,6 +180,19 @@ class BinaryArtifactTests(unittest.TestCase):
             self.assertFalse(p.exists())
             array_path(out,p.name).unlink()
             self.assertEqual(array_path(out,p.name).read_bytes(),original)
+    def test_replaced_checkpoint_reconstructs_latest_iteration(self):
+        import tempfile
+        from src.capacity_terminal.artifacts import package,array_path
+        with tempfile.TemporaryDirectory(prefix='capacity-resume-test-') as directory:
+            out=Path(directory);p=out/'grid_checkpoint.npz'
+            np.savez_compressed(p,value=np.arange(1000,dtype=float),iteration=26)
+            package(out,threshold=100,part_size=173)
+            np.savez_compressed(p,value=np.arange(1000,dtype=float)+1,iteration=51)
+            package(out,threshold=100,part_size=173)
+            target=array_path(out,p.name);target.unlink()
+            loaded=np.load(array_path(out,p.name))
+            self.assertEqual(int(loaded['iteration']),51)
+            np.testing.assert_array_equal(loaded['value'],np.arange(1000,dtype=float)+1)
     def test_corrupt_part_rejected_after_cache_removal(self):
         import tempfile
         from src.capacity_terminal.artifacts import package,array_path

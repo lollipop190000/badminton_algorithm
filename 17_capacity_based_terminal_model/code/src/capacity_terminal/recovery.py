@@ -1,5 +1,5 @@
 """Strict recovery comparison, including reproduction of historical input mutation."""
-import json
+import json, shutil
 import numpy as np
 import pandas as pd
 from . import write_json, digest
@@ -8,6 +8,13 @@ from .model import Parameters, DemandCDF, replay, probabilities
 
 
 def audit_metrics(old, out):
+    old_candidates=pd.read_csv(old/'capacity_development_grid.csv')
+    new_candidates=pd.read_csv(out/'capacity_development_grid.csv')
+    pd.testing.assert_frame_equal(old_candidates,new_candidates,check_exact=False,rtol=1e-12,atol=1e-12)
+    serialized_candidate_sha=digest(out/'capacity_development_grid.csv')
+    # The failed recovery reserialized equal CSV floats. Restore the original
+    # bytes after numerical equality is verified, without evaluating candidates.
+    shutil.copyfile(old/'capacity_development_grid.csv',out/'capacity_development_grid.csv')
     preserved = pd.read_csv(old/'predictive_metrics.csv')
     recovered = pd.read_csv(out/'predictive_metrics.csv')
     merged = preserved.merge(recovered, on=['model', 'split'],
@@ -64,6 +71,9 @@ def audit_metrics(old, out):
         preserved_metrics_sha256=digest(old/'predictive_metrics.csv'),
         frozen_selection_unchanged=json.loads((old/'C_selection_frozen.json').read_text()) == frozen,
         candidate_search_repeated=False,
+        candidate_rows_numerically_equal=True,
+        recovered_candidate_serialization_sha256=serialized_candidate_sha,
+        candidate_original_bytes_restored=True,
         corrected_models=['C_replace_recovery', 'C_additive'],
         primary_long_short_metrics_unchanged=True,
         policy_operator_unchanged=True,

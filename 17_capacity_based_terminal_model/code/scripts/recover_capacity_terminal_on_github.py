@@ -132,7 +132,11 @@ def main():
         if flag.exists():flag.unlink()
         source_fields(OUT)
     supplement(OUT);coordinate_extension(OUT)
+    from src.capacity_terminal.completion import run as complete_request
+    complete_request(OUT)
+    checkpoint('request-audit-and-controlled-policy-ablations')
     package(OUT)
+    metadata()  # register all current study17 sources before repository tests
     env=os.environ.copy();env['OMP_NUM_THREADS']='2';env.pop('NUMBA_NUM_THREADS',None)
     for name,args in [('research_tests',['run.py','test']),('rule_tests',['-m','unittest','discover','-s','tools/tests','-v'])]:
         with (OUT/(name+'.log')).open('w') as log:

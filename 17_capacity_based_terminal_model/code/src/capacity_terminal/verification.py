@@ -52,6 +52,28 @@ def run(out):
     for filename in ['continuous_grid_mc.csv','finest_continuous_grid_mc.csv']:
         if (out/filename).exists():
             m=pd.read_csv(out/filename);check(filename+'_grid_MC_pass',m.grid_MC_pass.all());check(filename+'_no_censor',m.censored.eq(0).all())
+    if (out/'request_completion_audit.json').exists():
+        joint=pd.read_parquet(out/'stroke_joint_probabilities.parquet')
+        qcols=[f'Q_{j:02d}' for j in range(1,17)]
+        check('full_joint_probability_mass',np.allclose(joint.p_L+joint.p_W+joint[qcols].sum(axis=1),1,atol=1e-10))
+        check('full_joint_probability_nonnegative',joint[qcols].to_numpy().min()>=0)
+        check('joint_Q_sums_to_C',np.allclose(joint[qcols].sum(axis=1),joint.p_C,atol=1e-10))
+        joined=joint.merge(pred,on=['model',*KEY],suffixes=('_joint','_saved'),validate='one_to_one')
+        check('full_joint_prediction_coverage',len(joined)==len(joint)==len(pred))
+        for col in ['p_L','p_W','p_C']:
+            check('joint_'+col+'_matches_saved',np.allclose(joined[col+'_joint'],joined[col+'_saved'],atol=1e-10))
+        control=pd.read_csv(out/'controlled_policy_ablations.csv')
+        check('constant_and_uncoupled_optimal_policy_ablations',set(control.model)=={'constant_capacity_3x5','uncoupled_recovery_3x5'})
+        check('controlled_same_3x5_state_count',control.states.eq(1843200).all())
+        donor=pd.read_csv(out/'donor_resolution_convergence.csv')
+        check('same_grid_donor_comparison',list(donor.donors)==[1,3,5,9])
+        check('all_generated_path_alternatives',(out/'all_buildup_action_alternatives.parquet').is_file())
+        stage=pd.read_csv(out/'request_stage_coverage.csv')
+        check('request_stages_0_to13',set(stage.stage)==set(range(14)) and stage.present.all())
+        check('twelve_strategy_questions','전략12질문' in (TOPIC/'STRATEGY_ANALYSIS.md').read_text())
+        old=TOPIC/'results/runs/20261202-replace-v1'
+        check('416_candidate_search_preserved',digest(out/'capacity_development_grid.csv')==digest(old/'capacity_development_grid.csv'))
+        check('frozen_parameters_preserved',json.loads((out/'C_selection_frozen.json').read_text())==json.loads((old/'C_selection_frozen.json').read_text()))
     import hashlib
     for manifest in sorted(out.glob('*.npz.parts.json')):
         spec=json.loads(manifest.read_text());whole=hashlib.sha256()

@@ -127,7 +127,7 @@ def figure_panels(out):
             ref=pd.read_csv(out/('combined_5x11_start_values.csv' if (out/'combined_5x11_start_values.csv').exists() else 'combined_4x9_start_values.csv')).value.to_numpy();vals=[];labels=[]
             for label in ['uniform_3x5','occupancy_3x5','threshold_3x5','combined_3x5']:
                 vals.append(abs(pd.read_csv(out/(label+'_start_values.csv')).value.to_numpy()-ref).mean());labels.append(label)
-            bar(ax,labels,vals);ax.set_ylabel('Mean absolute value error vs 4x9')
+            bar(ax,labels,vals);ax.set_ylabel('Mean absolute value error vs finest saved grid')
         elif n==36:
             q=(pd.read_csv(out/'finest_continuous_grid_mc.csv') if (out/'finest_continuous_grid_mc.csv').exists() else mc)[['Bellman','grid_MC','continuous_MC']].mean();bar(ax,q.index,q.values);ax.set_ylim(q.min()-.01,q.max()+.01)
         elif n==37:
@@ -183,7 +183,7 @@ def run(out):
     pd.DataFrame(basecontrols).to_csv(out/'ranking_controls.csv',index=False)
     occ=pd.read_csv(out/'resource_occupancy.csv');oo=occ[occ.model.eq('C_replace_long_short')&occ.split.eq('test')]
     fit=pd.read_csv(out/'capacity_development_grid.csv');near=fit[fit.variant.eq('long_short')&fit.validation_log_loss.le(freeze['choices']['long_short']['validation_log_loss']+.001)]
-    crossmean=cross.pivot_table(index='environment',columns='policy',values='win_lower');fitchoices=pd.DataFrame([dict(variant=v,**c['parameters'],validation_log_loss=c['validation_log_loss']) for v,c in freeze['choices'].items()])
+    crossmean=cross.pivot_table(index='environment',columns='policy',values='win_lower');fitchoices=pd.DataFrame([dict(c['parameters'],variant=v,validation_log_loss=c['validation_log_loss']) for v,c in freeze['choices'].items()])
     req='등가 길이 m의 운동학적 대리 요구량이며 최소 공중 요격이나 생리적 피로 원인의 직접 측정이 아닙니다.'
     common='기존 연구01~16 및 M0/M3 전체표를 변경하지 않았습니다. PR #29 게시 commit에 의존하며 main에 직접 병합하지 않습니다.'
     model=r'''# 모형 정의
@@ -255,7 +255,7 @@ occupancy/threshold/combined 및 균일 같은 상태 수를 비교합니다. �
         write_json(out/'numerical_accuracy_judgement.json',judgement)
         docs['GRID_CONVERGENCE.md']+='\n'+md(pd.DataFrame([judgement]))
     bu=pd.read_csv(out/'representative_buildup.csv')
-    docs['STRATEGY_ANALYSIS.md']+='\n## 계산된 대표 경로 일부\n\n'+md(pd.concat([bu.head(6),bu.tail(3)])[['stroke','hitter','shot','S_A','S_B','B_R','receiver_failure']])+'\n전체 후보 가치와23타구 등 실제 경로 전체는 run CSV를 확인합니다. 교차 평가는4×9 정책, 추가 수치 검증은5×11로 구분합니다.\n'
+    docs['STRATEGY_ANALYSIS.md']+='\n## 계산된 대표 경로 일부\n\n'+md(pd.concat([bu.head(6),bu.tail(3)])[['stroke','hitter','shot','S_A','S_B','B_R','receiver_failure']])+'\n선택 경로의 전체 타구와 후보 가치는 run CSV를 확인합니다. 교차 평가는4×9 정책, 추가 수치 검증은5×11로 구분합니다.\n'
     docs['DATA_LIMITATIONS.md']+='\nWork 실행 환경 중단 후 원 run은 failed checkpoint로 보존하고 새 run에서 누락 파일만 복구했습니다. 416후보 CSV와 동결 파라미터, 완전한3×5 배열을 재사용했습니다. 원5×11은 마지막106회까지만 확인돼 완료로 간주하지 않았습니다.\n'
     for name,text in docs.items():(TOPIC/name).write_text(text,encoding='utf-8')
 
@@ -283,9 +283,9 @@ occupancy/threshold/combined 및 균일 같은 상태 수를 비교합니다. �
       'resource_occupancy.csv: 주 모형 시험의 E=0 관측분율0.',
       '학습/시험 E와 S 분위수 및 공동 궤적을 저장했습니다. 시험 E 분위수는 높은 영역에 집중됩니다.',
       '학습 E 방문 분위수+0/1, 학습 S 방문과 B/S0 임계 분포의 결합. 수치 기준은 사전 동결.',
-      '같은3×5 상태 수에서 uniform/occupancy/threshold/combined를4×9 값 및 연속 MC와 비교합니다. 비균일이라는 이유만으로 우수 판정을 하지 않습니다.',
+      '같은3×5 상태 수에서 uniform/occupancy/threshold/combined를 가장 조밀한5×11 기준과 비교했습니다. 연속 MC의 오차를 별도로 제시하며 비균일이라는 이유만으로 우수 판정을 하지 않습니다.',
       'grid_convergence.csv에서 잔차와 초기값/정책 변화를 분리했습니다. 수치 기준 충족 여부는 GRID_CONVERGENCE.md의 실제 값으로 판단합니다.',
-      'continuous_grid_mc.csv에 같은 격자 MC와 연속 체력 MC를 별도로 기록했습니다. 4SE 검사와 격자 편향을 구별합니다.',
+      'continuous_grid_mc.csv와 finest_continuous_grid_mc.csv에4×9/5×11의 격자 MC와 연속 체력 MC를 별도로 기록했습니다. 4SE 검사와 격자 편향을 구별합니다.',
       'resource_policy_map.csv와 7정책×3환경 교차표. A는 자원 독립이고 새 C는 자원 상태에 따라 구종이 바뀝니다.',
       '실제 계산 정책에서100개 랠리를 생성해 용량 종료 빌드업 사례를 추출했습니다. 생리적 인과 목적을 확정한 실제 경기 사례는 아닙니다.',
       '준비 이동·시간·미래 수신을 통한 모형상 보존/회복 동기가 있으며 대안 행동 가치를 저장했습니다. 실증 우월성은 확인하지 못했습니다.',
@@ -305,7 +305,7 @@ occupancy/threshold/combined 및 균일 같은 상태 수를 비교합니다. �
 ## 1. 원인 / 하는 이유 / 개요
 
 기존 W0 추가 종료를 제거하고 성공·실패 공통 비용으로 용량 가설을 검증했습니다.
-실패 {len(failure)}건 중 {failure.B_req.notna().sum()}건을 추정했지만, 새 C는 기존 A보다 예측 및 종료 재현이 좋지 않았습니다.
+실패 {len(failure)}건 중 {failure.B_req.notna().sum()}건을 추정했지만, 새 C의 예측 손실은 기존 A보다 컸고, 실제 종료 시점 재현율도 낮았습니다.
 이 결과를 숨기지 않고 정책의 모형 조건부 수치 결과와 구별합니다. {req}
 
 ## 2. 과정
@@ -352,6 +352,8 @@ run={out.name}. 완료된 demand/fit/grids/analysis 결과를 재계산하지 �
 전체 value_role0/1 및 actions_0000~3584는 모든4096이력을 보존합니다. checkpoint 파일은 완결 후 지웠으며 완료 파일로 이어갑니다.
 추가 원본 Google Drive 다운로드는 자동 승인 검토에서 거절됐으므로 우회하지 마세요.
 ''',encoding='utf-8')
+    from .completion import augment_report
+    augment_report(out)
     # Do not include mutable verification/publication files as recursive RUN outputs.
     source=[dict(path=str(x.relative_to(ROOT)),sha256=digest(x)) for x in (TOPIC/'code').rglob('*.py') if '__pycache__' not in x.parts]
     write_json(out/'executed_code_snapshot.json',source)
