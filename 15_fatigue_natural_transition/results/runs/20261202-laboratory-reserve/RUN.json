@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "run_id": "20261202-laboratory-reserve",
+  "code_commit": "cb4b04f70e96a2dd212d103907b47be369b50e04",
+  "source": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/laboratory_reserve/PROTOCOL.md",
+      "bytes": 5937,
+      "sha256": "b020ba73c9ec0953672542deae24660d2b20093de6f92a6323882d1e45dd2516"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/laboratory_reserve/evaluate_lab.py",
+      "bytes": 16479,
+      "sha256": "4723cd78bbdccf5136d7a716ce8040f7b36334cb573be7fb8e17e8f06bf03d7a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/laboratory_reserve/test_evaluate_lab.py",
+      "bytes": 1714,
+      "sha256": "ffabb6e57299fce9db558ed64d5aec559b4488487b7b72ee46db2c601e8133d8"
+    }
+  ],
+  "seed": 20261202,
+  "bootstrap_draws": 10000,
+  "bootstrap_cluster": "athlete",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "openpyxl": "3.1.5"
+    }
+  },
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/laboratory_reserve/PROTOCOL.md",
+    "bytes": 5937,
+    "sha256": "b020ba73c9ec0953672542deae24660d2b20093de6f92a6323882d1e45dd2516"
+  },
+  "inputs": [
+    {
+      "path": "s001.xlsx",
+      "bytes": 12252,
+      "sha256": "cb5f7ff924a7b3c1c56ff949c7919023a68554fdb1202cc58dafaf5ac5963c41",
+      "doi": "https://doi.org/10.1371/journal.pone.0337467.s001",
+      "path_base": "--input-dir"
+    },
+    {
+      "path": "s002.xlsx",
+      "bytes": 15369,
+      "sha256": "a0d887daadbdcedc7f058ca44ef34da87a78fc5876596028e806d627a1c036fc",
+      "doi": "https://doi.org/10.1371/journal.pone.0337467.s002",
+      "path_base": "--input-dir"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "athlete_error.csv",
+      "bytes": 45696,
+      "sha256": "d348c02c371d8703f143096cf2a16c7a181893d8e0f6eec4d0449f2349e237df"
+    },
+    {
+      "path": "fold_fits.json",
+      "bytes": 47652,
+      "sha256": "fc91095ce9e0595192f3ad83c9f7ab4277e19ef482cdbe633cc51d0884ad2a98"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 2477,
+      "sha256": "21d8063544e2b28e3f51b6ed06651e34b0e6a47ebebb8468a9ab6607270caa5e"
+    },
+    {
+      "path": "paired_intervals.csv",
+      "bytes": 10823,
+      "sha256": "a1cfc55a30d639eb23b443d38418223733ba9af3ccf11202992ce9ffaa06d10a"
+    },
+    {
+      "path": "predictions.csv",
+      "bytes": 149028,
+      "sha256": "5a877794344e58ff56edcceba670f41573bd83faf2c86f5bbb55e867c837bfcd"
+    },
+    {
+      "path": "source_audit.json",
+      "bytes": 593,
+      "sha256": "d39618404ffdef7b6f9e6c5c7dc1ebec574c3c14499dbfedd1cfe42189bda115"
+    },
+    {
+      "path": "stage_metrics.csv",
+      "bytes": 5864,
+      "sha256": "f85534238efe17205e00ab075158ef394efcdb0db6b9049938d4377d0620604e"
+    }
+  ],
+  "command": "python \"15_fatigue_natural_transition/code/experiments/laboratory_reserve/evaluate_lab.py\" --input-dir \"$LabInput\" --output \"15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve\"",
+  "split": "Leave one athlete out at a time in the original S2 file. 25 complete athletes with a 24-ID single-unmatched-ID sensitivity. Only earlier assessments for the held athlete.",
+  "metrics": "metrics.csv; paired_intervals.csv; stage_metrics.csv; athlete_error.csv",
+  "estimand": "Next scheduled smash quality forecast in a held athlete under one mixed-fatigue protocol",
+  "limitations": [
+    "Unverified labels prevent individual linkage to the fatigue-marker file.",
+    "Scheduled exercise and mental tasks were simultaneous with a fixed order. The observed trajectory may reflect physical exertion, mental fatigue, repeated testing and differences in technique.",
+    "Prediction is restricted to the published laboratory protocol. The data do not identify physiology by itself or real match probabilities."
+  ]
+}
