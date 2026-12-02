@@ -1,0 +1,14 @@
+{
+  "status": "explained_and_independently_verified",
+  "cause": "Legacy observed_assisted replay mutated dt_req through a shared array; committed arrays() already copies dt_req",
+  "preserved_metrics_sha256": "e15c38447f46edcfc0a07ab63f4b3e097ca4b40013cfb7566ee0f4f7a8604a7e",
+  "frozen_selection_unchanged": true,
+  "candidate_search_repeated": false,
+  "corrected_models": [
+    "C_replace_recovery",
+    "C_additive"
+  ],
+  "primary_long_short_metrics_unchanged": true,
+  "policy_operator_unchanged": true,
+  "reporting": "Use pure common-pattern replay metrics; preserve all historical metrics and exact legacy reproduction"
+}
