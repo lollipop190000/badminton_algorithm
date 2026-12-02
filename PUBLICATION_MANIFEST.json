@@ -10923,6 +10923,616 @@
       "sha256": "48911be92165dda06445a50caf51a4eb40b97d22696ca36d58bf3b9b42360083"
     },
     {
+      "path": "15_fatigue_natural_transition/code/experiments/budget_replay/PROTOCOL.md",
+      "bytes": 2352,
+      "sha256": "7fd304904fc1122bebf66159b59c68feb506ed65a2cee42036cab7ad29fc7ea2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/budget_replay/replay.py",
+      "bytes": 8046,
+      "sha256": "a506158a31855788cea92fd5465f71290e39784b4aad9803c0b18dc290063955"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/budget_replay/test_replay.py",
+      "bytes": 1625,
+      "sha256": "8e43310d0ba21ebd7226acb9004d1f3475bc97922112372bcd7f6078c2df4457"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/capacity_challenge/challenge_features.py",
+      "bytes": 30980,
+      "sha256": "537c4f5663b973771fdb5db2e9caaafea0c0c8111c9a5f10d96c4238be0a1cdb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/capacity_challenge/evaluate_challenge.py",
+      "bytes": 19589,
+      "sha256": "9b50d794db87b0b0143b10eab812c26ce6c3ab0cc6ed37b6f387a69c7eb69666"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/capacity_challenge/PROTOCOL.md",
+      "bytes": 20330,
+      "sha256": "1d8a67fe70f28ec50c5627c02223879925be9960b3c9a331a98679a3b978b83b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/capacity_challenge/test_challenge_features.py",
+      "bytes": 7933,
+      "sha256": "eff317bf0c21b957ed8e2d19f466fcdc4b14da5eb5eacb4f427ad6a7513e943e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/capacity_challenge/test_evaluate_challenge.py",
+      "bytes": 2562,
+      "sha256": "da0a8c9bcd8e2c198145e89f54c2dc1fd0f70fef0f461471dd991d903091ce24"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/compare_end_figures.py",
+      "bytes": 11570,
+      "sha256": "6f6949f7d3f62071bb639ce5004e6145236e0a0142603b41770b33817f88bb98"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/evaluate_offset.py",
+      "bytes": 30457,
+      "sha256": "0a513013a416f9fd752f072680af174980c0c3a7d99a9cb50fb753e7425e4ac7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/historical_anchor.py",
+      "bytes": 2892,
+      "sha256": "6a5d154481561dbf22709f5fbcf7972010d8fd3f19ded01db95ee983e965ca19"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/offset_features.py",
+      "bytes": 14828,
+      "sha256": "a5e6f24bfe6156c240f1833ee9ca45913c8b47ba8df47b59e889c6cd9981cc94"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/PROTOCOL.md",
+      "bytes": 19854,
+      "sha256": "979b9242df5c046a1790d286de9f32b866cfcf3de57ed609c7fab9b415c8e017"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/shuttle_offset.py",
+      "bytes": 6448,
+      "sha256": "16f3dfa70381093b4dee461e4f9808b09b450f4c4334d99096dfd6b69fb57c4c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/test_evaluate_offset.py",
+      "bytes": 3239,
+      "sha256": "c6b2ccc7af34edc6665da8e151a3986b3ff707e5f7948a31782f2b83fe3a0c06"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_offset/test_offset_features.py",
+      "bytes": 6083,
+      "sha256": "b32377bac823579d5939109cf1cb36a47db0518d9aa959bc403d0addd9f789c0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/build_fine_cohort.py",
+      "bytes": 7328,
+      "sha256": "db0db195e470a2c025ecf68465f4d6cd902da011133e72c4327742172e268887"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/evaluate_contact_zone.py",
+      "bytes": 26090,
+      "sha256": "16d53f7f7b85d767a00597c61e4a94b38576a522d1fe6b26f0ba6a09672e8573"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/fetch_finebadminton.py",
+      "bytes": 5865,
+      "sha256": "1a2998293cc173d858e708bc7e8f06adac330dd7c67fe294b734ee18f5615989"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/fine_data.py",
+      "bytes": 16881,
+      "sha256": "39d3100ec236d804513725b80da56a26e12aae498db0359acbd021e689d4a503"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/finebadminton_aliases.json",
+      "bytes": 1051,
+      "sha256": "75e323c296f0b14a17d966ed2d6ce847cbbafad8efe3256be29dbaddd45804f3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/finebadminton_cohort.csv",
+      "bytes": 29712,
+      "sha256": "4add08e5937813c97180709f7f186e7339c3d0d61617b091ded2017029a5a121"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/finebadminton_cohort_audit.json",
+      "bytes": 1305,
+      "sha256": "97601b1bd87aeddd88374f802dcb1983fd2e53ae0ad379f049d26d8060fd5e14"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/finebadminton_sources.json",
+      "bytes": 16988,
+      "sha256": "8ba24351542a2fe25506368dcaaf77960d446068b61b3e9b432510d5c0862cbd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/PROTOCOL.md",
+      "bytes": 19631,
+      "sha256": "661b3fd660592fd4aa29e5b914708ff1ce327d38d3163eadc826f15c5ea25f32"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/shuttle_comparison.py",
+      "bytes": 6906,
+      "sha256": "4c8b4a66e18e998faeec73543fdbe02ab9f8ced0e37dbd44863b805940b167d5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/shuttle_contacts.py",
+      "bytes": 5347,
+      "sha256": "525c6219f652921d7b7ede0e4905e4ec92a22999d116368253d558f5f053ca52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/test_evaluate_contact_zone.py",
+      "bytes": 2710,
+      "sha256": "0a103cfeeb6a7a782a5a9adef76a06f7aa27e591eb93c0e574f6b4d3dbe22c3b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/test_fine_data.py",
+      "bytes": 4792,
+      "sha256": "178378fabe586db08e83edcffd9d56f072a9a2fdc8591a4a3823f3bc10b78966"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/test_shuttle_contacts.py",
+      "bytes": 589,
+      "sha256": "7725657efd04d5a90878ec97a9769e7b866348943de6fcc78c69769ea90a600b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/test_zone_features.py",
+      "bytes": 4247,
+      "sha256": "ec9743a77c56f76120e494301ac44847f9cfaeaeee95264087a09babf75e6f00"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/contact_zone/zone_features.py",
+      "bytes": 15740,
+      "sha256": "cda9625b993cd5d6024dee766f45f42cdb7221058b5b8de67fc8126a7b4fa115"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_context/evaluate_context.py",
+      "bytes": 19134,
+      "sha256": "c8a7075a71a65d6dc27d77e0310588b6ebd9da251897761672c91ee1e0dd2f57"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_context/PROTOCOL.md",
+      "bytes": 8153,
+      "sha256": "06212b3f6ea1dfd27dce64aea5dec514d3a6783b9c17090123eb58d6c44264ae"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_context/test_evaluate_context.py",
+      "bytes": 3191,
+      "sha256": "d051575b4fe41435cae7d9af972b2f2144b31c67fa3776144213b331e7fa048e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_figure_rows.json",
+      "bytes": 877,
+      "sha256": "99dcbea1348e32aebfbad09c24dece63e2703505726bedb4a7babb505bb7eb10"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_figures.py",
+      "bytes": 6789,
+      "sha256": "b908280e2dbd5a5fb4a0c04b2ca1f40129c35f4ea4f77e0782bcee5697069c21"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/evaluate_reserve.py",
+      "bytes": 39305,
+      "sha256": "56bd04c985af4fae85e639cc3d0cf5822cfd81401089d22221e5b0c7f5aec76b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/PROTOCOL.md",
+      "bytes": 17465,
+      "sha256": "5c669c61dc8e8d8951b4da1d10442b93f50b7177c109997f191f3b7d13dfcbc1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/reserve_data.py",
+      "bytes": 16132,
+      "sha256": "ebc68c6b1c587be567f01c69a7696f59c4951ce2055ade596ef923b1a50b5415"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/reserve_features.py",
+      "bytes": 13947,
+      "sha256": "3b29a7488492b5666d5d287e44d9b98df721d9990e82a7201125ecc7d499a825"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/test_evaluate_reserve.py",
+      "bytes": 2823,
+      "sha256": "0d6ca07759fb2e74e9a71a2ad375dc40a3f13d0aae0c4315523f9ae12bf107dc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/test_reserve_data.py",
+      "bytes": 3688,
+      "sha256": "53056c7ec41c249f636ff4c64deecb90d30481cc3a8b38781d93a01c35e7c9c1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/test_reserve_features.py",
+      "bytes": 4314,
+      "sha256": "02eb0d6ef2dcb7982bea62558e41716f5dd69d0b7197c3fd927eb65ad697562b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/assess_rallies.py",
+      "bytes": 8105,
+      "sha256": "b1015ccec1e4f21af088f6b2352fc2f3fdd1a6efcf66e820e7c7a54d34e5ede7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/fit_rally.py",
+      "bytes": 12609,
+      "sha256": "ae7aa07756402a96f59a0ba33a7d4d2dfaa25248dd517bea51770b9b352e9d7d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/legacy_kernel.py",
+      "bytes": 3019,
+      "sha256": "7da68def5107878de77c918e0576191e29ad8cbe7877962e78b07c3307ee64fb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/mechanisms.py",
+      "bytes": 5991,
+      "sha256": "7a2b9ea387a691f0cefcc21ae1fd81879c0f8c5016a7a0d9ff5670971ec6bd83"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/package_run.py",
+      "bytes": 5323,
+      "sha256": "a9c7756aafafa5675419d43f7a24cc6b1fa57debfab3ecacf77866a71758c6a3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/plot_rallies.py",
+      "bytes": 6124,
+      "sha256": "e3fe46fc537304bce451ac24c96463ce0f872ac00c2de5f8f74e329ac9b90f10"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/PROTOCOL.md",
+      "bytes": 23322,
+      "sha256": "cef986411195b03686e9fcb8840cd487470a7fa0a6fd57c442167fa51e708886"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/rally_data.py",
+      "bytes": 15829,
+      "sha256": "a4b64f6194b94306baf54dbbddd1e22f683059517519cb33aaba9b0256574bf8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/rally_diagnostics.py",
+      "bytes": 3196,
+      "sha256": "11acf6e803b0407a4e6303830167a5f442a8fc647848d9f8db360ddf2d036463"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/rally_engine.py",
+      "bytes": 24061,
+      "sha256": "0b1eea35d3d13441de1cd1f6a2d7476a7ab9b372e4fe939bf649cf68efc6ece0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/rally_scores.py",
+      "bytes": 5635,
+      "sha256": "6711a74d7f02b07f28e0f20f4e0886585a6bd1ca31c09209a5f59f58a4371d02"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/run_forecasts.py",
+      "bytes": 9202,
+      "sha256": "8f134fb04d11f5f471b6566349784ec6b2bec92b7d248c5d987b23a8252880aa"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/serve_forecast.py",
+      "bytes": 5765,
+      "sha256": "4b167d3eae3b6a1c97d41999cd7350d16afa59f89443a24325aebef24f7cb9f6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/test_rally_data.py",
+      "bytes": 5241,
+      "sha256": "6692dd609363b7025153b3fe474879e788d0617932a715a8f4a7af17ea7c9512"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/test_rally_engine.py",
+      "bytes": 8389,
+      "sha256": "ad9039b3532086b3f5b0699edadfa1a71961840c63b380eb81b656d4a75ac752"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/test_scoring.py",
+      "bytes": 2100,
+      "sha256": "6e6b4b038276565d8ef8b3fdaba0484ac8875e6737e44d0a1d7a4ee3cb1ac7d8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/test_transition_kernel.py",
+      "bytes": 2339,
+      "sha256": "6f29a1720c9c2bd26c3452aefbab4ea3264456e72a1618581882f9285cfab46c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/transition_kernel.py",
+      "bytes": 13908,
+      "sha256": "994af6724cf6e979d20be4bd8e827ef5860dbfb3046948f50f9e10ebd09a6ead"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/laboratory_reserve/evaluate_lab.py",
+      "bytes": 16479,
+      "sha256": "4723cd78bbdccf5136d7a716ce8040f7b36334cb573be7fb8e17e8f06bf03d7a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/laboratory_reserve/PROTOCOL.md",
+      "bytes": 5937,
+      "sha256": "b020ba73c9ec0953672542deae24660d2b20093de6f92a6323882d1e45dd2516"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/laboratory_reserve/test_evaluate_lab.py",
+      "bytes": 1714,
+      "sha256": "ffabb6e57299fce9db558ed64d5aec559b4488487b7b72ee46db2c601e8133d8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/long_rally_recovery/evaluate_recovery.py",
+      "bytes": 24101,
+      "sha256": "b50801753a1a97af57f8091bb671a49a7a8a80d4343d192b6b2c43d26d161442"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/long_rally_recovery/PROTOCOL.md",
+      "bytes": 10390,
+      "sha256": "b82d66aa0e7c54a7311cc31cd41739a594a51d51a0d96e65ac53fe0ac56a1d55"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/long_rally_recovery/test_evaluate_recovery.py",
+      "bytes": 2881,
+      "sha256": "bbe37e2e4774d9efda61d2c15a761db12c38ad323976962acacfbe9ef78d6f15"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/data.py",
+      "bytes": 5721,
+      "sha256": "67d6fb6ea453e45ec96d7b34e27b5c10e81acc7f12b584a62f00260467576bc9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/evaluate.py",
+      "bytes": 28138,
+      "sha256": "9b719e74512e671d60c3a88a7c4e64a46a77ff1332e42250bf1a64557d2e7dca"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/features.py",
+      "bytes": 17167,
+      "sha256": "479420a423d7794f60e862f6bb3c554a2e3d84713b2a53dcb242eefba922b535"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/prepare_bfmd.py",
+      "bytes": 7472,
+      "sha256": "96da677a6d7de8613d3ca74ca1c26d30963fc8777953a52a27fc25fcfd9ab764"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/PROTOCOL.md",
+      "bytes": 9444,
+      "sha256": "1839e62794df255a6bde6ce998d28ec0943056718af78f964d737cf9560d23d2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/test_evaluate.py",
+      "bytes": 5263,
+      "sha256": "ccc68cead3ed89c88ffdc8d7b70eb1b9d1218a58d01ee706d4038aa65da622db"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/movement_end/test_features.py",
+      "bytes": 8498,
+      "sha256": "7f8cee9654d98a77e1e4fc8f791d81a23bac8f726601ba8ca26101be75aa06a6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/observed_reserve/evaluate_observed.py",
+      "bytes": 25075,
+      "sha256": "3f83106baf99c53610f775c2de9fd7a569e5dbc6138202c8eac03ac36192563a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/observed_reserve/observed_data.py",
+      "bytes": 3100,
+      "sha256": "f960b94d7ffc4ab5b3ae8c0dd9d231d7813ce64b8b81b2b5b443adaafec6c5d9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/observed_reserve/observed_features.py",
+      "bytes": 23834,
+      "sha256": "d3a8796182b8f159218e8ca26c8e5602040cf17b19630d4b1cc50296f899fb1a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/observed_reserve/PROTOCOL.md",
+      "bytes": 26494,
+      "sha256": "9fbd2dc8225fe53aebd7c011fd11700ac2dab7ecaabb622584a68ad3918ab68c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/observed_reserve/test_evaluate_observed.py",
+      "bytes": 1129,
+      "sha256": "c0e3c34c7c92990f19d80ba1a3deb938b0ed4912f8c2a8f60a1c6c055b41d38d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/observed_reserve/test_observed_data.py",
+      "bytes": 1541,
+      "sha256": "1645f4f92b3a87bb83e1603edb1b3fb23e58a2bcc893e274c833a486f6070cd8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/observed_reserve/test_observed_features.py",
+      "bytes": 4188,
+      "sha256": "7e4d4d253110b5a4bd283593903cc07d122286fe9df0a86ed07018999b1b46de"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/plot_fatigue_evidence.py",
+      "bytes": 12796,
+      "sha256": "709ac215493251c4d3eb56fb79f7509c9d247874e81d4491568d926a63037ef9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/plot_measured_fatigue.py",
+      "bytes": 7531,
+      "sha256": "36ac34b6d8a06cc8960ca18258572d8422768ad956fded8c619ef48ad8bb851f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/badmintondb_inventory.json",
+      "bytes": 1806,
+      "sha256": "4b3fe1743722d63f05f77c1ed9f5c8ea69df5806aa1b2199b13235969ff47d10"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/download_badmintondb.py",
+      "bytes": 1530,
+      "sha256": "867f2e5c1553e0239fe35867b83d755a7ce17cf1212433527aa12a0a4f090e43"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/evaluate_portable.py",
+      "bytes": 27203,
+      "sha256": "30135c14cd0b539c140b20faab4f0ecd3117df1c188fe5e34cb64ce9e7757026"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/external_bdb.py",
+      "bytes": 7229,
+      "sha256": "dcc577efcffdd770e404dea019bcc37bfe00d11dd5ef016e87a2b8b953d5aed6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/portable_features.py",
+      "bytes": 23215,
+      "sha256": "e597da3fba13b689f686e53a5e9dc8582a05b6f33d5a9dab77b8acae01732fb1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/PROTOCOL.md",
+      "bytes": 7470,
+      "sha256": "141fc21eb55555cb823f342722d651273bdec7a83074aeb2b5474d96a4c5f45e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/test_evaluate_portable.py",
+      "bytes": 3147,
+      "sha256": "8687f4e76c99decc1252dafb2481430ec31bc8a7171b79df557f5b181db1c4c5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/test_external_bdb.py",
+      "bytes": 1080,
+      "sha256": "6e5adafd681622d3853b109e0105309caf5a7c39f59b64ef7a5fedfac74bc6ce"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/portable_end/test_portable_features.py",
+      "bytes": 6729,
+      "sha256": "0012994e833fa90353ef9d9ca6940193db16096074c71955c8b0f89a5ac5297f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/evaluate_pose.py",
+      "bytes": 18905,
+      "sha256": "564cb087ab0fa849543926ce41728301708dd0daea2f098b66cc06856f9ec30c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/pose_ground.py",
+      "bytes": 4617,
+      "sha256": "c0585515d32757b3081037fb0e57073227879940ce7abbf8a4fcc92ce31e15f3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/pose_measure.py",
+      "bytes": 9934,
+      "sha256": "c5a2ecb2fc87a6daa9886578ddca779b6bf65e74c2f7f0f5db1355f6a1e23ce6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/pose_state.py",
+      "bytes": 17000,
+      "sha256": "aa96a768db5af191e93cccfaa58577dc64bc6761345191e0fa396b9183c38a62"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/prepare_pose.py",
+      "bytes": 9210,
+      "sha256": "4aaf4a542096ce36e5757b5419ade46a7c06860b1db9a26aaf6b56d277d5c1ce"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/PROTOCOL.md",
+      "bytes": 16065,
+      "sha256": "4490af4e8a1ac051fd732864226deb4967881a0579854c7d5d021f08df908a39"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/test_evaluate_pose.py",
+      "bytes": 5055,
+      "sha256": "06c9948a4cc136c29fd9613ed60fd869d5b027bb3df954bf4d2e2de1d047e631"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/test_pose_measure.py",
+      "bytes": 3902,
+      "sha256": "1c82058dad75f01ebd9ed2a447a8daa6610933675b5860044c4ded7751cc886e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/test_pose_state.py",
+      "bytes": 2013,
+      "sha256": "7a03f3aa1f6ad58f0c06faaf14717c69d746481484daa2c7eae4e5b6addfa997"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/test_prepare_pose.py",
+      "bytes": 1128,
+      "sha256": "1b2b78f22ab473dda2706ba63a231747c26f6407f6313ef2aa9b1490615b64eb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/evaluate_mechanics.py",
+      "bytes": 25220,
+      "sha256": "c50af5977fd093aec93ca802800d9499c657ceddffc7db698fdc2271cb3a5784"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/mechanics_data.py",
+      "bytes": 22841,
+      "sha256": "df8cb47751afa1ec7b538171343c71a8fc254dfda4543ddbd4f3dea2b6692ad7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/mechanics_features.py",
+      "bytes": 10995,
+      "sha256": "0601bd6a728b0e77c92801abf4576e7405d2c28bafd956d05dea7a48cefe4f98"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/PROTOCOL.md",
+      "bytes": 18730,
+      "sha256": "568c54676647a28addcc0e3796d62f38e9390e2b674ab1c6a1893365393e57f3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/shuttle_mechanics.py",
+      "bytes": 6674,
+      "sha256": "96020818f3fa9aca82cd8c52f02a19a9cadb21694d92b9ba4f6dd75e4931064c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/test_evaluate_mechanics.py",
+      "bytes": 1705,
+      "sha256": "a7af8189a8c2df5ffe743a637daa852687a47ca6b6d2fd2841349f5f4b6a5e71"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/test_mechanics_data.py",
+      "bytes": 5983,
+      "sha256": "d0faf775d285daadd40669e47825d7784303e9436b520b8d9a9b0890da467ae5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/test_mechanics_features.py",
+      "bytes": 4409,
+      "sha256": "fc7dce371c5375ce9869a0372d2f5d3597e0e7a499f57cdb3055ea2389543634"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics_figure_rows.json",
+      "bytes": 475,
+      "sha256": "e07471f3f33257d80b5ee4df72a4580e9d61704471ee99e6281c3b4b146b8082"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/edition_map.csv",
+      "bytes": 1526,
+      "sha256": "0f722b5d1c86287367ebad3d8f594cf61268a22a0b6f131e8ad88bf1876826d3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/evaluate_tournament.py",
+      "bytes": 33541,
+      "sha256": "201b2047d0f67c27d1f5226d422c746ec80da635ad126480ad5ed89cfc53a4ea"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/fresh_tournament.py",
+      "bytes": 3641,
+      "sha256": "a0b7c0a0dd75e3e9f92af55f7d6bc91952b064674fa7cf89329963648ccdffb8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/PROTOCOL.md",
+      "bytes": 15159,
+      "sha256": "9d075a532f0d4fd06482a074988e1ff492e8b9f271e400af3985be5c7d7451fc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/test_evaluate_tournament.py",
+      "bytes": 5045,
+      "sha256": "a3fce7bf7fb776b095a4b27c3f158bbaa19bf13553d7ddd50d1decb66dc6eb66"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/test_fresh_tournament.py",
+      "bytes": 1863,
+      "sha256": "7cd220c22fe8ac96aaf9c67de82a443a18c627730eb1acf62cd976a1041b49fa"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/test_tournament_data.py",
+      "bytes": 4398,
+      "sha256": "e53bcd5cab2711c1262befcd59ec977149dbdddd0b04616ad91726056b53eaa9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/test_tournament_features.py",
+      "bytes": 3028,
+      "sha256": "fae523c772cdd521f59c1cb10dfcb48df70d8cdc714b64cab8a652e14e903dd3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/tournament_data.py",
+      "bytes": 26815,
+      "sha256": "419b1316a0aadf5c2859531f08858c8a088d96b08460b93c122c801e3ee7f374"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/tournament_features.py",
+      "bytes": 11174,
+      "sha256": "46c2f8ec3703d1478c4f03f3555dbb43367affe54abd449fe7040d082689678c"
+    },
+    {
       "path": "15_fatigue_natural_transition/code/requirements-reproduce.txt",
       "bytes": 112,
       "sha256": "90407d46c8c9bbb7c9283bfe733f9132fb5a7cb51a180cb6ab86c53e2653c5e5"
@@ -10973,6 +11583,11 @@
       "sha256": "6643992006e5e594231c53c132cb63d3dd148b8b790f6a7d92b9eb08de8426ee"
     },
     {
+      "path": "15_fatigue_natural_transition/code/tests/test_rally_end_experiments.py",
+      "bytes": 1221,
+      "sha256": "eec1e9ca4d5bb8b52115eb8573a9a11ec194642d372e2cdc31576d914133a9a5"
+    },
+    {
       "path": "15_fatigue_natural_transition/DATA_LIMITATIONS.md",
       "bytes": 3588,
       "sha256": "67cbf3b56e7ec61d903fa04cef9053bcc5c990fb55128a779f1828c5f2660224"
@@ -11009,8 +11624,108 @@
     },
     {
       "path": "15_fatigue_natural_transition/REPORT.md",
-      "bytes": 15718,
-      "sha256": "e4577c328ff10981e506fd819be45dfb5621be509158506517a8c2b4cefb02c0"
+      "bytes": 57479,
+      "sha256": "4802a131f8db327e3c0ae3083de243a34d812c303b6434e37e98a750844b5c64"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/cohort_manifest.csv",
+      "bytes": 29783,
+      "sha256": "f3d29496ef2d8a58c206824d81621c5ce16f4afb722c09ed09c4e4f89b30ebf5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/finebadminton_contacts.parquet",
+      "bytes": 169605,
+      "sha256": "60dcf8f9bc77ba97eb2b5f5c4f147fd3a3888d9fd0eb911eb746076debf0abfb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/rally_audit.csv",
+      "bytes": 266907,
+      "sha256": "649015ea342c0d770af1975831f9826d7b7bdde2b76394cba75fa9d094b1968c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/source_hashes.csv",
+      "bytes": 18967,
+      "sha256": "d93d60770dc4a176410e16a351f5fdc62303389626a8cebb25b7bcb2fefbbf4a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/source_provenance.json",
+      "bytes": 2037,
+      "sha256": "6af5ba43b1b1ed8d5477a442de131728a4d498f027e1232370df674886f9eac3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/badmintondb_history.parquet",
+      "bytes": 68165,
+      "sha256": "9e5fdef9b868d8fc4caaba717cec861ba1d20cb926221eb619b1a652dd38cc77"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/bfmd/bfmd_history.parquet",
+      "bytes": 77698,
+      "sha256": "a1f03976c4bc017d31887c81ecd3c0f2c723adb504622837d8d2633ab0c981be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/bfmd/history_coverage.csv",
+      "bytes": 1126,
+      "sha256": "c52d17a9fd0cd60219e229bc7b801a65675c56a1cfd945b446564d4127d2b8e7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/bfmd/source_hashes.csv",
+      "bytes": 5787,
+      "sha256": "1c1e2add7de9dd5c26adf92c03d8e269c4c39dfa2cebf8a2e82e86f0587aa587"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/history_coverage.csv",
+      "bytes": 325,
+      "sha256": "d738605fddaa951673afc44c76fb319e53f1f8915e52477133a123911495b206"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/source_hashes.csv",
+      "bytes": 1975,
+      "sha256": "80a2173e93eaa061dfefafefbe4bad312db9047e55b3d3692d41138d1fcacac2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/bfmd_contacts.parquet",
+      "bytes": 303054,
+      "sha256": "8905bae8f93ae003a72387d6bc9ffd8dabac1c63bcdb5dc56d52e731dfebb920"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/rally_audit.csv",
+      "bytes": 98642,
+      "sha256": "2f6129ef77a97c3642ace65ff30dabda4196e06ef4961bf6c4a7410dc16fd206"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/source_hashes.csv",
+      "bytes": 7898,
+      "sha256": "e8af380c44e96db9d02758177b0f53540adb64afe6cc5003fa450fe11ada5402"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/portable_end_inputs/badmintondb_contacts.parquet",
+      "bytes": 60753,
+      "sha256": "54c1a5f32bc6e836746d5b0d0ce4e7eee6b39ccccee70ee0f53661a04d6b9fbe"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/portable_end_inputs/rally_audit.csv",
+      "bytes": 27893,
+      "sha256": "f915373440a489748bbea668fc239e6f823de1ca929c854719acadb47588fba3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/portable_end_inputs/source_hashes.csv",
+      "bytes": 2283,
+      "sha256": "419512613e58b45d7ac6cbfdc3ddd1e15534e6966c6599e5eaf193b20bbeea01"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/pose_recovery_inputs/coverage.csv",
+      "bytes": 11024,
+      "sha256": "423696dd21a6579bf4c4e998b86e3fd1a0bd7305ad9cd3581a53efe10e10033f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/pose_recovery_inputs/responses.parquet",
+      "bytes": 1308594,
+      "sha256": "84611d6380c8d4900ae4cc9b0c41e92de50d25a024fa037ed3fa2464fc54d6dc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/pose_recovery_inputs/source_hashes.json",
+      "bytes": 15594,
+      "sha256": "308ffef9679b055a38483978d26bf7ecbd4bec25e3820b32e67a42cf0d6ce908"
     },
     {
       "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v1/baseline_reproduction.json",
@@ -11738,6 +12453,2061 @@
       "sha256": "aac6a753765678ebc6af30c8a0adb21f69baa8cc13759a945178b85ba5944054"
     },
     {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/anchor_crossfit_matches.csv",
+      "bytes": 1556,
+      "sha256": "5463c7580b5d1f70cf7c55985b16412f340d29093a43736b77a3a38cd39d60c7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_calibration.csv",
+      "bytes": 8485,
+      "sha256": "11b86bde56b444719a4fbb8344c1d87861aee7ba1e4bd7cd50896101e573a762"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_calibration_bins.csv",
+      "bytes": 42675,
+      "sha256": "f8ad4af832e3056eb9a9416961554b59bd1da162d6f130c65c7abd9961fa2c4e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_coverage.csv",
+      "bytes": 446,
+      "sha256": "4064fb2d5a27ff93a30c05b5de2ae5ec39ffc9b3a452d7b378610e505a130c50"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_episode_boundaries.csv",
+      "bytes": 4629,
+      "sha256": "44e49817db383d6add1d1c6e3d82f4420983cd76a416781014680f3f0347f7ac"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_history_support.csv",
+      "bytes": 2031,
+      "sha256": "c1991035bfd592d29efb94f45e9e4197a9207ac655e8ef9d12051a199e76ffa9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_metrics.csv",
+      "bytes": 2682,
+      "sha256": "b94982e566c09cc24d9cb45e8dd7ae1edf3446ba7b40e5026cbc5793097206b3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_movement_support.csv",
+      "bytes": 12582,
+      "sha256": "a811a19ec0f2ebe5d9d50708cee4ce21523cfb0836b11f6c8218dd3345cf3682"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_movement_support.parquet",
+      "bytes": 649221,
+      "sha256": "15bfc054ba903009f10175aa3a3f2801c7270620d4ac028b6d0c0a0e38baab2d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_near_limit_quartile_metrics.csv",
+      "bytes": 1980,
+      "sha256": "0a3fe0adf7e840350ed0ad35f9c4b42df236bc97fa0337e0b552f2d89597cd9e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_paired_intervals.csv",
+      "bytes": 13244,
+      "sha256": "c3981de442e85bec70453b5e8922bbd198943d0b374734ff3947bef3c8f84aad"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_paired_matches.csv",
+      "bytes": 115893,
+      "sha256": "cac0feda764d911ddaf3b4c0cc6ebcceb2e55aee1e3b370efcb8c1a9b081246d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_per_class.csv",
+      "bytes": 7910,
+      "sha256": "abc5933fdd1b5c632af19e0fd3db5dada01d7d316a9e4ac2ee76889ad8bbe15d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_per_match_metrics.csv",
+      "bytes": 27825,
+      "sha256": "e5dab8a77e49f1750e7b4d1b0a4a5161315897a48d79780e96b2f76cc5f44db8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_predictions.parquet",
+      "bytes": 4811447,
+      "sha256": "206b290ba283e11f2f5815fe8bb6cc4c17a9e1859c0f41786c51e49aca6f17ef"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/reference_crossfit_matches.csv",
+      "bytes": 2560,
+      "sha256": "5de8b8f6a708b36f20e90cd526f4972ea5bbe636e76a598b67285f7a6ad82faf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/calibration.csv",
+      "bytes": 1693,
+      "sha256": "1c591e42a2549eb73c199a0f59449a48c3e6f49955dc98ff943d9641a778c021"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/calibration_bins.csv",
+      "bytes": 7718,
+      "sha256": "dc8580729834f21e0cfffc6e1744beaf8d7e15a9a1657d7bbf9d55f4cd1586d4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/coverage.csv",
+      "bytes": 282,
+      "sha256": "e1cf9e685a87101e3ff621331013762d73a9ef83d003f9fbfdc3a9d1e34c442e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/episode_boundaries.csv",
+      "bytes": 1328,
+      "sha256": "4b849fa86ce14a264fdf59798cde1b0bd3078917d24b356b5f8757ddbd19a47b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/history_support.csv",
+      "bytes": 332,
+      "sha256": "4742dd691e629ea95431fd55a8f2495d8e775a3e65fa78c88b4a36b54194a518"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/metrics.csv",
+      "bytes": 573,
+      "sha256": "24884f007504eebaac016db83633461ad8f948d9a8fbd8b94b617266d5a5d9c3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/movement_support.csv",
+      "bytes": 2846,
+      "sha256": "cae3f7a8311992d58baafba45362a986abc3d17bf8c57f1b75f363d23e8fcc0f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/movement_support.parquet",
+      "bytes": 625406,
+      "sha256": "c414a3a0a01576a08719762545da6d4a6e5c2ef66fd9ef9f76b89219f522ee07"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/near_limit_quartile_metrics.csv",
+      "bytes": 2122,
+      "sha256": "1155aca29c5c26ed30c9d03810eee4bf9b56595b6c682b85bff5c9566ab53e3b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/original_f0_calibration.csv",
+      "bytes": 2191,
+      "sha256": "184ef6de105191d1544911d23c22ceb2fe4a699c446786f225543076b55b0389"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/original_f0_calibration_bins.csv",
+      "bytes": 9603,
+      "sha256": "943872ddb61e0cc261da12dc9a41e94548abc393e7ffecf91799a750caafdbff"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/original_f0_matched_predictions.parquet",
+      "bytes": 973384,
+      "sha256": "6c9edd1a40f59e4a2daf46113b85d88e414ab282f1a7db9c103c8eede9671e1d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/original_f0_metrics.csv",
+      "bytes": 721,
+      "sha256": "c1af60c7c8646c6a3eea29d6cad6e6cf5022270bebf42ffee3d6ec0975fb46ed"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/original_f0_paired_intervals.csv",
+      "bytes": 1099,
+      "sha256": "481c64ba2d5d4448c12b0a0608997ebe2144cdb760a5b077b935f487615d99be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/original_f0_paired_matches.csv",
+      "bytes": 8356,
+      "sha256": "6d3d166e32add29d4667d5c35513bf5405a9f3f77f1371933974bfe077829364"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/original_f0_per_class.csv",
+      "bytes": 2052,
+      "sha256": "40503814f23b4cd0b80c412081a3d3af54211840307cc6927a24f3c022442a8d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/original_f0_per_match_metrics.csv",
+      "bytes": 7676,
+      "sha256": "613e357abd77aac59a57029b4c69dc6aafd97f84afaff32c74842d0d711bd224"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/paired_intervals.csv",
+      "bytes": 2020,
+      "sha256": "e6659d91e9eb34c977db923c19a646fabe3f40f5fb986e92e471b3e15ce5e534"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/paired_matches.csv",
+      "bytes": 17347,
+      "sha256": "9f48012e262bb9ec661888f7064693a04ac580535279390136e749430b7f71b9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/per_class.csv",
+      "bytes": 1585,
+      "sha256": "cad675912bddca5a7847ea0b300c50499417343a9efe274bc1c473ebb1bb21ab"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/per_match_metrics.csv",
+      "bytes": 5794,
+      "sha256": "1815c47cd789f8e6a9b9c88f8c87e7c432872099387973c0943ace040267d55b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/predictions.parquet",
+      "bytes": 852328,
+      "sha256": "5d00896cf4a4788c97c3d20e0b3f79a0966ca8f80a331b4d75ca0c434a9f7de7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/status.json",
+      "bytes": 230,
+      "sha256": "a81fbe55d46049a4166c39873623f822fe88476219d9fd9c1d84a2162716c867"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/RUN.json",
+      "bytes": 9925,
+      "sha256": "b90d915fb42ec07d3cca150c218f3501491f86a5bc1d0bc10d48fe5bf3862ccf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/selection_frozen.json",
+      "bytes": 1486874,
+      "sha256": "7b63ca5f356bda410041dd738e8947f78647b1fc12315b5cf3483fc4a7f58028"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/transport_computability.json",
+      "bytes": 865,
+      "sha256": "bf08f4dc15155e531556066399736dc275c72030c8005959f0cf4e61f0458f76"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/anchor_crossfit_groups.csv",
+      "bytes": 1254,
+      "sha256": "f1c9689fa9b9f5ec9c5d44a6902a1584f3c40753a767e8d4139aa85c68d1994f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_coverage.csv",
+      "bytes": 454,
+      "sha256": "da143c74f09f513a5b849fa67e207deb995ac7beaa620e0569c44fe06de67c02"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_metrics.csv",
+      "bytes": 1852,
+      "sha256": "90094a1b7e1b94d9f13e18f4392001f42899244aa13ce2e3a59a6451e0f21af8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_paired_dyads.csv",
+      "bytes": 118473,
+      "sha256": "d8b869b0056b479537be00b7462e67ff637a0361610d06962f4b22a0d1fe1a87"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_paired_intervals.csv",
+      "bytes": 10861,
+      "sha256": "36d244902db9bfe85387ad6d397caa01786b3dca5902535ca806759ae75e413f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_per_class.csv",
+      "bytes": 5057,
+      "sha256": "dd5295e94a5a4c025a5b7fe2d90e56f3fd57afbfcec7fe2ddd2ee3de4421858b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_per_dyad_metrics.csv",
+      "bytes": 19075,
+      "sha256": "ea63c605cf34e28be0727169ee385ef80bafe43e95927f9dcc709c7c9458981c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_per_video_metrics.csv",
+      "bytes": 18192,
+      "sha256": "3fc64de4fe4e055155ec5657d37d905bb14d049fbbb1106651f434ad506ecd5f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_predictions.parquet",
+      "bytes": 1250458,
+      "sha256": "5e0db608741789bedb4a7142183d4c00ad302ed8ba968d7f9bc891a438568d74"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_split_manifest.csv",
+      "bytes": 2856,
+      "sha256": "f69e7996fcbccd0b06244312136ac35403cd1624e30cf1856aa5534a393b5efe"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_subgroups.csv",
+      "bytes": 25071,
+      "sha256": "fad1bceed00133a7fdd187944a74230412d21308b657ff64b2d4dc2d112734e0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_verified_rally_metrics.csv",
+      "bytes": 1534,
+      "sha256": "7cbbd4d06b53f035b833bbfaaae131b2b054e451bf3ff4814a8fddb679cee304"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_verified_rally_paired_intervals.csv",
+      "bytes": 12450,
+      "sha256": "30e4185e8b45f8516dbd83f99cf0f9305661e2d4c5c772eba28d3980e346f154"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_verified_rally_per_class.csv",
+      "bytes": 6166,
+      "sha256": "ab4249b2e60572729c1f67cbdc2fd65dfb9cd03c8e30ed58fd73137714b32f87"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/RUN.json",
+      "bytes": 5363,
+      "sha256": "9849b18939b98db0cb5704866130e57416d4400b33f4fea14911424e1fcf0c61"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/selection_frozen.json",
+      "bytes": 370045,
+      "sha256": "180c7c02eca07020142449b51a4c6abf47ead03e354fc0a11a4d4d6327a6a02f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/coverage.csv",
+      "bytes": 416,
+      "sha256": "facd4863f835ad594a376c6e4e948e8e075fd691ea19972c2d602d76d04c0033"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/metrics.csv",
+      "bytes": 1073,
+      "sha256": "b79016e2713f3c70f44cf3aef8891e67be90f5b8b0f1e7a190c11e6054290994"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/paired_intervals.csv",
+      "bytes": 3235,
+      "sha256": "38520ad7a0d96b4f9dcac30d145324dbd67a4ad6a7033069fa2e61e55bc7e64f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/paired_matches.csv",
+      "bytes": 36782,
+      "sha256": "4f9e10eacada6a6e85b28940a5cb59c456ad73494ebab7c28ebee1f91018f958"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/per_class.csv",
+      "bytes": 3110,
+      "sha256": "4914af6189857250d39bbb2de1c07d15c263d0c39ce0371aad7d3c831932792f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/per_match.csv",
+      "bytes": 11667,
+      "sha256": "eed42a44e369c30404441061c5a043554c115878e691c59d2aaf43664e4f8623"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/predictions.parquet",
+      "bytes": 1409535,
+      "sha256": "b36f112cd5e6462a6eb1302c7fc6c238104ea1d9cfa583cad6ecc87fac9f6799"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/refit_coefficients.json",
+      "bytes": 8184,
+      "sha256": "fdd64276f55a3372142fb89cabbe040d2f7a4d6412f9df6be0aac46a256ad74c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/RUN.json",
+      "bytes": 8993,
+      "sha256": "e2e80530117af1c937e75bad2be865439c08d867a1c42559b3b6dfa7a59431d2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-shuttle/training_folds.csv",
+      "bytes": 1546,
+      "sha256": "33b619e6ef8893bf6832a432390f4f108d315a5cd40740ae78fb49c9fbf21f87"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_coverage.csv",
+      "bytes": 454,
+      "sha256": "da143c74f09f513a5b849fa67e207deb995ac7beaa620e0569c44fe06de67c02"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_leave_player_out.csv",
+      "bytes": 8817,
+      "sha256": "bad30cd7eed19161986965dfeb1126e9b83ebf034695806e975a7a23d7609307"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_metrics.csv",
+      "bytes": 1728,
+      "sha256": "0c1c95b72c29e82e45c033438fa67e60bd2a0249da439bf3a4504202d09f0e05"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_paired_dyads.csv",
+      "bytes": 82821,
+      "sha256": "081cefc090354df5d9f12382bab3a340fd355f1fb31a4c28892d234cb096f57e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_paired_intervals.csv",
+      "bytes": 7630,
+      "sha256": "0883038a2b1d490a816133624684784cac72c944b79604501003264fac40c226"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_per_class.csv",
+      "bytes": 4710,
+      "sha256": "65a3f6d7a8cf6829d93ae382ce58eab88bb874ffb48f0c93a7fbcf9829e95e09"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_per_dyad_metrics.csv",
+      "bytes": 17736,
+      "sha256": "b6a72abbdf44009a3e646b852bfec8462f8e161374b573c38d5b88a87ca51418"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_per_video_metrics.csv",
+      "bytes": 16900,
+      "sha256": "64fbb3293f5bf17a1bced4bbfe505a76351d45ed2f5d2cc5e0b71d325dca79d2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_predictions.parquet",
+      "bytes": 1168135,
+      "sha256": "31d0c1789a1d573e2c346fd5a4f91eee267242df4b5e7380259a9e4e57e3c599"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_split_manifest.csv",
+      "bytes": 2856,
+      "sha256": "f69e7996fcbccd0b06244312136ac35403cd1624e30cf1856aa5534a393b5efe"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_subgroups.csv",
+      "bytes": 23277,
+      "sha256": "81781dc92fb88109c12255a810a94a7f895548ba9e90a36b97793b1a32b75201"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_verified_rally_metrics.csv",
+      "bytes": 1427,
+      "sha256": "ffbb00958731a23a79361404632440e95841b4f9ffd1967f4e858fa21bf275ab"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_verified_rally_paired_intervals.csv",
+      "bytes": 8771,
+      "sha256": "5550973cb6f9d2db25a3da7a5460e954a45403ed3972cdc01d9632cdfc484d8e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_verified_rally_per_class.csv",
+      "bytes": 5742,
+      "sha256": "82f47bbaf6373335cd92e52e484de12caa78190b46772fe39e753e520efaec60"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/RUN.json",
+      "bytes": 5527,
+      "sha256": "58a8736fb94da8858cc172136d354e59d64b54836bb50ef16d548351bdaf2405"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/selection_frozen.json",
+      "bytes": 597590,
+      "sha256": "d3f1609bc61f4fcb6e4a5cd0cf7d6b45aaf938811044345606a4ef5e4d577b7f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/coverage.csv",
+      "bytes": 416,
+      "sha256": "facd4863f835ad594a376c6e4e948e8e075fd691ea19972c2d602d76d04c0033"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/metrics.csv",
+      "bytes": 1047,
+      "sha256": "5b59df2a9d03b3bc883f7d5e11dc40522041a7a4c65856d840766b4c7db50cbb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/paired_intervals.csv",
+      "bytes": 3043,
+      "sha256": "86170de4fba439978c270a3fea2cab3e183ed1503142dc5dd394514d0714b9e3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/paired_matches.csv",
+      "bytes": 34157,
+      "sha256": "da58801546448940bb1dd0ffe75e8c5bcf64526ab48995c63e7b18832ac32058"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/per_class.csv",
+      "bytes": 3036,
+      "sha256": "40ebb27e11fd68ad07dcd6e6cb1bb2c345e2f5bc6c10ad8d6ebb529106e37b06"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/per_match.csv",
+      "bytes": 11330,
+      "sha256": "dbc8f8adab172f213328b3bca51d643b56eda8f486b1b77f8bfaf5bd8fc6a33a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/predictions.parquet",
+      "bytes": 1418747,
+      "sha256": "94ea1b8477c8d5a772a3ff8015a3d4d607d3e0d300fe80db267f71514046be51"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/refit_coefficients.json",
+      "bytes": 329293,
+      "sha256": "38efdf7496d02059dfa43a6d9fbe7f4ee6db9150bdf838522dcb0e081158134e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-shuttle/RUN.json",
+      "bytes": 8626,
+      "sha256": "6816244eebf54e55465deb94ae686c09b9c63eb1c938027c112b8c61ff47b881"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-budget-figures/budget_panel.csv",
+      "bytes": 1039,
+      "sha256": "558471cdef40bcb554dedc6476bd65bdc57cade678382677d3f6232f07e335f6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-budget-figures/fatigue_budget_and_prediction.pdf",
+      "bytes": 29301,
+      "sha256": "db7e2da937af9cf79c259c2096175a183961961a0adebc958a07f2af9dbc7e19"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-budget-figures/fatigue_budget_and_prediction.png",
+      "bytes": 279128,
+      "sha256": "28078226be6ddea2cd6ac0bf1cc29779e6dcc67ce6ecbd429b680ff673beccb0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-budget-figures/history_panel.csv",
+      "bytes": 1229,
+      "sha256": "af02bc5f7bd3d95ea0f7832e4e716500a6db18c5f0ef6f9a4648f14d40bffacb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-budget-figures/RUN.json",
+      "bytes": 3463,
+      "sha256": "c130e9bb33ac88fe47fb002728d919aae60d59f9926806c94ebb3214377c9624"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/calibration.csv",
+      "bytes": 13222,
+      "sha256": "fe9c3ae53efe47119a9f3f9bae5f6a55029cbae39b5be3b4e4e04856bdc3fd20"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/calibration_bins.csv",
+      "bytes": 59847,
+      "sha256": "12788bba8d94dfe939114b0d8408570da537f6ead8956baae4ce7a3f2a67bd0e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/coefficients.json",
+      "bytes": 631637,
+      "sha256": "578b75ef323de28d55322e3b17037212a8b5af8184a4111f615e8520a05fc5ae"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/coverage.csv",
+      "bytes": 2566,
+      "sha256": "4d07895f4704b927021d9253c0a7f710328864084ba4aaad0cfb29fa9d5c72c8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/dose_dashboard.csv",
+      "bytes": 5552,
+      "sha256": "f17199b6966148fd0939840e1e6d9d4dbab7dab9fc00ada9b017abd6f6d3044b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/dose_support.csv",
+      "bytes": 1453,
+      "sha256": "fe5ff0bdd5ce2f959e35a1e5df4237e6f8ab2067732b3a2ff1eafefd26d73464"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/interaction.csv",
+      "bytes": 2593,
+      "sha256": "40783f2e37b653187f98d5df98aa541d89c9a709b1d661a856d6c2bbcfe97059"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/metrics.csv",
+      "bytes": 4196,
+      "sha256": "3c34e2823fc5aeb49fdf32cd9c2592a1ef5cbbff217ea5c7ef438f8f7c73bc83"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/paired_intervals.csv",
+      "bytes": 29686,
+      "sha256": "dd021b3762e70bacc72cc163118917378efab991ec5bf469c3c9b86b45589c82"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/paired_matches.csv",
+      "bytes": 234914,
+      "sha256": "28210ae103d101cca32a3f584f5dc0c62d5f9e148fae6055744f266fe3809dc8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/per_class.csv",
+      "bytes": 12397,
+      "sha256": "bc166e1453e84a60b31f4ea5e1238a8ffd0f2b815e163d4b20de45785a5136ed"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/per_match_metrics.csv",
+      "bytes": 46300,
+      "sha256": "d5c6f3356c3a38e52a11adc7fbab651c0604df3cb7ed64c2ec2212610312a877"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/predictions.parquet",
+      "bytes": 4762418,
+      "sha256": "34380de38609453e08b535281db110d790f702f250e55fd27069d56de2f73626"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/RUN.json",
+      "bytes": 11690,
+      "sha256": "a4fd88069cca653c9299fc5a16ed52d6c09c14f3d1fac68b4d42c8d27b88afa3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/training_folds.csv",
+      "bytes": 1556,
+      "sha256": "5463c7580b5d1f70cf7c55985b16412f340d29093a43736b77a3a38cd39d60c7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-evidence-figures/fatigue_evidence.csv",
+      "bytes": 2973,
+      "sha256": "f3ef858d7070f6096857b6283e30b670614ed7f4e0e44abede9e905d7e92e893"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-evidence-figures/fatigue_evidence.pdf",
+      "bytes": 51760,
+      "sha256": "09df4d8d07a93c58ba81a80fd734a39704b90dd224eda0126c6ed67259c45842"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-evidence-figures/fatigue_evidence.png",
+      "bytes": 299138,
+      "sha256": "1858ca6c7d767db099f1e91185d47c4685736b98212a7dbde5551ad206500abd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-evidence-figures/RUN.json",
+      "bytes": 5823,
+      "sha256": "c57fff0aef2ea735c57097785a9d5f7c105a8289cb0129d040e9cc2f69bc9454"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/anchor_crossfit_matches.csv",
+      "bytes": 1547,
+      "sha256": "875df702c22666cb99bc2d38be3909857407c9c39cc0811d5d78a1e564c0ccdd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/calibration.csv",
+      "bytes": 5163,
+      "sha256": "c17df84140a4d81d7e7437ad6bc427ecb2a6c62cbff45b8733a9a8026fb7c0e3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/calibration_bins.csv",
+      "bytes": 21939,
+      "sha256": "89988bc3191e5058f631c73583c170e8cce790555a651f8fcf89c61f3f61e230"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/coverage.csv",
+      "bytes": 514,
+      "sha256": "e34bbe30f9de0001c03ef81c3b54cf925557f85877a816002afbdc0e6444ee02"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/dose_dashboard.csv",
+      "bytes": 2103,
+      "sha256": "42c431b1e308ad4160f98bf83b03bbae96fbf9efd0ec0065831ff7ae5c6565af"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/dose_support.csv",
+      "bytes": 588,
+      "sha256": "09cb9b9848bc4cceb36501e644913afe5befac7a9205605ed15e87430c30f6ea"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/gate.json",
+      "bytes": 325,
+      "sha256": "8b5861af38c77a59d0adf5ade1e6035305c4d3aaa11246ec3e1991c6839ff240"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/match_history_support.csv",
+      "bytes": 2869,
+      "sha256": "b2ae8a678c78d02dc89ba31fbea1015af288bf87844bcb6276769aa6be3f9ffd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/metrics.csv",
+      "bytes": 1653,
+      "sha256": "61d702e208fc0988ae7835dc5baa8a74f71e9e22ca6a018618a57311e2bfebcf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/paired_intervals.csv",
+      "bytes": 3593,
+      "sha256": "7f29a45147ca47f35670cb95ebcaf681c45cee4691e6eb3779753600250663e3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/paired_matches.csv",
+      "bytes": 33843,
+      "sha256": "d3a05ba0d045cc97fe005e495147949d53e4bb23646c117678f0bb10a38ea2c8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/per_class.csv",
+      "bytes": 4814,
+      "sha256": "aa61e92fe722b0304566d3e20bbeb0a305d5777111b62c0aca0f931fe11807e2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/per_match_metrics.csv",
+      "bytes": 19781,
+      "sha256": "db1c1d73e291d7fd94811fde9209b24d6e3ae0e82000e210b93548141a0e2018"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/predictions.parquet",
+      "bytes": 2067381,
+      "sha256": "d410443060d7c3290f25e1c4770536577c703c0e661ff8e3eef80a4c49ec8b61"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_calibration.csv",
+      "bytes": 8307,
+      "sha256": "a613fd6ccdf23a4ef4793c39d5f443bb4ac11692a738b1c47b14eb030428b3f6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_calibration_bins.csv",
+      "bytes": 31390,
+      "sha256": "570e9d9462ea7dbbce01827b4cadadb3e1d4f946b9b2d0b65deee658bed1831a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_coverage.csv",
+      "bytes": 446,
+      "sha256": "21a77db1586c6137461a6b72bc6bac676ce3b97c67b094cfed3099b630f691d8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_dose_dashboard.csv",
+      "bytes": 1300,
+      "sha256": "88754bafac2965e21e1a36310a17329e096db325325992664e5c187a1f3656fc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_dose_support.csv",
+      "bytes": 2210,
+      "sha256": "47f58361daf16eb17de2a3b3dd0d92fcedcb3fb59a199bead1a4c218dcdf6818"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_match_history_support.csv",
+      "bytes": 4629,
+      "sha256": "66f9452607fbe182bce8f1395b72f8674fb9dd94e96144eb53243128a9d763ae"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_metrics.csv",
+      "bytes": 2701,
+      "sha256": "f85bb2e2fa9b5b5f801360df15c5dcaf168c6e0fc077d275e5775004118a83b8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_paired_intervals.csv",
+      "bytes": 12605,
+      "sha256": "619ee279b07f2071f27d6b5a65f5cbfbd58669c62625959b9606e00788e29991"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_paired_matches.csv",
+      "bytes": 108433,
+      "sha256": "5c32ac3f27fd5abe04228968ed45857f08819e5f7ad891645cf7aa6962f05530"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_per_class.csv",
+      "bytes": 7744,
+      "sha256": "306f21adc0717e4b303bd338ee76cdb78da7f0d7ad4b6b3ed52810b63a3e367b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_per_match_metrics.csv",
+      "bytes": 27135,
+      "sha256": "62d0840d4c88ba342b30f011bcff25e557ce3ffda152b84d0c0acf02cf5cb68b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_predictions.parquet",
+      "bytes": 4814320,
+      "sha256": "89a4efe5eada1e28455fc63ddb7853e6483438e04d20ca8e458ff97bc84311df"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/RUN.json",
+      "bytes": 9323,
+      "sha256": "79743e8a1a5cb8caef9b540a691fd045940496e74b3202866cd79a43b48b4f7d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/selection_frozen.json",
+      "bytes": 137680,
+      "sha256": "956599ae187dab8b2c53ffd695b47890ce78b8a8cd088064da0201601c823fc3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fixed-budget-replay/rallies.parquet",
+      "bytes": 55992,
+      "sha256": "6bd2cf9728db26b24c980b27a4d1fec5808e711e5916b0640537da066baacc91"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fixed-budget-replay/RUN.json",
+      "bytes": 1875,
+      "sha256": "052a0a0a37b0d9b0b98f4a9ad84228ee72747b0cdec7941697177ed0150ce071"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fixed-budget-replay/summary.csv",
+      "bytes": 1835,
+      "sha256": "a03c90812ce861f23a77041c1d3e2764484aaefa7877633dc86daabf80dd93b8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/bank.parquet",
+      "bytes": 235806,
+      "sha256": "2adea5924edad49f80cf680a64636a6f8f964eafd7d3ee1ad497b5036b4575ea"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/bank_predictions.json",
+      "bytes": 1994,
+      "sha256": "7ca2a13a0c8051a4665d46b7f9fce3079ef506056ff97a87e0bdca4a4526641c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/bank_predictions.parquet",
+      "bytes": 6142351,
+      "sha256": "d6fc2c661e360d10cb4e57a3c1e857c390ecc894b893aa466514c2ba667ac08b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/bank_trace.parquet",
+      "bytes": 19038,
+      "sha256": "1f5f77ddf99101984f750e8db0007eeb3b02a653facd57b137a01b1c02e4ae15"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/commands.txt",
+      "bytes": 2213,
+      "sha256": "5a548f76a8af0bb333da3e36cf0499de0533b6b0d3bd1debc3e080c5b59ce512"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/fit.json",
+      "bytes": 47940,
+      "sha256": "ce9b12d377bb29bb5d7bfe602107d359ee989ba79dc9676ee020dda68e57785b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/paired_rally_errors.pdf",
+      "bytes": 43285,
+      "sha256": "5f2c96573fc8edb4da2dbbe09d5710a119cf4073ee55551fd9c7891a3c31a646"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/paired_rally_errors.png",
+      "bytes": 184470,
+      "sha256": "df2817dd09207b5f6152069124f20c299fcb2f0f677e3659191ab6e9956a4b05"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/rally_forecasts.pdf",
+      "bytes": 46348,
+      "sha256": "31d85b45c934cfe936341f4b2211f6888583afd464255fac395aedf4fe751e11"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/rally_forecasts.png",
+      "bytes": 249890,
+      "sha256": "eabba8b07d658a7ef33a33310bb234a0c0823925dc7bcdb7dd058ef97cf4693b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/RUN.json",
+      "bytes": 22769,
+      "sha256": "2bb32f2c3bee1e23e94082ef9e334a805f9c52c56c932effb16d2036d6742c81"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_test/enrollment.csv",
+      "bytes": 104,
+      "sha256": "3c0ff00b932dbf390543a9eb275675a73e4a74ad92bb65d4728e5fe573a9ffd1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_test/metrics.csv",
+      "bytes": 5693,
+      "sha256": "9663b162b65933adb1bc7551e68b1642caca59b0c60403e0b283b836a2e7c0e7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_test/paired.csv",
+      "bytes": 15613,
+      "sha256": "45f4fc450182cb84a726543594d74900c05c3e988b06700de171621b7a787bbd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_test/predictive_distributions.parquet",
+      "bytes": 313163,
+      "sha256": "504aba501a60d9156e3cb064fdfd430c63c12196c8287439ec23b2f1cc76b83b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_test/rally_losses.parquet",
+      "bytes": 307842,
+      "sha256": "36d3e1bcac6bd99b7e274d87089390f6440bc3f39f0acfbfa0f494882c4588f2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_test/service_starts.parquet",
+      "bytes": 7245,
+      "sha256": "63df56f64f7828a8e71c5ba547511041a248105c6f23f8b45813224ea3f624e1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_test/winner_accuracy.csv",
+      "bytes": 1881,
+      "sha256": "c8de3da5fa1db0a60e9ab45be9952fff584dff84f9f1794fe405c39964f7c500"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_validation/enrollment.csv",
+      "bytes": 104,
+      "sha256": "adbea196a05d27a5967aaa79339983acb0a352ca66cf469191ca5a643f1078eb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_validation/metrics.csv",
+      "bytes": 5692,
+      "sha256": "44d02d26cee3464de6ad1f514f2feb0882329924f28779def76c977399056fda"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_validation/paired.csv",
+      "bytes": 15574,
+      "sha256": "052262c41c90369cc4cd3ae99b50213601310c8691bb83a9f06f05ca3b1203fd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_validation/predictive_distributions.parquet",
+      "bytes": 313816,
+      "sha256": "93869719aa778ff8e861cd4754f46d70c2ab8228e010970d78b9300d1458d2a7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_validation/rally_losses.parquet",
+      "bytes": 303232,
+      "sha256": "53c5d733ae1bfe619343fb51a6434a8dfed64eaaa774f45784ca03aad0199582"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_validation/service_starts.parquet",
+      "bytes": 7076,
+      "sha256": "be1cb1e4aa4155cc145ef72c21f37403e2f4ead0409dc9e6cf67435bebc32080"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/service_validation/winner_accuracy.csv",
+      "bytes": 1875,
+      "sha256": "9512ca80d80ba92c95070a787a4e64ed901f389e3f7ed3295595fb674a9ed879"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/enrollment.csv",
+      "bytes": 79,
+      "sha256": "e67dc84f2fccb0678fff4edb8126a4282d69616b1227352be0cba15c04522243"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/length_distributions.csv",
+      "bytes": 6857,
+      "sha256": "3f13b2601d74f572e495b6199e891303f3cd5afbb12d2d1afe40faf70f08aa31"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/metrics.csv",
+      "bytes": 8655,
+      "sha256": "c886a28938df63be3b8e442ba00ff041494cd81d7be57738317bd850bc3b53db"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/metrics_p25_affordable.csv",
+      "bytes": 8676,
+      "sha256": "861471fb30baa987ed3f0db827714ce3fcc3fbbafa633b63f181923821f93bc6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/opening_budgets.csv",
+      "bytes": 360,
+      "sha256": "5c90f5f6f0d16b0c716626e892e5e7800d50199b16ba0bef477cd4583bdddf5a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/paired.csv",
+      "bytes": 18787,
+      "sha256": "459f36d20e910cec12a79b360a543e2f922a743f12f1d934a5feee966793a839"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/per_match.csv",
+      "bytes": 40138,
+      "sha256": "1402f94b26f5d8c80efeffa40cb924abb649f8004d62d87eb6b1923bab24be0f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/player_calibration.csv",
+      "bytes": 91579,
+      "sha256": "eae4c2b93652aad8b29118dfc274345240b2c0b3bfa32960c0a184954969dcaf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/rally_losses.parquet",
+      "bytes": 930593,
+      "sha256": "29e41b54412911c69af56662837b410032f502624590d19caf1976a29a4b8b0b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/simulation_audit.csv",
+      "bytes": 7297,
+      "sha256": "e4ffa1c5de110a3545e50be1b36dfee574736d1abe021e7320364d4d163f86ad"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/truth.parquet",
+      "bytes": 37101,
+      "sha256": "5b4872984a1a693ddc439bef409edc084c74fc17a3aedb6a7cc33ff273d8ea24"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test/winner_accuracy.csv",
+      "bytes": 1879,
+      "sha256": "13932c8cd85b1ecdc74c8d992fe9f8d36e390b4a5d820df3f39ee8a14342d967"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test_predictions.json",
+      "bytes": 1847,
+      "sha256": "2943964686589a0e7e2bb1ba768182e7e14ed6dbee8936dcc57f2a71b9bbe448"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test_predictions.parquet",
+      "bytes": 6866065,
+      "sha256": "1b79a2a829a978fe9997e61542bcc3a2e5ff327a5c710b811816b3af9b01ade4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/test_trace.parquet",
+      "bytes": 19858,
+      "sha256": "f4614739aeba3664a9e90b97a9b6d9b56b4339e44a8992447bb99e39211a307f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/enrollment.csv",
+      "bytes": 79,
+      "sha256": "f40a89b6bcfe85b32d3018d286b6154030491ac1777775c6f8bfe5d0a40d9795"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/length_distributions.csv",
+      "bytes": 6951,
+      "sha256": "1d25b1dd283096237d7cba3053d03282a1edeaf29fea74dbd59666d2a8baea29"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/metrics.csv",
+      "bytes": 8661,
+      "sha256": "2b84e09337d8d33d67ab169ffb1171993055c44e0a1463938edadaeb580566ff"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/metrics_p25_affordable.csv",
+      "bytes": 8681,
+      "sha256": "6843ed2875672978f0157dc01f18dc44feba59bbb3fc4e44b77f8938d56f6d06"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/opening_budgets.csv",
+      "bytes": 361,
+      "sha256": "5f69729778a25fea8e22e5a13bb19c09ac62bf6974200032b0ecc289ab77882d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/paired.csv",
+      "bytes": 18755,
+      "sha256": "8388a0e50be878488c74a99077e2a38c183a9910add32e436f3d9ce63e66611a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/per_match.csv",
+      "bytes": 37598,
+      "sha256": "5b15ad3627d0e3923037997885b4a300f3286d341fbdb5e09040a29c2fb9f715"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/player_calibration.csv",
+      "bytes": 93704,
+      "sha256": "02d20ebc5db82a39ebc8c8504a57ec04949bf05800757a5b945971f3c9217b06"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/rally_losses.parquet",
+      "bytes": 888334,
+      "sha256": "54d9d2263eb75d1666d70a931444e31fd73b895598c68e4066e531835fec6e0a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/selection.json",
+      "bytes": 640,
+      "sha256": "40146bd54dfcdee5e0def3e3b898a033dc55fa456333919472884914360b01aa"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/simulation_audit.csv",
+      "bytes": 7275,
+      "sha256": "e29f5abaadebe2607430003f4b07751e61b9d5bd43241c4ca00854d5b6fbc92e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/truth.parquet",
+      "bytes": 35505,
+      "sha256": "3840da93731b00294a7b352c493521ae1ccc13e9ea0f12ef83b7cd2b1760c187"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation/winner_accuracy.csv",
+      "bytes": 1902,
+      "sha256": "660824defe11e5293ede33809af3ee8b96ffab8859326e3a8ed88bfcace4025f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation_predictions.json",
+      "bytes": 1865,
+      "sha256": "75ccd354772c4b7fa78c1eb2863f341c02173c5a030799c2708840d7c24c8e52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation_predictions.parquet",
+      "bytes": 6494010,
+      "sha256": "393d9d2a16ac44a1e1a45f73ef8b2cd853af667cb881fe930ae917f5f3bd027a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison/validation_trace.parquet",
+      "bytes": 24419,
+      "sha256": "56e1ef590afdbe906674c33bd8fa094e56e60a50230bea78ccf011035d3602a4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve/athlete_error.csv",
+      "bytes": 45696,
+      "sha256": "d348c02c371d8703f143096cf2a16c7a181893d8e0f6eec4d0449f2349e237df"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve/fold_fits.json",
+      "bytes": 47652,
+      "sha256": "fc91095ce9e0595192f3ad83c9f7ab4277e19ef482cdbe633cc51d0884ad2a98"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve/metrics.csv",
+      "bytes": 2477,
+      "sha256": "21d8063544e2b28e3f51b6ed06651e34b0e6a47ebebb8468a9ab6607270caa5e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve/paired_intervals.csv",
+      "bytes": 10823,
+      "sha256": "a1cfc55a30d639eb23b443d38418223733ba9af3ccf11202992ce9ffaa06d10a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve/predictions.csv",
+      "bytes": 149028,
+      "sha256": "5a877794344e58ff56edcceba670f41573bd83faf2c86f5bbb55e867c837bfcd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve/RUN.json",
+      "bytes": 4017,
+      "sha256": "d54597f04e599562caa6a1aa30968399fda230e15ba3b55a8673c33c9e94ebf5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve/source_audit.json",
+      "bytes": 593,
+      "sha256": "d39618404ffdef7b6f9e6c5c7dc1ebec574c3c14499dbfedd1cfe42189bda115"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-laboratory-reserve/stage_metrics.csv",
+      "bytes": 5864,
+      "sha256": "f85534238efe17205e00ab075158ef394efcdb0db6b9049938d4377d0620604e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/count_calibration.csv",
+      "bytes": 2949,
+      "sha256": "21ff4e2ff0809b6c543782ac6ba2b8372e1f682704c95b6b3325fcfa1934743b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/coverage.csv",
+      "bytes": 79,
+      "sha256": "1826b05d78350483541e318178969e605f28256a92df361985afa6525fb38971"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/fold_state.json",
+      "bytes": 233709,
+      "sha256": "60575917dcc0ac635de2992a68b7e3211168ae3f931dd96d5edb46802a3b50c0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/folds.csv",
+      "bytes": 1551,
+      "sha256": "5148d5b80fb9d5de2c0b60bd57dbe98e8066b50cc5e17ebd5cc5c0258dce9f43"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/gate.json",
+      "bytes": 708,
+      "sha256": "1aa6934fe7926c6224eeff9560e34c00d41be3f1334867752e75d4141cfe5e9a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/metrics.csv",
+      "bytes": 2697,
+      "sha256": "307037fd638e0f1c9f29e1d4eb4e226409719115782225468cfd95b59fefedf1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/paired_intervals.csv",
+      "bytes": 7893,
+      "sha256": "43afbd328626487a719a5c5f23322d73ba915f21f6932985d2a6d9a8be325e38"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/per_tournament.csv",
+      "bytes": 60888,
+      "sha256": "3533e76246f9e99335485d3b980927f054c534e0111b781233dc8a35061a9a4d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/risk_predictions.csv",
+      "bytes": 1792585,
+      "sha256": "8c7e30cdfaf46ca9e0f9f2dbe7d2092a3a7244699cae4fdb1664c08ee7991325"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/RUN.json",
+      "bytes": 4318,
+      "sha256": "3b53631b19e56af864e199961324685b5cdc43a5c2f3b93b631acfda9a6bc440"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery/source_audit.csv",
+      "bytes": 280,
+      "sha256": "627f5ffa7a19e2fea51d1754fbeebfe882fa9df54ead0f60e9063e75eaad8295"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-measured-work-figures/measured_work_by_model.pdf",
+      "bytes": 63120,
+      "sha256": "014fb3d8c86ef0424566963a1ca546b0486a08d5fbaf8bb87424ad49452775d2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-measured-work-figures/measured_work_by_model.png",
+      "bytes": 306385,
+      "sha256": "28fc49abd1f8c161b3e0260008abd99579c039d62670c276186eef41025b1ca2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-measured-work-figures/paired_gains.csv",
+      "bytes": 3656,
+      "sha256": "026f00075e4930be938823f95a64830f99b14d135a8f571b7074bf7a04fb7fcb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-measured-work-figures/RUN.json",
+      "bytes": 2404,
+      "sha256": "cc04415fe9bf53726f33dd11d782a0e1a0dac45bcce3e4d78e4a66bccf1128d0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/coverage.csv",
+      "bytes": 485,
+      "sha256": "248c09b3240d841ec5f302f130371324d549f3e8da0f9f655bee3a777a05421c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/gate.json",
+      "bytes": 1625,
+      "sha256": "933b5108a28abd85556be3ee2c712af3b2f940c1c870c3a0237734ff778d39c3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/metrics.csv",
+      "bytes": 766,
+      "sha256": "db326b96ed786887460070b577b06c1670f8e6a58ad60a31495f7639593bdf26"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/paired_intervals.csv",
+      "bytes": 2254,
+      "sha256": "2c7ab0f896583ae93ea9fb674998ecd2b2bf37224a76fd5cdc124c385bb890ba"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/paired_matches.csv",
+      "bytes": 26198,
+      "sha256": "996b382365345fbbbb24792b8fbf24cebb3512d4149f9a32db4e6cacdc210cf3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/per_class.csv",
+      "bytes": 3449,
+      "sha256": "867f45640595ddad071ca5de731d8b5cbb8176af38f85a78c2eb21dbf418775b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/predictions.parquet",
+      "bytes": 1773410,
+      "sha256": "075654c8cc08882e3c3235ff0a3351233729cbd67b4f4725d840781a6d315af1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/development_coverage.csv",
+      "bytes": 418,
+      "sha256": "f338f30dbc96e078b0e1eb1b482ca35f34c4826641024f6c7bdcf59f8081407a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/development_metrics.csv",
+      "bytes": 1093,
+      "sha256": "f940adc40f697d380d36fa526f91dd8f7e4fb8370cc1e0a9dee20f646f1c518d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/development_paired_intervals.csv",
+      "bytes": 3216,
+      "sha256": "50ba394f5115556bd07bfd11d1e99a1d2d872a59a3a34596e27644709017aef0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/development_paired_matches.csv",
+      "bytes": 31787,
+      "sha256": "091ff9a4e9fc7dd0260f706da5ac69c78e1bac6c4b0af8c23725a6cdc2662813"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/development_per_class.csv",
+      "bytes": 4655,
+      "sha256": "a33026d0a46d091b936a7b6707ea66749885fc083d9708074cbed5c9a5d83e7b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/development_predictions.parquet",
+      "bytes": 2974887,
+      "sha256": "688acadc96b5152fa26ae3f3e455255e375e0af0c52fa1ace39df148e69d1f5c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/RUN.json",
+      "bytes": 6257,
+      "sha256": "2dc859369e8cbb4de347e083e3210ce8e031c0a8a8651a9f9d11d074e9114912"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/selection_frozen.json",
+      "bytes": 68683,
+      "sha256": "93d70bb2ce3a5bad2ca26cc334f38458e4a5ded9b92f368a2136cca7a6980e10"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/as_of_feature_support.parquet",
+      "bytes": 311760,
+      "sha256": "83abc6571de16fd55ec78e6af3e1e8c0c32479d5d7aa8a037e7e4e176577dfca"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/calibration.csv",
+      "bytes": 1763,
+      "sha256": "554537d7f4df72808d23d4d6256eec63c6a52099f36ed449e346855c151851a6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/calibration_bins.csv",
+      "bytes": 9836,
+      "sha256": "d27ad872e6945d54570c4f1906dfbc7797155d3a882f3e978f0da32f74ef20cc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/gate.json",
+      "bytes": 3264,
+      "sha256": "b3617f465f8981c11b3983378d1b876bf178af60a6f49a4d6e2e304c956b5b8d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/held_edition_models.json",
+      "bytes": 858486,
+      "sha256": "8ce3f33bf44b287c3c818efb1d7153e6cb38099c7e4dd526fa3ba9d8e12d4edd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/metrics.csv",
+      "bytes": 593,
+      "sha256": "8051caf818d615f33355add0a9c4f7c9327c4498858c6b11d46f4f878ada1105"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/paired_editions.csv",
+      "bytes": 4894,
+      "sha256": "b93e449bfeb65a512a78054a9ce7dad63deedb87bbaa8b474091227d98f488c8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/paired_intervals.csv",
+      "bytes": 1866,
+      "sha256": "a3432797b21056c4dda822e6ef545fec294f4af36267b1d18f619e1ce11bce64"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/paired_matches.csv",
+      "bytes": 17026,
+      "sha256": "a62ef9cb3b8eaa65e10476ace83b2716e3b774bfbad977dae0ac43ef0f9df1cc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/per_class.csv",
+      "bytes": 1660,
+      "sha256": "cd921959b008b93cc3941d588b770a8d22b82c4f40c1184049ade1bf8dc6800d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/per_match_metrics.csv",
+      "bytes": 7654,
+      "sha256": "bbef42ffadd180aad890fcc4143a0a693c86baf90f8ac0fe1a51ffff051c1fea"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/per_side_metrics.csv",
+      "bytes": 817,
+      "sha256": "832f552ed57f4e6368e02a2c1ad849c105fef8800e4c66f4dc0fe53f2f3fda4e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/predictions.parquet",
+      "bytes": 1168214,
+      "sha256": "29995791d25094d8c306dd96d3e157a1e4e329e82dfaeca755888e4759ac7070"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/raw_window_support.csv",
+      "bytes": 339483,
+      "sha256": "7bb79f659c7ccca2cabd363075dd52d13dd8a980e2fe5e8f7b2783a230632258"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/reference_folds.csv",
+      "bytes": 1379,
+      "sha256": "794382c5defebd5c4e9e0d5444d0a7b75e321a5a05fa7c9618ee58cba42549f0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/RUN.json",
+      "bytes": 5074,
+      "sha256": "ff5a7b90c6ebf3016e926b80153ab72a59b770a71117e555eab867d606712df0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/anchor_crossfit_matches.csv",
+      "bytes": 1556,
+      "sha256": "5463c7580b5d1f70cf7c55985b16412f340d29093a43736b77a3a38cd39d60c7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_calibration.csv",
+      "bytes": 9813,
+      "sha256": "07e3667bd67ad9348d4c4b58de8debcfdb773e18062627f59bbab8eb99696427"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_calibration_bins.csv",
+      "bytes": 47633,
+      "sha256": "c175603a8c9f08266730ee107186a6b18f7cd154d89ba0413ed32ac906151c84"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_conditional_head_metrics.csv",
+      "bytes": 7565,
+      "sha256": "7045c354c136c2d50d7d96771c733ddbc8530f76f2020f69471967dcde58899b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_coverage.csv",
+      "bytes": 446,
+      "sha256": "0e0eda6075af9f56a9331cf299801822df7bcaba0bcaaf7c7cbe1e792b8e6095"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_first_at_risk_contacts.csv",
+      "bytes": 51235,
+      "sha256": "a3dbf7904c0d28ce7263362a9cb41cc0f2ad18ea4236d965ff5b1651f260e079"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_history_support.csv",
+      "bytes": 3263,
+      "sha256": "87f03f107ddf0ce67da88ad957fd2fdde271f87cb194f5729f9a0d0c1a7d0158"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_metrics.csv",
+      "bytes": 3164,
+      "sha256": "2593aea62d312d4253bd5619db2588b7b47f5f6773622c0d0c7a4fbbad97354b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_movement_ledger_support.csv",
+      "bytes": 277,
+      "sha256": "b6ad7a10a2f04635b0895df1dee281b6ae21c7171f14c020b44b8daf20e85fb8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_p50_stratum_conditional_head_metrics.csv",
+      "bytes": 33034,
+      "sha256": "c537a5c0ac319d9feabbc7f8a806ed9d73321c8fab3177c814af503d6d5ef2d7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_p50_stratum_coverage.csv",
+      "bytes": 255,
+      "sha256": "f1968ed1a26aeeeecf522a8a0937154f7e80bebeae806852c10987a97fef5a1a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_p50_stratum_metrics.csv",
+      "bytes": 9642,
+      "sha256": "f9fbe3c40e429ac9117bf173bcf2a172874e108b0e5af64ac3981e8dbe09b9a6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_paired_intervals.csv",
+      "bytes": 15438,
+      "sha256": "28354f95c16d01306b5fddbb194be854c55bc67b618221a9fba8aafb368e938b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_paired_matches.csv",
+      "bytes": 132389,
+      "sha256": "bea3119c7b897956468ddc6ff20476e290623587da88c176fdb5ddc6ed9c488f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_per_class.csv",
+      "bytes": 9196,
+      "sha256": "f4d80c60adde918289b6343f595463160a4c634cb30e528bfe4a5bd646f7e737"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_per_match_metrics.csv",
+      "bytes": 32244,
+      "sha256": "bc423297b5c34e6d83d6de48fa9bc3e4ea00a4615f82d799848086557398c03b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_predictions.parquet",
+      "bytes": 5582512,
+      "sha256": "2d170aa54f633e1b5a0a4bc7bb37396f53127c33b7768ab873bbd2e7da0f8c7b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/calibration.csv",
+      "bytes": 3233,
+      "sha256": "6377af21e147b8807a52345d7711fdf84c99a4727718a0891522b82e870c6104"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/calibration_bins.csv",
+      "bytes": 16436,
+      "sha256": "17572cb1e3f3349cb12c0dec875f517f05f5709be2007fda389b79fbeea373bf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/conditional_head_metrics.csv",
+      "bytes": 2457,
+      "sha256": "4c1b1314020ae26371b86beb08461a135d2f2170ec4b2640debd2298287b73fb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/coverage.csv",
+      "bytes": 282,
+      "sha256": "78a848c77429c793b6bbfec660ec721be551d22ed2d3894290c1e527a98b1e42"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/first_at_risk_contacts.csv",
+      "bytes": 55637,
+      "sha256": "a9939f9d3f25c14594a684a89091828a4ef9de083d1460ba121ad09a1c41b222"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/history_support.csv",
+      "bytes": 407,
+      "sha256": "bb29d3a56452687c958be959aeb815b245f7181660d0687530d1326c92a7897d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/metrics.csv",
+      "bytes": 1049,
+      "sha256": "06817e542a678581678eb047e45bb73ea164376486d34b97678f167fa3f63fbf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/movement_ledger_support.csv",
+      "bytes": 244,
+      "sha256": "cdc83b051cb2c7b60b93218b0b9cfff25536eb29313d5b6022b722117c77a283"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/p50_stratum_conditional_head_metrics.csv",
+      "bytes": 10557,
+      "sha256": "f81e400856d2adec3ec0a5b3e0ffba15389c6917833aa7150f8c2634327a44d5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/p50_stratum_coverage.csv",
+      "bytes": 292,
+      "sha256": "7bf54ce7fa222b346240192b9357d733d5c4b87209c74df9061a1de255f4d2dd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/p50_stratum_metrics.csv",
+      "bytes": 3185,
+      "sha256": "190d3975036558d9dc7a2e80befa958a0304c3d9b667b5ffb35eec891f408241"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/paired_intervals.csv",
+      "bytes": 4448,
+      "sha256": "6a1578f31f37a58e4ecc8c80e66d4f19bcdcda66eadeff1bf2e1c1b80414c0e2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/paired_matches.csv",
+      "bytes": 40083,
+      "sha256": "42d3021a3bd75e59226f7d784b5d81009442d80249b5da41edc40dc5a99368ef"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/per_class.csv",
+      "bytes": 3029,
+      "sha256": "556ec8c8a0d09212a2344b71543282c77257a5c7edd108b10cad40078e6e3abe"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/per_match_metrics.csv",
+      "bytes": 11271,
+      "sha256": "7385a9bf160a63e75ce30968caa92f3e6e9f961d34b48cc848fbbf3d9a981284"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/predictions.parquet",
+      "bytes": 1598224,
+      "sha256": "084dc8ef3ca9e10cafac1f6eb3ce97a385e21f5b09fa0ddf709a9a0df94bc8ce"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/status.json",
+      "bytes": 762,
+      "sha256": "c6074ef01e4b0068cb2c3f224e75ff85fc2bfbc4cb48120c23e1537bc8c45119"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/RUN.json",
+      "bytes": 9848,
+      "sha256": "3b22e1ac87e4d63555bb9e46cc7fb1dd6ece6fb4bc411424adbe3f6b508963ff"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/selection_frozen.json",
+      "bytes": 1159808,
+      "sha256": "be31c7c425572d7260ae90d8cdca6c719aee01620db4a8e7518c4e86291e8373"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/transport_computability.json",
+      "bytes": 585,
+      "sha256": "3787472b3858f4d9431d0a33bda62c915ef764063f18c82b8aea668c7f5fa61e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/development_coverage.csv",
+      "bytes": 446,
+      "sha256": "57281807fc42bd21bd2477c1c51a57b5f86bc6f3be20b1657a3b319652239cc6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/development_match_metrics.csv",
+      "bytes": 15327,
+      "sha256": "f37dd3a5d558f5de1cec0cefcb38069a203b21d579d27adfb5808db3f61ef08a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/development_metrics.csv",
+      "bytes": 1591,
+      "sha256": "e0112e575ddd7629bae15b8cbc9e3a2b7f2c362331d569c60042a93a4606d570"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/development_paired_intervals.csv",
+      "bytes": 4373,
+      "sha256": "2ea0ddf80c0edf0cc46f497cc97539e086a5b3a011d9fbb88e4077b5f264d3bf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/development_paired_matches.csv",
+      "bytes": 44542,
+      "sha256": "06d546b1675543e7b0e4d7432f2a712b00ab3f7bbca27e3158c928dba66477e2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/development_per_class.csv",
+      "bytes": 4458,
+      "sha256": "19492eb6fa040acc5190d3c97635b87e09b836c24aeb856f6b6980213d69fccc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/development_predictions.parquet",
+      "bytes": 2654133,
+      "sha256": "439b3387d9f34aeb51eb89929045b5bfdc727c60424c7e7a702f5ef24dbc415a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/RUN.json",
+      "bytes": 4585,
+      "sha256": "2804e7aa21abcbc98570b7ac328528a789c31200a3fe3615d27a3d474fed2fa8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/selection_frozen.json",
+      "bytes": 182528,
+      "sha256": "1cc53f46ec838cb01c800b9d77adc1ce07e4e815eb68ade317ab235da9e6271b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/training_crossfit_matches.csv",
+      "bytes": 1292,
+      "sha256": "a3a63031d2a79d08330c2296e9a357aef375138237aa508f531f3749a39c214f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/anchor_crossfit_groups.csv",
+      "bytes": 1254,
+      "sha256": "f1c9689fa9b9f5ec9c5d44a6902a1584f3c40753a767e8d4139aa85c68d1994f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/annotation_sensitivity_metrics.csv",
+      "bytes": 5395,
+      "sha256": "30caaaa2b10830b068e6fadd15ca2f1e7f851b65428ba2ed7949a3dbabba45b3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/annotation_sensitivity_paired_intervals.csv",
+      "bytes": 4697,
+      "sha256": "50731c77929548637cab30e96d79cac305edb9a61cdb2346f502dbf5aab3c576"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/annotation_sensitivity_per_class.csv",
+      "bytes": 21696,
+      "sha256": "d29ad99d0bdc72f930ab446ef57ba79bfc2eca907e9d8f72205347594fca956d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/annotation_support.csv",
+      "bytes": 669,
+      "sha256": "9715c044638d4b644fe3a55fd17b44c610009cd39c67e7fe301828b88295eae6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/coverage.csv",
+      "bytes": 263,
+      "sha256": "d1e5faa9ef7f51859f17c10a6dfce8fe522a9a7311972c718a94a90b66163fc4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/gate.json",
+      "bytes": 4058,
+      "sha256": "31d79d4289270a8c94b9368e8b337bb8da17d9f925827b48b14f4ab533717f5d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/metrics.csv",
+      "bytes": 739,
+      "sha256": "06a29d28dbe8db8a74effbacf05dd9d6a971be0a13f6fbb51d86a37cbbe1e12d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/paired_dyads.csv",
+      "bytes": 41008,
+      "sha256": "32ae170afc2d815076df3d00670b9ab827852407bad801887e25406c43306fcf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/paired_intervals.csv",
+      "bytes": 2185,
+      "sha256": "8ba9ee00093eaadb35b2a5b687ad23af9b86bbc1db1ecb70ad6a73bb9977611d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/per_class.csv",
+      "bytes": 2045,
+      "sha256": "245d122992b3d54cb0687fc0c15ad7f9095f4607e3d1dd17ba9888ca80b61bbc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/per_dyad_metrics.csv",
+      "bytes": 13715,
+      "sha256": "fb7a0cb7e4e793b69ce10156543cf0129395bfbbc6a22bf978fa9973efbd19bf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/per_video_metrics.csv",
+      "bytes": 12041,
+      "sha256": "1eb9f73bab662c52c75414aae36892e1446fd02ab9dbf09c730fa58987de503e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/predictions.parquet",
+      "bytes": 558298,
+      "sha256": "76c167706f0957a989dcbd85bd8736cb8b320579e42c1c38040d07825ffe52f9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/split_manifest.csv",
+      "bytes": 1458,
+      "sha256": "27297690e3121517d1c789280dd91833702169acdbdaa2bc894d29b915e1ce69"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/subgroups.csv",
+      "bytes": 9679,
+      "sha256": "339bea9adeb517831c56389c9250554d159ed01637c746f75dfec69609b73ccf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_annotation_sensitivity_metrics.csv",
+      "bytes": 14761,
+      "sha256": "9959a0159404d3b809258a70a3ffca2eb8b42fdaeddd7f6917263b07ca88acb6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_annotation_sensitivity_paired_intervals.csv",
+      "bytes": 25320,
+      "sha256": "2d32e52ccdebbcdfb7a083eaa8b878f56a4c082b071f8c1304fcb2a5341352fc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_annotation_sensitivity_per_class.csv",
+      "bytes": 59540,
+      "sha256": "978c7fedb9cb827603cab0b6d17351ab635dded30292ecfb01fa2d381b4d8887"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_annotation_support.csv",
+      "bytes": 666,
+      "sha256": "a91dd900e4d7feae5ef62cc0fd28f695c063b2163d2dccbe7e6464685e40632f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_coverage.csv",
+      "bytes": 454,
+      "sha256": "da143c74f09f513a5b849fa67e207deb995ac7beaa620e0569c44fe06de67c02"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_metrics.csv",
+      "bytes": 1957,
+      "sha256": "3af9a55cdf58c8fc15d557a39791c3ff6c1747eb7982cd6496c0670b86284c04"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_paired_dyads.csv",
+      "bytes": 121208,
+      "sha256": "19a4a84878b184954a2bcb7b98e7cb56302d9733d13f4580f5fcc500c3e1273e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_paired_intervals.csv",
+      "bytes": 11075,
+      "sha256": "475d77f147e0ce22fb4e4fb5f9af0085cac28c51f540a233bb1a16adc4fa90f6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_per_class.csv",
+      "bytes": 5386,
+      "sha256": "9beec30607d79cbc0165db0ec99649858903c9862b252b3ff65832baad36c182"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_per_dyad_metrics.csv",
+      "bytes": 20379,
+      "sha256": "8ec0ebf7c07e97977208ba11219af4c0bc8881db3e1673433e24187042f2678c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_per_video_metrics.csv",
+      "bytes": 19434,
+      "sha256": "65443a07da18c4b20f52e5824cdf0132a2ec6cba50668a21aaa0f3d23c9d28c7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_predictions.parquet",
+      "bytes": 1230092,
+      "sha256": "75386857c966e12df5c84e55de3c6db6b2df31506fcd10c75a4d0eace71aa73a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_split_manifest.csv",
+      "bytes": 2856,
+      "sha256": "f69e7996fcbccd0b06244312136ac35403cd1624e30cf1856aa5534a393b5efe"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_subgroups.csv",
+      "bytes": 26721,
+      "sha256": "7dec583322315ad01c37759d932593947678abb6e262a059ab26ea16b4243a6d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/RUN.json",
+      "bytes": 9238,
+      "sha256": "5cc4b44855a7ae1bb6c2341d8581f0e57d414d0926d4750186a13b9c569aa2e9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/selection_frozen.json",
+      "bytes": 305522,
+      "sha256": "9ea5ff2b7f6f8d4fdd2928d88e250d82c0802d90d3dd346fd8ed7c647edb61c8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/coverage.csv",
+      "bytes": 416,
+      "sha256": "facd4863f835ad594a376c6e4e948e8e075fd691ea19972c2d602d76d04c0033"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/metrics.csv",
+      "bytes": 786,
+      "sha256": "c33d724104e8743d65dc50ca2b30741fd14d53bcb40a06eb2e0aa14a45cec8b2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/paired_intervals.csv",
+      "bytes": 2002,
+      "sha256": "63249227375b33e99080d63a2314e9d6b944352db6c7efc8ad70b03a9c5a15cd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/paired_matches.csv",
+      "bytes": 21803,
+      "sha256": "766dea7ea1f061d5bd1f47b474986066453dae59564780a5429316e87384d7ca"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/per_class.csv",
+      "bytes": 2256,
+      "sha256": "e07eb5c6a01e7eb99dc2100191fe1f6ea27e2028774243af8773323952f1e71f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/per_match.csv",
+      "bytes": 8263,
+      "sha256": "f7c658a8adfd22c5d8b71ca9dee704e993b1eadd2707873fdcc1ed9335873b08"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/predictions.parquet",
+      "bytes": 942836,
+      "sha256": "e79ccad95234d545a7514d022e098509ae19604a680aec92032842430bba4b1f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/refit_coefficients.json",
+      "bytes": 16005,
+      "sha256": "80b9d7e877429e93b1d0cc2703d473111baeb6b776513c0fb3e7a40370a06d16"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/RUN.json",
+      "bytes": 11284,
+      "sha256": "cde6d094cfb74cc04bc7094c3f2203fd9e8342b071ef58aea55ec2a5e022f80d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/training_folds.csv",
+      "bytes": 1556,
+      "sha256": "5f205c345fa711267f61edad809ac977b2e0b114529bd30841b019525073c037"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures/comparison.csv",
+      "bytes": 2398,
+      "sha256": "d75fd9f8dac423fb7b85e9b6ab7a3aab2aa7b3a3a0b0a4ef583a07efa48b2d26"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures/group_comparison.pdf",
+      "bytes": 29452,
+      "sha256": "cf433d3d08d9671051db52002b691a4034ba1caeced841e241544f8b4ba8b805"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures/group_comparison.png",
+      "bytes": 163735,
+      "sha256": "eaa5b323ccdd3796293616d30869b19d019a670bbfb3de74bac28a6ef89768e4"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures/groups.csv",
+      "bytes": 29118,
+      "sha256": "283d7f73f1cfc4a2e0fad6d143eadf0a1630c3f958bac217003875d51bd22225"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures/round_comparison.pdf",
+      "bytes": 33788,
+      "sha256": "facaa8b25aded593cb7edaaf6c6e45c23edcee088f37807cfaf9a4d60095ebec"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures/round_comparison.png",
+      "bytes": 305135,
+      "sha256": "18e18ebc0d28eeb6310eba338d0e32ca2f3299ce21bbfa32b25628eb05337fb5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures/RUN.json",
+      "bytes": 4420,
+      "sha256": "cf260f072a63e32713dd0ee095c86373f68755c641869fa22c4e6fa4b964c246"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_calendar_match_coverage.csv",
+      "bytes": 3745,
+      "sha256": "4d91e5e032c54f4201920c38bb269332d7bb533f8e35d5e2cce57e22bf4dc76b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_calibration.csv",
+      "bytes": 2770,
+      "sha256": "9a77ba22581e71580c481aa50c897882e022ec36183c859e4e66d1c2fef2df63"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_calibration_bins.csv",
+      "bytes": 5187,
+      "sha256": "29b8b0050c329ca84d85d46c834f78ff0b22dc504501e418121eb1e9557cd636"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_coverage.csv",
+      "bytes": 427,
+      "sha256": "d4b49b6bae4b4b617162dfbabd1d5650de86ce6a7d96a152af7635920eb2a8ea"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_gate.json",
+      "bytes": 2201,
+      "sha256": "2cf07814c5e77f1f9ffae0a8bba3eb2d40180636af86a739039b574c82642b1e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_metrics.csv",
+      "bytes": 903,
+      "sha256": "efeba773ba3d86429510c9ecf5903a2188afab0ed0029457107ef42e34446f39"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_paired_intervals.csv",
+      "bytes": 3742,
+      "sha256": "e268cead645539eb00f121b10cb666124ec448296d2d1754da469b4408d5bef5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_paired_matches.csv",
+      "bytes": 23685,
+      "sha256": "db00f322f8fc1c0a61cdc732719fe505dc504cf891c89a66a3781d464a78f78f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_paired_tournaments.csv",
+      "bytes": 16336,
+      "sha256": "c6815972c84241c32118142af4b8d2aa3ea55d72454a4067e1af57c8e14f8a8d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_per_class.csv",
+      "bytes": 2593,
+      "sha256": "e5229a0de79967bfbf9e60a9c4ca8f03014bf178c77d3e63e69bb4cca1efb9ad"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_per_match_metrics.csv",
+      "bytes": 8230,
+      "sha256": "9aa7612420f4e28e8a0c88dd696309c9faaca2f4cb02bff4f5532a58471991a0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_phase_metrics.csv",
+      "bytes": 978,
+      "sha256": "8990a69fb770a5056b9013e22e324bcdd8b4657c115ead8e00ceb30dacea00ec"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_predictions.parquet",
+      "bytes": 1060934,
+      "sha256": "06e6bf5cb854f0765222abea271f08db741bc57c4920ebd2f6760e160a9a8b84"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/development_predictor_audit.parquet",
+      "bytes": 46447,
+      "sha256": "f0ecb568519729376a605c6d1e7bbc87e070297d47907e2343909a5cd5a0bcd2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/calendar_match_coverage.csv",
+      "bytes": 1011,
+      "sha256": "311ed1ff3b31b0e72ef43c006b57f5a7ff87185845a772f3016f66e640be2e24"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/calibration.csv",
+      "bytes": 1657,
+      "sha256": "bb54a9ba6eb76c7ab489d28bb419f4b7bd1c0aa02618a283f694274cf382cb6b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/calibration_bins.csv",
+      "bytes": 3694,
+      "sha256": "2354fa5deb182ea73e400910a185109ed3ce2f8d963d549e918a9294e8173813"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/coverage.csv",
+      "bytes": 278,
+      "sha256": "ac91df2325660e81b953b3ae694a116081665b2a98ac87c2f7d63a00dfc2262e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/metrics.csv",
+      "bytes": 556,
+      "sha256": "54d2f228e2f183191f75aa39d3828600c54ed2932a895c99f54019aa3bf30a4f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_calibration.csv",
+      "bytes": 2143,
+      "sha256": "a12894faaabdd760624406cad77dd526c58d0c01dff1c6caccd838ba902d6663"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_calibration_bins.csv",
+      "bytes": 5198,
+      "sha256": "571f56521ed165a2f8ec6b12c1ac6bd2af3d8aaff7722f53d84396b38295471b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_metrics.csv",
+      "bytes": 707,
+      "sha256": "17a1e797942192299a95b390c903af4603510bc97c50713443bebcde915f526d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_paired_intervals.csv",
+      "bytes": 1096,
+      "sha256": "066b930735adf98b2b73b34d7b4b1fb0616e15e119c5927580f13d4082462f34"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_paired_matches.csv",
+      "bytes": 6349,
+      "sha256": "2f6f494cbe5db6d3f7962d3a450cc908211443a6c7d889837855e0c963072d3a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_paired_tournaments.csv",
+      "bytes": 5058,
+      "sha256": "a629fa3fd1fc73ec5fc593e3309016f43bdb1aabb72c00ec39364113ff23b323"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_per_class.csv",
+      "bytes": 2015,
+      "sha256": "54ac8e2f5209ce00570c43f7075fc96f817bf283bec75e8cf3fbb52dce67584f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_per_match_metrics.csv",
+      "bytes": 6952,
+      "sha256": "3374bf5aa087c288f07bd8b510bc204c9e65febbbe9885fe31bf58403c92dd70"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/original_f0_predictions.parquet",
+      "bytes": 627251,
+      "sha256": "974ac9294a456b430996daf99023a0922da8ba2b0ebf61397e7926c38b6dff3b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/paired_intervals.csv",
+      "bytes": 2496,
+      "sha256": "31b965b280d858d2e20258ef59dc591af3028f7e50a0f7fdc670ea5b15babe8e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/paired_matches.csv",
+      "bytes": 16487,
+      "sha256": "0ec95988833925c79a4ee5384f5e326b80c0ab8f64576fdf3ce91edbccd883a2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/paired_tournaments.csv",
+      "bytes": 13135,
+      "sha256": "14ef3a3b633b52b0c1e96d127371bae81b00bbe3737dd76faf39326b91bef4e6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/per_class.csv",
+      "bytes": 1556,
+      "sha256": "4a32b418a74591b1388bfab1d5f2d4f68b933404fc2f4ece6b2b1a4fc30da4ae"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/per_match_metrics.csv",
+      "bytes": 5202,
+      "sha256": "88dba61bd2d0d42b4df5893cdb61e5606ae351b0d75d5e425f2fabed0e1ebe4e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/phase_metrics.csv",
+      "bytes": 1086,
+      "sha256": "30d38358978becf449da1dfd3182aebfac83f1309e784a4c2b8c898d6c82b07b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/predictions.parquet",
+      "bytes": 577446,
+      "sha256": "7f4e8a5bfdaf0b18cccc71d6e70944a92511f787858129901215ff66ebd4c8ae"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/predictor_audit.parquet",
+      "bytes": 51311,
+      "sha256": "2e8b03aaea500a602d314ee00d7bfcca00c0f76316c26e9894d773570a61a392"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/status.json",
+      "bytes": 192,
+      "sha256": "dfef310bf8d70cff00697ffbe78c7edbff0b1c8b21dc5660d67bf4eb8aeb0455"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/RUN.json",
+      "bytes": 10741,
+      "sha256": "d831c86682b7b97c8f8f148ce0a8c4f2d95c5b26ab5bbe707ec328758ac73b45"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/selection_frozen.json",
+      "bytes": 173044,
+      "sha256": "aed29a0ce445b738d2a8604b5fd83698ea42295446e43b4f35434fad07481fb0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/shuttle_contact_inputs/coverage.csv",
+      "bytes": 2233,
+      "sha256": "844b7e66c9875fc0db741aa09a36419807010a7b7877788060494c71961281fa"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/shuttle_contact_inputs/shuttle_contact_zones.parquet",
+      "bytes": 325302,
+      "sha256": "c83379dc51ffd8f6eee2a044a909ec995e38494bc08bacf574471ba3d23fdaa8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/shuttle_contact_inputs/source_hashes.csv",
+      "bytes": 36062,
+      "sha256": "3304aca75c97275d92e3d46e1caa3b40ebd5dc1a3331a5b6851d9574195b69be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/fine_annotation_coverage.csv",
+      "bytes": 1462,
+      "sha256": "43aad665b097a5751f77dc430207028ce6c060fcee282f3f27547b24d379b41e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/fine_clip_clock_audit.csv",
+      "bytes": 70121,
+      "sha256": "542c4d5f65816ae7c9d693bb97246793c2bd1b7a3bbd7d7cd1b61a0c4299835a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/fine_source_hashes.csv",
+      "bytes": 16559,
+      "sha256": "8c50c2d115138bb1bbef9e0cbf048e3311af53ade7677e582f1dbe9f94f1bf37"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/finebadminton_mechanics.parquet",
+      "bytes": 94633,
+      "sha256": "75e212f3690bbfb371d2e234f9d665ba77983b3696b647180294a30adbd88560"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/mechanics_provenance.json",
+      "bytes": 2793,
+      "sha256": "845f5fd7984190cd88c8e5e2c24f4b672fbd395027514612fb88342ae624ca89"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/shuttle_annotation_coverage.csv",
+      "bytes": 1371,
+      "sha256": "2a898cfd9883b2a8b3d0473f46c3e25b5e0c87e528b0fc428cfafabf3ca1a571"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/shuttle_mechanics.parquet",
+      "bytes": 154263,
+      "sha256": "15f3d8539fc6656a6cd512488326c5dbc8905ee5f48a28fa6f9e10f3cc07e06e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/shuttle_source_hashes.csv",
+      "bytes": 38079,
+      "sha256": "ad0b0d6822e1781d8867650dd90d3bec950247d5a25860936e015250c5f7f082"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/calendar_coverage.json",
+      "bytes": 2903,
+      "sha256": "1e077df63a3ecede8be3318f9d07b5e58f10d1d3e87c37c6df72077455e740e8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/exposure.parquet",
+      "bytes": 14984,
+      "sha256": "6b51ba9712238492966a7a8a0ceef298fdd75f1462bfe18b14b1ea18629582cd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/external_scope.json",
+      "bytes": 1109,
+      "sha256": "c14a73bb5bc05639925ca3968eb4a783372546635f536c0c84a6fd5b0819ef06"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/focal_eligibility.csv",
+      "bytes": 10005,
+      "sha256": "89fab6f0209c2b64f2994c837e2ca096c018521d1f39a5eed188aa6cac2ce7ff"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/matches.parquet",
+      "bytes": 18825,
+      "sha256": "d17b0e7d3055e0e563d96959ab7b4076a224c3f30a9945e3b4c2a3242f83bb4a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/source_audit.json",
+      "bytes": 2972,
+      "sha256": "cdb19ac96f47208198c85519ddadc5462c254432ef43df5af38c82559141cd66"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/source_hashes.csv",
+      "bytes": 1011,
+      "sha256": "6a1fc2b57a8bc03ce35f72e1b3c3c89a6caa76089de8dc80e3dea1e16d9d1bae"
+    },
+    {
       "path": "15_fatigue_natural_transition/VALIDATION_PROTOCOL.md",
       "bytes": 3695,
       "sha256": "4b33ad274d88e55029b932141a65c2b765c9afa09327dafffd9e31c17cd5156e"
@@ -11774,8 +14544,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8707,
-      "sha256": "91403c5f54578c4adea143912327be9ed1215d7c7fa02f0f89c7b12907184577"
+      "bytes": 8763,
+      "sha256": "c916560ae3df63d4c3e9bd63bfd577122aa4f331c91f46e70e5961d2e9fc6f82"
     },
     {
       "path": "requirements-ci.txt",
@@ -11813,5 +14583,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2061036161
+  "uploaded_content_bytes": 2149260772
 }

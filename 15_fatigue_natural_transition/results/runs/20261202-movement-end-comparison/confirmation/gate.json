@@ -1,0 +1,60 @@
+{
+  "selected": "cadence",
+  "selection_sha256": "93d70bb2ce3a5bad2ca26cc334f38458e4a5ded9b92f368a2136cca7a6980e10",
+  "minimum_nll_improvement": 0.001,
+  "requires_ci_high_below_zero": true,
+  "comparisons": [
+    {
+      "cohort": "shuttle_reused_test",
+      "model": "cadence",
+      "reference": "B",
+      "metric": "nll",
+      "delta": -0.0067505752872176195,
+      "ci_low": -0.010088138730450528,
+      "ci_high": -0.0035191086550017746,
+      "matches": 15,
+      "strokes": 7143,
+      "match_wins": 14,
+      "match_ties": 0,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 20261202,
+      "met": true
+    },
+    {
+      "cohort": "shuttle_reused_test",
+      "model": "cadence",
+      "reference": "F0",
+      "metric": "nll",
+      "delta": -0.00953647720569388,
+      "ci_low": -0.013054005775381317,
+      "ci_high": -0.005365810345748037,
+      "matches": 15,
+      "strokes": 7143,
+      "match_wins": 13,
+      "match_ties": 0,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 20261202,
+      "met": true
+    },
+    {
+      "cohort": "bfmd_external",
+      "model": "cadence",
+      "reference": "B",
+      "metric": "nll",
+      "delta": -0.0052341190518732485,
+      "ci_low": -0.012777823702189522,
+      "ci_high": 0.0018786841994910851,
+      "matches": 12,
+      "strokes": 4848,
+      "match_wins": 8,
+      "match_ties": 0,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 20261202,
+      "met": false
+    }
+  ],
+  "historical_gate_met": true,
+  "bfmd_status": "scored",
+  "all_prespecified_comparisons_met": false,
+  "completed_at_utc": "2026-12-02T08:39:36.936556+00:00"
+}

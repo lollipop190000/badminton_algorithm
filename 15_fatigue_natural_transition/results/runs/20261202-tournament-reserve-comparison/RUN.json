@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-tournament-reserve-comparison",
+  "status": "completed",
+  "code_commit": "a5fefecb07c86f95f283aea09c9cf5412569f985",
+  "command": "python 15_fatigue_natural_transition/code/experiments/tournament_reserve/evaluate_tournament.py develop --output 15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison --inputs 15_fatigue_natural_transition/results/tournament_reserve_inputs && python 15_fatigue_natural_transition/code/experiments/tournament_reserve/evaluate_tournament.py retrospective --output 15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison --inputs 15_fatigue_natural_transition/results/tournament_reserve_inputs --freeze-sha256 aed29a0ce445b738d2a8604b5fd83698ea42295446e43b4f35434fad07481fb0",
+  "seed": 20261202,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/matches.parquet",
+      "bytes": 18825,
+      "sha256": "d17b0e7d3055e0e563d96959ab7b4076a224c3f30a9945e3b4c2a3242f83bb4a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/exposure.parquet",
+      "bytes": 14984,
+      "sha256": "6b51ba9712238492966a7a8a0ceef298fdd75f1462bfe18b14b1ea18629582cd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/source_audit.json",
+      "bytes": 2972,
+      "sha256": "cdb19ac96f47208198c85519ddadc5462c254432ef43df5af38c82559141cd66"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/source_hashes.csv",
+      "bytes": 1011,
+      "sha256": "6a1fc2b57a8bc03ce35f72e1b3c3c89a6caa76089de8dc80e3dea1e16d9d1bae"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/focal_eligibility.csv",
+      "bytes": 10005,
+      "sha256": "89fab6f0209c2b64f2994c837e2ca096c018521d1f39a5eed188aa6cac2ce7ff"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/tournament_reserve/PROTOCOL.md",
+    "bytes": 15159,
+    "sha256": "9d075a532f0d4fd06482a074988e1ff492e8b9f271e400af3985be5c7d7451fc"
+  },
+  "metrics": "development_metrics.csv; development_paired_intervals.csv; development_gate.json",
+  "split": "Original Shuttle 62 train, 14 reused validation, and optional 15 reused test matches; score denominator restricted to focal matches with verified calendars and typed contacts.",
+  "outputs": [
+    {
+      "path": "development_calendar_match_coverage.csv",
+      "bytes": 3745,
+      "sha256": "4d91e5e032c54f4201920c38bb269332d7bb533f8e35d5e2cce57e22bf4dc76b"
+    },
+    {
+      "path": "development_calibration.csv",
+      "bytes": 2770,
+      "sha256": "9a77ba22581e71580c481aa50c897882e022ec36183c859e4e66d1c2fef2df63"
+    },
+    {
+      "path": "development_calibration_bins.csv",
+      "bytes": 5187,
+      "sha256": "29b8b0050c329ca84d85d46c834f78ff0b22dc504501e418121eb1e9557cd636"
+    },
+    {
+      "path": "development_coverage.csv",
+      "bytes": 427,
+      "sha256": "d4b49b6bae4b4b617162dfbabd1d5650de86ce6a7d96a152af7635920eb2a8ea"
+    },
+    {
+      "path": "development_gate.json",
+      "bytes": 2201,
+      "sha256": "2cf07814c5e77f1f9ffae0a8bba3eb2d40180636af86a739039b574c82642b1e"
+    },
+    {
+      "path": "development_metrics.csv",
+      "bytes": 903,
+      "sha256": "efeba773ba3d86429510c9ecf5903a2188afab0ed0029457107ef42e34446f39"
+    },
+    {
+      "path": "development_paired_intervals.csv",
+      "bytes": 3742,
+      "sha256": "e268cead645539eb00f121b10cb666124ec448296d2d1754da469b4408d5bef5"
+    },
+    {
+      "path": "development_paired_matches.csv",
+      "bytes": 23685,
+      "sha256": "db00f322f8fc1c0a61cdc732719fe505dc504cf891c89a66a3781d464a78f78f"
+    },
+    {
+      "path": "development_paired_tournaments.csv",
+      "bytes": 16336,
+      "sha256": "c6815972c84241c32118142af4b8d2aa3ea55d72454a4067e1af57c8e14f8a8d"
+    },
+    {
+      "path": "development_per_class.csv",
+      "bytes": 2593,
+      "sha256": "e5229a0de79967bfbf9e60a9c4ca8f03014bf178c77d3e63e69bb4cca1efb9ad"
+    },
+    {
+      "path": "development_per_match_metrics.csv",
+      "bytes": 8230,
+      "sha256": "9aa7612420f4e28e8a0c88dd696309c9faaca2f4cb02bff4f5532a58471991a0"
+    },
+    {
+      "path": "development_phase_metrics.csv",
+      "bytes": 978,
+      "sha256": "8990a69fb770a5056b9013e22e324bcdd8b4657c115ead8e00ceb30dacea00ec"
+    },
+    {
+      "path": "development_predictions.parquet",
+      "bytes": 1060934,
+      "sha256": "06e6bf5cb854f0765222abea271f08db741bc57c4920ebd2f6760e160a9a8b84"
+    },
+    {
+      "path": "development_predictor_audit.parquet",
+      "bytes": 46447,
+      "sha256": "f0ecb568519729376a605c6d1e7bbc87e070297d47907e2343909a5cd5a0bcd2"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 173044,
+      "sha256": "aed29a0ce445b738d2a8604b5fd83698ea42295446e43b4f35434fad07481fb0"
+    },
+    {
+      "path": "retrospective/calendar_match_coverage.csv",
+      "bytes": 1011,
+      "sha256": "311ed1ff3b31b0e72ef43c006b57f5a7ff87185845a772f3016f66e640be2e24"
+    },
+    {
+      "path": "retrospective/calibration.csv",
+      "bytes": 1657,
+      "sha256": "bb54a9ba6eb76c7ab489d28bb419f4b7bd1c0aa02618a283f694274cf382cb6b"
+    },
+    {
+      "path": "retrospective/calibration_bins.csv",
+      "bytes": 3694,
+      "sha256": "2354fa5deb182ea73e400910a185109ed3ce2f8d963d549e918a9294e8173813"
+    },
+    {
+      "path": "retrospective/coverage.csv",
+      "bytes": 278,
+      "sha256": "ac91df2325660e81b953b3ae694a116081665b2a98ac87c2f7d63a00dfc2262e"
+    },
+    {
+      "path": "retrospective/metrics.csv",
+      "bytes": 556,
+      "sha256": "54d2f228e2f183191f75aa39d3828600c54ed2932a895c99f54019aa3bf30a4f"
+    },
+    {
+      "path": "retrospective/original_f0_calibration.csv",
+      "bytes": 2143,
+      "sha256": "a12894faaabdd760624406cad77dd526c58d0c01dff1c6caccd838ba902d6663"
+    },
+    {
+      "path": "retrospective/original_f0_calibration_bins.csv",
+      "bytes": 5198,
+      "sha256": "571f56521ed165a2f8ec6b12c1ac6bd2af3d8aaff7722f53d84396b38295471b"
+    },
+    {
+      "path": "retrospective/original_f0_metrics.csv",
+      "bytes": 707,
+      "sha256": "17a1e797942192299a95b390c903af4603510bc97c50713443bebcde915f526d"
+    },
+    {
+      "path": "retrospective/original_f0_paired_intervals.csv",
+      "bytes": 1096,
+      "sha256": "066b930735adf98b2b73b34d7b4b1fb0616e15e119c5927580f13d4082462f34"
+    },
+    {
+      "path": "retrospective/original_f0_paired_matches.csv",
+      "bytes": 6349,
+      "sha256": "2f6f494cbe5db6d3f7962d3a450cc908211443a6c7d889837855e0c963072d3a"
+    },
+    {
+      "path": "retrospective/original_f0_paired_tournaments.csv",
+      "bytes": 5058,
+      "sha256": "a629fa3fd1fc73ec5fc593e3309016f43bdb1aabb72c00ec39364113ff23b323"
+    },
+    {
+      "path": "retrospective/original_f0_per_class.csv",
+      "bytes": 2015,
+      "sha256": "54ac8e2f5209ce00570c43f7075fc96f817bf283bec75e8cf3fbb52dce67584f"
+    },
+    {
+      "path": "retrospective/original_f0_per_match_metrics.csv",
+      "bytes": 6952,
+      "sha256": "3374bf5aa087c288f07bd8b510bc204c9e65febbbe9885fe31bf58403c92dd70"
+    },
+    {
+      "path": "retrospective/original_f0_predictions.parquet",
+      "bytes": 627251,
+      "sha256": "974ac9294a456b430996daf99023a0922da8ba2b0ebf61397e7926c38b6dff3b"
+    },
+    {
+      "path": "retrospective/paired_intervals.csv",
+      "bytes": 2496,
+      "sha256": "31b965b280d858d2e20258ef59dc591af3028f7e50a0f7fdc670ea5b15babe8e"
+    },
+    {
+      "path": "retrospective/paired_matches.csv",
+      "bytes": 16487,
+      "sha256": "0ec95988833925c79a4ee5384f5e326b80c0ab8f64576fdf3ce91edbccd883a2"
+    },
+    {
+      "path": "retrospective/paired_tournaments.csv",
+      "bytes": 13135,
+      "sha256": "14ef3a3b633b52b0c1e96d127371bae81b00bbe3737dd76faf39326b91bef4e6"
+    },
+    {
+      "path": "retrospective/per_class.csv",
+      "bytes": 1556,
+      "sha256": "4a32b418a74591b1388bfab1d5f2d4f68b933404fc2f4ece6b2b1a4fc30da4ae"
+    },
+    {
+      "path": "retrospective/per_match_metrics.csv",
+      "bytes": 5202,
+      "sha256": "88dba61bd2d0d42b4df5893cdb61e5606ae351b0d75d5e425f2fabed0e1ebe4e"
+    },
+    {
+      "path": "retrospective/phase_metrics.csv",
+      "bytes": 1086,
+      "sha256": "30d38358978becf449da1dfd3182aebfac83f1309e784a4c2b8c898d6c82b07b"
+    },
+    {
+      "path": "retrospective/predictions.parquet",
+      "bytes": 577446,
+      "sha256": "7f4e8a5bfdaf0b18cccc71d6e70944a92511f787858129901215ff66ebd4c8ae"
+    },
+    {
+      "path": "retrospective/predictor_audit.parquet",
+      "bytes": 51311,
+      "sha256": "2e8b03aaea500a602d314ee00d7bfcca00c0f76316c26e9894d773570a61a392"
+    },
+    {
+      "path": "retrospective/status.json",
+      "bytes": 192,
+      "sha256": "dfef310bf8d70cff00697ffbe78c7edbff0b1c8b21dc5660d67bf4eb8aeb0455"
+    }
+  ],
+  "limitations": [
+    "Previous completed match minutes measure match exposure.",
+    "Schedule archive documents true previous dates and can leave actual played durations missing.",
+    "Only observed current shot families can supply the input.",
+    "Intervals use tournament editions; the fresh scope is eight matches from one pair."
+  ]
+}

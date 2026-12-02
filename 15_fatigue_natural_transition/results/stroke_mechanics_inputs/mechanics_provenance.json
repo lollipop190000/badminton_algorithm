@@ -1,0 +1,112 @@
+{
+  "fine_revision": "72cae601e08c83ee8ec7e19f8fd7850e9158af7d",
+  "fine_current_allowlist": {
+    "kill": {
+      "native_jump": [
+        "jump smash"
+      ],
+      "native_slice": [
+        "slice smash"
+      ],
+      "native_compact": [
+        "stick smash"
+      ]
+    },
+    "drop shot": {
+      "native_slice": [
+        "slice drop shot",
+        "reverse slice drop shot"
+      ]
+    }
+  },
+  "fine_past_allowlist": {
+    "block": {
+      "high": [
+        "high block"
+      ]
+    },
+    "clear": {
+      "attack": [
+        "attacking clear"
+      ]
+    },
+    "drive": {
+      "high": [
+        "high drive"
+      ],
+      "flat": [
+        "flat drive"
+      ]
+    },
+    "net lift": {
+      "high": [
+        "high lift"
+      ],
+      "flat": [
+        "flat lift"
+      ]
+    },
+    "push shot": {
+      "flat": [
+        "flat lift"
+      ]
+    },
+    "net shot": {
+      "spin": [
+        "spinning net"
+      ]
+    },
+    "cross court net shot": {
+      "spin": [
+        "spinning net"
+      ]
+    },
+    "serve": {
+      "high": [
+        "high serve"
+      ]
+    }
+  },
+  "current_net_attack": {
+    "Fine": "net kill",
+    "Shuttle": "rush"
+  },
+  "shuttle_flat_flight_past": [
+    "drive",
+    "driven_flight",
+    "back_court_drive",
+    "defensive_return_drive"
+  ],
+  "shuttle_native_stance": "Optional official raw aroundhead/backhand (binary only); Fine foundational has no such fields.",
+  "shuttle_equivalence": "Wrist smash is a coarse compact-stroke proxy, not an exact match to Fine stick-smash technique.",
+  "availability": "1 means the author supplied at least one admitted tag, 0 means not established by the annotation.",
+  "previous": "Only the preceding completed annotation of an observed distinct hitter with a positive same-rally interval.",
+  "between_rally_work": "Immediately preceding source annotation only, positive ≤30 s last-to-first contact gap, compatible clocks, ordered disjoint clips, and complete previous contact-zone path. Fine clips can omit rallies/replays; this is observed workload recency and not confirmed rest.",
+  "predictor_columns": [
+    "match_id",
+    "set_id",
+    "rally_id",
+    "stroke_no",
+    "time",
+    "actor_a",
+    "shot",
+    "actor_zone",
+    "native_jump",
+    "native_slice",
+    "native_compact",
+    "native_net_attack",
+    "native_swing_available",
+    "prior_flight_high",
+    "prior_flight_flat",
+    "prior_flight_attack",
+    "prior_flight_spin",
+    "prior_flight_cross",
+    "prior_flight_available",
+    "between_known",
+    "between_gap_s",
+    "between_actor_contacts",
+    "between_receiver_contacts",
+    "between_actor_distance_m",
+    "between_receiver_distance_m"
+  ]
+}

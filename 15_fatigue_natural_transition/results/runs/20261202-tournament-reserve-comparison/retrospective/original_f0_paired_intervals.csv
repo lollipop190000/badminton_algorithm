@@ -1,0 +1,5 @@
+cohort,model,reference,metric,delta,ci_low,ci_high,upper_quantile,strokes,bootstrap_draws,bootstrap_seed,sign_p_one_sided,sign_flip_p_one_sided,sign_flip_assignments,tournaments,tournament_wins,tournament_ties,tournament_mean_delta,matches,cluster
+shuttle_reused_test_exact_F0,paired_tournament_reserve,F0,nll,0.02045800155421377,0.014972914174378344,0.028095441903667428,0.975,6956,10000,20261202,1.0,1.0,1024,10,0,0,0.02244989352950825,14,tournament_edition
+shuttle_reused_test_exact_F0,paired_tournament_reserve,F0,brier,0.006383123584135336,0.004258909641113338,0.008570051691925649,0.975,6956,10000,20261202,0.9990234375,0.9990234375,1024,10,1,0,0.006480081860576388,14,tournament_edition
+shuttle_reused_test_exact_F0,B0,F0,nll,0.018703831029865937,0.014131568275913253,0.02316480271136387,0.975,6956,10000,20261202,1.0,1.0,1024,10,0,0,0.018910844313454595,14,tournament_edition
+shuttle_reused_test_exact_F0,B0,F0,brier,0.006129342825117216,0.004037809191053111,0.008034836168141764,0.975,6956,10000,20261202,0.9990234375,0.9990234375,1024,10,1,0,0.0059288391077778274,14,tournament_edition

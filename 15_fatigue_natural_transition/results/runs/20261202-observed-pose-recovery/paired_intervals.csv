@@ -1,0 +1,9 @@
+cohort,model,reference,metric,delta,ci_low,ci_high,upper_quantile,strokes,matches,sign_p_one_sided,sign_flip_p_one_sided,sign_flip_assignments,cluster,exact_compositions,editions,edition_wins,edition_ties,equal_edition_delta
+bfmd_held_edition_exploratory,observed_loaded_recovery,B_plus_U,nll,4.8939721166810954e-05,-5.612542622999204e-07,0.00013872964825898385,0.975,10594,12,0.6875,0.625,16,tournament_edition,35,4,2,0,4.59781913608457e-05
+bfmd_held_edition_exploratory,observed_loaded_recovery,B_plus_U,brier,4.1570096852379615e-05,-8.533396445941938e-08,0.00011743036869216606,0.975,10594,12,0.9375,0.75,16,tournament_edition,35,4,1,0,3.90994318550442e-05
+bfmd_held_edition_exploratory,observed_loaded_recovery,B,nll,-9.298911404162876e-05,-0.00042090596222893613,0.00013491994151884469,0.975,10594,12,0.9375,0.5,16,tournament_edition,35,4,1,0,-8.111579585556649e-05
+bfmd_held_edition_exploratory,observed_loaded_recovery,B,brier,-6.0889399276117634e-05,-0.0003486209375113783,0.0001267219422201866,0.975,10594,12,0.9375,0.5,16,tournament_edition,35,4,1,0,-4.636914506859189e-05
+bfmd_held_edition_exploratory,B_plus_U,B,nll,-0.00014192883520843972,-0.00042531574934406407,3.225388996882855e-05,0.975,10594,12,0.6875,0.4375,16,tournament_edition,35,4,2,0,-0.0001270939872164122
+bfmd_held_edition_exploratory,B_plus_U,B,brier,-0.00010245949612849727,-0.0003554328863320866,7.898515436376473e-05,0.975,10594,12,0.6875,0.4375,16,tournament_edition,35,4,2,0,-8.546857692363609e-05
+bfmd_held_edition_exploratory,B,B_no_pose_history,nll,0.00996517601725668,0.0072529019778580965,0.013118146144706144,0.975,10594,12,1.0,1.0,16,tournament_edition,35,4,0,0,0.01033000730829061
+bfmd_held_edition_exploratory,B,B_no_pose_history,brier,0.0038349419067692575,0.002389261661343693,0.004851086344283936,0.975,10594,12,1.0,1.0,16,tournament_edition,35,4,0,0,0.003865827881742746

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-contact-offset-comparison",
+  "status": "completed",
+  "code_commit": "4f4000a3a400bc1e0b84a96402b1451ff242cb29",
+  "command": "python 15_fatigue_natural_transition/code/experiments/contact_offset/evaluate_offset.py develop --output 15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison",
+  "seed": 20261202,
+  "reproduction": "Use a new output directory with the SHA256 printed by its own develop command.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/finebadminton_contacts.parquet",
+      "bytes": 169605,
+      "sha256": "60dcf8f9bc77ba97eb2b5f5c4f147fd3a3888d9fd0eb911eb746076debf0abfb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/cohort_manifest.csv",
+      "bytes": 29783,
+      "sha256": "f3d29496ef2d8a58c206824d81621c5ce16f4afb722c09ed09c4e4f89b30ebf5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/source_hashes.csv",
+      "bytes": 18967,
+      "sha256": "d93d60770dc4a176410e16a351f5fdc62303389626a8cebb25b7bcb2fefbbf4a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/rally_audit.csv",
+      "bytes": 266907,
+      "sha256": "649015ea342c0d770af1975831f9826d7b7bdde2b76394cba75fa9d094b1968c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/source_provenance.json",
+      "bytes": 2037,
+      "sha256": "6af5ba43b1b1ed8d5477a442de131728a4d498f027e1232370df674886f9eac3"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/contact_offset/PROTOCOL.md",
+    "bytes": 19854,
+    "sha256": "979b9242df5c046a1790d286de9f32b866cfcf3de57ed609c7fab9b415c8e017"
+  },
+  "metrics": "development_metrics.csv; development_paired_intervals.csv; anchor_crossfit_groups.csv",
+  "outputs": [
+    {
+      "path": "anchor_crossfit_groups.csv",
+      "bytes": 1254,
+      "sha256": "f1c9689fa9b9f5ec9c5d44a6902a1584f3c40753a767e8d4139aa85c68d1994f"
+    },
+    {
+      "path": "development_coverage.csv",
+      "bytes": 454,
+      "sha256": "da143c74f09f513a5b849fa67e207deb995ac7beaa620e0569c44fe06de67c02"
+    },
+    {
+      "path": "development_metrics.csv",
+      "bytes": 1852,
+      "sha256": "90094a1b7e1b94d9f13e18f4392001f42899244aa13ce2e3a59a6451e0f21af8"
+    },
+    {
+      "path": "development_paired_dyads.csv",
+      "bytes": 118473,
+      "sha256": "d8b869b0056b479537be00b7462e67ff637a0361610d06962f4b22a0d1fe1a87"
+    },
+    {
+      "path": "development_paired_intervals.csv",
+      "bytes": 10861,
+      "sha256": "36d244902db9bfe85387ad6d397caa01786b3dca5902535ca806759ae75e413f"
+    },
+    {
+      "path": "development_per_class.csv",
+      "bytes": 5057,
+      "sha256": "dd5295e94a5a4c025a5b7fe2d90e56f3fd57afbfcec7fe2ddd2ee3de4421858b"
+    },
+    {
+      "path": "development_per_dyad_metrics.csv",
+      "bytes": 19075,
+      "sha256": "ea63c605cf34e28be0727169ee385ef80bafe43e95927f9dcc709c7c9458981c"
+    },
+    {
+      "path": "development_per_video_metrics.csv",
+      "bytes": 18192,
+      "sha256": "3fc64de4fe4e055155ec5657d37d905bb14d049fbbb1106651f434ad506ecd5f"
+    },
+    {
+      "path": "development_predictions.parquet",
+      "bytes": 1250458,
+      "sha256": "5e0db608741789bedb4a7142183d4c00ad302ed8ba968d7f9bc891a438568d74"
+    },
+    {
+      "path": "development_split_manifest.csv",
+      "bytes": 2856,
+      "sha256": "f69e7996fcbccd0b06244312136ac35403cd1624e30cf1856aa5534a393b5efe"
+    },
+    {
+      "path": "development_subgroups.csv",
+      "bytes": 25071,
+      "sha256": "fad1bceed00133a7fdd187944a74230412d21308b657ff64b2d4dc2d112734e0"
+    },
+    {
+      "path": "development_verified_rally_metrics.csv",
+      "bytes": 1534,
+      "sha256": "7cbbd4d06b53f035b833bbfaaae131b2b054e451bf3ff4814a8fddb679cee304"
+    },
+    {
+      "path": "development_verified_rally_paired_intervals.csv",
+      "bytes": 12450,
+      "sha256": "30e4185e8b45f8516dbd83f99cf0f9305661e2d4c5c772eba28d3980e346f154"
+    },
+    {
+      "path": "development_verified_rally_per_class.csv",
+      "bytes": 6166,
+      "sha256": "ab4249b2e60572729c1f67cbdc2fd65dfb9cd03c8e30ed58fd73137714b32f87"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 370045,
+      "sha256": "180c7c02eca07020142449b51a4c6abf47ead03e354fc0a11a4d4d6327a6a02f"
+    }
+  ],
+  "limitations": [
+    "Residuals are fitted against training-only out-of-fold anchor probabilities; holdouts are scored with full-train anchor probabilities.",
+    "Fine inputs are coarse contact origins rather than continuous movement or physiological measurements.",
+    "Novelty refers to unordered athlete pairs. Individual athletes can recur.",
+    "Validation was reused to guide construction of the low-dimensional residual approach.",
+    "The fresh Fine confirmation cohort remains unscored after development."
+  ],
+  "split": "Exact registered original Fine dyad split. Train 30, reused development 13, fresh confirmation 24, with entire dyads excluded from each anchor fold."
+}

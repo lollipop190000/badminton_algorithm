@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-contact-zone-comparison",
+  "status": "completed",
+  "code_commit": "0b2d4e883bcf873b2484c48c53ac4be156c2e221",
+  "command": "python 15_fatigue_natural_transition/code/experiments/contact_zone/evaluate_contact_zone.py develop --output 15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison",
+  "seed": 20261202,
+  "reproduction": "Use a new output directory and pass the SHA256 printed by its own development stage.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/finebadminton_contacts.parquet",
+      "bytes": 169605,
+      "sha256": "60dcf8f9bc77ba97eb2b5f5c4f147fd3a3888d9fd0eb911eb746076debf0abfb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/cohort_manifest.csv",
+      "bytes": 29783,
+      "sha256": "f3d29496ef2d8a58c206824d81621c5ce16f4afb722c09ed09c4e4f89b30ebf5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/source_hashes.csv",
+      "bytes": 18967,
+      "sha256": "d93d60770dc4a176410e16a351f5fdc62303389626a8cebb25b7bcb2fefbbf4a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/rally_audit.csv",
+      "bytes": 266907,
+      "sha256": "649015ea342c0d770af1975831f9826d7b7bdde2b76394cba75fa9d094b1968c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/source_provenance.json",
+      "bytes": 2037,
+      "sha256": "6af5ba43b1b1ed8d5477a442de131728a4d498f027e1232370df674886f9eac3"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/contact_zone/PROTOCOL.md",
+    "bytes": 19631,
+    "sha256": "661b3fd660592fd4aa29e5b914708ff1ce327d38d3163eadc826f15c5ea25f32"
+  },
+  "metrics": "development_metrics.csv; development_paired_intervals.csv; development_predictions.parquet",
+  "outputs": [
+    {
+      "path": "development_coverage.csv",
+      "bytes": 454,
+      "sha256": "da143c74f09f513a5b849fa67e207deb995ac7beaa620e0569c44fe06de67c02"
+    },
+    {
+      "path": "development_leave_player_out.csv",
+      "bytes": 8817,
+      "sha256": "bad30cd7eed19161986965dfeb1126e9b83ebf034695806e975a7a23d7609307"
+    },
+    {
+      "path": "development_metrics.csv",
+      "bytes": 1728,
+      "sha256": "0c1c95b72c29e82e45c033438fa67e60bd2a0249da439bf3a4504202d09f0e05"
+    },
+    {
+      "path": "development_paired_dyads.csv",
+      "bytes": 82821,
+      "sha256": "081cefc090354df5d9f12382bab3a340fd355f1fb31a4c28892d234cb096f57e"
+    },
+    {
+      "path": "development_paired_intervals.csv",
+      "bytes": 7630,
+      "sha256": "0883038a2b1d490a816133624684784cac72c944b79604501003264fac40c226"
+    },
+    {
+      "path": "development_per_class.csv",
+      "bytes": 4710,
+      "sha256": "65a3f6d7a8cf6829d93ae382ce58eab88bb874ffb48f0c93a7fbcf9829e95e09"
+    },
+    {
+      "path": "development_per_dyad_metrics.csv",
+      "bytes": 17736,
+      "sha256": "b6a72abbdf44009a3e646b852bfec8462f8e161374b573c38d5b88a87ca51418"
+    },
+    {
+      "path": "development_per_video_metrics.csv",
+      "bytes": 16900,
+      "sha256": "64fbb3293f5bf17a1bced4bbfe505a76351d45ed2f5d2cc5e0b71d325dca79d2"
+    },
+    {
+      "path": "development_predictions.parquet",
+      "bytes": 1168135,
+      "sha256": "31d0c1789a1d573e2c346fd5a4f91eee267242df4b5e7380259a9e4e57e3c599"
+    },
+    {
+      "path": "development_split_manifest.csv",
+      "bytes": 2856,
+      "sha256": "f69e7996fcbccd0b06244312136ac35403cd1624e30cf1856aa5534a393b5efe"
+    },
+    {
+      "path": "development_subgroups.csv",
+      "bytes": 23277,
+      "sha256": "81781dc92fb88109c12255a810a94a7f895548ba9e90a36b97793b1a32b75201"
+    },
+    {
+      "path": "development_verified_rally_metrics.csv",
+      "bytes": 1427,
+      "sha256": "ffbb00958731a23a79361404632440e95841b4f9ffd1967f4e858fa21bf275ab"
+    },
+    {
+      "path": "development_verified_rally_paired_intervals.csv",
+      "bytes": 8771,
+      "sha256": "5550973cb6f9d2db25a3da7a5460e954a45403ed3972cdc01d9632cdfc484d8e"
+    },
+    {
+      "path": "development_verified_rally_per_class.csv",
+      "bytes": 5742,
+      "sha256": "82f47bbaf6373335cd92e52e484de12caa78190b46772fe39e753e520efaec60"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 597590,
+      "sha256": "d3f1609bc61f4fcb6e4a5cd0cf7d6b45aaf938811044345606a4ef5e4d577b7f"
+    }
+  ],
+  "limitations": [
+    "Nine-zone contact origins are coarse and observable at the stroke. C9 is a Fine-compatible analogue of F0 and uses no historical checkpoint probabilities.",
+    "Receiver-side inputs are derived from past observed contacts and are position proxies.",
+    "Conditional analysis uses timed, typed contacts in retained Fine rallies.",
+    "Prespecified group split is disjoint by unordered player pair. A player can appear with other opponents.",
+    "Contact-based movement demand is a predictive proxy for this annotation and cannot identify physiological fatigue.",
+    "The fresh Fine confirmation outcomes remained sealed after the development gate."
+  ],
+  "split": "Fine contact annotations grouped by unordered player dyad; registered novelty/old-dyad allocation, then 13 validation and 24 confirmation dyads."
+}

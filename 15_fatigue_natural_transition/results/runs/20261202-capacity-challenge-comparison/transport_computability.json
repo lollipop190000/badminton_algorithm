@@ -1,0 +1,30 @@
+{
+  "fresh_confirmation_scored": false,
+  "portable_predictor_contract": [
+    "match_id",
+    "set_id",
+    "rally_id",
+    "stroke_no",
+    "time",
+    "actor_a",
+    "shot",
+    "player_a",
+    "player_b",
+    "rally_ord",
+    "history_valid",
+    "rally_link",
+    "a_x",
+    "a_y",
+    "b_x",
+    "b_y"
+  ],
+  "BDB_BST_support_verified": false,
+  "as_of_clock": "Verified racket strike, current shot family and two current ground positions.",
+  "not_available_in_verified_common_BDB_support": [
+    "Exact racket-impact times distinguished from StrokeEnd",
+    "Calibrated and name-verified two-player trajectories across all target matches",
+    "Verified prior trajectory boundaries for cumulative history"
+  ],
+  "scenario_target": "Next measured hitter body endpoint among completed training returns.",
+  "uses_original_F0_in_portable_prediction": false
+}

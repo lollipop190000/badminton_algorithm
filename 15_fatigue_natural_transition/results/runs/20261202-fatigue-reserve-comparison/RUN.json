@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-fatigue-reserve-comparison",
+  "status": "completed",
+  "code_commit": "9d5bb5e65de7a777a9b44c7f88263f8cfc64edda",
+  "command": "python 15_fatigue_natural_transition/code/experiments/fatigue_reserve/evaluate_reserve.py develop --output 15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison && python 15_fatigue_natural_transition/code/experiments/fatigue_reserve/evaluate_reserve.py confirm --output 15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison --freeze-sha256 956599ae187dab8b2c53ffd695b47890ce78b8a8cd088064da0201601c823fc3",
+  "seed": 20261202,
+  "reproduction": "Use a new output path with the SHA256 printed by its own develop stage.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/bfmd/bfmd_history.parquet",
+      "bytes": 77698,
+      "sha256": "a1f03976c4bc017d31887c81ecd3c0f2c723adb504622837d8d2633ab0c981be"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/bfmd/source_hashes.csv",
+      "bytes": 5787,
+      "sha256": "1c1e2add7de9dd5c26adf92c03d8e269c4c39dfa2cebf8a2e82e86f0587aa587"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/bfmd/history_coverage.csv",
+      "bytes": 1126,
+      "sha256": "c52d17a9fd0cd60219e229bc7b801a65675c56a1cfd945b446564d4127d2b8e7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/bfmd_contacts.parquet",
+      "bytes": 303054,
+      "sha256": "8905bae8f93ae003a72387d6bc9ffd8dabac1c63bcdb5dc56d52e731dfebb920"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/source_hashes.csv",
+      "bytes": 7898,
+      "sha256": "e8af380c44e96db9d02758177b0f53540adb64afe6cc5003fa450fe11ada5402"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/rally_audit.csv",
+      "bytes": 98642,
+      "sha256": "2f6129ef77a97c3642ace65ff30dabda4196e06ef4961bf6c4a7410dc16fd206"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/fatigue_reserve/PROTOCOL.md",
+    "bytes": 17465,
+    "sha256": "5c669c61dc8e8d8951b4da1d10442b93f50b7177c109997f191f3b7d13dfcbc1"
+  },
+  "metrics": "development_metrics.csv; development_paired_intervals.csv; confirmation/metrics.csv; confirmation/paired_intervals.csv; confirmation/gate.json",
+  "split": "Official Shuttle 62 train/14 validation/15 reused test, archived BFMD 12 as context. Conditional BadmintonDB nine-match confirmation requires material validation-only history effect.",
+  "outputs": [
+    {
+      "path": "anchor_crossfit_matches.csv",
+      "bytes": 1547,
+      "sha256": "875df702c22666cb99bc2d38be3909857407c9c39cc0811d5d78a1e564c0ccdd"
+    },
+    {
+      "path": "development_calibration.csv",
+      "bytes": 8307,
+      "sha256": "a613fd6ccdf23a4ef4793c39d5f443bb4ac11692a738b1c47b14eb030428b3f6"
+    },
+    {
+      "path": "development_calibration_bins.csv",
+      "bytes": 31390,
+      "sha256": "570e9d9462ea7dbbce01827b4cadadb3e1d4f946b9b2d0b65deee658bed1831a"
+    },
+    {
+      "path": "development_coverage.csv",
+      "bytes": 446,
+      "sha256": "21a77db1586c6137461a6b72bc6bac676ce3b97c67b094cfed3099b630f691d8"
+    },
+    {
+      "path": "development_dose_dashboard.csv",
+      "bytes": 1300,
+      "sha256": "88754bafac2965e21e1a36310a17329e096db325325992664e5c187a1f3656fc"
+    },
+    {
+      "path": "development_dose_support.csv",
+      "bytes": 2210,
+      "sha256": "47f58361daf16eb17de2a3b3dd0d92fcedcb3fb59a199bead1a4c218dcdf6818"
+    },
+    {
+      "path": "development_match_history_support.csv",
+      "bytes": 4629,
+      "sha256": "66f9452607fbe182bce8f1395b72f8674fb9dd94e96144eb53243128a9d763ae"
+    },
+    {
+      "path": "development_metrics.csv",
+      "bytes": 2701,
+      "sha256": "f85bb2e2fa9b5b5f801360df15c5dcaf168c6e0fc077d275e5775004118a83b8"
+    },
+    {
+      "path": "development_paired_intervals.csv",
+      "bytes": 12605,
+      "sha256": "619ee279b07f2071f27d6b5a65f5cbfbd58669c62625959b9606e00788e29991"
+    },
+    {
+      "path": "development_paired_matches.csv",
+      "bytes": 108433,
+      "sha256": "5c32ac3f27fd5abe04228968ed45857f08819e5f7ad891645cf7aa6962f05530"
+    },
+    {
+      "path": "development_per_class.csv",
+      "bytes": 7744,
+      "sha256": "306f21adc0717e4b303bd338ee76cdb78da7f0d7ad4b6b3ed52810b63a3e367b"
+    },
+    {
+      "path": "development_per_match_metrics.csv",
+      "bytes": 27135,
+      "sha256": "62d0840d4c88ba342b30f011bcff25e557ce3ffda152b84d0c0acf02cf5cb68b"
+    },
+    {
+      "path": "development_predictions.parquet",
+      "bytes": 4814320,
+      "sha256": "89a4efe5eada1e28455fc63ddb7853e6483438e04d20ca8e458ff97bc84311df"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 137680,
+      "sha256": "956599ae187dab8b2c53ffd695b47890ce78b8a8cd088064da0201601c823fc3"
+    },
+    {
+      "path": "confirmation/calibration.csv",
+      "bytes": 5163,
+      "sha256": "c17df84140a4d81d7e7437ad6bc427ecb2a6c62cbff45b8733a9a8026fb7c0e3"
+    },
+    {
+      "path": "confirmation/calibration_bins.csv",
+      "bytes": 21939,
+      "sha256": "89988bc3191e5058f631c73583c170e8cce790555a651f8fcf89c61f3f61e230"
+    },
+    {
+      "path": "confirmation/coverage.csv",
+      "bytes": 514,
+      "sha256": "e34bbe30f9de0001c03ef81c3b54cf925557f85877a816002afbdc0e6444ee02"
+    },
+    {
+      "path": "confirmation/dose_dashboard.csv",
+      "bytes": 2103,
+      "sha256": "42c431b1e308ad4160f98bf83b03bbae96fbf9efd0ec0065831ff7ae5c6565af"
+    },
+    {
+      "path": "confirmation/dose_support.csv",
+      "bytes": 588,
+      "sha256": "09cb9b9848bc4cceb36501e644913afe5befac7a9205605ed15e87430c30f6ea"
+    },
+    {
+      "path": "confirmation/gate.json",
+      "bytes": 325,
+      "sha256": "8b5861af38c77a59d0adf5ade1e6035305c4d3aaa11246ec3e1991c6839ff240"
+    },
+    {
+      "path": "confirmation/match_history_support.csv",
+      "bytes": 2869,
+      "sha256": "b2ae8a678c78d02dc89ba31fbea1015af288bf87844bcb6276769aa6be3f9ffd"
+    },
+    {
+      "path": "confirmation/metrics.csv",
+      "bytes": 1653,
+      "sha256": "61d702e208fc0988ae7835dc5baa8a74f71e9e22ca6a018618a57311e2bfebcf"
+    },
+    {
+      "path": "confirmation/paired_intervals.csv",
+      "bytes": 3593,
+      "sha256": "7f29a45147ca47f35670cb95ebcaf681c45cee4691e6eb3779753600250663e3"
+    },
+    {
+      "path": "confirmation/paired_matches.csv",
+      "bytes": 33843,
+      "sha256": "d3a05ba0d045cc97fe005e495147949d53e4bb23646c117678f0bb10a38ea2c8"
+    },
+    {
+      "path": "confirmation/per_class.csv",
+      "bytes": 4814,
+      "sha256": "aa61e92fe722b0304566d3e20bbeb0a305d5777111b62c0aca0f931fe11807e2"
+    },
+    {
+      "path": "confirmation/per_match_metrics.csv",
+      "bytes": 19781,
+      "sha256": "db1c1d73e291d7fd94811fde9209b24d6e3ae0e82000e210b93548141a0e2018"
+    },
+    {
+      "path": "confirmation/predictions.parquet",
+      "bytes": 2067381,
+      "sha256": "d410443060d7c3290f25e1c4770536577c703c0e661ff8e3eef80a4c49ec8b61"
+    }
+  ],
+  "limitations": [
+    "Historical Shuttle test and archived BFMD metrics are retrospective context and do not override the locked development gate.",
+    "Prior effort is inferred from time and a Shuttle-only role movement proxy; it is not a physiological measurement.",
+    "Absolute calibration and performance are conditional on observed eligible shot types and chronology.",
+    "Exact nine-match sign and sign-flip analyses are descriptive; their minimum attainable p-value is 1/512.",
+    "BadmintonDB is one player pairing, so scope is conditional match replication within that rivalry.",
+    "Fresh BadmintonDB outcomes were not loaded because the development history gate failed."
+  ]
+}

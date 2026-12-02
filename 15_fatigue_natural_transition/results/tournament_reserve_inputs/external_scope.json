@@ -1,0 +1,43 @@
+{
+  "ordered_match_ids": [
+    "2018-27-2R16",
+    "2018-38-5F",
+    "2019-04-3QF",
+    "2019-15-5F",
+    "2019-30-3QF",
+    "2019-38-5F",
+    "2019-43-3QF",
+    "2019-50-5F"
+  ],
+  "scorable_rows": {
+    "2018-27-2R16": 843,
+    "2018-38-5F": 1039,
+    "2019-04-3QF": 691,
+    "2019-15-5F": 1136,
+    "2019-30-3QF": 1250,
+    "2019-38-5F": 1179,
+    "2019-43-3QF": 719,
+    "2019-50-5F": 1189
+  },
+  "predictor_rows": {
+    "2018-27-2R16": 956,
+    "2018-38-5F": 1050,
+    "2019-04-3QF": 735,
+    "2019-15-5F": 1184,
+    "2019-30-3QF": 1348,
+    "2019-38-5F": 1392,
+    "2019-43-3QF": 753,
+    "2019-50-5F": 1270
+  },
+  "event_column_read": false,
+  "labels_file": {
+    "path": "15_fatigue_natural_transition/results/portable_end_inputs/badmintondb_contacts.parquet",
+    "bytes": 60753,
+    "sha256": "54c1a5f32bc6e836746d5b0d0ce4e7eee6b39ccccee70ee0f53661a04d6b9fbe"
+  },
+  "predictor_file": {
+    "path": "15_fatigue_natural_transition/results/fatigue_reserve_inputs/badmintondb_history.parquet",
+    "bytes": 68165,
+    "sha256": "9e5fdef9b868d8fc4caaba717cec861ba1d20cb926221eb619b1a652dd38cc77"
+  }
+}

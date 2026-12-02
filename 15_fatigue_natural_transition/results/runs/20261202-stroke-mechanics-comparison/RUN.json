@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-stroke-mechanics-comparison",
+  "status": "completed",
+  "code_commit": "83ee2667bea514411e81f8bfae489b28a7d1c239",
+  "command": "python 15_fatigue_natural_transition/code/experiments/stroke_mechanics/evaluate_mechanics.py develop --output 15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison && python 15_fatigue_natural_transition/code/experiments/stroke_mechanics/evaluate_mechanics.py confirm --output 15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison --freeze-sha256 9ea5ff2b7f6f8d4fdd2928d88e250d82c0802d90d3dd346fd8ed7c647edb61c8",
+  "seed": 20261202,
+  "reproduction": "Use a new output directory and pass the SHA256 from its develop invocation.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/finebadminton_contacts.parquet",
+      "bytes": 169605,
+      "sha256": "60dcf8f9bc77ba97eb2b5f5c4f147fd3a3888d9fd0eb911eb746076debf0abfb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/cohort_manifest.csv",
+      "bytes": 29783,
+      "sha256": "f3d29496ef2d8a58c206824d81621c5ce16f4afb722c09ed09c4e4f89b30ebf5"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/source_hashes.csv",
+      "bytes": 18967,
+      "sha256": "d93d60770dc4a176410e16a351f5fdc62303389626a8cebb25b7bcb2fefbbf4a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/rally_audit.csv",
+      "bytes": 266907,
+      "sha256": "649015ea342c0d770af1975831f9826d7b7bdde2b76394cba75fa9d094b1968c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/contact_zone_inputs/source_provenance.json",
+      "bytes": 2037,
+      "sha256": "6af5ba43b1b1ed8d5477a442de131728a4d498f027e1232370df674886f9eac3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/finebadminton_mechanics.parquet",
+      "bytes": 94633,
+      "sha256": "75e212f3690bbfb371d2e234f9d665ba77983b3696b647180294a30adbd88560"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/fine_source_hashes.csv",
+      "bytes": 16559,
+      "sha256": "8c50c2d115138bb1bbef9e0cbf048e3311af53ade7677e582f1dbe9f94f1bf37"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/fine_clip_clock_audit.csv",
+      "bytes": 70121,
+      "sha256": "542c4d5f65816ae7c9d693bb97246793c2bd1b7a3bbd7d7cd1b61a0c4299835a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/stroke_mechanics_inputs/mechanics_provenance.json",
+      "bytes": 2793,
+      "sha256": "845f5fd7984190cd88c8e5e2c24f4b672fbd395027514612fb88342ae624ca89"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/PROTOCOL.md",
+    "bytes": 18730,
+    "sha256": "568c54676647a28addcc0e3796d62f38e9390e2b674ab1c6a1893365393e57f3"
+  },
+  "metrics": "development_metrics.csv; development_paired_intervals.csv; development_annotation_support.csv; anchor_crossfit_groups.csv; confirmation/metrics.csv; confirmation/paired_intervals.csv; confirmation/gate.json",
+  "outputs": [
+    {
+      "path": "anchor_crossfit_groups.csv",
+      "bytes": 1254,
+      "sha256": "f1c9689fa9b9f5ec9c5d44a6902a1584f3c40753a767e8d4139aa85c68d1994f"
+    },
+    {
+      "path": "development_annotation_sensitivity_metrics.csv",
+      "bytes": 14761,
+      "sha256": "9959a0159404d3b809258a70a3ffca2eb8b42fdaeddd7f6917263b07ca88acb6"
+    },
+    {
+      "path": "development_annotation_sensitivity_paired_intervals.csv",
+      "bytes": 25320,
+      "sha256": "2d32e52ccdebbcdfb7a083eaa8b878f56a4c082b071f8c1304fcb2a5341352fc"
+    },
+    {
+      "path": "development_annotation_sensitivity_per_class.csv",
+      "bytes": 59540,
+      "sha256": "978c7fedb9cb827603cab0b6d17351ab635dded30292ecfb01fa2d381b4d8887"
+    },
+    {
+      "path": "development_annotation_support.csv",
+      "bytes": 666,
+      "sha256": "a91dd900e4d7feae5ef62cc0fd28f695c063b2163d2dccbe7e6464685e40632f"
+    },
+    {
+      "path": "development_coverage.csv",
+      "bytes": 454,
+      "sha256": "da143c74f09f513a5b849fa67e207deb995ac7beaa620e0569c44fe06de67c02"
+    },
+    {
+      "path": "development_metrics.csv",
+      "bytes": 1957,
+      "sha256": "3af9a55cdf58c8fc15d557a39791c3ff6c1747eb7982cd6496c0670b86284c04"
+    },
+    {
+      "path": "development_paired_dyads.csv",
+      "bytes": 121208,
+      "sha256": "19a4a84878b184954a2bcb7b98e7cb56302d9733d13f4580f5fcc500c3e1273e"
+    },
+    {
+      "path": "development_paired_intervals.csv",
+      "bytes": 11075,
+      "sha256": "475d77f147e0ce22fb4e4fb5f9af0085cac28c51f540a233bb1a16adc4fa90f6"
+    },
+    {
+      "path": "development_per_class.csv",
+      "bytes": 5386,
+      "sha256": "9beec30607d79cbc0165db0ec99649858903c9862b252b3ff65832baad36c182"
+    },
+    {
+      "path": "development_per_dyad_metrics.csv",
+      "bytes": 20379,
+      "sha256": "8ec0ebf7c07e97977208ba11219af4c0bc8881db3e1673433e24187042f2678c"
+    },
+    {
+      "path": "development_per_video_metrics.csv",
+      "bytes": 19434,
+      "sha256": "65443a07da18c4b20f52e5824cdf0132a2ec6cba50668a21aaa0f3d23c9d28c7"
+    },
+    {
+      "path": "development_predictions.parquet",
+      "bytes": 1230092,
+      "sha256": "75386857c966e12df5c84e55de3c6db6b2df31506fcd10c75a4d0eace71aa73a"
+    },
+    {
+      "path": "development_split_manifest.csv",
+      "bytes": 2856,
+      "sha256": "f69e7996fcbccd0b06244312136ac35403cd1624e30cf1856aa5534a393b5efe"
+    },
+    {
+      "path": "development_subgroups.csv",
+      "bytes": 26721,
+      "sha256": "7dec583322315ad01c37759d932593947678abb6e262a059ab26ea16b4243a6d"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 305522,
+      "sha256": "9ea5ff2b7f6f8d4fdd2928d88e250d82c0802d90d3dd346fd8ed7c647edb61c8"
+    },
+    {
+      "path": "confirmation/annotation_sensitivity_metrics.csv",
+      "bytes": 5395,
+      "sha256": "30caaaa2b10830b068e6fadd15ca2f1e7f851b65428ba2ed7949a3dbabba45b3"
+    },
+    {
+      "path": "confirmation/annotation_sensitivity_paired_intervals.csv",
+      "bytes": 4697,
+      "sha256": "50731c77929548637cab30e96d79cac305edb9a61cdb2346f502dbf5aab3c576"
+    },
+    {
+      "path": "confirmation/annotation_sensitivity_per_class.csv",
+      "bytes": 21696,
+      "sha256": "d29ad99d0bdc72f930ab446ef57ba79bfc2eca907e9d8f72205347594fca956d"
+    },
+    {
+      "path": "confirmation/annotation_support.csv",
+      "bytes": 669,
+      "sha256": "9715c044638d4b644fe3a55fd17b44c610009cd39c67e7fe301828b88295eae6"
+    },
+    {
+      "path": "confirmation/coverage.csv",
+      "bytes": 263,
+      "sha256": "d1e5faa9ef7f51859f17c10a6dfce8fe522a9a7311972c718a94a90b66163fc4"
+    },
+    {
+      "path": "confirmation/gate.json",
+      "bytes": 4058,
+      "sha256": "31d79d4289270a8c94b9368e8b337bb8da17d9f925827b48b14f4ab533717f5d"
+    },
+    {
+      "path": "confirmation/metrics.csv",
+      "bytes": 739,
+      "sha256": "06a29d28dbe8db8a74effbacf05dd9d6a971be0a13f6fbb51d86a37cbbe1e12d"
+    },
+    {
+      "path": "confirmation/paired_dyads.csv",
+      "bytes": 41008,
+      "sha256": "32ae170afc2d815076df3d00670b9ab827852407bad801887e25406c43306fcf"
+    },
+    {
+      "path": "confirmation/paired_intervals.csv",
+      "bytes": 2185,
+      "sha256": "8ba9ee00093eaadb35b2a5b687ad23af9b86bbc1db1ecb70ad6a73bb9977611d"
+    },
+    {
+      "path": "confirmation/per_class.csv",
+      "bytes": 2045,
+      "sha256": "245d122992b3d54cb0687fc0c15ad7f9095f4607e3d1dd17ba9888ca80b61bbc"
+    },
+    {
+      "path": "confirmation/per_dyad_metrics.csv",
+      "bytes": 13715,
+      "sha256": "fb7a0cb7e4e793b69ce10156543cf0129395bfbbc6a22bf978fa9973efbd19bf"
+    },
+    {
+      "path": "confirmation/per_video_metrics.csv",
+      "bytes": 12041,
+      "sha256": "1eb9f73bab662c52c75414aae36892e1446fd02ab9dbf09c730fa58987de503e"
+    },
+    {
+      "path": "confirmation/predictions.parquet",
+      "bytes": 558298,
+      "sha256": "76c167706f0957a989dcbd85bd8736cb8b320579e42c1c38040d07825ffe52f9"
+    },
+    {
+      "path": "confirmation/split_manifest.csv",
+      "bytes": 1458,
+      "sha256": "27297690e3121517d1c789280dd91833702169acdbdaa2bc894d29b915e1ce69"
+    },
+    {
+      "path": "confirmation/subgroups.csv",
+      "bytes": 9679,
+      "sha256": "339bea9adeb517831c56389c9250554d159ed01637c746f75dfec69609b73ccf"
+    }
+  ],
+  "limitations": [
+    "Fine confirmation measures dyad transport with shared individual athletes possible.",
+    "Mechanical categories are observational annotations of the stroke and previous flight.",
+    "Annotation support metrics distinguish coding availability, native subtypes and physical hypotheses.",
+    "Use of the same Fine validation cohort connects model development across study rounds."
+  ],
+  "split": "Same Fine dyads as prior registrations: 30 train, 13 validation, 24 fresh test; five whole-dyad training anchor folds."
+}

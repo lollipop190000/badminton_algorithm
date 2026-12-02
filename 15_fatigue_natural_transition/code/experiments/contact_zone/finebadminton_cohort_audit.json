@@ -1,0 +1,42 @@
+{
+  "seed": "r30-fine-v1|",
+  "split_unit": "unordered player dyad",
+  "pooling_rule": "all prior dyads and field-audit video 0047 train only; remaining sorted-hash dyads: 12 train, 13 validation, 24 test",
+  "baseline_cohorts": {
+    "Shuttle": {
+      "matches": 91,
+      "manifest_sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    "BFMD": {
+      "matches": 12,
+      "manifest_sha256": "cf740ac2632ed52ba75b663e0698cd926357e230e94985a1edca5d92ee165fd1"
+    },
+    "BadmintonDB": {
+      "matches": 9,
+      "dyad": "Anthony Sinisuka Ginting / Kento Momota",
+      "source": "https://github.com/kwban/badminton-db"
+    }
+  },
+  "alias_sha256": "75e323c296f0b14a17d966ed2d6ce847cbbafad8efe3256be29dbaddd45804f3",
+  "source_inventory_sha256": "8ba24351542a2fe25506368dcaaf77960d446068b61b3e9b432510d5c0862cbd",
+  "cohort_csv_sha256": "4add08e5937813c97180709f7f186e7339c3d0d61617b091ded2017029a5a121",
+  "unique_source_videos": 70,
+  "unique_source_dyads": 67,
+  "split_counts": {
+    "train": {
+      "dyads": 30,
+      "videos": 32,
+      "annotated_rallies": 955
+    },
+    "validation": {
+      "dyads": 13,
+      "videos": 14,
+      "annotated_rallies": 458
+    },
+    "test": {
+      "dyads": 24,
+      "videos": 24,
+      "annotated_rallies": 653
+    }
+  }
+}

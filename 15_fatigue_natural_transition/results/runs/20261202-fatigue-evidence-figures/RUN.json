@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-fatigue-evidence-figures",
+  "status": "completed",
+  "code_commit": "42217bd68a6fb12855f0fb183739c72eecc5d502",
+  "command": "python 15_fatigue_natural_transition/code/experiments/plot_fatigue_evidence.py --output 15_fatigue_natural_transition/results/runs/20261202-fatigue-evidence-figures",
+  "seed": 20261202,
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.7",
+    "pandas": "3.0.1",
+    "numpy": "2.4.4",
+    "korean_font": "Malgun Gothic"
+  },
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/plot_fatigue_evidence.py",
+    "bytes": 12796,
+    "sha256": "709ac215493251c4d3eb56fb79f7509c9d247874e81d4491568d926a63037ef9"
+  },
+  "source": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/plot_fatigue_evidence.py",
+      "bytes": 12796,
+      "sha256": "709ac215493251c4d3eb56fb79f7509c9d247874e81d4491568d926a63037ef9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/compare_end_figures.py",
+      "bytes": 11570,
+      "sha256": "6f6949f7d3f62071bb639ce5004e6145236e0a0142603b41770b33817f88bb98"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/RUN.json",
+      "bytes": 11690,
+      "sha256": "a4fd88069cca653c9299fc5a16ed52d6c09c14f3d1fac68b4d42c8d27b88afa3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/metrics.csv",
+      "bytes": 4196,
+      "sha256": "3c34e2823fc5aeb49fdf32cd9c2592a1ef5cbbff217ea5c7ef438f8f7c73bc83"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/paired_intervals.csv",
+      "bytes": 29686,
+      "sha256": "dd021b3762e70bacc72cc163118917378efab991ec5bf469c3c9b86b45589c82"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/RUN.json",
+      "bytes": 9848,
+      "sha256": "3b22e1ac87e4d63555bb9e46cc7fb1dd6ece6fb4bc411424adbe3f6b508963ff"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/metrics.csv",
+      "bytes": 1049,
+      "sha256": "06817e542a678581678eb047e45bb73ea164376486d34b97678f167fa3f63fbf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/retrospective/paired_intervals.csv",
+      "bytes": 4448,
+      "sha256": "6a1578f31f37a58e4ecc8c80e66d4f19bcdcda66eadeff1bf2e1c1b80414c0e2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/RUN.json",
+      "bytes": 9925,
+      "sha256": "b90d915fb42ec07d3cca150c218f3501491f86a5bc1d0bc10d48fe5bf3862ccf"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/metrics.csv",
+      "bytes": 573,
+      "sha256": "24884f007504eebaac016db83633461ad8f948d9a8fbd8b94b617266d5a5d9c3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/retrospective/paired_intervals.csv",
+      "bytes": 2020,
+      "sha256": "e6659d91e9eb34c977db923c19a646fabe3f40f5fb986e92e471b3e15ce5e534"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/RUN.json",
+      "bytes": 10741,
+      "sha256": "d831c86682b7b97c8f8f148ce0a8c4f2d95c5b26ab5bbe707ec328758ac73b45"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/metrics.csv",
+      "bytes": 556,
+      "sha256": "54d2f228e2f183191f75aa39d3828600c54ed2932a895c99f54019aa3bf30a4f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-tournament-reserve-comparison/retrospective/paired_intervals.csv",
+      "bytes": 2496,
+      "sha256": "31b965b280d858d2e20258ef59dc591af3028f7e50a0f7fdc670ea5b15babe8e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/RUN.json",
+      "bytes": 5074,
+      "sha256": "ff5a7b90c6ebf3016e926b80153ab72a59b770a71117e555eab867d606712df0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/metrics.csv",
+      "bytes": 593,
+      "sha256": "8051caf818d615f33355add0a9c4f7c9327c4498858c6b11d46f4f878ada1105"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery/paired_intervals.csv",
+      "bytes": 1866,
+      "sha256": "a3432797b21056c4dda822e6ef545fec294f4af36267b1d18f619e1ce11bce64"
+    }
+  ],
+  "split": "Archived Shuttle test forecasts and pooled four-tournament holdout forecasts on reused BFMD.",
+  "metrics": "fatigue_evidence.csv with original registered paired intervals and baseline-relative gains.",
+  "outputs": [
+    {
+      "path": "fatigue_evidence.csv",
+      "bytes": 2973,
+      "sha256": "f3ef858d7070f6096857b6283e30b670614ed7f4e0e44abede9e905d7e92e893"
+    },
+    {
+      "path": "fatigue_evidence.pdf",
+      "bytes": 51760,
+      "sha256": "09df4d8d07a93c58ba81a80fd734a39704b90dd224eda0126c6ed67259c45842"
+    },
+    {
+      "path": "fatigue_evidence.png",
+      "bytes": 299138,
+      "sha256": "1858ca6c7d767db099f1e91185d47c4685736b98212a7dbde5551ad206500abd"
+    }
+  ],
+  "limitations": [
+    "Comparisons use their own matched cohorts and controls. No new scores or pooled effect are fitted.",
+    "The plotted thresholds mark magnitude; the original studies specify additional uncertainty and support conditions. Their original confidence intervals are copied without recalibration."
+  ]
+}

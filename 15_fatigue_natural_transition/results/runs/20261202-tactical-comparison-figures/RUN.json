@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-tactical-comparison-figures",
+  "code_commit": "e9b842751c3d571b9073730690958582747e2aea",
+  "status": "completed",
+  "command": "python 15_fatigue_natural_transition/code/experiments/compare_end_figures.py --output 15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures --detail 6 --release 15_fatigue_natural_transition/code/experiments/stroke_mechanics_figure_rows.json",
+  "seed": 20261202,
+  "split": "Stored out-of-training forecasts; cohort and group unit in comparison.csv.",
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics_figure_rows.json",
+    "bytes": 475,
+    "sha256": "e07471f3f33257d80b5ee4df72a4580e9d61704471ee99e6281c3b4b146b8082"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/predictions.parquet",
+      "bytes": 1773410,
+      "sha256": "075654c8cc08882e3c3235ff0a3351233729cbd67b4f4725d840781a6d315af1"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison/development_predictions.parquet",
+      "bytes": 2654133,
+      "sha256": "439b3387d9f34aeb51eb89929045b5bfdc727c60424c7e7a702f5ef24dbc415a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-zone-comparison/development_predictions.parquet",
+      "bytes": 1168135,
+      "sha256": "31d0c1789a1d573e2c346fd5a4f91eee267242df4b5e7380259a9e4e57e3c599"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-contact-offset-comparison/development_predictions.parquet",
+      "bytes": 1250458,
+      "sha256": "5e0db608741789bedb4a7142183d4c00ad302ed8ba968d7f9bc891a438568d74"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/development_predictions.parquet",
+      "bytes": 1230092,
+      "sha256": "75386857c966e12df5c84e55de3c6db6b2df31506fcd10c75a4d0eace71aa73a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/confirmation/predictions.parquet",
+      "bytes": 558298,
+      "sha256": "76c167706f0957a989dcbd85bd8736cb8b320579e42c1c38040d07825ffe52f9"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-shuttle/predictions.parquet",
+      "bytes": 942836,
+      "sha256": "e79ccad95234d545a7514d022e098509ae19604a680aec92032842430bba4b1f"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.4.4",
+    "pandas": "3.0.1",
+    "matplotlib": "3.10.7"
+  },
+  "metrics": {
+    "table": "comparison.csv",
+    "groups": "groups.csv",
+    "paired_draws": 20000
+  },
+  "limitations": [
+    "95% intervals describe each comparison. Formal selection gates are in each experiment's run.",
+    "Different cohorts and reference models are not interchangeable. A reduction in log loss is not a change in match win rate."
+  ],
+  "outputs": [
+    {
+      "path": "comparison.csv",
+      "bytes": 2398,
+      "sha256": "d75fd9f8dac423fb7b85e9b6ab7a3aab2aa7b3a3a0b0a4ef583a07efa48b2d26"
+    },
+    {
+      "path": "group_comparison.pdf",
+      "bytes": 29452,
+      "sha256": "cf433d3d08d9671051db52002b691a4034ba1caeced841e241544f8b4ba8b805"
+    },
+    {
+      "path": "group_comparison.png",
+      "bytes": 163735,
+      "sha256": "eaa5b323ccdd3796293616d30869b19d019a670bbfb3de74bac28a6ef89768e4"
+    },
+    {
+      "path": "groups.csv",
+      "bytes": 29118,
+      "sha256": "283d7f73f1cfc4a2e0fad6d143eadf0a1630c3f958bac217003875d51bd22225"
+    },
+    {
+      "path": "round_comparison.pdf",
+      "bytes": 33788,
+      "sha256": "facaa8b25aded593cb7edaaf6c6e45c23edcee088f37807cfaf9a4d60095ebec"
+    },
+    {
+      "path": "round_comparison.png",
+      "bytes": 305135,
+      "sha256": "18e18ebc0d28eeb6310eba338d0e32ca2f3299ce21bbfa32b25628eb05337fb5"
+    }
+  ],
+  "source": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/compare_end_figures.py",
+      "bytes": 11557,
+      "sha256": "cc7fdb6bd39077abf3727e35fd5d403352cb95c5c9cc5a4411f3c540e936aef8"
+    }
+  ],
+  "metadata_note": "Split the original file records into source and config for the repository schema; recorded source revision, input and output digests are preserved."
+}

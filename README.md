@@ -19,7 +19,7 @@
 | 11_integrated_transition_energy | [BFMD 거리·운동학 전달 학습과 M0/M3 v2 전체 비용](11_integrated_transition_energy/REPORT.md) |
 | 12_integrated_stamina_refit | [통합 타구별 소모량과 고정 Q 승패 재적합](12_integrated_stamina_refit/REPORT.md) |
 | 14_stamina_policy_integration | [첫 타구부터의 소모량과 체력 의존 전술 정책](14_stamina_policy_integration/REPORT.md) |
-| 15_fatigue_natural_transition | [경기별 시계·자연 종료 확률·피로 식별 감사와 타구 전략](15_fatigue_natural_transition/REPORT.md) |
+| 15_fatigue_natural_transition | [체력 소모·회복을 반영한 10개 모형의 랠리 승자·타수 예측, 고정 예산과 실제 이동·동작 회복 검증](15_fatigue_natural_transition/REPORT.md) |
 
 ## 실행
 

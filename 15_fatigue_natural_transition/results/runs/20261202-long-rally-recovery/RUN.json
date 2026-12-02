@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "run_id": "20261202-long-rally-recovery",
+  "code_commit": "9e85a7d15469636a32016ec8ae6862db756fca0f",
+  "command": "python \"15_fatigue_natural_transition/code/experiments/long_rally_recovery/evaluate_recovery.py\" --input-dir \"$GomezInput\" --output \"15_fatigue_natural_transition/results/runs/20261202-long-rally-recovery\"",
+  "seed": 20261202,
+  "bootstrap_draws": 10000,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "pyreadstat": "1.3.8",
+      "scipy": "1.16.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "pone.0229604.s001.sav",
+      "bytes": 190690,
+      "sha256": "9f653944306d4484936fae5132ecd9490e7e233aa22b66ce9beba8b989afaef9",
+      "doi": "https://doi.org/10.1371/journal.pone.0229604.s001",
+      "path_base": "--input-dir"
+    },
+    {
+      "path": "pone.0229604.s002.sav",
+      "bytes": 183304,
+      "sha256": "d3fbe90570baedd2f20e6534208ce11d02f179765c04dc56854b85d43e6c31ab",
+      "doi": "https://doi.org/10.1371/journal.pone.0229604.s002",
+      "path_base": "--input-dir"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/long_rally_recovery/PROTOCOL.md",
+    "bytes": 10390,
+    "sha256": "b82d66aa0e7c54a7311cc31cd41739a594a51d51a0d96e65ac53fe0ac56a1d55"
+  },
+  "source": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/long_rally_recovery/PROTOCOL.md",
+      "bytes": 10390,
+      "sha256": "b82d66aa0e7c54a7311cc31cd41739a594a51d51a0d96e65ac53fe0ac56a1d55"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/long_rally_recovery/evaluate_recovery.py",
+      "bytes": 24101,
+      "sha256": "b50801753a1a97af57f8091bb671a49a7a8a80d4343d192b6b2c43d26d161442"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/long_rally_recovery/test_evaluate_recovery.py",
+      "bytes": 2881,
+      "sha256": "bbe37e2e4774d9efda61d2c15a761db12c38ad323976962acacfbe9ef78d6f15"
+    }
+  ],
+  "split": "Leave each of 14 canonical 2015 tournaments out in turn with both sexes in the same holdout.",
+  "metrics": "metrics.csv; paired_intervals.csv; per_tournament.csv; gate.json",
+  "outputs": [
+    {
+      "path": "count_calibration.csv",
+      "bytes": 2949,
+      "sha256": "21ff4e2ff0809b6c543782ac6ba2b8372e1f682704c95b6b3325fcfa1934743b"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 79,
+      "sha256": "1826b05d78350483541e318178969e605f28256a92df361985afa6525fb38971"
+    },
+    {
+      "path": "fold_state.json",
+      "bytes": 233709,
+      "sha256": "60575917dcc0ac635de2992a68b7e3211168ae3f931dd96d5edb46802a3b50c0"
+    },
+    {
+      "path": "folds.csv",
+      "bytes": 1551,
+      "sha256": "5148d5b80fb9d5de2c0b60bd57dbe98e8066b50cc5e17ebd5cc5c0258dce9f43"
+    },
+    {
+      "path": "gate.json",
+      "bytes": 708,
+      "sha256": "1aa6934fe7926c6224eeff9560e34c00d41be3f1334867752e75d4141cfe5e9a"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 2697,
+      "sha256": "307037fd638e0f1c9f29e1d4eb4e226409719115782225468cfd95b59fefedf1"
+    },
+    {
+      "path": "paired_intervals.csv",
+      "bytes": 7893,
+      "sha256": "43afbd328626487a719a5c5f23322d73ba915f21f6932985d2a6d9a8be325e38"
+    },
+    {
+      "path": "per_tournament.csv",
+      "bytes": 60888,
+      "sha256": "3533e76246f9e99335485d3b980927f054c534e0111b781233dc8a35061a9a4d"
+    },
+    {
+      "path": "risk_predictions.csv",
+      "bytes": 1792585,
+      "sha256": "8c7e30cdfaf46ca9e0f9f2dbe7d2092a3a7244699cae4fdb1664c08ee7991325"
+    },
+    {
+      "path": "source_audit.csv",
+      "bytes": 280,
+      "sha256": "627f5ffa7a19e2fea51d1754fbeebfe882fa9df54ead0f60e9063e75eaad8295"
+    }
+  ],
+  "limitations": [
+    "Retrospective data are selected completed long-rally pairs, not complete chronological match records.",
+    "The two labels are end at the current ordinal and continue. No fault, winner, athlete-specific performance, or 16-zone F0 is inferred.",
+    "Work counts and elapsed broadcast-observed recovery are proxies. Rest is not assigned at random."
+  ]
+}

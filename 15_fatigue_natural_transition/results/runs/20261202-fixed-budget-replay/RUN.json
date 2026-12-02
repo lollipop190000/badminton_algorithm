@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-fixed-budget-replay",
+  "code_commit": "e9b842751c3d571b9073730690958582747e2aea",
+  "status": "completed",
+  "seed": 20261202,
+  "command": "python 15_fatigue_natural_transition/code/experiments/budget_replay/replay.py --output 15_fatigue_natural_transition/results/runs/20261202-fixed-budget-replay",
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "3.0.1",
+    "numpy": "2.4.4"
+  },
+  "split": "Fifteen historical Shuttle test matches. Every complete recorded suffix eligible at its fourth contact.",
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/budget_replay/PROTOCOL.md",
+    "bytes": 2352,
+    "sha256": "7fd304904fc1122bebf66159b59c68feb506ed65a2cee42036cab7ad29fc7ea2"
+  },
+  "inputs": [
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_events.parquet",
+      "bytes": 11795504,
+      "sha256": "b7a56d5fbce10738108e02667daaed7d6270ee1cb694a7663e29cfd0c2847645"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_budget_table.csv",
+      "bytes": 1872,
+      "sha256": "12d0a91854f9c83576f2367bb6d5fff7e2ba57f26dfa4941ffc00fa20a06e468"
+    }
+  ],
+  "metrics": "summary.csv",
+  "outputs": [
+    {
+      "path": "rallies.parquet",
+      "bytes": 55992,
+      "sha256": "6bd2cf9728db26b24c980b27a4d1fec5808e711e5916b0640537da066baacc91"
+    },
+    {
+      "path": "summary.csv",
+      "bytes": 1835,
+      "sha256": "a03c90812ce861f23a77041c1d3e2764484aaefa7877633dc86daabf80dd93b8"
+    }
+  ],
+  "limitations": [
+    "The realised action sequence is replayed. Its later continuation enters the ledger only for accounting.",
+    "Model-defined budgets and charges are not measured physiological capacity. The comparison is descriptive, not a forward forecast."
+  ]
+}
