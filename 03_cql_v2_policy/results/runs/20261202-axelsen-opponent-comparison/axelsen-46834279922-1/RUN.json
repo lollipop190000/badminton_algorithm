@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "run_id": "axelsen-46834279922-1",
+  "status": "completed",
+  "code_commit": "66d8394d2a81b595e6b2ad7df606877eac4127d9",
+  "command": "python run.py budget-cql-compare --run-id 20261104-budget-cql-integrated-M0-codex --training-id 20261104-full-5seeds --comparison-id axelsen-46834279922-1 --grid-intervals 320 --max-grid-intervals 320 --mean-only-grid --axelsen-profile 03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz --cpu",
+  "seed": 20261104,
+  "environment": {
+    "python": "3.12.16 (main, Nov 24 2026, 07:54:53) [GCC 12.2.0]",
+    "torch": "2.13.0+cpu",
+    "device": "cpu"
+  },
+  "inputs": [
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/RUN.json",
+      "sha256": "dd289321dc0b7dc4f4b56e22e7800d6f50c922a20443fb646c5c48c427af31ad"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/training/20261104-full-5seeds/RUN.json",
+      "sha256": "e1aa38b607415e2b4f51c238bfefa2a6bda5cc2fd019a82f7a78d197e4bd0fdc"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/costs.npz",
+      "sha256": "22deb9d2c71fecc9ed616dc129f1905ff976200d7692930d4a8c1e6dba414af1"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/training/20261104-full-5seeds/policy_seed42.pt",
+      "sha256": "3b27acf9d41ae0cf8a6857c6e6bb1a91ce5bb181fdbae0cd0902cc1e1af404d1"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/training/20261104-full-5seeds/policy_seed43.pt",
+      "sha256": "483067713b5c595db5124d7a3d37f2858129e0a31452c7331225d0700de27027"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/training/20261104-full-5seeds/policy_seed44.pt",
+      "sha256": "dbd667af1ee1c37b2e93636f39868b57694767861083716579d577377023c23d"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/training/20261104-full-5seeds/policy_seed45.pt",
+      "sha256": "24662e5006cc40ca389100b3a2ed19ca15710cba3cdec13d1b9dd79e28da3573"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/training/20261104-full-5seeds/policy_seed46.pt",
+      "sha256": "7e8461a5a1045c42ec60089c5b16ef1e33df111848adaa932591df1901787ffb"
+    },
+    {
+      "path": ".runtime/outputs/fatigue_terminal/baseline_train.npz",
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db"
+    },
+    {
+      "path": ".runtime/data/splits/train.csv",
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path": ".runtime/outputs/fatigue_terminal/models/strict_development/model.json",
+      "sha256": "82ebc068cc299d9c52a66d659a8be6571e4ebfd833c21c75c4dbe43510e72d0a"
+    },
+    {
+      "path": ".runtime/outputs/fatigue_terminal/models/strict_development/parameters.npz",
+      "sha256": "f4e62e1365423b87454cbb8801bdf643b7627c8a2cd071fd2973e5f9fd50085c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/terminal_lookup.parquet",
+      "sha256": "737ee318e40f08ffbc792980fbac915b6b4370461d96c1542cc85259702a2987"
+    }
+  ],
+  "config": {
+    "path": "config.json",
+    "sha256": "9d4a0727c6a2bd8454478eaaf88ed8cb3f6d74752bdb8be84a4430305a537af0"
+  },
+  "split": "train-fitted comparison kernel and train initial distribution; frozen policies; no test tuning",
+  "metrics": {
+    "numerical_checks_passed": true,
+    "conditions": 32,
+    "policy_conditions": 192
+  },
+  "limitations": [
+    "achieved-zone control assumption",
+    "costs are proxies, not measured metabolism",
+    "same-model optimization comparison, not independent match evaluation",
+    "MC intervals exclude model and cost estimation uncertainty",
+    "cross-model energy accuracy has not been established"
+  ],
+  "source_sha256": {
+    "scripts/compare_integrated_cql.py": "b1f7ff28b3e46a899850b878c1c2f6f4e984a2f6d58cce24b8e8240c9fa714df",
+    "src/budget_policy_comparison.py": "b0ea696149c547b0a9965286ab276b5a9977ab254236c88cecfa1c6024acb4e4",
+    "src/energy_strategy.py": "9913e0ad0366a67c75d97acd92e7cded3ca0ad5ab745f240634f6958e6b07ef8",
+    "src/budget_cql_contract.py": "e25582770cc887a38848aaee4d22c211848b389de7f22081bae551eef955000e",
+    "src/cql_model.py": "feb8c8d5f62fa935f520878bfad241b2081df0fbdf44e6f0fabe4b3852c09b69",
+    "src/fatigue_baseline.py": "209a80428ae8bbad53230f029023a2e95c1514c911f5087208fe044121e9afd1",
+    "src/build_fatigue_transition.py": "260975e056f5d09829740a886ea0b3ddcdcb48e293c89e800e21198104f28f6b",
+    "src/fit_fatigue_terminal.py": "42eb2f18539547ec6df48296121b644bc9fc6d0695444a9da16038432402a49e",
+    "src/budget_value_grid.py": "841eb0dbbe218e043fb7f5e42e7c3f0998ec12603f87fce749067b449944e07d",
+    "src/opponent_profile.py": "3eb76873547e067576ecf37a7fe4509cbcfd42e59a209c1b089d76c8088d6638",
+    "src/axelsen_opponent.py": "b13b081ae52154d0429566a82728e31d0263817c6d3284b9a01ae237e598c57d"
+  },
+  "omitted_large_artifacts": [
+    {
+      "path": "grids/integrated_A.npy",
+      "bytes": 6752895104,
+      "sha256": "64b88782f8754c16a01977ce73e3e636789a83825c95871491eb705d7802ee87"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "comparison_summary.json",
+      "sha256": "bc53216878ff5b7cfb66d45b5d222c360b5c99ca8acd16c6cb247ea65d7301a7"
+    },
+    {
+      "path": "config.json",
+      "sha256": "9d4a0727c6a2bd8454478eaaf88ed8cb3f6d74752bdb8be84a4430305a537af0"
+    },
+    {
+      "path": "grids/grid_status.json",
+      "sha256": "a9e3ecdb1b1c9a7b5c27ac1551723bd1b9c3fcb0d367c0741128ecfd14d10b10"
+    },
+    {
+      "path": "grids/integrated_A.json",
+      "sha256": "f225e52a17ee5aa787c84381f66f50cde33905999393512f5cc6eac9400107ed"
+    },
+    {
+      "path": "initial_distribution.csv",
+      "sha256": "bd8fd9f6850e7e0786b0d6b874af77bfe8bf9b513e2e9536d8ab5d46daa639a3"
+    },
+    {
+      "path": "large_artifacts.json",
+      "sha256": "d977890cc9a65fcfe1779133ad657f2eb59a40ed69f78aaf4a0eda64143cebc9"
+    },
+    {
+      "path": "metrics.csv",
+      "sha256": "7a3a948f2acf76f47bc751db339387b6dd00f1ce99b6f1e9e3fe57304ae472f7"
+    },
+    {
+      "path": "numeric_validation.csv",
+      "sha256": "be288001068252e278a75a646f6fc4aaf923c26b80a26a33a715dc2526be0cc5"
+    },
+    {
+      "path": "paired_differences.csv",
+      "sha256": "dcbdd069cddb1658d44b52c100e7d81b960a70ac1f6ddad509225badb85cdb25"
+    },
+    {
+      "path": "paired_episodes/condition_000.npz",
+      "sha256": "7d4510739c7317c0d2d76cc0b691b35f5c96495ce217cc91129344f8d20123b1"
+    },
+    {
+      "path": "paired_episodes/condition_001.npz",
+      "sha256": "2b17c0f6ecefa4dda63966828e564ac293a43dae8aede7ba152616800fee0025"
+    },
+    {
+      "path": "paired_episodes/condition_002.npz",
+      "sha256": "9cb9d81f75c8595b3e10f39ae1ec9cba5421e8d4541c4a673006c3d4d3cddb05"
+    },
+    {
+      "path": "paired_episodes/condition_003.npz",
+      "sha256": "ff6dbc53a49be79ddc6cc3c3d9833bc08e4abbb0b899b39d61ce0ef98eb2733f"
+    },
+    {
+      "path": "paired_episodes/condition_004.npz",
+      "sha256": "b4200628a6598ba3da5799c161927b39b87f1842d17090df11fb97430ef778cc"
+    },
+    {
+      "path": "paired_episodes/condition_005.npz",
+      "sha256": "c9788e561794b7f085ae914292fab24662f2f8e457c1470cae5b722be501c9ed"
+    },
+    {
+      "path": "paired_episodes/condition_006.npz",
+      "sha256": "d93d6e44c00a03063631ceedade0e12ec676b7522fdffecce68803d669dcc6a7"
+    },
+    {
+      "path": "paired_episodes/condition_007.npz",
+      "sha256": "34db5d5e4d26e8c4b59177027e1dd79fb3e309eccc91d08d4d03cba4cf6c4960"
+    },
+    {
+      "path": "paired_episodes/condition_008.npz",
+      "sha256": "10c2c5ccd9675484c044562861e32c0e772fdc91c366b9ed4372eb83087cc549"
+    },
+    {
+      "path": "paired_episodes/condition_009.npz",
+      "sha256": "35f815163f7f1da43c6609c5690f3c68bb73ef9075fa5c60bc836cf9403af5c8"
+    },
+    {
+      "path": "paired_episodes/condition_010.npz",
+      "sha256": "5d8635f56c4b7d8a9ff20d96340184240c82fa8c7f9bf586cf642bdb5ccabad0"
+    },
+    {
+      "path": "paired_episodes/condition_011.npz",
+      "sha256": "c63d70a799fc560f94f61ee1edba90960eb09e7d16d64ea5aa815e9215a4d992"
+    },
+    {
+      "path": "paired_episodes/condition_012.npz",
+      "sha256": "43fa945704da9a6cb1fe6e246eba61bed1ea387c712bf991506a3f8503d2837a"
+    },
+    {
+      "path": "paired_episodes/condition_013.npz",
+      "sha256": "dbb4cac253d9ee50b2f03e8ef27ea7e14fb7f9d4247d238a75bab8ee170121e3"
+    },
+    {
+      "path": "paired_episodes/condition_014.npz",
+      "sha256": "434c5f57b0a86fbbe5f8db2485286181f1484e6cb5c95e17247561ef6d6de590"
+    },
+    {
+      "path": "paired_episodes/condition_015.npz",
+      "sha256": "740a06c130ec1615aa882bf2224b472a31cc2551f548d726563bbb53a255b26f"
+    },
+    {
+      "path": "paired_episodes/condition_016.npz",
+      "sha256": "6d84f39753ce87e7e797c405064f0f4989cacd8addf2d5952c69a34f8fe1c1b7"
+    },
+    {
+      "path": "paired_episodes/condition_017.npz",
+      "sha256": "1a63116f19904589a4b016b936065df05aee240c792e3cd2dcacab7ef345c8f3"
+    },
+    {
+      "path": "paired_episodes/condition_018.npz",
+      "sha256": "87545dcada6d49a83fcf530f3643ccb68430d0c4c5ec77e27d71e9f685352c66"
+    },
+    {
+      "path": "paired_episodes/condition_019.npz",
+      "sha256": "e8c7658a731bca831940edfd9e64a5b53213ae73a6f09bd2ce4ef12a39811d74"
+    },
+    {
+      "path": "paired_episodes/condition_020.npz",
+      "sha256": "d6edd08977d10b01a88b2f0299e0cd9c06cb550b79d3f47508ae68a4fd5f357a"
+    },
+    {
+      "path": "paired_episodes/condition_021.npz",
+      "sha256": "e28f8b0f3b52b40bcbcd9f9f2c7da8ade871f15d558f277144ff6993369d54d1"
+    },
+    {
+      "path": "paired_episodes/condition_022.npz",
+      "sha256": "0101def94b9a1bbdc6d27fe7ecb01d02d0b976ffac28584cd1b306877d24ade0"
+    },
+    {
+      "path": "paired_episodes/condition_023.npz",
+      "sha256": "2490057d4c1673d683113572d512d43f095e995df7f1b540ee997239ecd75526"
+    },
+    {
+      "path": "paired_episodes/condition_024.npz",
+      "sha256": "e39140b6872a457eb9dde78b2c55d533c2a192f1f6218c6b0d6c41344645b88e"
+    },
+    {
+      "path": "paired_episodes/condition_025.npz",
+      "sha256": "df706f1f2409458e80edcf06f5f278ae8112ec1514746078243c207023413b09"
+    },
+    {
+      "path": "paired_episodes/condition_026.npz",
+      "sha256": "100e43ae72e7171a6e4e82ea0858bbc3f4fee1acb9a1425be588b3879ed83c66"
+    },
+    {
+      "path": "paired_episodes/condition_027.npz",
+      "sha256": "1869df04f16cdd460dc996a2a9ec1a54d34bf1760948074556f0751e48d3a05b"
+    },
+    {
+      "path": "paired_episodes/condition_028.npz",
+      "sha256": "59ff4f1764f1ad094ede7bd2f6d0dd10688b26207ca73cc1071aa4257b1ad4cc"
+    },
+    {
+      "path": "paired_episodes/condition_029.npz",
+      "sha256": "e51f7798aa2e6a0388ae25032cbdada628a0427c12841bd2dd1afb926e92e850"
+    },
+    {
+      "path": "paired_episodes/condition_030.npz",
+      "sha256": "3ec0b0fb5c242da3e643c827fe2f0f646d44fe5995694827ee94fd177e10c1cc"
+    },
+    {
+      "path": "paired_episodes/condition_031.npz",
+      "sha256": "8d214e53a6879dff9c04670279ec27a72564364bf907ab01587996a204283f5f"
+    },
+    {
+      "path": "specialist_aggregate.json",
+      "sha256": "65034fb4abfe1c818a20ae388f6947ee317507c49bd84076b843ff0c99f0e168"
+    },
+    {
+      "path": "specialist_paired.csv",
+      "sha256": "3ede7d72ce825121e14c3b86883b91ff729228a2fc5da3a953469f7ec1a5a1fb"
+    }
+  ],
+  "publication": {
+    "source_actions_run": "46834279922",
+    "source_run_sha256": "1f51be914ef1e0bf512de5384a80ac6b306d6998083dcfa700e5223fc6e7f2a4",
+    "source_config_sha256": "4016f1937b076eaaec6a8a2b24234a68208f52a8b5dd6f2c598d3905705bccd9",
+    "worker_elapsed_seconds": 984.8386480808258,
+    "worker_files_verified": 46,
+    "runtime_paths": "normalized to repository-relative paths; source means/actions and binary episodes preserved"
+  }
+}

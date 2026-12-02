@@ -1,0 +1,20 @@
+{
+  "conditions_per_cost_model": 32,
+  "samples_per_policy_condition": 20000,
+  "cql_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "profile": "profile.npz",
+  "opponent_state": "last three landing zones and hitter turn",
+  "comparison_ids": {
+    "M0": "axelsen-46834279922-1",
+    "M3": "axelsen-m3-fixed400-46841673710-1"
+  },
+  "M0_grid": 320,
+  "M3_fixed_grid": 400,
+  "M3_refinement_gate": "nonpassing reference; same 400-grid verified before rollout"
+}

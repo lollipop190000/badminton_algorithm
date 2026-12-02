@@ -23,6 +23,7 @@ from src.budget_policy_comparison import (Kernel,BehaviorPolicy,CQLPolicy,NoEner
 from src.energy_strategy import solve_strategy,solve_no_energy,StrategyGrid
 from src.budget_value_grid import solve_value_grid,ValueGrid,ensure_grid_space,required_grid_bytes
 from src.opponent_profile import PROFILE, specialize, verify_mirrored_roles
+from src.axelsen_opponent import load_profile, with_axelsen_opponent
 
 
 def initial_distribution():
@@ -84,10 +85,31 @@ def prepare_grids(system,kernel,contract,dist,out,args,source_hashes,kernel_hash
         d=verify_grid_cache(directory,source_hashes);grid=load_grid(directory/'integrated_A')
         if d['cost_fingerprint']!=contract['cost_fingerprint']:raise ValueError('Grid cost version mismatch')
         return grid,SwappedGrid(grid),d
+    if args.recreate_fixed_grid is not None:
+        reference = json.loads(args.recreate_fixed_grid.read_text(encoding='utf-8'))
+        if (reference['grid_intervals'] != 400 or reference['coarse_intervals'] != 200
+                or reference['passed'] or reference['bellman_residual'] > 1e-10
+                or reference['cost_fingerprint'] != contract['cost_fingerprint']):
+            raise ValueError('Expected the recorded M3 200-to-400 refinement failure')
+        print('Recreating the archived 400-interval grid; retaining the original nonpassing refinement check', flush=True)
+        ensure_grid_space(directory, 400, 2 * system.transition.pi.shape[1], channels=1)
+        grid = solve_value_grid(system, domain, domain, 'A', intervals=400,
+                                progress=lambda line: print(line, flush=True),
+                                storage_path=directory/'integrated_A.npy.partial')
+        grid.save(directory/'integrated_A')
+        hashes = {name: digest(directory/name) for name in ('integrated_A.npy','integrated_A.json')}
+        if hashes != reference['grid_file_sha256'] or grid.max_residual > 1e-10:
+            raise ValueError('Recreated M3 grid does not equal the archived grid')
+        print('Recreated M3 grid is byte-identical to the previous 400-interval result', flush=True)
+        d = dict(reference, execution_source_sha256=source_hashes, grid_file_sha256=hashes,
+                 grid_recreated_from_reference_sha256=digest(args.recreate_fixed_grid),
+                 fixed_resolution=True)
+        write_json(status,d)
+        return grid,SwappedGrid(grid),d
     solve=solve_value_grid if args.mean_only_grid else solve_strategy
     if args.coarse_comparison_id:
         coarse=load_coarse_grid(out.parent/args.coarse_comparison_id,source_hashes,kernel_hashes,
-                               contract['cost_fingerprint'],domain,PROFILE if getattr(args,'smash_specialist',False) else None)
+                               contract['cost_fingerprint'],domain,args.opponent_metadata)
         n=coarse.values.shape[0]-1
         if n>=args.max_grid_intervals:raise ValueError('Refinement limit must exceed coarse grid')
     else:
@@ -155,9 +177,29 @@ def main():
     p.add_argument('--resume',action='store_true');p.add_argument('--grids-only',action='store_true')
     p.add_argument('--no-sensitivity',action='store_true')
     p.add_argument('--smash-specialist',action='store_true',help='Opponent only: smash preference and W/L odds both ×1.5')
+    p.add_argument('--axelsen-profile',type=Path,help='Axelsen shot and destination probabilities for the opponent only')
+    p.add_argument('--recreate-fixed-grid',type=Path,help='Use the archived M3 400-interval grid hashes and retain its nonpassing refinement evidence')
     p.add_argument('--cpu',action='store_true',help='Use CPU for existing CQL checkpoints')
     args=p.parse_args()
-    if args.smash_specialist:
+    if args.smash_specialist and args.axelsen_profile:
+        p.error('Select one opponent profile')
+    if args.recreate_fixed_grid is not None:
+        if (args.axelsen_profile is None or not args.mean_only_grid or args.coarse_comparison_id
+                or args.grid_intervals != 400 or args.max_grid_intervals != 400
+                or args.run_id != '20261104-budget-cql-integrated-M3-codex'):
+            p.error('Fixed-grid retry applies only to the Axelsen M3 400-interval mean grid')
+        args.recreate_fixed_grid = args.recreate_fixed_grid.resolve(strict=True)
+    specialized = args.smash_specialist or args.axelsen_profile is not None
+    args.opponent_metadata = PROFILE if args.smash_specialist else None
+    if args.axelsen_profile is not None:
+        args.axelsen_profile = args.axelsen_profile.resolve(strict=True)
+        args.opponent_metadata = {
+            'id': 'axelsen_three_zone',
+            'sha256': digest(args.axelsen_profile),
+            'applies_to': 'opponent_only',
+            'terminal_hazards': 'original',
+        }
+    if specialized:
         args.no_sensitivity=True
     for v in (args.run_id,args.training_id,args.comparison_id,*([args.coarse_comparison_id] if args.coarse_comparison_id else [])):
         if Path(v).name!=v or v in ('.','..'):p.error('IDs must be directory names')
@@ -178,6 +220,8 @@ def main():
     execution_files=[Path(__file__),ROOT/'src/budget_policy_comparison.py',ROOT/'src/energy_strategy.py',
                      ROOT/'src/budget_cql_contract.py',ROOT/'src/cql_model.py',ROOT/'src/fatigue_baseline.py',
                      ROOT/'src/build_fatigue_transition.py',ROOT/'src/fit_fatigue_terminal.py',ROOT/'src/budget_value_grid.py',ROOT/'src/opponent_profile.py']
+    if args.axelsen_profile is not None:
+        execution_files.append(ROOT/'src/axelsen_opponent.py')
     source_hashes={str(f.relative_to(ROOT)):digest(f) for f in execution_files}
     terminal_inputs=[p for p in contract['provenance_inputs'] if 'terminal' in p['path'].lower()]
     settings=dict(samples=args.samples,seed=args.seed,grid_intervals=args.grid_intervals,
@@ -186,11 +230,16 @@ def main():
         cost_fingerprint=contract['cost_fingerprint'],training_run_sha256=digest(training/'RUN.json'),
         terminal_cost_provenance=terminal_inputs,execution_source_sha256=source_hashes,
         kernel_input_sha256={str(f.relative_to(ROOT)):digest(f) for f in kernel_files if f.is_file()},
-        kernel='train-fitted strict M0 hazards and train pi*T; identical environment for all controllers',
+        kernel='train-fitted strict M0 hazards and opponent pi*T; identical environment for all controllers',
         initial_states='TRAIN fourth-hit distribution conditional on initial parity; focal is initial hitter',
         validation='successive-grid and exact-cost Monte Carlo; same-model numerical checks only',
-        opponent_profile=PROFILE if args.smash_specialist else None,
+        opponent_profile=args.opponent_metadata,
         sensitivity_interpretation='policies trained under this run cost model are frozen; opponent temperature transforms the entire joint shot/destination distribution')
+    if args.axelsen_profile is not None:
+        settings['kernel_input_sha256']['opponent_profile.npz'] = args.opponent_metadata['sha256']
+    if args.recreate_fixed_grid is not None:
+        settings['kernel_input_sha256']['m3_grid_reference.json'] = digest(args.recreate_fixed_grid)
+        settings['validation'] = 'original nonpassing refinement retained; exact 400-grid hash reproduction and continuous-cost Monte Carlo'
     if args.coarse_comparison_id:
         coarse=out.parent/args.coarse_comparison_id
         settings['coarse_grid_provenance']={str(f.relative_to(run)):digest(f) for f in
@@ -199,21 +248,29 @@ def main():
         raise ValueError('Incomplete run configuration changed')
     write_json(out/'config.json',settings)
     system,nominal=load_common_system(ROOT,run)
-    if args.smash_specialist:
+    if args.axelsen_profile is not None:
+        profile = load_profile(args.axelsen_profile)
+        system_a,kernel_a=with_axelsen_opponent(system,nominal,profile,0)
+        system_b,kernel_b=with_axelsen_opponent(system,nominal,profile,1)
+        verify_mirrored_roles(system_a,kernel_a,system_b,kernel_b)
+    elif args.smash_specialist:
         system_a,kernel_a=specialize(system,nominal,0)
         system_b,kernel_b=specialize(system,nominal,1)
         verify_mirrored_roles(system_a,kernel_a,system_b,kernel_b)
     else:
         system_a=system_b=system;kernel_a=kernel_b=nominal
     dist=initial_distribution();dist.to_csv(out/'initial_distribution.csv',index=False)
-    grid_a,grid_b,grid_status=prepare_grids(system_a,kernel_a,contract,dist,out,args,source_hashes,settings['kernel_input_sha256'],mirrored_roles=args.smash_specialist)
-    require_numerical_grid(grid_status)
+    grid_a,grid_b,grid_status=prepare_grids(system_a,kernel_a,contract,dist,out,args,source_hashes,settings['kernel_input_sha256'],mirrored_roles=specialized)
+    if args.recreate_fixed_grid is None:
+        require_numerical_grid(grid_status)
+    elif grid_status.get('grid_recreated_from_reference_sha256') != digest(args.recreate_fixed_grid):
+        raise ValueError('Fixed-grid status does not match the archived reference')
     if args.grids_only:return
     device='cuda' if torch.cuda.is_available() and not args.cpu else 'cpu'
     torch.set_num_threads(min(4,torch.get_num_threads()))
     controllers={'A':{'energy':EnergyPolicy(system_a,grid_a)},
                  'B':{'energy':EnergyPolicy(system_b,grid_b)}}
-    if not args.smash_specialist:
+    if not specialized:
         _,static_a=solve_no_energy(system,'A');_,static_b=solve_no_energy(system,'B')
         controllers['A'].update(behavior=BehaviorPolicy(nominal),no_energy=NoEnergyPolicy(static_a))
         controllers['B'].update(behavior=BehaviorPolicy(nominal),no_energy=NoEnergyPolicy(static_b))
@@ -248,7 +305,7 @@ def main():
                                     mc_excess_95ci=excess,passed=excess<=.02))
             print(f'{case_id+1}/{len(allcases)} {case["scenario"]} {focal} {name}: value={row["model_win_value"]:.5f}',flush=True)
         np.savez_compressed(cache,**archive)
-        if args.smash_specialist:
+        if specialized:
             cql=np.mean([x for name,x in outcomes.items() if name.startswith('cql_seed')],axis=0)
             d=paired_difference(outcomes['energy'],cql)
             specialist_paired.append(dict(condition=case_id, energy=float(outcomes['energy'].mean()),
@@ -259,7 +316,7 @@ def main():
         pd.DataFrame(rows).to_csv(out/'metrics.csv',index=False)
         pd.DataFrame(differences).to_csv(out/'paired_differences.csv',index=False)
         pd.DataFrame(numeric).to_csv(out/'numeric_validation.csv',index=False)
-    if args.smash_specialist:
+    if specialized:
         pd.DataFrame(specialist_paired).to_csv(out/'specialist_paired.csv',index=False)
         paired_se=float(np.sqrt(sum(d['se']**2 for d in specialist_paired))/len(specialist_paired))
         diff=float(np.mean([d['difference'] for d in specialist_paired]))
@@ -269,8 +326,11 @@ def main():
             cql=float(np.mean([d['cql'] for d in specialist_paired])),difference=diff,
             paired_mc_se=paired_se,ci_low=diff-1.96*paired_se,ci_high=diff+1.96*paired_se,
             cql_seed_values={k:float(v) for k,v in by_seed.items()},cql_seed_sd=float(by_seed.std(ddof=1))))
-    passed=grid_status['passed'] and all(x['passed'] for x in numeric) and args.samples>=20000
+    monte_carlo_passed=len(numeric)==32 and all(x['passed'] for x in numeric) and args.samples>=20000
+    passed=grid_status['passed'] and monte_carlo_passed
     write_json(out/'comparison_summary.json',dict(all_numerical_checks_passed=passed,grid=grid_status,
+        monte_carlo_checks_passed=monte_carlo_passed,
+        fixed_resolution_override=args.recreate_fixed_grid is not None,
         conditions=len(allcases),policy_conditions=len(rows),samples_per_condition=args.samples,
         interpretation='same learned model; statistical intervals condition on fitted dynamics and costs',
         costs=contract['cost_model'],model_selection_from_test=False,opponent_profile=settings['opponent_profile']))
@@ -279,6 +339,10 @@ def main():
     write_json(out/'large_artifacts.json',dict(artifacts=large,recreate='rerun compare with a new comparison ID and the same arguments'))
     inputs=[dict(path=str(f),sha256=digest(f)) for f in [run/'RUN.json',training/'RUN.json',run/'costs.npz',*checkpoints,
         *kernel_files] if f.is_file()]
+    if args.axelsen_profile is not None:
+        inputs.append(dict(path=str(args.axelsen_profile),sha256=args.opponent_metadata['sha256']))
+    if args.recreate_fixed_grid is not None:
+        inputs.append(dict(path=str(args.recreate_fixed_grid),sha256=digest(args.recreate_fixed_grid)))
     inputs.extend(terminal_inputs)
     record=dict(schema_version=1,run_id=args.comparison_id,status='completed',
         code_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT.parent,text=True).strip(),
@@ -286,7 +350,9 @@ def main():
         environment=dict(python=sys.version,torch=torch.__version__,device=device),inputs=inputs,
         config=dict(path='config.json',sha256=digest(out/'config.json')),
         split='train-fitted comparison kernel and train initial distribution; frozen policies; no test tuning',
-        metrics=dict(numerical_checks_passed=passed,conditions=len(allcases),policy_conditions=len(rows)),
+        metrics=dict(numerical_checks_passed=passed,monte_carlo_checks_passed=monte_carlo_passed,
+                     fixed_resolution_override=args.recreate_fixed_grid is not None,
+                     conditions=len(allcases),policy_conditions=len(rows)),
         limitations=['achieved-zone control assumption','costs are proxies, not measured metabolism',
             'same-model optimization comparison, not independent match evaluation','MC intervals exclude model and cost estimation uncertainty',
             'cross-model energy accuracy has not been established'],

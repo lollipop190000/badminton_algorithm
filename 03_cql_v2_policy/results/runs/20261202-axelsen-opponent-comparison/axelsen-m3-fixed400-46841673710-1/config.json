@@ -1,0 +1,47 @@
+{
+  "samples": 20000,
+  "seed": 20261104,
+  "grid_intervals": 400,
+  "max_grid_intervals": 400,
+  "sensitivity": false,
+  "grid_storage": "mean_value_only_float64",
+  "cost_fingerprint": "9e8a1dc4c389f412d4dd28fcb2525dfb5c218da8a57a276c8eaf1c48ec80bb93",
+  "training_run_sha256": "a94c5b45f5a4a1179acc0da65d851d62c6ac5375ddb5d73683dcb72cccc30436",
+  "terminal_cost_provenance": [
+    {
+      "path": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/terminal_lookup.parquet",
+      "sha256": "737ee318e40f08ffbc792980fbac915b6b4370461d96c1542cc85259702a2987"
+    }
+  ],
+  "execution_source_sha256": {
+    "scripts/compare_integrated_cql.py": "026f7facfb46bd1d1f7f229b90d699a8a2a029d7e31007ff93d1e6a0fa46411b",
+    "src/budget_policy_comparison.py": "b0ea696149c547b0a9965286ab276b5a9977ab254236c88cecfa1c6024acb4e4",
+    "src/energy_strategy.py": "9913e0ad0366a67c75d97acd92e7cded3ca0ad5ab745f240634f6958e6b07ef8",
+    "src/budget_cql_contract.py": "e25582770cc887a38848aaee4d22c211848b389de7f22081bae551eef955000e",
+    "src/cql_model.py": "feb8c8d5f62fa935f520878bfad241b2081df0fbdf44e6f0fabe4b3852c09b69",
+    "src/fatigue_baseline.py": "209a80428ae8bbad53230f029023a2e95c1514c911f5087208fe044121e9afd1",
+    "src/build_fatigue_transition.py": "260975e056f5d09829740a886ea0b3ddcdcb48e293c89e800e21198104f28f6b",
+    "src/fit_fatigue_terminal.py": "42eb2f18539547ec6df48296121b644bc9fc6d0695444a9da16038432402a49e",
+    "src/budget_value_grid.py": "841eb0dbbe218e043fb7f5e42e7c3f0998ec12603f87fce749067b449944e07d",
+    "src/opponent_profile.py": "3eb76873547e067576ecf37a7fe4509cbcfd42e59a209c1b089d76c8088d6638",
+    "src/axelsen_opponent.py": "b13b081ae52154d0429566a82728e31d0263817c6d3284b9a01ae237e598c57d"
+  },
+  "kernel_input_sha256": {
+    "outputs/fatigue_terminal/baseline_train.npz": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db",
+    "data/splits/train.csv": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc",
+    "outputs/fatigue_terminal/models/strict_development/model.json": "82ebc068cc299d9c52a66d659a8be6571e4ebfd833c21c75c4dbe43510e72d0a",
+    "outputs/fatigue_terminal/models/strict_development/parameters.npz": "f4e62e1365423b87454cbb8801bdf643b7627c8a2cd071fd2973e5f9fd50085c",
+    "opponent_profile.npz": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612",
+    "m3_grid_reference.json": "e5170a963ed567b4ec5b571d5d751c6ab3c18d46a391d3b03b6f98306433e4ea"
+  },
+  "kernel": "train-fitted strict M0 hazards and opponent pi*T; identical environment for all controllers",
+  "initial_states": "TRAIN fourth-hit distribution conditional on initial parity; focal is initial hitter",
+  "validation": "original nonpassing refinement retained; exact 400-grid hash reproduction and continuous-cost Monte Carlo",
+  "opponent_profile": {
+    "id": "axelsen_three_zone",
+    "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612",
+    "applies_to": "opponent_only",
+    "terminal_hazards": "original"
+  },
+  "sensitivity_interpretation": "policies trained under this run cost model are frozen; opponent temperature transforms the entire joint shot/destination distribution"
+}
