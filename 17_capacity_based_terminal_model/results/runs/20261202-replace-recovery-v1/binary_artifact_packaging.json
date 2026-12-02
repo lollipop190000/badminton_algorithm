@@ -1,67 +1,6 @@
 {
   "lossless": true,
-  "newly_split": [
-    {
-      "filename": "combined_5x11_actions_0000.npz",
-      "bytes": 27377608,
-      "sha256": "0567a8d58ea85ee896cb8cac7a8c37e702554da56e6c9812fe89f89d76805ce8",
-      "parts": 4
-    },
-    {
-      "filename": "combined_5x11_actions_0512.npz",
-      "bytes": 28558114,
-      "sha256": "1cc0212af759f8ecc50d781bf8f2b5e73c78fac3e323173b7926f0dc1582278f",
-      "parts": 4
-    },
-    {
-      "filename": "combined_5x11_actions_1024.npz",
-      "bytes": 27634960,
-      "sha256": "bf69a34c9a628a3d271372e73fce55c3398d634b92933c12e7ccc225c32cb66a",
-      "parts": 4
-    },
-    {
-      "filename": "combined_5x11_actions_1536.npz",
-      "bytes": 27916213,
-      "sha256": "1bb922167ed42ca101327418609d8030c634b57e13ba46f40bbfd7ad3074bd8d",
-      "parts": 4
-    },
-    {
-      "filename": "combined_5x11_actions_2048.npz",
-      "bytes": 24894603,
-      "sha256": "2b270e65dbe78ee7f66460f15fac18d12f524ff02dec2a0b861764ad6b75d6b4",
-      "parts": 3
-    },
-    {
-      "filename": "combined_5x11_actions_2560.npz",
-      "bytes": 24505191,
-      "sha256": "67a54398ed6bb6acbfe5c124b163f4fddf620aece2410b5fe915d5240e2f7c84",
-      "parts": 3
-    },
-    {
-      "filename": "combined_5x11_actions_3072.npz",
-      "bytes": 29113541,
-      "sha256": "39c12682c9a332c9e643809186bcc8efce6258945ad9c631a524157fb394b85e",
-      "parts": 4
-    },
-    {
-      "filename": "combined_5x11_actions_3584.npz",
-      "bytes": 29390225,
-      "sha256": "5b5fa201e8d7ffb511b839d1d358d15f5eafdb8c3ef49a6de780df07f57d4e72",
-      "parts": 4
-    },
-    {
-      "filename": "combined_5x11_value_role0.npz",
-      "bytes": 73045786,
-      "sha256": "75440eaac103b2191cbcdc5035e631c793e6c099a7ce12d28fd544f31602c70c",
-      "parts": 9
-    },
-    {
-      "filename": "combined_5x11_value_role1.npz",
-      "bytes": 80134049,
-      "sha256": "03ddecd5bd8317e36c1568337c0b25c4c890b9f51c5302c79cd3e5a4c85898fa",
-      "parts": 10
-    }
-  ],
+  "newly_split": [],
   "part_bytes": 8388608,
   "reconstruct_command": "python run.py capacity-terminal --run-id 20261202-replace-recovery-v1 --stage unpack"
 }
