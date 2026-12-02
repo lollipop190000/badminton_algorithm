@@ -84,6 +84,7 @@ def run(out):
                 for block in iter(lambda:stream.read(4*1024*1024),b''):whole.update(block)
         check('binary_reconstruction_'+spec['filename'],whole.hexdigest()==spec['sha256'])
     run=json.loads((out/'RUN.json').read_text())
+    for row in run['inputs']:check('input_sha_'+row['path'],digest(ROOT/row['path'])==row['sha256'])
     for row in run['outputs']:check('output_sha_'+row['path'],digest(out/row['path'])==row['sha256'])
     source=json.loads((out/'executed_code_snapshot.json').read_text())
     for row in source:check('executed_source_'+row['path'],digest(ROOT/row['path'])==row['sha256'])

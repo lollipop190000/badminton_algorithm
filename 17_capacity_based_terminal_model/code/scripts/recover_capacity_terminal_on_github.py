@@ -137,6 +137,7 @@ def main():
     checkpoint('request-audit-and-controlled-policy-ablations')
     package(OUT)
     metadata()  # register all current study17 sources before repository tests
+    shell([sys.executable,'run.py','capacity-terminal','--run-id',OUT.name,'--stage','request-audit'])
     env=os.environ.copy();env['OMP_NUM_THREADS']='2';env.pop('NUMBA_NUM_THREADS',None)
     for name,args in [('research_tests',['run.py','test']),('rule_tests',['-m','unittest','discover','-s','tools/tests','-v'])]:
         with (OUT/(name+'.log')).open('w') as log:

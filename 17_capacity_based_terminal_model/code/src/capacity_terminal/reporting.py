@@ -83,7 +83,7 @@ def figure_panels(out):
         elif n==14:bar(ax,testtim.model,testtim.terminal_missed);ax.set_ylim(0,1)
         elif n==15:bar(ax,testcm.model,1-testcm.specificity)
         elif n==16:
-            q=testby.assign(length_bin=pd.cut(testby.T,[0,5,10,20,40,1000])).groupby('length_bin',observed=True).exact.mean();bar(ax,q.index,q.values)
+            q=testby.assign(length_bin=pd.cut(testby['T'],[0,5,10,20,40,1000])).groupby('length_bin',observed=True).exact.mean();bar(ax,q.index,q.values)
         elif n==17:
             gg=primary[primary.split.eq('test')&primary['class'].eq('U')].sort_values('stroke_no',ascending=False).iloc[0]
             q=primary[primary.rally_id.eq(gg.rally_id)&primary.match_id.eq(gg.match_id)&primary.set_id.eq(gg.set_id)]
@@ -354,13 +354,17 @@ run={out.name}. 완료된 demand/fit/grids/analysis 결과를 재계산하지 �
 ''',encoding='utf-8')
     from .completion import augment_report
     augment_report(out)
+    from .recovery import input_manifest
+    inputs=input_manifest(out)
+    report_path=TOPIC/'REPORT.md'
+    report_path.write_text(report_path.read_text()+'\n직접 입력·설정 '+str(len(inputs))+'개의 크기와 SHA256는 [입력 manifest](results/runs/'+out.name+'/dependency_input_manifest.json)에 있습니다. 전체 재현의 --stage all은 보완 정책 비교와 전체 Q 저장까지 포함하며, 완료된 보완 항목 검사는 --stage request-audit로 수행합니다.\n')
     # Do not include mutable verification/publication files as recursive RUN outputs.
     source=[dict(path=str(x.relative_to(ROOT)),sha256=digest(x)) for x in (TOPIC/'code').rglob('*.py') if '__pycache__' not in x.parts]
     write_json(out/'executed_code_snapshot.json',source)
     write_json(out/'RUN.json',dict(schema_version=1,run_id=out.name,status='completed',code_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
       command='python 17_capacity_based_terminal_model/code/scripts/recover_capacity_terminal_on_github.py' if (out/'recovery_seed.json').exists() else f'python run.py capacity-terminal --run-id {out.name} --stage all',seed=20261202,
       environment=dict(python=platform.python_version(),platform=platform.platform(),packages={name:__import__('importlib.metadata',fromlist=['version']).version(name) for name in ['numpy','pandas','scipy','pyarrow','numba','matplotlib']},initial_fit_grid='preserved 416-candidate checkpoint; no repeated search'),
-      inputs=audit['source_files'],config=dict(path=str((TOPIC/'code/configs/capacity_terminal.json').relative_to(ROOT)),sha256=digest(TOPIC/'code/configs/capacity_terminal.json')),
+      inputs=inputs,config=dict(path=str((TOPIC/'code/configs/capacity_terminal.json').relative_to(ROOT)),sha256=digest(TOPIC/'code/configs/capacity_terminal.json')),
       split='frozen historical match train/validation/test; old test reused',metrics=dict(failures_estimated=int(failure.B_req.notna().sum()),test_NLL_C=float(dynamic.log_loss),test_NLL_A=float(aval.log_loss),timing_exact=float(one.exact),grid_count=len(gc)),
       outputs=[dict(path=str(x.relative_to(out)),sha256=digest(x)) for x in sorted(out.rglob('*')) if x.is_file() and x.name not in ['RUN.json','verification.json','publication.json'] and not x.name.startswith('environment_')],
       limitations=[req,'Historical reused test','Extra original Drive source blocked by automatic approval review; preserved BFMD artifacts reused','Low predictive accuracy; no physiological or real-win-rate claim']))

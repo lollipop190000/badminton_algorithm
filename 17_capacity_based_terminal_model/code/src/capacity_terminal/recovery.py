@@ -79,3 +79,26 @@ def audit_metrics(old, out):
         policy_operator_unchanged=True,
         reporting='Use pure common-pattern replay metrics; preserve all historical metrics and exact legacy reproduction'))
     print('Recovery metrics independently verified; legacy differences exactly reproduced', flush=True)
+
+
+def input_manifest(out):
+    """Hash every direct preserved data/config dependency used by this study."""
+    from . import ROOT,TOPIC,PRIOR,ENERGY,NATURAL
+    paths=[PRIOR/'stroke_loads.parquet',ENERGY/'C_M0_v2.parquet',
+           ENERGY/'C_M3_v2.parquet',ENERGY/'transfer_models.json',ENERGY/'shot_costs.csv',
+           PRIOR/'training_scales.json',NATURAL/'natural_kernel.npz',
+           PRIOR/'bfmd_terminal_demand_proxies.parquet',PRIOR/'donor_kernel.npz',
+           PRIOR/'upstream_source_manifest.csv',
+           ROOT/'01_data_16zone/results/processed/merged_elite_QF_SF_F.csv',
+           TOPIC/'code/configs/capacity_terminal.json',TOPIC/'REQUEST.md',
+           ROOT/'.github/workflows/research17-recovery.yml']
+    old=TOPIC/'results/runs/20261202-replace-v1'
+    if (out/'recovery_seed.json').exists():
+        paths += [old/name for name in ['capacity_development_grid.csv','C_selection_frozen.json','predictive_metrics.csv','grid_convergence.csv']]
+        for label in ['combined_3x5','additive_combined_3x5']:
+            paths += [old/(label+f'_value_role{role}.npz') for role in range(2)]
+            paths += [old/(label+f'_actions_{start:04d}.npz') for start in range(0,4096,512)]
+            paths += [old/(label+'_policy.npz')]
+    rows=[dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=digest(p)) for p in sorted(set(paths))]
+    write_json(out/'dependency_input_manifest.json',rows)
+    return rows

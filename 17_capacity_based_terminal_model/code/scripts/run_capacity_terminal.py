@@ -7,7 +7,7 @@ from src.capacity_terminal import TOPIC,ROOT,write_json,digest
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--run-id',default='20261202-replace-v1')
-    p.add_argument('--stage',choices=['demand','fit','grids','analysis','report','verify','unpack','all'],default='all')
+    p.add_argument('--stage',choices=['demand','fit','grids','analysis','report','verify','unpack','request-audit','all'],default='all')
     a=p.parse_args();out=TOPIC/'results/runs'/a.run_id;out.mkdir(parents=True,exist_ok=True)
     if a.stage=='unpack':
         from src.capacity_terminal.artifacts import unpack
@@ -33,6 +33,9 @@ def main():
     if a.stage in ['analysis','all']:
         from src.capacity_terminal.analysis import run
         if not (out/'analysis_completed.json').exists():run(out)
+    if a.stage in ['request-audit','all']:
+        from src.capacity_terminal.completion import run
+        run(out)
     if a.stage in ['report','all']:
         from src.capacity_terminal.source_fields import run
         if not (out/'raw_field_audit_completed.json').exists():run(out)
