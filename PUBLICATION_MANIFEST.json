@@ -11438,6 +11438,21 @@
       "sha256": "1b2b78f22ab473dda2706ba63a231747c26f6407f6313ef2aa9b1490615b64eb"
     },
     {
+      "path": "15_fatigue_natural_transition/code/experiments/receiver_arrival/DESIGN.md",
+      "bytes": 2640,
+      "sha256": "fa9df5b84dc06121afdcaf1c3ee528fdbc9f3c977141b2402de5c678417d5a79"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/receiver_arrival/run_arrival.py",
+      "bytes": 8820,
+      "sha256": "6abb6831a44c779bf5e226c28f5cd30eb9ed3a8aeb7efa178216b0acbf9c27fc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/receiver_arrival/test_arrival.py",
+      "bytes": 752,
+      "sha256": "59686ab70a92a43906669657c96e6c5d9ddfd87ba4216021a81d2db77269ff3d"
+    },
+    {
       "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics/evaluate_mechanics.py",
       "bytes": 25220,
       "sha256": "c50af5977fd093aec93ca802800d9499c657ceddffc7db698fdc2271cb3a5784"
@@ -11584,8 +11599,8 @@
     },
     {
       "path": "15_fatigue_natural_transition/code/tests/test_rally_end_experiments.py",
-      "bytes": 1221,
-      "sha256": "eec1e9ca4d5bb8b52115eb8573a9a11ec194642d372e2cdc31576d914133a9a5"
+      "bytes": 1264,
+      "sha256": "996bd9be2fee48f406aeda518a90164b2c03db17feb1d4d5439fcc9b34ebe7db"
     },
     {
       "path": "15_fatigue_natural_transition/DATA_LIMITATIONS.md",
@@ -11624,8 +11639,8 @@
     },
     {
       "path": "15_fatigue_natural_transition/REPORT.md",
-      "bytes": 57479,
-      "sha256": "4802a131f8db327e3c0ae3083de243a34d812c303b6434e37e98a750844b5c64"
+      "bytes": 60507,
+      "sha256": "8a5392f10b8a499d2476dbcd7747732718b57d2b063aac1f48359905b4a2fc87"
     },
     {
       "path": "15_fatigue_natural_transition/results/contact_zone_inputs/cohort_manifest.csv",
@@ -13978,6 +13993,51 @@
       "sha256": "a3a63031d2a79d08330c2296e9a357aef375138237aa508f531f3749a39c214f"
     },
     {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/RUN.json",
+      "bytes": 8646,
+      "sha256": "bdf3d2993551463522c8d17da3efc419716071c82a4ddfb97372e500d37e8d6d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/test_metrics.csv",
+      "bytes": 728,
+      "sha256": "cf8896256afdbbb53b85c9b669bb3240e52c0064f961711718b92eb86ba8e46d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/test_paired.csv",
+      "bytes": 1629,
+      "sha256": "49b59b6960771727a76a700e2cae74164593d5fb59ea8e8413b1a991f51379df"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/test_predictions.parquet",
+      "bytes": 101919,
+      "sha256": "4e1287ab03e2c4d55ef92f1bd9cacab10c269cf9f5f7d80384cd05b2fa1e194e"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/test_reception.csv",
+      "bytes": 122,
+      "sha256": "6fae8535bbec89c189d5e50c802e44460f132e98ba886c903cf6a74c90b63edd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/validation_metrics.csv",
+      "bytes": 732,
+      "sha256": "3b02d904dcebb54476b307aa088851820dfc85c71fb26be0b9fd2ba8a745bad2"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/validation_paired.csv",
+      "bytes": 1618,
+      "sha256": "8f3d17e7904dbcd18d858ee4344ca4d563fcbc383f096888a5fbee6b8e0dcfad"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/validation_predictions.parquet",
+      "bytes": 97245,
+      "sha256": "ff96d7ce5c3ea7695455f2146f47f47cf3de45f2b2fc69a2763dd6ec2d6bf851"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-receiver-arrival/validation_reception.csv",
+      "bytes": 124,
+      "sha256": "96cd92609d67c1282ce7f6b8dd55c5e0fbd6937d5576a9ea1778a9ddb6e4a22d"
+    },
+    {
       "path": "15_fatigue_natural_transition/results/runs/20261202-stroke-mechanics-comparison/anchor_crossfit_groups.csv",
       "bytes": 1254,
       "sha256": "f1c9689fa9b9f5ec9c5d44a6902a1584f3c40753a767e8d4139aa85c68d1994f"
@@ -14583,5 +14643,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2149260772
+  "uploaded_content_bytes": 2149488818
 }
