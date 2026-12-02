@@ -1,0 +1,34 @@
+{
+  "iterations": 71,
+  "residual": 8.326304090644499e-09,
+  "seconds": 169.22699284553528,
+  "peak_RSS_MiB": 1979.43359375,
+  "parameters": {
+    "E0": 11265.965774735514,
+    "S0": 8.0,
+    "tau": 1.0,
+    "floor": 0.25,
+    "variant": "long_short"
+  },
+  "donors": 3,
+  "energy_grid": [
+    0.0,
+    0.43513657977415426,
+    0.8702731595483085,
+    1.0
+  ],
+  "short_grid": [
+    0.0,
+    0.14223619534208193,
+    0.37713338182624023,
+    0.5528380524882457,
+    0.7285427231502511,
+    0.8038011443821947,
+    0.833062925781119,
+    0.8665454495717663,
+    1.0
+  ],
+  "states": 10616832,
+  "history": 3,
+  "interpolation": "four-dimensional tensor linear in normalized E and S/Smax; conditional demand quadrature; exact failure mass"
+}
