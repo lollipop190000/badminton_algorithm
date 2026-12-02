@@ -316,3 +316,11 @@ ShuttleSet·ShuttleSet22의 20경기 45세트를 기존 16구역과 8종 랠리 
 M0의 160→320구간 최대 차이는 1.8168%p로 기준을 통과했다. M3의 200→400구간 최대 차이는 **2.0514%p로 기준 2.00%p를 초과했다.** Bellman 잔차는 두 비용에서 0이었다. M3는 사용자 요청에 따라 이전 400구간 배열을 다시 계산하고 SHA-256 일치를 확인한 뒤 고정 해상도로 모의랠리를 실행했다. 연속 비용 Monte Carlo 검사는 M0와 M3 모두 32/32를 통과했고, M3의 격자 정밀화 결과는 실패 상태로 보존했다. 실험 결과는 추정된 모형 환경에 한정되며 실제 경기 승률이나 피로 효과를 검증하지 않는다.
 
 [실행 기록](results/runs/20261202-axelsen-opponent-comparison/RUN.json) · [전체 비교표](results/runs/20261202-axelsen-opponent-comparison/comparison.csv) · [입력 재현](results/runs/20261202-axelsen-opponent-comparison/REPRODUCE.md) · [M3 격자 검증 원기록](results/runs/20261202-axelsen-opponent-comparison/m3_grid_reference.json)
+
+#### 악셀센 상대 모형에서의 추천 랠리 전개
+
+M0의 A 타구 차례에서 학습 자료에 가장 자주 나온 세 타구 이력 여섯 개를 선택했다. 양쪽의 초기 예산은 각각 102.45 모형 단위다. 각 행은 이력, 예산 전략의 첫 추천, 악셀센의 최빈 리턴, 그 리턴 이후 갱신된 이력과 남은 예산에서의 후속 추천을 보여준다. 리턴 확률은 우리 다음 타구까지 랠리가 이어지는 경우를 분모로 하였다. 검은 점선 화살표는 동일 선수의 연속 수구 구역을 연결하고, 원은 수구 구역이 같은 경우를 나타낸다.
+
+![Recommended rally sequences against the Axelsen model](results/runs/20261202-axelsen-rally-sequences/axelsen-rally-sequences-player-movement.png)
+
+[벡터 PDF](results/runs/20261202-axelsen-rally-sequences/axelsen-rally-sequences-player-movement.pdf) · [타구·구역별 리턴 확률과 추천](results/runs/20261202-axelsen-rally-sequences/sequences.json) · [재현 방법](results/runs/20261202-axelsen-rally-sequences/REPRODUCE.md)
