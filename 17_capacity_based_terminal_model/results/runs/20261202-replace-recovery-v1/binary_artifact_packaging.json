@@ -1,6 +1,13 @@
 {
   "lossless": true,
-  "newly_split": [],
+  "newly_split": [
+    {
+      "filename": "combined_5x11_checkpoint.npz",
+      "bytes": 153232958,
+      "sha256": "8ea5adc3bb967b40227ac2440055c42d36fd636e7e88200ec5e2e7f26f2b4274",
+      "parts": 19
+    }
+  ],
   "part_bytes": 8388608,
   "reconstruct_command": "python run.py capacity-terminal --run-id 20261202-replace-recovery-v1 --stage unpack"
 }
