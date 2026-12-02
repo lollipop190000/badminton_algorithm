@@ -1,0 +1,19 @@
+# From the research checkout, in PowerShell, with the repository Python dependencies installed.
+# Use the original fitted model and predictor source at 49fab6dd3e3826032d6306783a5d3a28b9a5e8e3 to reproduce the archived fitted artifact.
+python run.py prepare
+$src = "15_fatigue_natural_transition/code/experiments/integrated_rally"
+$out = ".runtime/integrated-rally-forecast"
+python "$src/run_forecasts.py" fit --output "$out/fit.json"
+python "$src/run_forecasts.py" predict --fit "$out/fit.json" --split validation --replicas 1024 --batch-size 32 --output "$out/validation_predictions.parquet"
+python "$src/run_forecasts.py" predict --fit "$out/fit.json" --split test --replicas 1024 --batch-size 32 --output "$out/test_predictions.parquet"
+python "$src/run_forecasts.py" predict --fit "$out/fit.json" --split bank --replicas 1024 --batch-size 32 --output "$out/bank_predictions.parquet"
+# The three preceding forecasts read no held winners or remaining lengths and may run concurrently.
+python "$src/assess_rallies.py" validation --predictions "$out/validation_predictions.parquet" --output "$out/validation"
+$lock = (Get-FileHash "$out/validation/selection.json" -Algorithm SHA256).Hash.ToLowerInvariant()
+python "$src/assess_rallies.py" test --predictions "$out/test_predictions.parquet" --lock "$out/validation/selection.json" --lock-sha256 $lock --output "$out/test"
+python "$src/assess_rallies.py" validation --service-bank "$out/bank.parquet" --predictions "$out/bank_predictions.parquet" --output "$out/service_validation"
+python "$src/assess_rallies.py" test --service-bank "$out/bank.parquet" --predictions "$out/bank_predictions.parquet" --lock "$out/validation/selection.json" --lock-sha256 $lock --output "$out/service_test"
+# The SHA-256 of the original development selection.json was 40146bd54dfcdee5e0def3e3b898a033dc55fa456333919472884914360b01aa.
+# The published figures and package use 2508919e9258e1e1704b0a1c2c7f4f0f7d16ead6. The predictor was unchanged.
+# Copy this commands.txt into the staging directory. Use a new results/runs directory when reproducing the package.
+python "$src/package_run.py" $out "15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison"

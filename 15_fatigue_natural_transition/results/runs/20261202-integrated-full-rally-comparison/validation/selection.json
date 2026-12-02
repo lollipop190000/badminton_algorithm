@@ -1,0 +1,19 @@
+{
+  "selected": "braking_eccentric",
+  "criterion": "winner Brier, then length CRPS, then candidate ID",
+  "scope": "fourth contact on development matches",
+  "forecasts_sha256": "393d9d2a16ac44a1e1a45f73ef8b2cd853af667cb881fe930ae917f5f3bd027a",
+  "validation_metrics_sha256": "2b84e09337d8d33d67ab169ffb1171993055c44e0a1463938edadaeb580566ff",
+  "candidates": [
+    "budget_boundary",
+    "coupled_stores",
+    "critical_power",
+    "direction_repeat",
+    "braking_eccentric",
+    "repeated_attack",
+    "individual_capacity",
+    "asymmetric_execution_reach",
+    "protective_pacing",
+    "integrated_capacity"
+  ]
+}

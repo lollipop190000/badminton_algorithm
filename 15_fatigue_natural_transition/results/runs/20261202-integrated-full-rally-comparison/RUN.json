@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-integrated-full-rally-comparison",
+  "status": "completed",
+  "code_commit": "49fab6dd3e3826032d6306783a5d3a28b9a5e8e3",
+  "packaging_commit": "2508919e9258e1e1704b0a1c2c7f4f0f7d16ead6",
+  "command": "# From the research checkout, in PowerShell, with the repository Python dependencies installed.\n# Use the original fitted model and predictor source at 49fab6dd3e3826032d6306783a5d3a28b9a5e8e3 to reproduce the archived fitted artifact.\npython run.py prepare\n$src = \"15_fatigue_natural_transition/code/experiments/integrated_rally\"\n$out = \".runtime/integrated-rally-forecast\"\npython \"$src/run_forecasts.py\" fit --output \"$out/fit.json\"\npython \"$src/run_forecasts.py\" predict --fit \"$out/fit.json\" --split validation --replicas 1024 --batch-size 32 --output \"$out/validation_predictions.parquet\"\npython \"$src/run_forecasts.py\" predict --fit \"$out/fit.json\" --split test --replicas 1024 --batch-size 32 --output \"$out/test_predictions.parquet\"\npython \"$src/run_forecasts.py\" predict --fit \"$out/fit.json\" --split bank --replicas 1024 --batch-size 32 --output \"$out/bank_predictions.parquet\"\n# The three preceding forecasts read no held winners or remaining lengths and may run concurrently.\npython \"$src/assess_rallies.py\" validation --predictions \"$out/validation_predictions.parquet\" --output \"$out/validation\"\n$lock = (Get-FileHash \"$out/validation/selection.json\" -Algorithm SHA256).Hash.ToLowerInvariant()\npython \"$src/assess_rallies.py\" test --predictions \"$out/test_predictions.parquet\" --lock \"$out/validation/selection.json\" --lock-sha256 $lock --output \"$out/test\"\npython \"$src/assess_rallies.py\" validation --service-bank \"$out/bank.parquet\" --predictions \"$out/bank_predictions.parquet\" --output \"$out/service_validation\"\npython \"$src/assess_rallies.py\" test --service-bank \"$out/bank.parquet\" --predictions \"$out/bank_predictions.parquet\" --lock \"$out/validation/selection.json\" --lock-sha256 $lock --output \"$out/service_test\"\n# The SHA-256 of the original development selection.json was 40146bd54dfcdee5e0def3e3b898a033dc55fa456333919472884914360b01aa.\n# The published figures and package use 2508919e9258e1e1704b0a1c2c7f4f0f7d16ead6. The predictor was unchanged.\n# Copy this commands.txt into the staging directory. Use a new results/runs directory when reproducing the package.\npython \"$src/package_run.py\" $out \"15_fatigue_natural_transition/results/runs/20261202-integrated-full-rally-comparison\"",
+  "seed": 20261202,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "pyarrow": "26.0.1",
+      "matplotlib": "3.10.7"
+    }
+  },
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/PROTOCOL.md",
+    "bytes": 23322,
+    "sha256": "cef986411195b03686e9fcb8840cd487470a7fa0a6fd57c442167fa51e708886"
+  },
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "01_data_16zone/results/splits/test.csv",
+      "bytes": 4803295,
+      "sha256": "ced8a328b9d66c382cea434a2471f76a184a1859407569feb6d31d1b25ff411c"
+    },
+    {
+      "path": "01_data_16zone/results/splits/train.csv",
+      "bytes": 20950636,
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path": "01_data_16zone/results/splits/validation.csv",
+      "bytes": 5088890,
+      "sha256": "36297a5ca55d0481e286386b7fa7f0755cf7d6693b49b43952f7cd4ad720c7b3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
+      "bytes": 524416,
+      "sha256": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/costs.npz",
+      "bytes": 531837,
+      "sha256": "22deb9d2c71fecc9ed616dc129f1905ff976200d7692930d4a8c1e6dba414af1"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/dataset_contract.json",
+      "bytes": 3480,
+      "sha256": "fb1dc595e4c5b490eff4d2247a7578dce0bc5d74d21193949f9ad6d9ba37694c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/common_mask.npy",
+      "bytes": 524416,
+      "sha256": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/costs.npz",
+      "bytes": 531667,
+      "sha256": "bcfb856d5dc2406d249477e270d27fdf0c67a5e92f1055d7b61b3e228009626e"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/dataset_contract.json",
+      "bytes": 3471,
+      "sha256": "31a8e6e3d4d713b0aea859e99b79cad7f36bd10521608a07b7748a96af0d474f"
+    },
+    {
+      "path": "05_energy_budget/results/fatigue_terminal/baseline_train.npz",
+      "bytes": 7667667,
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db"
+    },
+    {
+      "path": "05_energy_budget/results/fatigue_terminal/models/strict_development/model.json",
+      "bytes": 1424,
+      "sha256": "82ebc068cc299d9c52a66d659a8be6571e4ebfd833c21c75c4dbe43510e72d0a"
+    },
+    {
+      "path": "05_energy_budget/results/fatigue_terminal/models/strict_development/parameters.npz",
+      "bytes": 176056,
+      "sha256": "f4e62e1365423b87454cbb8801bdf643b7627c8a2cd071fd2973e5f9fd50085c"
+    },
+    {
+      "path": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/coefficients.csv",
+      "bytes": 2113,
+      "sha256": "186c0b31e26a9ca89f62cdb70ad1eab6e0a2db83845fd826cd75e07f9d9e5dd5"
+    },
+    {
+      "path": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/config.json",
+      "bytes": 696,
+      "sha256": "b12bdbd7100ca054dcbb830a736759ed6377c0799dec9e2b56647592f2bbe588"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/stamina_environment.py",
+      "bytes": 11526,
+      "sha256": "d503e9384c3a02d736f379cc37b9abd8f0854996783d4efad535faa07e5d35e5"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_budget_table.csv",
+      "bytes": 1872,
+      "sha256": "12d0a91854f9c83576f2367bb6d5fff7e2ba57f26dfa4941ffc00fa20a06e468"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_opening.parquet",
+      "bytes": 233104,
+      "sha256": "1165bd54a1ad0fbcf979413ee78a4660a4d627a89e8bacf4683f73bf7925b7cf"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_records.parquet",
+      "bytes": 15425477,
+      "sha256": "17c143197f4cc801506ae1d053f3e90cfd16f3b32a40b9b452309f0436f05b52"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_totals.parquet",
+      "bytes": 944235,
+      "sha256": "f9086bad383173733f6e8338cc079a391d536158a5b156767af92c1c22845e11"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/RUN.json",
+      "bytes": 9783,
+      "sha256": "037b5a2a34a95c15f26b114984748b8b83a31cdf6c65cf3f6e80f0ae17b95059"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/RUN.json",
+      "bytes": 24941,
+      "sha256": "0253a62e56f49390055c9b41754d4fb67854049df0be78b84da5acf6f565fb28"
+    }
+  ],
+  "sources": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/assess_rallies.py",
+      "bytes": 8105,
+      "sha256": "b1015ccec1e4f21af088f6b2352fc2f3fdd1a6efcf66e820e7c7a54d34e5ede7"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/fit_rally.py",
+      "bytes": 12609,
+      "sha256": "ae7aa07756402a96f59a0ba33a7d4d2dfaa25248dd517bea51770b9b352e9d7d"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/legacy_kernel.py",
+      "bytes": 3019,
+      "sha256": "7da68def5107878de77c918e0576191e29ad8cbe7877962e78b07c3307ee64fb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/mechanisms.py",
+      "bytes": 5991,
+      "sha256": "7a2b9ea387a691f0cefcc21ae1fd81879c0f8c5016a7a0d9ff5670971ec6bd83"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/package_run.py",
+      "bytes": 5323,
+      "sha256": "a9c7756aafafa5675419d43f7a24cc6b1fa57debfab3ecacf77866a71758c6a3"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/plot_rallies.py",
+      "bytes": 6124,
+      "sha256": "e3fe46fc537304bce451ac24c96463ce0f872ac00c2de5f8f74e329ac9b90f10"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/PROTOCOL.md",
+      "bytes": 23322,
+      "sha256": "cef986411195b03686e9fcb8840cd487470a7fa0a6fd57c442167fa51e708886"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/rally_data.py",
+      "bytes": 15829,
+      "sha256": "a4b64f6194b94306baf54dbbddd1e22f683059517519cb33aaba9b0256574bf8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/rally_diagnostics.py",
+      "bytes": 3196,
+      "sha256": "11acf6e803b0407a4e6303830167a5f442a8fc647848d9f8db360ddf2d036463"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/rally_engine.py",
+      "bytes": 24061,
+      "sha256": "0b1eea35d3d13441de1cd1f6a2d7476a7ab9b372e4fe939bf649cf68efc6ece0"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/rally_scores.py",
+      "bytes": 5635,
+      "sha256": "6711a74d7f02b07f28e0f20f4e0886585a6bd1ca31c09209a5f59f58a4371d02"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/run_forecasts.py",
+      "bytes": 9202,
+      "sha256": "8f134fb04d11f5f471b6566349784ec6b2bec92b7d248c5d987b23a8252880aa"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/serve_forecast.py",
+      "bytes": 5765,
+      "sha256": "4b167d3eae3b6a1c97d41999cd7350d16afa59f89443a24325aebef24f7cb9f6"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/test_rally_data.py",
+      "bytes": 5241,
+      "sha256": "6692dd609363b7025153b3fe474879e788d0617932a715a8f4a7af17ea7c9512"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/test_rally_engine.py",
+      "bytes": 8389,
+      "sha256": "ad9039b3532086b3f5b0699edadfa1a71961840c63b380eb81b656d4a75ac752"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/test_scoring.py",
+      "bytes": 2100,
+      "sha256": "6e6b4b038276565d8ef8b3fdaba0484ac8875e6737e44d0a1d7a4ee3cb1ac7d8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/test_transition_kernel.py",
+      "bytes": 2339,
+      "sha256": "6f29a1720c9c2bd26c3452aefbab4ea3264456e72a1618581882f9285cfab46c"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/integrated_rally/transition_kernel.py",
+      "bytes": 13908,
+      "sha256": "994af6724cf6e979d20be4bd8e827ef5860dbfb3046948f50f9e10ebd09a6ead"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "bank.parquet",
+      "bytes": 235806,
+      "sha256": "2adea5924edad49f80cf680a64636a6f8f964eafd7d3ee1ad497b5036b4575ea"
+    },
+    {
+      "path": "bank_predictions.json",
+      "bytes": 1994,
+      "sha256": "7ca2a13a0c8051a4665d46b7f9fce3079ef506056ff97a87e0bdca4a4526641c"
+    },
+    {
+      "path": "bank_predictions.parquet",
+      "bytes": 6142351,
+      "sha256": "d6fc2c661e360d10cb4e57a3c1e857c390ecc894b893aa466514c2ba667ac08b"
+    },
+    {
+      "path": "bank_trace.parquet",
+      "bytes": 19038,
+      "sha256": "1f5f77ddf99101984f750e8db0007eeb3b02a653facd57b137a01b1c02e4ae15"
+    },
+    {
+      "path": "commands.txt",
+      "bytes": 2213,
+      "sha256": "5a548f76a8af0bb333da3e36cf0499de0533b6b0d3bd1debc3e080c5b59ce512"
+    },
+    {
+      "path": "fit.json",
+      "bytes": 47940,
+      "sha256": "ce9b12d377bb29bb5d7bfe602107d359ee989ba79dc9676ee020dda68e57785b"
+    },
+    {
+      "path": "paired_rally_errors.pdf",
+      "bytes": 43285,
+      "sha256": "5f2c96573fc8edb4da2dbbe09d5710a119cf4073ee55551fd9c7891a3c31a646"
+    },
+    {
+      "path": "paired_rally_errors.png",
+      "bytes": 184470,
+      "sha256": "df2817dd09207b5f6152069124f20c299fcb2f0f677e3659191ab6e9956a4b05"
+    },
+    {
+      "path": "rally_forecasts.pdf",
+      "bytes": 46348,
+      "sha256": "31d85b45c934cfe936341f4b2211f6888583afd464255fac395aedf4fe751e11"
+    },
+    {
+      "path": "rally_forecasts.png",
+      "bytes": 249890,
+      "sha256": "eabba8b07d658a7ef33a33310bb234a0c0823925dc7bcdb7dd058ef97cf4693b"
+    },
+    {
+      "path": "service_test/enrollment.csv",
+      "bytes": 104,
+      "sha256": "3c0ff00b932dbf390543a9eb275675a73e4a74ad92bb65d4728e5fe573a9ffd1"
+    },
+    {
+      "path": "service_test/metrics.csv",
+      "bytes": 5693,
+      "sha256": "9663b162b65933adb1bc7551e68b1642caca59b0c60403e0b283b836a2e7c0e7"
+    },
+    {
+      "path": "service_test/paired.csv",
+      "bytes": 15613,
+      "sha256": "45f4fc450182cb84a726543594d74900c05c3e988b06700de171621b7a787bbd"
+    },
+    {
+      "path": "service_test/predictive_distributions.parquet",
+      "bytes": 313163,
+      "sha256": "504aba501a60d9156e3cb064fdfd430c63c12196c8287439ec23b2f1cc76b83b"
+    },
+    {
+      "path": "service_test/rally_losses.parquet",
+      "bytes": 307842,
+      "sha256": "36d3e1bcac6bd99b7e274d87089390f6440bc3f39f0acfbfa0f494882c4588f2"
+    },
+    {
+      "path": "service_test/service_starts.parquet",
+      "bytes": 7245,
+      "sha256": "63df56f64f7828a8e71c5ba547511041a248105c6f23f8b45813224ea3f624e1"
+    },
+    {
+      "path": "service_test/winner_accuracy.csv",
+      "bytes": 1881,
+      "sha256": "c8de3da5fa1db0a60e9ab45be9952fff584dff84f9f1794fe405c39964f7c500"
+    },
+    {
+      "path": "service_validation/enrollment.csv",
+      "bytes": 104,
+      "sha256": "adbea196a05d27a5967aaa79339983acb0a352ca66cf469191ca5a643f1078eb"
+    },
+    {
+      "path": "service_validation/metrics.csv",
+      "bytes": 5692,
+      "sha256": "44d02d26cee3464de6ad1f514f2feb0882329924f28779def76c977399056fda"
+    },
+    {
+      "path": "service_validation/paired.csv",
+      "bytes": 15574,
+      "sha256": "052262c41c90369cc4cd3ae99b50213601310c8691bb83a9f06f05ca3b1203fd"
+    },
+    {
+      "path": "service_validation/predictive_distributions.parquet",
+      "bytes": 313816,
+      "sha256": "93869719aa778ff8e861cd4754f46d70c2ab8228e010970d78b9300d1458d2a7"
+    },
+    {
+      "path": "service_validation/rally_losses.parquet",
+      "bytes": 303232,
+      "sha256": "53c5d733ae1bfe619343fb51a6434a8dfed64eaaa774f45784ca03aad0199582"
+    },
+    {
+      "path": "service_validation/service_starts.parquet",
+      "bytes": 7076,
+      "sha256": "be1cb1e4aa4155cc145ef72c21f37403e2f4ead0409dc9e6cf67435bebc32080"
+    },
+    {
+      "path": "service_validation/winner_accuracy.csv",
+      "bytes": 1875,
+      "sha256": "9512ca80d80ba92c95070a787a4e64ed901f389e3f7ed3295595fb674a9ed879"
+    },
+    {
+      "path": "test/enrollment.csv",
+      "bytes": 79,
+      "sha256": "e67dc84f2fccb0678fff4edb8126a4282d69616b1227352be0cba15c04522243"
+    },
+    {
+      "path": "test/length_distributions.csv",
+      "bytes": 6857,
+      "sha256": "3f13b2601d74f572e495b6199e891303f3cd5afbb12d2d1afe40faf70f08aa31"
+    },
+    {
+      "path": "test/metrics.csv",
+      "bytes": 8655,
+      "sha256": "c886a28938df63be3b8e442ba00ff041494cd81d7be57738317bd850bc3b53db"
+    },
+    {
+      "path": "test/metrics_p25_affordable.csv",
+      "bytes": 8676,
+      "sha256": "861471fb30baa987ed3f0db827714ce3fcc3fbbafa633b63f181923821f93bc6"
+    },
+    {
+      "path": "test/opening_budgets.csv",
+      "bytes": 360,
+      "sha256": "5c90f5f6f0d16b0c716626e892e5e7800d50199b16ba0bef477cd4583bdddf5a"
+    },
+    {
+      "path": "test/paired.csv",
+      "bytes": 18787,
+      "sha256": "459f36d20e910cec12a79b360a543e2f922a743f12f1d934a5feee966793a839"
+    },
+    {
+      "path": "test/per_match.csv",
+      "bytes": 40138,
+      "sha256": "1402f94b26f5d8c80efeffa40cb924abb649f8004d62d87eb6b1923bab24be0f"
+    },
+    {
+      "path": "test/player_calibration.csv",
+      "bytes": 91579,
+      "sha256": "eae4c2b93652aad8b29118dfc274345240b2c0b3bfa32960c0a184954969dcaf"
+    },
+    {
+      "path": "test/rally_losses.parquet",
+      "bytes": 930593,
+      "sha256": "29e41b54412911c69af56662837b410032f502624590d19caf1976a29a4b8b0b"
+    },
+    {
+      "path": "test/simulation_audit.csv",
+      "bytes": 7297,
+      "sha256": "e4ffa1c5de110a3545e50be1b36dfee574736d1abe021e7320364d4d163f86ad"
+    },
+    {
+      "path": "test/truth.parquet",
+      "bytes": 37101,
+      "sha256": "5b4872984a1a693ddc439bef409edc084c74fc17a3aedb6a7cc33ff273d8ea24"
+    },
+    {
+      "path": "test/winner_accuracy.csv",
+      "bytes": 1879,
+      "sha256": "13932c8cd85b1ecdc74c8d992fe9f8d36e390b4a5d820df3f39ee8a14342d967"
+    },
+    {
+      "path": "test_predictions.json",
+      "bytes": 1847,
+      "sha256": "2943964686589a0e7e2bb1ba768182e7e14ed6dbee8936dcc57f2a71b9bbe448"
+    },
+    {
+      "path": "test_predictions.parquet",
+      "bytes": 6866065,
+      "sha256": "1b79a2a829a978fe9997e61542bcc3a2e5ff327a5c710b811816b3af9b01ade4"
+    },
+    {
+      "path": "test_trace.parquet",
+      "bytes": 19858,
+      "sha256": "f4614739aeba3664a9e90b97a9b6d9b56b4339e44a8992447bb99e39211a307f"
+    },
+    {
+      "path": "validation/enrollment.csv",
+      "bytes": 79,
+      "sha256": "f40a89b6bcfe85b32d3018d286b6154030491ac1777775c6f8bfe5d0a40d9795"
+    },
+    {
+      "path": "validation/length_distributions.csv",
+      "bytes": 6951,
+      "sha256": "1d25b1dd283096237d7cba3053d03282a1edeaf29fea74dbd59666d2a8baea29"
+    },
+    {
+      "path": "validation/metrics.csv",
+      "bytes": 8661,
+      "sha256": "2b84e09337d8d33d67ab169ffb1171993055c44e0a1463938edadaeb580566ff"
+    },
+    {
+      "path": "validation/metrics_p25_affordable.csv",
+      "bytes": 8681,
+      "sha256": "6843ed2875672978f0157dc01f18dc44feba59bbb3fc4e44b77f8938d56f6d06"
+    },
+    {
+      "path": "validation/opening_budgets.csv",
+      "bytes": 361,
+      "sha256": "5f69729778a25fea8e22e5a13bb19c09ac62bf6974200032b0ecc289ab77882d"
+    },
+    {
+      "path": "validation/paired.csv",
+      "bytes": 18755,
+      "sha256": "8388a0e50be878488c74a99077e2a38c183a9910add32e436f3d9ce63e66611a"
+    },
+    {
+      "path": "validation/per_match.csv",
+      "bytes": 37598,
+      "sha256": "5b15ad3627d0e3923037997885b4a300f3286d341fbdb5e09040a29c2fb9f715"
+    },
+    {
+      "path": "validation/player_calibration.csv",
+      "bytes": 93704,
+      "sha256": "02d20ebc5db82a39ebc8c8504a57ec04949bf05800757a5b945971f3c9217b06"
+    },
+    {
+      "path": "validation/rally_losses.parquet",
+      "bytes": 888334,
+      "sha256": "54d9d2263eb75d1666d70a931444e31fd73b895598c68e4066e531835fec6e0a"
+    },
+    {
+      "path": "validation/selection.json",
+      "bytes": 640,
+      "sha256": "40146bd54dfcdee5e0def3e3b898a033dc55fa456333919472884914360b01aa"
+    },
+    {
+      "path": "validation/simulation_audit.csv",
+      "bytes": 7275,
+      "sha256": "e29f5abaadebe2607430003f4b07751e61b9d5bd43241c4ca00854d5b6fbc92e"
+    },
+    {
+      "path": "validation/truth.parquet",
+      "bytes": 35505,
+      "sha256": "3840da93731b00294a7b352c493521ae1ccc13e9ea0f12ef83b7cd2b1760c187"
+    },
+    {
+      "path": "validation/winner_accuracy.csv",
+      "bytes": 1902,
+      "sha256": "660824defe11e5293ede33809af3ee8b96ffab8859326e3a8ed88bfcace4025f"
+    },
+    {
+      "path": "validation_predictions.json",
+      "bytes": 1865,
+      "sha256": "75ccd354772c4b7fa78c1eb2863f341c02173c5a030799c2708840d7c24c8e52"
+    },
+    {
+      "path": "validation_predictions.parquet",
+      "bytes": 6494010,
+      "sha256": "393d9d2a16ac44a1e1a45f73ef8b2cd853af667cb881fe930ae917f5f3bd027a"
+    },
+    {
+      "path": "validation_trace.parquet",
+      "bytes": 24419,
+      "sha256": "56e1ef590afdbe906674c33bd8fa094e56e60a50230bea78ccf011035d3602a4"
+    }
+  ],
+  "split": "Official match-level Shuttle split. Train fit, validation selection lock, reused historical test.",
+  "metrics": "Real rally winner Brier, discrete length CRPS and observed first-step shot, zone and movement errors.",
+  "limitations": [
+    "Previously used validation and test matches. Repeated players are permitted across splits.",
+    "Serve-time early contacts use empirical training openings. Feedback diverges in later strokes.",
+    "Model-defined physical workloads; the data do not measure individual metabolic reserves.",
+    "The archived hard-budget behavior uses rather different learned action and transition probabilities. The same-kernel hard and no-state comparisons isolate the contributions of those choices."
+  ]
+}
