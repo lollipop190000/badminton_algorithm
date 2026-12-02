@@ -75,7 +75,8 @@ def load_coarse_grid(out,source_hashes,kernel_hashes,fingerprint,domain,profile=
     return grid
 
 
-def prepare_grids(system,kernel,contract,dist,out,args,source_hashes,kernel_hashes,mirrored_roles=False):
+def prepare_grids(system,kernel,contract,dist,out,args,source_hashes,kernel_hashes,mirrored_roles=False,
+                  *,recreate_fixed_grid=None,opponent_metadata=None):
     domain=float(contract['budget_scale']);symmetric=player_symmetric(system,kernel)
     if not symmetric and not mirrored_roles:
         raise ValueError('Expected audited player-exchange symmetry; separate B solve must be added before comparison')
@@ -85,8 +86,8 @@ def prepare_grids(system,kernel,contract,dist,out,args,source_hashes,kernel_hash
         d=verify_grid_cache(directory,source_hashes);grid=load_grid(directory/'integrated_A')
         if d['cost_fingerprint']!=contract['cost_fingerprint']:raise ValueError('Grid cost version mismatch')
         return grid,SwappedGrid(grid),d
-    if args.recreate_fixed_grid is not None:
-        reference = json.loads(args.recreate_fixed_grid.read_text(encoding='utf-8'))
+    if recreate_fixed_grid is not None:
+        reference = json.loads(recreate_fixed_grid.read_text(encoding='utf-8'))
         if (reference['grid_intervals'] != 400 or reference['coarse_intervals'] != 200
                 or reference['passed'] or reference['bellman_residual'] > 1e-10
                 or reference['cost_fingerprint'] != contract['cost_fingerprint']):
@@ -102,14 +103,14 @@ def prepare_grids(system,kernel,contract,dist,out,args,source_hashes,kernel_hash
             raise ValueError('Recreated M3 grid does not equal the archived grid')
         print('Recreated M3 grid is byte-identical to the previous 400-interval result', flush=True)
         d = dict(reference, execution_source_sha256=source_hashes, grid_file_sha256=hashes,
-                 grid_recreated_from_reference_sha256=digest(args.recreate_fixed_grid),
+                  grid_recreated_from_reference_sha256=digest(recreate_fixed_grid),
                  fixed_resolution=True)
         write_json(status,d)
         return grid,SwappedGrid(grid),d
     solve=solve_value_grid if args.mean_only_grid else solve_strategy
     if args.coarse_comparison_id:
         coarse=load_coarse_grid(out.parent/args.coarse_comparison_id,source_hashes,kernel_hashes,
-                               contract['cost_fingerprint'],domain,args.opponent_metadata)
+                               contract['cost_fingerprint'],domain,opponent_metadata)
         n=coarse.values.shape[0]-1
         if n>=args.max_grid_intervals:raise ValueError('Refinement limit must exceed coarse grid')
     else:
@@ -260,7 +261,10 @@ def main():
     else:
         system_a=system_b=system;kernel_a=kernel_b=nominal
     dist=initial_distribution();dist.to_csv(out/'initial_distribution.csv',index=False)
-    grid_a,grid_b,grid_status=prepare_grids(system_a,kernel_a,contract,dist,out,args,source_hashes,settings['kernel_input_sha256'],mirrored_roles=specialized)
+    grid_a,grid_b,grid_status=prepare_grids(
+        system_a,kernel_a,contract,dist,out,args,source_hashes,settings['kernel_input_sha256'],
+        mirrored_roles=specialized,recreate_fixed_grid=args.recreate_fixed_grid,
+        opponent_metadata=args.opponent_metadata)
     if args.recreate_fixed_grid is None:
         require_numerical_grid(grid_status)
     elif grid_status.get('grid_recreated_from_reference_sha256') != digest(args.recreate_fixed_grid):
