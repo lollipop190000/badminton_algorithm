@@ -1,0 +1,9 @@
+parameter,value,unit,classification,physiologically_identified
+E0,11265.965774735514,J/kg proxy,validation_selected_proxy,False
+S0,8.0,equivalent m,validation_selected_proxy,False
+tau,1.0,s,validation_selected_proxy,False
+floor,0.25,dimensionless,structural_assumption,False
+variant,long_short,dimensionless,structural_assumption,False
+kL,19.985,J/kg/m,frozen prior benchmark,False
+M3_denominator,2.117928286058064,1,frozen normalization,False
+log_B_uncertainty_sigma,0.3118053068174625,log m,train masked-endpoint residual,False
