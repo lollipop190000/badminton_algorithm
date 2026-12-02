@@ -1,6 +1,7 @@
 """Checks for the movement-ending comparison and its frozen probabilities."""
 
 import unittest
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -97,6 +98,19 @@ class MovementEvaluationTest(unittest.TestCase):
         self.assertGreater(probability[0, 1], probability[0, 0])
         self.assertGreater(probability[1, 0], probability[1, 1])
         np.testing.assert_allclose(probability[2], probability[3])
+
+    def test_prediction_rows_keep_input_provenance_out_of_parquet_metadata(self):
+        contacts = pd.DataFrame({
+            "match_id": ["m"], "set_id": [1], "rally_id": [1], "stroke_no": [4],
+            "event": ["C2"],
+        })
+        contacts.attrs["inputs"] = [Path("source.csv")]
+        _, _, _, predictions = evaluate.summarize("validation", contacts, {
+            "B": np.array([[0.1, 0.2, 0.7]]),
+        })
+        self.assertEqual(predictions["B_C"].tolist(), [0.7])
+        self.assertEqual(predictions.attrs, {})
+        self.assertEqual(contacts.attrs["inputs"], [Path("source.csv")])
 
 
 if __name__ == "__main__":

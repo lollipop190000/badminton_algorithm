@@ -1,6 +1,7 @@
 """Develop and confirm actor-relative rally-ending movement models."""
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import hashlib
 from importlib.metadata import version
@@ -66,9 +67,7 @@ def train_classifier(features, outcomes):
     scaler = StandardScaler()
     scaled = scaler.fit_transform(matrix)
     model = LogisticRegression(C=INVERSE_PENALTY, solver="lbfgs", max_iter=1500, tol=1e-9)
-    with warnings.catch_warnings(), threadpool_limits(limits=1):
-        warnings.simplefilter("error", ConvergenceWarning)
-        model.fit(scaled, outcomes)
+    model.fit(scaled, outcomes)
     state = {
         "columns": columns,
         "category_levels": categories,
@@ -224,6 +223,7 @@ def summarize(name, rows, probabilities):
     outcomes = rows["event"].to_numpy()
     metrics, classes, losses = [], [], {}
     scored = rows[KEYS + ["event"]].reset_index(drop=True)
+    scored.attrs.clear()
     for model, probability in probabilities.items():
         nll, brier = stroke_losses(outcomes, probability)
         losses[model] = {"nll": nll, "brier": brier}
@@ -308,10 +308,11 @@ def save_csv(path, rows):
         pd.DataFrame(rows).to_csv(stream, index=False, lineterminator="\n")
 
 
-def produce_run_manifest(out, frozen, inputs, bfmd=None, confirmation=None, gate=None):
+def produce_run_manifest(out, frozen, inputs, bfmd=None, confirmation=None, gate=None, staging=None):
     script = shlex.quote(text_path(Path(__file__)))
     output_arg = shlex.quote(text_path(out))
     command = f"python {script} develop --output {output_arg}"
+    artifacts = out if staging is None else staging
     limitations = [
         "All movement measurements are contact-to-contact participant-position proxies.",
         "The official validation split is used for candidate selection.",
@@ -334,7 +335,7 @@ def produce_run_manifest(out, frozen, inputs, bfmd=None, confirmation=None, gate
     else:
         limitations.append("The development gate did not pass; confirmation outcomes were not scored.")
     outputs = [
-        file_record(path, out) for path in sorted(out.iterdir())
+        file_record(path, artifacts) for path in sorted(artifacts.iterdir())
         if path.is_file() and not path.name.startswith(".")
     ]
     if confirmation is not None:
@@ -403,7 +404,11 @@ def develop(out):
             )
         return fit_model(training, outcomes)
 
-    all_models = {name: fit_registered(name, train_blocks) for name in model_names}
+    with warnings.catch_warnings(), threadpool_limits(limits=1):
+        warnings.simplefilter("error", ConvergenceWarning)
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            fits = pool.map(lambda name: fit_registered(name, train_blocks), model_names)
+            all_models = dict(zip(model_names, fits, strict=True))
     probabilities = {
         name: predict(
             model, blocked_features(val_blocks, name, val_rows, validation_x.index)
@@ -433,7 +438,9 @@ def develop(out):
     if ablation is not None and ablation not in all_models:
         ablation_train = features.transform(train_x, models=[ablation])
         ablation_val = features.transform(validation_x, models=[ablation])
-        frozen_models[ablation] = fit_registered(ablation, ablation_train)
+        with warnings.catch_warnings(), threadpool_limits(limits=1):
+            warnings.simplefilter("error", ConvergenceWarning)
+            frozen_models[ablation] = fit_registered(ablation, ablation_train)
         ablated_metrics, ablated_classes, ablated_losses, ablated_predictions = summarize(
             "validation", val_rows, {ablation: predict(
                 frozen_models[ablation],
@@ -478,7 +485,7 @@ def develop(out):
         predictions.to_parquet(staged / "development_predictions.parquet", index=False)
         write_json(staged / "selection_frozen.json", frozen)
         if not frozen["development_gate"]["met"]:
-            write_json(staged / "RUN.json", produce_run_manifest(staged, frozen, inputs))
+            write_json(staged / "RUN.json", produce_run_manifest(out, frozen, inputs, staging=staged))
         staged.rename(out)
     print(json.dumps({
         "selected": selected, "development_gate_met": clears_gate(gate),
