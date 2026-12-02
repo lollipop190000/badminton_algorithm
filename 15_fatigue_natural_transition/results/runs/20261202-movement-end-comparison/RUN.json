@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-movement-end-comparison",
+  "status": "completed",
+  "code_commit": "43fbc0ba2100d1e7606a20fed76a48dc9d276b0e",
+  "command": "python 15_fatigue_natural_transition/code/experiments/movement_end/evaluate.py develop --output 15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison && python 15_fatigue_natural_transition/code/experiments/movement_end/evaluate.py confirm --output 15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison --bfmd 15_fatigue_natural_transition/results/movement_end_inputs/bfmd_contacts.parquet --freeze-sha256 93d70bb2ce3a5bad2ca26cc334f38458e4a5ded9b92f368a2136cca7a6980e10",
+  "reproduction": "Use a fresh output directory and supply the SHA256 printed by its develop stage.",
+  "seed": 20261202,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/bfmd_contacts.parquet",
+      "bytes": 303054,
+      "sha256": "8905bae8f93ae003a72387d6bc9ffd8dabac1c63bcdb5dc56d52e731dfebb920"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/source_hashes.csv",
+      "bytes": 7898,
+      "sha256": "e8af380c44e96db9d02758177b0f53540adb64afe6cc5003fa450fe11ada5402"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/rally_audit.csv",
+      "bytes": 98642,
+      "sha256": "2f6129ef77a97c3642ace65ff30dabda4196e06ef4961bf6c4a7410dc16fd206"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/movement_end/PROTOCOL.md",
+    "bytes": 9444,
+    "sha256": "1839e62794df255a6bde6ce998d28ec0943056718af78f964d737cf9560d23d2"
+  },
+  "split": "Official Shuttle train and validation grouped by match; untouched in this development round: reused Shuttle test and independent-source BFMD.",
+  "metrics": "development_metrics.csv; development_paired_intervals.csv; development_paired_matches.csv; development_predictions.parquet; confirmation/metrics.csv; confirmation/paired_intervals.csv; confirmation/gate.json",
+  "outputs": [
+    {
+      "path": "development_coverage.csv",
+      "bytes": 418,
+      "sha256": "f338f30dbc96e078b0e1eb1b482ca35f34c4826641024f6c7bdcf59f8081407a"
+    },
+    {
+      "path": "development_metrics.csv",
+      "bytes": 1093,
+      "sha256": "f940adc40f697d380d36fa526f91dd8f7e4fb8370cc1e0a9dee20f646f1c518d"
+    },
+    {
+      "path": "development_paired_intervals.csv",
+      "bytes": 3216,
+      "sha256": "50ba394f5115556bd07bfd11d1e99a1d2d872a59a3a34596e27644709017aef0"
+    },
+    {
+      "path": "development_paired_matches.csv",
+      "bytes": 31787,
+      "sha256": "091ff9a4e9fc7dd0260f706da5ac69c78e1bac6c4b0af8c23725a6cdc2662813"
+    },
+    {
+      "path": "development_per_class.csv",
+      "bytes": 4655,
+      "sha256": "a33026d0a46d091b936a7b6707ea66749885fc083d9708074cbed5c9a5d83e7b"
+    },
+    {
+      "path": "development_predictions.parquet",
+      "bytes": 2974887,
+      "sha256": "688acadc96b5152fa26ae3f3e455255e375e0af0c52fa1ace39df148e69d1f5c"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 68683,
+      "sha256": "93d70bb2ce3a5bad2ca26cc334f38458e4a5ded9b92f368a2136cca7a6980e10"
+    },
+    {
+      "path": "confirmation/coverage.csv",
+      "bytes": 485,
+      "sha256": "248c09b3240d841ec5f302f130371324d549f3e8da0f9f655bee3a777a05421c"
+    },
+    {
+      "path": "confirmation/gate.json",
+      "bytes": 1625,
+      "sha256": "933b5108a28abd85556be3ee2c712af3b2f940c1c870c3a0237734ff778d39c3"
+    },
+    {
+      "path": "confirmation/metrics.csv",
+      "bytes": 766,
+      "sha256": "db326b96ed786887460070b577b06c1670f8e6a58ad60a31495f7639593bdf26"
+    },
+    {
+      "path": "confirmation/paired_intervals.csv",
+      "bytes": 2254,
+      "sha256": "2c7ab0f896583ae93ea9fb674998ecd2b2bf37224a76fd5cdc124c385bb890ba"
+    },
+    {
+      "path": "confirmation/paired_matches.csv",
+      "bytes": 26198,
+      "sha256": "996b382365345fbbbb24792b8fbf24cebb3512d4149f9a32db4e6cacdc210cf3"
+    },
+    {
+      "path": "confirmation/per_class.csv",
+      "bytes": 3449,
+      "sha256": "867f45640595ddad071ca5de731d8b5cbb8176af38f85a78c2eb21dbf418775b"
+    },
+    {
+      "path": "confirmation/predictions.parquet",
+      "bytes": 1773410,
+      "sha256": "075654c8cc08882e3c3235ff0a3351233729cbd67b4f4725d840781a6d315af1"
+    }
+  ],
+  "limitations": [
+    "All movement measurements are contact-to-contact participant-position proxies.",
+    "The official validation split is used for candidate selection.",
+    "The former Shuttle test and BFMD were previously used in research; neither is a new blind test.",
+    "Predictive associations do not identify physiological fatigue or movement causation."
+  ]
+}
