@@ -13,7 +13,7 @@ class RallyEndExperimentTests(unittest.TestCase):
         for folder in ("movement_end", "portable_end", "contact_zone", "contact_offset",
                        "stroke_mechanics", "budget_replay", "fatigue_reserve", "fatigue_context",
                        "observed_reserve", "laboratory_reserve", "capacity_challenge",
-                       "long_rally_recovery", "tournament_reserve", "pose_recovery"):
+                       "long_rally_recovery", "tournament_reserve", "pose_recovery", "integrated_rally"):
             with self.subTest(experiment=folder):
                 result = subprocess.run(
                     [sys.executable, "-m", "unittest", "discover", "-v"],
