@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-capacity-v2",
+  "status": "completed",
+  "code_commit": "1dfb695de96073b8d6cf27118fea7aadb8de5a50",
+  "command": "python run.py recoverable-capacity --run-id NEW_RUN --stage audit/fit/policy/full-history/diagnostics/upstream/external/figures/report/verify (separate invocations; see REPORT)",
+  "seed": 20261202,
+  "environment": {
+    "python": "3.12.16",
+    "device": "CPU",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "matplotlib": "3.10.8",
+      "numba": "0.68.1"
+    },
+    "scope": "current finalization environment; original fit process environment unavailable"
+  },
+  "inputs": [
+    {
+      "path_or_source": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path_or_source": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    }
+  ],
+  "config": {
+    "path": "code/configs/protocol.json",
+    "sha256": "b5c044f534c7c5d28166d457a2a63b3363185b197a194c447653733d57e02781"
+  },
+  "split": "fixed historical match train/validation/test; extra group-stage matches only after freeze",
+  "metrics": {
+    "log_loss": "W/L/C common-row negative likelihood; lower better",
+    "policy": "conditional scenario win probability, not causal match effect",
+    "timing": "unknown for ShuttleSet physical minimum, BFMD conditional proxy only"
+  },
+  "outputs": [
+    {
+      "path": "predictive_metrics.csv",
+      "sha256": "bb4dbb67f8dc19aa0ee3a8589ac17f1a8409c016bf2ada8109597b28d71b4b65"
+    },
+    {
+      "path": "capacity_development_grid.csv",
+      "sha256": "c3af7de78eeb5680ce5a699c52e2e269a854c6d4084ad98e0f55a8d2359dcf83"
+    },
+    {
+      "path": "stage_status.csv",
+      "sha256": "f86689d478830f44c9f457935edbb0f24f93cb52478b85a2dad2fdbab10a213e"
+    }
+  ],
+  "limitations": "No verified fatigue cause labels; E0/S0/tau physiology unidentified; raw capacity addition may double count baseline; see DATA_LIMITATIONS.md",
+  "recovery_record": "../20261202-recovery-verification/recovery_status.json"
+}

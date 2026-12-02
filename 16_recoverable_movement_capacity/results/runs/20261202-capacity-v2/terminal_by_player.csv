@@ -1,0 +1,414 @@
+split,reason,class,player_A,player_B,n
+test,<MISSING>,X,Kento MOMOTA,Viktor AXELSEN,1
+test,出界,L,Akane YAMAGUCHI,Carolina MARIN,19
+test,出界,L,Anders ANTONSEN,Sameer VERMA,12
+test,出界,L,Anders ANTONSEN,Viktor AXELSEN,36
+test,出界,L,Anthony Sinisuka GINTING,Viktor AXELSEN,29
+test,出界,L,CHOU Tien Chen,Jonatan CHRISTIE,16
+test,出界,L,CHOU Tien Chen,Kento MOMOTA,16
+test,出界,L,KIDAMBI Srikanth,NG Ka Long Angus,17
+test,出界,L,Kento MOMOTA,Viktor AXELSEN,32
+test,出界,L,Kodai NARAOKA,SHI Yuqi,32
+test,出界,L,LEE Zii Jia,LOH Kean Yew,20
+test,出界,L,NG Ka Long Angus,SHI Yuqi,19
+test,出界,L,NG Ka Long Angus,Viktor AXELSEN,15
+test,出界,L,Rasmus GEMKE,Viktor AXELSEN,25
+test,出界,X,Anders ANTONSEN,Viktor AXELSEN,1
+test,出界,X,KIDAMBI Srikanth,NG Ka Long Angus,1
+test,出界,X,Kodai NARAOKA,SHI Yuqi,1
+test,對手落地判斷失誤,M,CHOU Tien Chen,Jonatan CHRISTIE,3
+test,對手落地致勝,U,Akane YAMAGUCHI,Carolina MARIN,23
+test,對手落地致勝,U,Anders ANTONSEN,Sameer VERMA,18
+test,對手落地致勝,U,Anders ANTONSEN,Viktor AXELSEN,27
+test,對手落地致勝,U,Anthony Sinisuka GINTING,Viktor AXELSEN,15
+test,對手落地致勝,U,CHOU Tien Chen,Jonatan CHRISTIE,38
+test,對手落地致勝,U,CHOU Tien Chen,Kento MOMOTA,24
+test,對手落地致勝,U,KIDAMBI Srikanth,NG Ka Long Angus,29
+test,對手落地致勝,U,Kento MOMOTA,Viktor AXELSEN,28
+test,對手落地致勝,U,Kodai NARAOKA,SHI Yuqi,35
+test,對手落地致勝,U,LEE Zii Jia,LOH Kean Yew,14
+test,對手落地致勝,U,NG Ka Long Angus,SHI Yuqi,31
+test,對手落地致勝,U,NG Ka Long Angus,Viktor AXELSEN,20
+test,對手落地致勝,U,Rasmus GEMKE,Viktor AXELSEN,25
+test,掛網,L,Akane YAMAGUCHI,Carolina MARIN,20
+test,掛網,L,Anders ANTONSEN,Sameer VERMA,16
+test,掛網,L,Anders ANTONSEN,Viktor AXELSEN,16
+test,掛網,L,Anthony Sinisuka GINTING,Viktor AXELSEN,17
+test,掛網,L,CHOU Tien Chen,Jonatan CHRISTIE,23
+test,掛網,L,CHOU Tien Chen,Kento MOMOTA,19
+test,掛網,L,KIDAMBI Srikanth,NG Ka Long Angus,16
+test,掛網,L,Kento MOMOTA,Viktor AXELSEN,19
+test,掛網,L,Kodai NARAOKA,SHI Yuqi,30
+test,掛網,L,LEE Zii Jia,LOH Kean Yew,18
+test,掛網,L,NG Ka Long Angus,SHI Yuqi,23
+test,掛網,L,NG Ka Long Angus,Viktor AXELSEN,15
+test,掛網,L,Rasmus GEMKE,Viktor AXELSEN,13
+test,未過網,L,Akane YAMAGUCHI,Carolina MARIN,3
+test,未過網,L,Anders ANTONSEN,Sameer VERMA,4
+test,未過網,L,Anders ANTONSEN,Viktor AXELSEN,4
+test,未過網,L,Anthony Sinisuka GINTING,Viktor AXELSEN,6
+test,未過網,L,CHOU Tien Chen,Jonatan CHRISTIE,7
+test,未過網,L,CHOU Tien Chen,Kento MOMOTA,6
+test,未過網,L,KIDAMBI Srikanth,NG Ka Long Angus,9
+test,未過網,L,Kento MOMOTA,Viktor AXELSEN,11
+test,未過網,L,Kodai NARAOKA,SHI Yuqi,7
+test,未過網,L,LEE Zii Jia,LOH Kean Yew,10
+test,未過網,L,NG Ka Long Angus,SHI Yuqi,6
+test,未過網,L,NG Ka Long Angus,Viktor AXELSEN,3
+test,未過網,L,Rasmus GEMKE,Viktor AXELSEN,3
+test,落點判斷失誤,M,Akane YAMAGUCHI,Carolina MARIN,5
+test,落點判斷失誤,M,Anthony Sinisuka GINTING,Viktor AXELSEN,5
+test,落點判斷失誤,M,CHOU Tien Chen,Kento MOMOTA,2
+test,落點判斷失誤,M,Kodai NARAOKA,SHI Yuqi,3
+test,落點判斷失誤,M,LEE Zii Jia,LOH Kean Yew,3
+test,落點判斷失誤,M,Rasmus GEMKE,Viktor AXELSEN,3
+train,<MISSING>,X,Aakarshi KASHYAP,Busanan ONGBAMRUNGPHAN,1
+train,<MISSING>,X,An Se Young,CHEN Yufei,1
+train,<MISSING>,X,Anders ANTONSEN,Jonatan CHRISTIE,1
+train,<MISSING>,X,Anthony Sinisuka GINTING,Viktor AXELSEN,2
+train,<MISSING>,X,CHOU Tien Chen,Kento MOMOTA,1
+train,<MISSING>,X,Jonatan CHRISTIE,NG Ka Long Angus,1
+train,<MISSING>,X,SHI Yuqi,Viktor AXELSEN,1
+train,出界,L,Aakarshi KASHYAP,Busanan ONGBAMRUNGPHAN,21
+train,出界,L,Akane YAMAGUCHI,An Se Young,29
+train,出界,L,Akane YAMAGUCHI,CHEN Yufei,46
+train,出界,L,An Se Young,CHEN Yufei,18
+train,出界,L,An Se Young,Carolina MARIN,15
+train,出界,L,An Se Young,Gregoria Mariska TUNJUNG,22
+train,出界,L,An Se Young,PUSARLA V. Sindhu,19
+train,出界,L,An Se Young,Ratchanok INTANON,13
+train,出界,L,Anders ANTONSEN,Anthony Sinisuka GINTING,26
+train,出界,L,Anders ANTONSEN,CHOU Tien Chen,15
+train,出界,L,Anders ANTONSEN,Hans-Kristian Solberg VITTINGHUS,5
+train,出界,L,Anders ANTONSEN,Jonatan CHRISTIE,34
+train,出界,L,Anders ANTONSEN,Kenta NISHIMOTO,34
+train,出界,L,Anthony Sinisuka GINTING,LEE Zii Jia,21
+train,出界,L,Anthony Sinisuka GINTING,Rasmus GEMKE,14
+train,出界,L,Anthony Sinisuka GINTING,Viktor AXELSEN,33
+train,出界,L,Busanan ONGBAMRUNGPHAN,Mia BLICHFELDT,9
+train,出界,L,Busanan ONGBAMRUNGPHAN,Supanida KATETHONG,36
+train,出界,L,CHEN Long,CHOU Tien Chen,17
+train,出界,L,CHEN Long,Viktor AXELSEN,29
+train,出界,L,CHEN Yufei,HE Bingjiao,95
+train,出界,L,CHEN Yufei,PUSARLA V. Sindhu,25
+train,出界,L,CHEN Yufei,Ratchanok INTANON,24
+train,出界,L,CHOU Tien Chen,Kento MOMOTA,84
+train,出界,L,Carolina MARIN,HE Bingjiao,30
+train,出界,L,Carolina MARIN,Pornpawee CHOCHUWONG,13
+train,出界,L,Chico Aura DWI WARDOYO,LU Guang Zu,15
+train,出界,L,Chico Aura DWI WARDOYO,NG Ka Long Angus,21
+train,出界,L,Evgeniya KOSETSKAYA,Michelle LI,21
+train,出界,L,HE Bingjiao,WANG Zhi Yi,19
+train,出界,L,Hans-Kristian Solberg VITTINGHUS,LEE Cheuk Yiu,13
+train,出界,L,Hans-Kristian Solberg VITTINGHUS,Viktor AXELSEN,10
+train,出界,L,Jonatan CHRISTIE,KIDAMBI Srikanth,23
+train,出界,L,Jonatan CHRISTIE,NG Ka Long Angus,33
+train,出界,L,Jonatan CHRISTIE,Viktor AXELSEN,8
+train,出界,L,Kento MOMOTA,Kunlavut VITIDSARN,9
+train,出界,L,Kodai NARAOKA,LI Shi Feng,24
+train,出界,L,Kodai NARAOKA,Viktor AXELSEN,18
+train,出界,L,Kunlavut VITIDSARN,Viktor AXELSEN,20
+train,出界,L,Kunlavut VITIDSARN,ZHAO Jun Peng,29
+train,出界,L,LEE Cheuk Yiu,NG Ka Long Angus,10
+train,出界,L,LEE Cheuk Yiu,Rasmus GEMKE,20
+train,出界,L,LEE Zii Jia,LI Shi Feng,18
+train,出界,L,LEE Zii Jia,LIEW Daren,34
+train,出界,L,LEE Zii Jia,SHI Yuqi,36
+train,出界,L,LEE Zii Jia,Viktor AXELSEN,42
+train,出界,L,LIEW Daren,Viktor AXELSEN,14
+train,出界,L,Lakshya SEN,LOH Kean Yew,28
+train,出界,L,NG Ka Long Angus,Viktor AXELSEN,13
+train,出界,L,PRANNOY H. S.,ZHAO Jun Peng,19
+train,出界,L,PUSARLA V. Sindhu,Supanida KATETHONG,24
+train,出界,L,Pornpawee CHOCHUWONG,PUSARLA V. Sindhu,8
+train,出界,L,Ratchanok INTANON,WANG Zhi Yi,8
+train,出界,L,SHI Yuqi,Viktor AXELSEN,7
+train,出界,L,Viktor AXELSEN,ZHAO Jun Peng,16
+train,出界,X,Anthony Sinisuka GINTING,Viktor AXELSEN,1
+train,出界,X,HE Bingjiao,WANG Zhi Yi,1
+train,出界,X,Hans-Kristian Solberg VITTINGHUS,Viktor AXELSEN,1
+train,出界,X,LEE Zii Jia,LI Shi Feng,1
+train,出界,X,LIEW Daren,Viktor AXELSEN,1
+train,出界,X,Viktor AXELSEN,ZHAO Jun Peng,1
+train,對手落地判斷失誤,M,CHOU Tien Chen,Kento MOMOTA,3
+train,對手落地致勝,U,Aakarshi KASHYAP,Busanan ONGBAMRUNGPHAN,25
+train,對手落地致勝,U,Akane YAMAGUCHI,An Se Young,42
+train,對手落地致勝,U,Akane YAMAGUCHI,CHEN Yufei,31
+train,對手落地致勝,U,An Se Young,CHEN Yufei,18
+train,對手落地致勝,U,An Se Young,Carolina MARIN,14
+train,對手落地致勝,U,An Se Young,Gregoria Mariska TUNJUNG,24
+train,對手落地致勝,U,An Se Young,PUSARLA V. Sindhu,21
+train,對手落地致勝,U,An Se Young,Ratchanok INTANON,9
+train,對手落地致勝,U,Anders ANTONSEN,Anthony Sinisuka GINTING,32
+train,對手落地致勝,U,Anders ANTONSEN,CHOU Tien Chen,13
+train,對手落地致勝,U,Anders ANTONSEN,Hans-Kristian Solberg VITTINGHUS,11
+train,對手落地致勝,U,Anders ANTONSEN,Jonatan CHRISTIE,26
+train,對手落地致勝,U,Anders ANTONSEN,Kenta NISHIMOTO,21
+train,對手落地致勝,U,Anthony Sinisuka GINTING,LEE Zii Jia,18
+train,對手落地致勝,U,Anthony Sinisuka GINTING,Rasmus GEMKE,12
+train,對手落地致勝,U,Anthony Sinisuka GINTING,Viktor AXELSEN,27
+train,對手落地致勝,U,Busanan ONGBAMRUNGPHAN,Mia BLICHFELDT,6
+train,對手落地致勝,U,Busanan ONGBAMRUNGPHAN,Supanida KATETHONG,37
+train,對手落地致勝,U,CHEN Long,CHOU Tien Chen,25
+train,對手落地致勝,U,CHEN Long,Viktor AXELSEN,28
+train,對手落地致勝,U,CHEN Yufei,HE Bingjiao,74
+train,對手落地致勝,U,CHEN Yufei,PUSARLA V. Sindhu,22
+train,對手落地致勝,U,CHEN Yufei,Ratchanok INTANON,32
+train,對手落地致勝,U,CHOU Tien Chen,Kento MOMOTA,96
+train,對手落地致勝,U,Carolina MARIN,HE Bingjiao,30
+train,對手落地致勝,U,Carolina MARIN,Pornpawee CHOCHUWONG,14
+train,對手落地致勝,U,Chico Aura DWI WARDOYO,LU Guang Zu,34
+train,對手落地致勝,U,Chico Aura DWI WARDOYO,NG Ka Long Angus,23
+train,對手落地致勝,U,Evgeniya KOSETSKAYA,Michelle LI,18
+train,對手落地致勝,U,HE Bingjiao,WANG Zhi Yi,15
+train,對手落地致勝,U,Hans-Kristian Solberg VITTINGHUS,LEE Cheuk Yiu,28
+train,對手落地致勝,U,Hans-Kristian Solberg VITTINGHUS,Viktor AXELSEN,9
+train,對手落地致勝,U,Jonatan CHRISTIE,KIDAMBI Srikanth,16
+train,對手落地致勝,U,Jonatan CHRISTIE,NG Ka Long Angus,29
+train,對手落地致勝,U,Jonatan CHRISTIE,Viktor AXELSEN,10
+train,對手落地致勝,U,Kento MOMOTA,Kunlavut VITIDSARN,13
+train,對手落地致勝,U,Kodai NARAOKA,LI Shi Feng,24
+train,對手落地致勝,U,Kodai NARAOKA,Viktor AXELSEN,22
+train,對手落地致勝,U,Kunlavut VITIDSARN,Viktor AXELSEN,17
+train,對手落地致勝,U,Kunlavut VITIDSARN,ZHAO Jun Peng,12
+train,對手落地致勝,U,LEE Cheuk Yiu,NG Ka Long Angus,6
+train,對手落地致勝,U,LEE Cheuk Yiu,Rasmus GEMKE,29
+train,對手落地致勝,U,LEE Zii Jia,LI Shi Feng,12
+train,對手落地致勝,U,LEE Zii Jia,LIEW Daren,41
+train,對手落地致勝,U,LEE Zii Jia,SHI Yuqi,26
+train,對手落地致勝,U,LEE Zii Jia,Viktor AXELSEN,28
+train,對手落地致勝,U,LIEW Daren,Viktor AXELSEN,10
+train,對手落地致勝,U,Lakshya SEN,LOH Kean Yew,21
+train,對手落地致勝,U,NG Ka Long Angus,Viktor AXELSEN,8
+train,對手落地致勝,U,PRANNOY H. S.,ZHAO Jun Peng,22
+train,對手落地致勝,U,PUSARLA V. Sindhu,Supanida KATETHONG,30
+train,對手落地致勝,U,Pornpawee CHOCHUWONG,PUSARLA V. Sindhu,18
+train,對手落地致勝,U,Ratchanok INTANON,WANG Zhi Yi,9
+train,對手落地致勝,U,SHI Yuqi,Viktor AXELSEN,2
+train,對手落地致勝,U,Viktor AXELSEN,ZHAO Jun Peng,18
+train,對手落地致勝,X,Anders ANTONSEN,Kenta NISHIMOTO,1
+train,對手落地致勝,X,CHOU Tien Chen,Kento MOMOTA,1
+train,對手落地致勝,X,Chico Aura DWI WARDOYO,NG Ka Long Angus,1
+train,對手落地致勝,X,Pornpawee CHOCHUWONG,PUSARLA V. Sindhu,1
+train,掛網,L,Aakarshi KASHYAP,Busanan ONGBAMRUNGPHAN,22
+train,掛網,L,Akane YAMAGUCHI,An Se Young,22
+train,掛網,L,Akane YAMAGUCHI,CHEN Yufei,33
+train,掛網,L,An Se Young,CHEN Yufei,12
+train,掛網,L,An Se Young,Carolina MARIN,17
+train,掛網,L,An Se Young,Gregoria Mariska TUNJUNG,17
+train,掛網,L,An Se Young,PUSARLA V. Sindhu,10
+train,掛網,L,An Se Young,Ratchanok INTANON,16
+train,掛網,L,Anders ANTONSEN,Anthony Sinisuka GINTING,22
+train,掛網,L,Anders ANTONSEN,CHOU Tien Chen,12
+train,掛網,L,Anders ANTONSEN,Hans-Kristian Solberg VITTINGHUS,5
+train,掛網,L,Anders ANTONSEN,Jonatan CHRISTIE,30
+train,掛網,L,Anders ANTONSEN,Kenta NISHIMOTO,16
+train,掛網,L,Anthony Sinisuka GINTING,LEE Zii Jia,18
+train,掛網,L,Anthony Sinisuka GINTING,Rasmus GEMKE,7
+train,掛網,L,Anthony Sinisuka GINTING,Viktor AXELSEN,25
+train,掛網,L,Busanan ONGBAMRUNGPHAN,Mia BLICHFELDT,5
+train,掛網,L,Busanan ONGBAMRUNGPHAN,Supanida KATETHONG,33
+train,掛網,L,CHEN Long,CHOU Tien Chen,15
+train,掛網,L,CHEN Long,Viktor AXELSEN,18
+train,掛網,L,CHEN Yufei,HE Bingjiao,56
+train,掛網,L,CHEN Yufei,PUSARLA V. Sindhu,10
+train,掛網,L,CHEN Yufei,Ratchanok INTANON,28
+train,掛網,L,CHOU Tien Chen,Kento MOMOTA,57
+train,掛網,L,Carolina MARIN,HE Bingjiao,20
+train,掛網,L,Carolina MARIN,Pornpawee CHOCHUWONG,9
+train,掛網,L,Chico Aura DWI WARDOYO,LU Guang Zu,25
+train,掛網,L,Chico Aura DWI WARDOYO,NG Ka Long Angus,10
+train,掛網,L,Evgeniya KOSETSKAYA,Michelle LI,5
+train,掛網,L,HE Bingjiao,WANG Zhi Yi,12
+train,掛網,L,Hans-Kristian Solberg VITTINGHUS,LEE Cheuk Yiu,16
+train,掛網,L,Hans-Kristian Solberg VITTINGHUS,Viktor AXELSEN,11
+train,掛網,L,Jonatan CHRISTIE,KIDAMBI Srikanth,24
+train,掛網,L,Jonatan CHRISTIE,NG Ka Long Angus,19
+train,掛網,L,Jonatan CHRISTIE,Viktor AXELSEN,4
+train,掛網,L,Kento MOMOTA,Kunlavut VITIDSARN,18
+train,掛網,L,Kodai NARAOKA,LI Shi Feng,27
+train,掛網,L,Kodai NARAOKA,Viktor AXELSEN,9
+train,掛網,L,Kunlavut VITIDSARN,Viktor AXELSEN,13
+train,掛網,L,Kunlavut VITIDSARN,ZHAO Jun Peng,15
+train,掛網,L,LEE Cheuk Yiu,NG Ka Long Angus,8
+train,掛網,L,LEE Cheuk Yiu,Rasmus GEMKE,15
+train,掛網,L,LEE Zii Jia,LI Shi Feng,16
+train,掛網,L,LEE Zii Jia,LIEW Daren,23
+train,掛網,L,LEE Zii Jia,SHI Yuqi,17
+train,掛網,L,LEE Zii Jia,Viktor AXELSEN,9
+train,掛網,L,LIEW Daren,Viktor AXELSEN,6
+train,掛網,L,Lakshya SEN,LOH Kean Yew,14
+train,掛網,L,NG Ka Long Angus,Viktor AXELSEN,5
+train,掛網,L,PRANNOY H. S.,ZHAO Jun Peng,14
+train,掛網,L,PUSARLA V. Sindhu,Supanida KATETHONG,26
+train,掛網,L,Pornpawee CHOCHUWONG,PUSARLA V. Sindhu,4
+train,掛網,L,Ratchanok INTANON,WANG Zhi Yi,13
+train,掛網,L,SHI Yuqi,Viktor AXELSEN,3
+train,掛網,L,Viktor AXELSEN,ZHAO Jun Peng,10
+train,掛網,X,Anders ANTONSEN,CHOU Tien Chen,1
+train,掛網,X,Anthony Sinisuka GINTING,Viktor AXELSEN,1
+train,掛網,X,CHEN Long,CHOU Tien Chen,1
+train,掛網,X,Jonatan CHRISTIE,KIDAMBI Srikanth,1
+train,未過網,L,Aakarshi KASHYAP,Busanan ONGBAMRUNGPHAN,4
+train,未過網,L,Akane YAMAGUCHI,An Se Young,9
+train,未過網,L,Akane YAMAGUCHI,CHEN Yufei,17
+train,未過網,L,An Se Young,CHEN Yufei,4
+train,未過網,L,An Se Young,Carolina MARIN,5
+train,未過網,L,An Se Young,Gregoria Mariska TUNJUNG,14
+train,未過網,L,An Se Young,PUSARLA V. Sindhu,10
+train,未過網,L,An Se Young,Ratchanok INTANON,3
+train,未過網,L,Anders ANTONSEN,Anthony Sinisuka GINTING,7
+train,未過網,L,Anders ANTONSEN,CHOU Tien Chen,3
+train,未過網,L,Anders ANTONSEN,Hans-Kristian Solberg VITTINGHUS,2
+train,未過網,L,Anders ANTONSEN,Jonatan CHRISTIE,6
+train,未過網,L,Anders ANTONSEN,Kenta NISHIMOTO,7
+train,未過網,L,Anthony Sinisuka GINTING,LEE Zii Jia,10
+train,未過網,L,Anthony Sinisuka GINTING,Rasmus GEMKE,1
+train,未過網,L,Anthony Sinisuka GINTING,Viktor AXELSEN,8
+train,未過網,L,Busanan ONGBAMRUNGPHAN,Mia BLICHFELDT,3
+train,未過網,L,Busanan ONGBAMRUNGPHAN,Supanida KATETHONG,3
+train,未過網,L,CHEN Long,CHOU Tien Chen,10
+train,未過網,L,CHEN Long,Viktor AXELSEN,10
+train,未過網,L,CHEN Yufei,HE Bingjiao,22
+train,未過網,L,CHEN Yufei,PUSARLA V. Sindhu,3
+train,未過網,L,CHEN Yufei,Ratchanok INTANON,10
+train,未過網,L,CHOU Tien Chen,Kento MOMOTA,19
+train,未過網,L,Carolina MARIN,HE Bingjiao,21
+train,未過網,L,Carolina MARIN,Pornpawee CHOCHUWONG,8
+train,未過網,L,Chico Aura DWI WARDOYO,LU Guang Zu,7
+train,未過網,L,Chico Aura DWI WARDOYO,NG Ka Long Angus,16
+train,未過網,L,Evgeniya KOSETSKAYA,Michelle LI,8
+train,未過網,L,HE Bingjiao,WANG Zhi Yi,7
+train,未過網,L,Hans-Kristian Solberg VITTINGHUS,LEE Cheuk Yiu,14
+train,未過網,L,Hans-Kristian Solberg VITTINGHUS,Viktor AXELSEN,3
+train,未過網,L,Jonatan CHRISTIE,KIDAMBI Srikanth,9
+train,未過網,L,Jonatan CHRISTIE,NG Ka Long Angus,11
+train,未過網,L,Jonatan CHRISTIE,Viktor AXELSEN,2
+train,未過網,L,Kento MOMOTA,Kunlavut VITIDSARN,3
+train,未過網,L,Kodai NARAOKA,LI Shi Feng,2
+train,未過網,L,Kodai NARAOKA,Viktor AXELSEN,3
+train,未過網,L,Kunlavut VITIDSARN,Viktor AXELSEN,6
+train,未過網,L,Kunlavut VITIDSARN,ZHAO Jun Peng,5
+train,未過網,L,LEE Cheuk Yiu,NG Ka Long Angus,4
+train,未過網,L,LEE Cheuk Yiu,Rasmus GEMKE,2
+train,未過網,L,LEE Zii Jia,LI Shi Feng,5
+train,未過網,L,LEE Zii Jia,LIEW Daren,5
+train,未過網,L,LEE Zii Jia,SHI Yuqi,16
+train,未過網,L,LEE Zii Jia,Viktor AXELSEN,15
+train,未過網,L,Lakshya SEN,LOH Kean Yew,11
+train,未過網,L,NG Ka Long Angus,Viktor AXELSEN,5
+train,未過網,L,PRANNOY H. S.,ZHAO Jun Peng,8
+train,未過網,L,PUSARLA V. Sindhu,Supanida KATETHONG,8
+train,未過網,L,Pornpawee CHOCHUWONG,PUSARLA V. Sindhu,5
+train,未過網,L,Ratchanok INTANON,WANG Zhi Yi,1
+train,未過網,L,SHI Yuqi,Viktor AXELSEN,5
+train,未過網,L,Viktor AXELSEN,ZHAO Jun Peng,3
+train,未過網,X,Kodai NARAOKA,LI Shi Feng,1
+train,犯規,L,An Se Young,Gregoria Mariska TUNJUNG,1
+train,犯規,L,Anders ANTONSEN,Kenta NISHIMOTO,1
+train,犯規,L,Anthony Sinisuka GINTING,Viktor AXELSEN,1
+train,犯規,L,Busanan ONGBAMRUNGPHAN,Supanida KATETHONG,1
+train,犯規,L,CHEN Yufei,Ratchanok INTANON,1
+train,犯規,L,LEE Zii Jia,SHI Yuqi,1
+train,犯規,X,LIEW Daren,Viktor AXELSEN,1
+train,落點判斷失誤,M,Aakarshi KASHYAP,Busanan ONGBAMRUNGPHAN,4
+train,落點判斷失誤,M,Akane YAMAGUCHI,An Se Young,9
+train,落點判斷失誤,M,Akane YAMAGUCHI,CHEN Yufei,12
+train,落點判斷失誤,M,An Se Young,CHEN Yufei,2
+train,落點判斷失誤,M,An Se Young,Carolina MARIN,1
+train,落點判斷失誤,M,An Se Young,Gregoria Mariska TUNJUNG,4
+train,落點判斷失誤,M,An Se Young,PUSARLA V. Sindhu,1
+train,落點判斷失誤,M,Anders ANTONSEN,CHOU Tien Chen,3
+train,落點判斷失誤,M,Anders ANTONSEN,Kenta NISHIMOTO,2
+train,落點判斷失誤,M,Anthony Sinisuka GINTING,LEE Zii Jia,3
+train,落點判斷失誤,M,CHEN Long,Viktor AXELSEN,3
+train,落點判斷失誤,M,CHEN Yufei,HE Bingjiao,10
+train,落點判斷失誤,M,CHEN Yufei,PUSARLA V. Sindhu,3
+train,落點判斷失誤,M,CHEN Yufei,Ratchanok INTANON,4
+train,落點判斷失誤,M,CHOU Tien Chen,Kento MOMOTA,2
+train,落點判斷失誤,M,Carolina MARIN,HE Bingjiao,6
+train,落點判斷失誤,M,Chico Aura DWI WARDOYO,LU Guang Zu,4
+train,落點判斷失誤,M,Chico Aura DWI WARDOYO,NG Ka Long Angus,2
+train,落點判斷失誤,M,Evgeniya KOSETSKAYA,Michelle LI,1
+train,落點判斷失誤,M,HE Bingjiao,WANG Zhi Yi,6
+train,落點判斷失誤,M,Jonatan CHRISTIE,KIDAMBI Srikanth,2
+train,落點判斷失誤,M,Jonatan CHRISTIE,NG Ka Long Angus,3
+train,落點判斷失誤,M,Kodai NARAOKA,LI Shi Feng,4
+train,落點判斷失誤,M,Kodai NARAOKA,Viktor AXELSEN,2
+train,落點判斷失誤,M,Kunlavut VITIDSARN,Viktor AXELSEN,3
+train,落點判斷失誤,M,Kunlavut VITIDSARN,ZHAO Jun Peng,4
+train,落點判斷失誤,M,LEE Cheuk Yiu,NG Ka Long Angus,2
+train,落點判斷失誤,M,LEE Cheuk Yiu,Rasmus GEMKE,1
+train,落點判斷失誤,M,LEE Zii Jia,LI Shi Feng,6
+train,落點判斷失誤,M,LEE Zii Jia,LIEW Daren,2
+train,落點判斷失誤,M,LEE Zii Jia,SHI Yuqi,5
+train,落點判斷失誤,M,LIEW Daren,Viktor AXELSEN,4
+train,落點判斷失誤,M,Lakshya SEN,LOH Kean Yew,3
+train,落點判斷失誤,M,PRANNOY H. S.,ZHAO Jun Peng,3
+train,落點判斷失誤,M,PUSARLA V. Sindhu,Supanida KATETHONG,1
+train,落點判斷失誤,M,Viktor AXELSEN,ZHAO Jun Peng,3
+validation,<MISSING>,X,Akane YAMAGUCHI,An Se Young,1
+validation,<MISSING>,X,CHEN Yufei,Ratchanok INTANON,1
+validation,<MISSING>,X,Jonatan CHRISTIE,Viktor AXELSEN,1
+validation,出界,L,Akane YAMAGUCHI,An Se Young,57
+validation,出界,L,An Se Young,Carolina MARIN,11
+validation,出界,L,An Se Young,Pornpawee CHOCHUWONG,47
+validation,出界,L,CHEN Yufei,Ratchanok INTANON,22
+validation,出界,L,CHOU Tien Chen,Kento MOMOTA,32
+validation,出界,L,Carolina MARIN,Neslihan YIGIT,18
+validation,出界,L,Carolina MARIN,Supanida KATETHONG,14
+validation,出界,L,Jonatan CHRISTIE,Viktor AXELSEN,26
+validation,出界,L,Kunlavut VITIDSARN,LEE Zii Jia,21
+validation,出界,L,Lakshya SEN,LEE Zii Jia,33
+validation,出界,L,Lakshya SEN,Viktor AXELSEN,17
+validation,出界,L,PUSARLA V. Sindhu,Ratchanok INTANON,5
+validation,出界,X,PUSARLA V. Sindhu,Ratchanok INTANON,1
+validation,對手落地致勝,U,Akane YAMAGUCHI,An Se Young,40
+validation,對手落地致勝,U,An Se Young,Carolina MARIN,13
+validation,對手落地致勝,U,An Se Young,Pornpawee CHOCHUWONG,27
+validation,對手落地致勝,U,CHEN Yufei,Ratchanok INTANON,26
+validation,對手落地致勝,U,CHOU Tien Chen,Kento MOMOTA,22
+validation,對手落地致勝,U,Carolina MARIN,Neslihan YIGIT,14
+validation,對手落地致勝,U,Carolina MARIN,Supanida KATETHONG,17
+validation,對手落地致勝,U,Jonatan CHRISTIE,Viktor AXELSEN,19
+validation,對手落地致勝,U,Kunlavut VITIDSARN,LEE Zii Jia,20
+validation,對手落地致勝,U,Lakshya SEN,LEE Zii Jia,20
+validation,對手落地致勝,U,Lakshya SEN,Viktor AXELSEN,14
+validation,對手落地致勝,U,PUSARLA V. Sindhu,Ratchanok INTANON,8
+validation,對手落地致勝,X,Akane YAMAGUCHI,An Se Young,1
+validation,掛網,L,Akane YAMAGUCHI,An Se Young,46
+validation,掛網,L,An Se Young,Carolina MARIN,11
+validation,掛網,L,An Se Young,Pornpawee CHOCHUWONG,31
+validation,掛網,L,CHEN Yufei,Ratchanok INTANON,17
+validation,掛網,L,CHOU Tien Chen,Kento MOMOTA,18
+validation,掛網,L,Carolina MARIN,Neslihan YIGIT,15
+validation,掛網,L,Carolina MARIN,Supanida KATETHONG,15
+validation,掛網,L,Jonatan CHRISTIE,Viktor AXELSEN,18
+validation,掛網,L,Kunlavut VITIDSARN,LEE Zii Jia,12
+validation,掛網,L,Lakshya SEN,LEE Zii Jia,20
+validation,掛網,L,Lakshya SEN,Viktor AXELSEN,6
+validation,掛網,L,PUSARLA V. Sindhu,Ratchanok INTANON,4
+validation,未過網,L,Akane YAMAGUCHI,An Se Young,9
+validation,未過網,L,An Se Young,Carolina MARIN,2
+validation,未過網,L,An Se Young,Pornpawee CHOCHUWONG,7
+validation,未過網,L,CHEN Yufei,Ratchanok INTANON,16
+validation,未過網,L,CHOU Tien Chen,Kento MOMOTA,13
+validation,未過網,L,Carolina MARIN,Neslihan YIGIT,8
+validation,未過網,L,Carolina MARIN,Supanida KATETHONG,2
+validation,未過網,L,Jonatan CHRISTIE,Viktor AXELSEN,8
+validation,未過網,L,Kunlavut VITIDSARN,LEE Zii Jia,9
+validation,未過網,L,Lakshya SEN,LEE Zii Jia,8
+validation,未過網,L,Lakshya SEN,Viktor AXELSEN,5
+validation,未過網,L,PUSARLA V. Sindhu,Ratchanok INTANON,3
+validation,犯規,L,An Se Young,Pornpawee CHOCHUWONG,1
+validation,犯規,L,CHOU Tien Chen,Kento MOMOTA,1
+validation,落點判斷失誤,M,Akane YAMAGUCHI,An Se Young,9
+validation,落點判斷失誤,M,An Se Young,Carolina MARIN,1
+validation,落點判斷失誤,M,An Se Young,Pornpawee CHOCHUWONG,1
+validation,落點判斷失誤,M,CHEN Yufei,Ratchanok INTANON,5
+validation,落點判斷失誤,M,CHOU Tien Chen,Kento MOMOTA,1
+validation,落點判斷失誤,M,Carolina MARIN,Supanida KATETHONG,1
+validation,落點判斷失誤,M,Jonatan CHRISTIE,Viktor AXELSEN,3
+validation,落點判斷失誤,M,Kunlavut VITIDSARN,LEE Zii Jia,1
+validation,落點判斷失誤,M,Lakshya SEN,LEE Zii Jia,2
+validation,落點判斷失誤,M,Lakshya SEN,Viktor AXELSEN,2

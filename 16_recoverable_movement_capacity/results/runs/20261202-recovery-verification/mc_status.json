@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "all_passed": true,
+  "comparisons": 120,
+  "seeds": [
+    20261202,
+    20261203
+  ],
+  "n_per_comparison": 20000,
+  "start_and_path_streams": "SeedSequence([seed,depth,1]) and SeedSequence([seed,depth,2])",
+  "analytic_estimand": "population mean over all 830 retained eligible test-rally starts",
+  "fitting_repeated": false,
+  "bellman_repeated": false
+}

@@ -1,0 +1,58 @@
+{
+  "selected_variant": "static",
+  "choices": {
+    "static": {
+      "parameters": {
+        "E0": 2253.193154947103,
+        "S0": 32.64938345472738,
+        "tau": 30,
+        "floor": 0.25,
+        "variant": "static",
+        "intensity_scale": 0.0
+      },
+      "candidate": 0
+    },
+    "no_recovery": {
+      "parameters": {
+        "E0": 2253.193154947103,
+        "S0": 261.195067637819,
+        "tau": 30,
+        "floor": 0.25,
+        "variant": "no_recovery",
+        "intensity_scale": 0.0
+      },
+      "candidate": 60
+    },
+    "recovery": {
+      "parameters": {
+        "E0": 2253.193154947103,
+        "S0": 130.5975338189095,
+        "tau": 30,
+        "floor": 0.25,
+        "variant": "recovery",
+        "intensity_scale": 0.0
+      },
+      "candidate": 104
+    },
+    "long_short": {
+      "parameters": {
+        "E0": 2253.193154947103,
+        "S0": 261.195067637819,
+        "tau": 30,
+        "floor": 0.25,
+        "variant": "long_short",
+        "intensity_scale": 0.0
+      },
+      "candidate": 156
+    }
+  },
+  "scales": {
+    "Eunit": 1126.5965774735514,
+    "Sunit": 65.29876690945476,
+    "method": "training per-player rally cumulative transferred load 95th percentile; not physiological maximum"
+  },
+  "rule": "observed train-success constraint; minimum validation likelihood; lexicographic deterministic ties",
+  "causal_parameters_identified": false,
+  "high_confidence_capacity_failure_labels": 0,
+  "prior_scope": "tau is literature-informed sensitivity; E0/S0 are proxy scales, not measured physiology"
+}

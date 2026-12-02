@@ -1,0 +1,75 @@
+[
+  {
+    "category": "metadata",
+    "bytes": 25072,
+    "sha256": "ecde039e00df6979b0b1074a04d315d11d186026a71cd066402fecc9b48bbc92",
+    "keys": [
+      "list"
+    ],
+    "status": "downloaded"
+  },
+  {
+    "category": "shuttle",
+    "bytes": 3505511,
+    "sha256": "7e8c9491892067a508ef19f81bbd7dc1c75912c8b03142cb934cedb0d676cf48",
+    "keys": [
+      "data",
+      "predictions",
+      "_frame_indexing"
+    ],
+    "status": "downloaded"
+  },
+  {
+    "category": "player_bbox",
+    "bytes": 9217038,
+    "sha256": "72802644392be1435e17202b8b294ccee2c1f6572ef480ff187178020fbe8f26",
+    "keys": [
+      "id",
+      "data",
+      "annotations",
+      "predictions",
+      "_frame_indexing"
+    ],
+    "status": "downloaded"
+  },
+  {
+    "category": "hit_inferred",
+    "bytes": 130786,
+    "sha256": "2dbd6187ed9974a345dfdea4060e70358bc6215b3c86ce5fcb8c124f3fa401e9",
+    "keys": [
+      "match_name",
+      "n_hits",
+      "hits"
+    ],
+    "status": "downloaded"
+  },
+  {
+    "category": "shot_type",
+    "bytes": 905698,
+    "sha256": "b39b48252d8892df6825d46f525fbab5e6ddfce4e254d5c0f01842bfe25eacf3",
+    "keys": [
+      "id",
+      "data",
+      "annotations",
+      "predictions"
+    ],
+    "status": "downloaded"
+  },
+  {
+    "category": "court_perframe",
+    "bytes": 731999,
+    "sha256": "2e865a2270ebdfbea37ca9a3f7697053387a93a213de08631faac4d9d247a497",
+    "keys": [
+      "match_name",
+      "video",
+      "fps",
+      "resolution",
+      "seed",
+      "valid_thr",
+      "summary",
+      "frames",
+      "refit_info"
+    ],
+    "status": "downloaded"
+  }
+]

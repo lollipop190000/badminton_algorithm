@@ -1,0 +1,22 @@
+{
+  "parameters": {
+    "E0": 5632.982887367757,
+    "S0": 65.29876690945476,
+    "tau": 120,
+    "floor": 0.25,
+    "variant": "long_short",
+    "intensity_scale": 0.0
+  },
+  "energy_grid_points": 3,
+  "short_grid_points": 7,
+  "history_depths": [
+    1,
+    2
+  ],
+  "full_history_empirical_prediction": true,
+  "state_dimensions": "i,r,E_A,E_B,S_A,S_B",
+  "grid": "piecewise bilinear per-player e and normalized s; 16 joint interpolation branches; capacity checked before interpolation",
+  "empirical_capacity_validation": false,
+  "target_control_identified": false,
+  "old_budget_CQL_comparison": "BLOCKED: old budget terminal rule and unobserved target actions do not share kernel contract"
+}

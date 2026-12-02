@@ -44,6 +44,7 @@ COMMANDS={
  'budget-cql-evaluate':['-m','src.evaluate_budget_cql'],
  'budget-cql-compare':['scripts/compare_integrated_cql.py'],
  'natural-transition':['scripts/run_natural_transition.py'],
+ 'recoverable-capacity':['scripts/run_capacity.py'],
  'stamina-ledger':['-m','src.ledger'],
  'stamina-cql':['-m','src.stamina_cql'],
  'stamina-historical':['-m','src.stamina_historical'],

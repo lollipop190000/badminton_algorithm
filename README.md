@@ -64,4 +64,6 @@ GRU는 관측 history에서의 승리확률 기준모형이다. CQL Q는 승률�
 
 ## 회복 가능한 운동 용량 후속 연구
 
-[16: 실제 종료·성공 제약 및 환경 중단 복구 체크포인트](16_recoverable_movement_capacity/REPORT.md). 전체 연구·산출물 게시가 끝난 상태가 아닙니다.
+[16: 실제 수신 성공·실패와 회복 가능한 운동 용량](16_recoverable_movement_capacity/REPORT.md). 기존 계산을 복구해 BFMD 종료 감사, C/D 정책 비교, 그림 및 수치 검증을 완료했다. 회복의 추가 예측력과 생리 용량은 현 자료에서 식별되지 않았다. [최종25질문 답변](16_recoverable_movement_capacity/FINAL_ANSWERS.md).
+
+계산을 반복하지 않고 결과만 검사: `python run.py recoverable-capacity --run-id 20261202-capacity-v2 --stage verify`. 원래192후보·3경기 동결 평가·전체 세 구획 Bellman 결과는 보존한다.

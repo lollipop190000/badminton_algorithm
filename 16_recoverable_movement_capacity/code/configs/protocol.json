@@ -1,0 +1,87 @@
+{
+  "run_id": "20261202-capacity-v2",
+  "seed": 20261202,
+  "base_commit": "2ec5c059b3108a6a1e6992086fb2885a0efa04a7",
+  "primary_scope": "observed success constraints; ambiguous winner latent-demand likelihood; explicitly structural scenarios",
+  "test_status": "historically reused matches, never used for parameter selection",
+  "E0_grid_train_rally_quantile_multiples": [
+    2,
+    5,
+    10
+  ],
+  "S0_grid_train_player_rally_quantile_multiples": [
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "tau_seconds": [
+    30,
+    60,
+    120,
+    300
+  ],
+  "capacity_variants": [
+    "static",
+    "no_recovery",
+    "recovery",
+    "long_short"
+  ],
+  "ceiling_floor": 0.25,
+  "kS": 1.0,
+  "false_infeasible_maximum": 0.01,
+  "adoption_log_loss_improvement": 0.001,
+  "adoption_requires_match_interval_upper_below_zero": true,
+  "bootstrap_matches": 500,
+  "d_hitter_beta_grid": [
+    0,
+    0.1,
+    0.3,
+    1
+  ],
+  "scenario_capacity_multiples": [
+    0.5,
+    1,
+    2
+  ],
+  "scenario_tau_seconds": [
+    30,
+    120,
+    300
+  ],
+  "scenario_E0_quantile_multiples": [
+    2,
+    5,
+    10
+  ],
+  "scenario_initial_short_fraction": [
+    0.4,
+    0.7,
+    1.0
+  ],
+  "scenario_default": {
+    "S0_multiple": 1,
+    "E0_multiple": 5,
+    "tau": 120,
+    "hitter_beta": 0.3
+  },
+  "policy_history_depths": [
+    1,
+    2
+  ],
+  "energy_grid_points": 3,
+  "short_grid_points": 7,
+  "refined_short_grid_points": 11,
+  "support_minimum": 5,
+  "bellman_tolerance": 1e-08,
+  "mc_samples": 20000,
+  "mc_seeds": [
+    20261202,
+    20261203
+  ],
+  "mc_max_strokes": 300,
+  "terminal_time_assumption": "train successful-transition donor distribution; not observed failed-flight time",
+  "primary_demand_assumption": "BFMD-transferred performed-load proxy; not physical minimum",
+  "target_action_status": "observed endpoint is not intended target; shot-only control primary, endpoint-conditioned sensitivity descriptive",
+  "amendment": "v1 raw 判斷失誤 mapping bug corrected from X/U to M; search and acceptance rules unchanged; no selection on test"
+}
