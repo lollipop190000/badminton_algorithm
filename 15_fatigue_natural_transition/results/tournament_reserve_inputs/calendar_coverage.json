@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/matches.parquet",
+      "bytes": 18825,
+      "sha256": "d17b0e7d3055e0e563d96959ab7b4076a224c3f30a9945e3b4c2a3242f83bb4a"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/exposure.parquet",
+      "bytes": 14984,
+      "sha256": "6b51ba9712238492966a7a8a0ceef298fdd75f1462bfe18b14b1ea18629582cd"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/source_audit.json",
+      "bytes": 2972,
+      "sha256": "cdb19ac96f47208198c85519ddadc5462c254432ef43df5af38c82559141cd66"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/source_hashes.csv",
+      "bytes": 1011,
+      "sha256": "6a1fc2b57a8bc03ce35f72e1b3c3c89a6caa76089de8dc80e3dea1e16d9d1bae"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/tournament_reserve_inputs/focal_eligibility.csv",
+      "bytes": 10005,
+      "sha256": "89fab6f0209c2b64f2994c837e2ca096c018521d1f39a5eed188aa6cac2ce7ff"
+    }
+  ],
+  "split_support": [
+    {
+      "source": "badmintondb",
+      "split": "external",
+      "total_focal_matches": 9,
+      "met": false,
+      "n_matches": 8,
+      "n_distinct_tournaments": 8,
+      "n_matches_measured_prior_minutes": 8,
+      "n_matches_with_abs_role_excess_above_0_01": 8,
+      "tournaments_with_measured_asymmetry": 8,
+      "support_without_coefficient_met": true,
+      "estimated_coefficients_per_training_sd": {}
+    },
+    {
+      "source": "shuttle",
+      "split": "test",
+      "total_focal_matches": 15,
+      "met": false,
+      "n_matches": 14,
+      "n_distinct_tournaments": 10,
+      "n_matches_measured_prior_minutes": 14,
+      "n_matches_with_abs_role_excess_above_0_01": 14,
+      "tournaments_with_measured_asymmetry": 10,
+      "support_without_coefficient_met": true,
+      "estimated_coefficients_per_training_sd": {}
+    },
+    {
+      "source": "shuttle",
+      "split": "train",
+      "total_focal_matches": 62,
+      "met": false,
+      "n_matches": 62,
+      "n_distinct_tournaments": 23,
+      "n_matches_measured_prior_minutes": 62,
+      "n_matches_with_abs_role_excess_above_0_01": 57,
+      "tournaments_with_measured_asymmetry": 23,
+      "support_without_coefficient_met": true,
+      "estimated_coefficients_per_training_sd": {}
+    },
+    {
+      "source": "shuttle",
+      "split": "validation",
+      "total_focal_matches": 14,
+      "met": false,
+      "n_matches": 13,
+      "n_distinct_tournaments": 8,
+      "n_matches_measured_prior_minutes": 13,
+      "n_matches_with_abs_role_excess_above_0_01": 11,
+      "tournaments_with_measured_asymmetry": 8,
+      "support_without_coefficient_met": true,
+      "estimated_coefficients_per_training_sd": {}
+    }
+  ],
+  "contact_outcomes_read": false,
+  "empirical_metrics_computed": false
+}
