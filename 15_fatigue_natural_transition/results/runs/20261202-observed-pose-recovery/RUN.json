@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-observed-pose-recovery",
+  "code_commit": "b0890e75dc093e5cbc3eec0be0120bce5315ffff",
+  "status": "completed",
+  "command": "python 15_fatigue_natural_transition/code/experiments/pose_recovery/evaluate_pose.py --input 15_fatigue_natural_transition/results/pose_recovery_inputs/responses.parquet --labels 15_fatigue_natural_transition/results/movement_end_inputs/bfmd_contacts.parquet --output 15_fatigue_natural_transition/results/runs/20261202-observed-pose-recovery",
+  "seed": 20261202,
+  "split": "Leave each of the four complete pre-used BFMD tournament editions out once.",
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/pose_recovery/PROTOCOL.md",
+    "bytes": 16065,
+    "sha256": "4490af4e8a1ac051fd732864226deb4967881a0579854c7d5d021f08df908a39"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/pose_recovery_inputs/responses.parquet",
+      "bytes": 1308594,
+      "sha256": "84611d6380c8d4900ae4cc9b0c41e92de50d25a024fa037ed3fa2464fc54d6dc"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/pose_recovery_inputs/source_hashes.json",
+      "bytes": 15594,
+      "sha256": "308ffef9679b055a38483978d26bf7ecbd4bec25e3820b32e67a42cf0d6ce908"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/pose_recovery_inputs/coverage.csv",
+      "bytes": 11024,
+      "sha256": "423696dd21a6579bf4c4e998b86e3fd1a0bd7305ad9cd3581a53efe10e10033f"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/bfmd_contacts.parquet",
+      "bytes": 303054,
+      "sha256": "8905bae8f93ae003a72387d6bc9ffd8dabac1c63bcdb5dc56d52e731dfebb920"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/source_hashes.csv",
+      "bytes": 7898,
+      "sha256": "e8af380c44e96db9d02758177b0f53540adb64afe6cc5003fa450fe11ada5402"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/movement_end_inputs/rally_audit.csv",
+      "bytes": 98642,
+      "sha256": "2f6129ef77a97c3642ace65ff30dabda4196e06ef4961bf6c4a7410dc16fd206"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "as_of_feature_support.parquet",
+      "bytes": 311760,
+      "sha256": "83abc6571de16fd55ec78e6af3e1e8c0c32479d5d7aa8a037e7e4e176577dfca"
+    },
+    {
+      "path": "calibration.csv",
+      "bytes": 1763,
+      "sha256": "554537d7f4df72808d23d4d6256eec63c6a52099f36ed449e346855c151851a6"
+    },
+    {
+      "path": "calibration_bins.csv",
+      "bytes": 9836,
+      "sha256": "d27ad872e6945d54570c4f1906dfbc7797155d3a882f3e978f0da32f74ef20cc"
+    },
+    {
+      "path": "gate.json",
+      "bytes": 3264,
+      "sha256": "b3617f465f8981c11b3983378d1b876bf178af60a6f49a4d6e2e304c956b5b8d"
+    },
+    {
+      "path": "held_edition_models.json",
+      "bytes": 858486,
+      "sha256": "8ce3f33bf44b287c3c818efb1d7153e6cb38099c7e4dd526fa3ba9d8e12d4edd"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 593,
+      "sha256": "8051caf818d615f33355add0a9c4f7c9327c4498858c6b11d46f4f878ada1105"
+    },
+    {
+      "path": "paired_editions.csv",
+      "bytes": 4894,
+      "sha256": "b93e449bfeb65a512a78054a9ce7dad63deedb87bbaa8b474091227d98f488c8"
+    },
+    {
+      "path": "paired_intervals.csv",
+      "bytes": 1866,
+      "sha256": "a3432797b21056c4dda822e6ef545fec294f4af36267b1d18f619e1ce11bce64"
+    },
+    {
+      "path": "paired_matches.csv",
+      "bytes": 17026,
+      "sha256": "a62ef9cb3b8eaa65e10476ace83b2716e3b774bfbad977dae0ac43ef0f9df1cc"
+    },
+    {
+      "path": "per_class.csv",
+      "bytes": 1660,
+      "sha256": "cd921959b008b93cc3941d588b770a8d22b82c4f40c1184049ade1bf8dc6800d"
+    },
+    {
+      "path": "per_match_metrics.csv",
+      "bytes": 7654,
+      "sha256": "bbef42ffadd180aad890fcc4143a0a693c86baf90f8ac0fe1a51ffff051c1fea"
+    },
+    {
+      "path": "per_side_metrics.csv",
+      "bytes": 817,
+      "sha256": "832f552ed57f4e6368e02a2c1ad849c105fef8800e4c66f4dc0fe53f2f3fda4e"
+    },
+    {
+      "path": "predictions.parquet",
+      "bytes": 1168214,
+      "sha256": "29995791d25094d8c306dd96d3e157a1e4e329e82dfaeca755888e4759ac7070"
+    },
+    {
+      "path": "raw_window_support.csv",
+      "bytes": 339483,
+      "sha256": "7bb79f659c7ccca2cabd363075dd52d13dd8a980e2fe5e8f7b2783a230632258"
+    },
+    {
+      "path": "reference_folds.csv",
+      "bytes": 1379,
+      "sha256": "794382c5defebd5c4e9e0d5444d0a7b75e321a5a05fa7c9618ee58cba42549f0"
+    }
+  ],
+  "metrics": "metrics.csv; paired_intervals.csv; paired_editions.csv; gate.json",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1"
+    }
+  },
+  "limitations": [
+    "Broadcast projected leg-extension timing measures pose recovery under one viewing geometry.",
+    "Whole-edition sampling has four units; exhaustive sign flips are descriptive.",
+    "All BFMD editions were used elsewhere and are contextual rather than fresh."
+  ]
+}

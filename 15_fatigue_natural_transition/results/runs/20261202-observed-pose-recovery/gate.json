@@ -1,0 +1,115 @@
+{
+  "met": false,
+  "absolute_and_relative": [
+    {
+      "cohort": "bfmd_held_edition_exploratory",
+      "model": "observed_loaded_recovery",
+      "reference": "B_plus_U",
+      "metric": "nll",
+      "delta": 4.8939721166810954e-05,
+      "ci_low": -5.612542622999204e-07,
+      "ci_high": 0.00013872964825898385,
+      "upper_quantile": 0.975,
+      "strokes": 10594,
+      "matches": 12,
+      "sign_p_one_sided": 0.6875,
+      "sign_flip_p_one_sided": 0.625,
+      "sign_flip_assignments": 16,
+      "cluster": "tournament_edition",
+      "exact_compositions": 35,
+      "editions": 4,
+      "edition_wins": 2,
+      "edition_ties": 0,
+      "equal_edition_delta": 4.59781913608457e-05,
+      "reference_nll": 0.31586826755082137,
+      "relative_gain": -0.00015493712472696182,
+      "relative_minimum": 0.02,
+      "absolute_minimum": 0.001,
+      "met": false
+    },
+    {
+      "cohort": "bfmd_held_edition_exploratory",
+      "model": "observed_loaded_recovery",
+      "reference": "B",
+      "metric": "nll",
+      "delta": -9.298911404162876e-05,
+      "ci_low": -0.00042090596222893613,
+      "ci_high": 0.00013491994151884469,
+      "upper_quantile": 0.975,
+      "strokes": 10594,
+      "matches": 12,
+      "sign_p_one_sided": 0.9375,
+      "sign_flip_p_one_sided": 0.5,
+      "sign_flip_assignments": 16,
+      "cluster": "tournament_edition",
+      "exact_compositions": 35,
+      "editions": 4,
+      "edition_wins": 1,
+      "edition_ties": 0,
+      "equal_edition_delta": -8.111579585556649e-05,
+      "reference_nll": 0.3160101963860298,
+      "relative_gain": 0.0002942598533372502,
+      "relative_minimum": 0.02,
+      "absolute_minimum": 0.001,
+      "met": false
+    }
+  ],
+  "pose_history_support": {
+    "met": true,
+    "roles": [
+      {
+        "role": "actor",
+        "held_coefficients": [
+          {
+            "held_edition": "KAPAL-API-Indonesia-Open",
+            "coefficient": 0.0
+          },
+          {
+            "held_edition": "PETRONAS-Malaysia-Open",
+            "coefficient": 0.0
+          },
+          {
+            "held_edition": "VICTOR-China-Open",
+            "coefficient": 0.0
+          },
+          {
+            "held_edition": "YONEX-All-England-Open",
+            "coefficient": 0.0
+          }
+        ],
+        "median_coefficient": 0.0,
+        "matches_with_support": 12,
+        "editions_with_support": 4,
+        "contacts_with_mature_past_sample": 1594,
+        "met": false
+      },
+      {
+        "role": "receiver",
+        "held_coefficients": [
+          {
+            "held_edition": "KAPAL-API-Indonesia-Open",
+            "coefficient": 0.0003178974590331938
+          },
+          {
+            "held_edition": "PETRONAS-Malaysia-Open",
+            "coefficient": 0.0
+          },
+          {
+            "held_edition": "VICTOR-China-Open",
+            "coefficient": 0.0
+          },
+          {
+            "held_edition": "YONEX-All-England-Open",
+            "coefficient": 0.0251856921491625
+          }
+        ],
+        "median_coefficient": 0.0001589487295165969,
+        "matches_with_support": 12,
+        "editions_with_support": 4,
+        "contacts_with_mature_past_sample": 1800,
+        "met": true
+      }
+    ]
+  },
+  "fresh_confirmatory_evidence": false
+}
