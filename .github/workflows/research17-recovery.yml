@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: research17-recovery
   cancel-in-progress: false
@@ -25,6 +26,13 @@ jobs:
           cache-dependency-path: requirements-ci.txt
       - name: Install pinned verification dependencies
         run: python -m pip install -r requirements-ci.txt
+      - name: Restore the preceding recovery artifact
+        uses: actions/download-artifact@v5
+        with:
+          name: research17-recovery
+          run-id: 46871458642
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/research17-recovery
       - name: Configure branch-only result publication
         run: |
           git config user.name "github-actions[bot]"
@@ -38,6 +46,7 @@ jobs:
           OMP_NUM_THREADS: '2'
           OPENBLAS_NUM_THREADS: '2'
           PYTHONUNBUFFERED: '1'
+          RECOVERY_ARTIFACT: ${{ runner.temp }}/research17-recovery
         run: python 17_capacity_based_terminal_model/code/scripts/recover_capacity_terminal_on_github.py
       - name: Preserve results even on an interrupted computation
         if: always()

@@ -85,7 +85,17 @@ def metadata():
       tests=[p.name for p in sorted((code/'tests').glob('test*.py'))])
     path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 
+def restore_artifact():
+    folder=os.environ.get('RECOVERY_ARTIFACT')
+    if not folder:return
+    source=Path(folder)
+    for name in [OLD.name,OUT.name]:
+        matches=[p for p in source.rglob(name) if p.is_dir() and p.parent.name=='runs']
+        if matches:shutil.copytree(matches[0],TOPIC/'results/runs'/name,dirs_exist_ok=True)
+    print('Restored preceding failed-job outputs; code stays at current Git HEAD',flush=True)
+
 def main():
+    restore_artifact()
     freeze_interrupted_run()
     OUT.mkdir(parents=True,exist_ok=True)
     if not (OUT/'recovery_seed.json').exists():
@@ -106,6 +116,8 @@ def main():
     if newfreeze!=oldfreeze:raise AssertionError('Frozen selection changed during recovery')
     a=pd.read_csv(OLD/'predictive_metrics.csv');b=pd.read_csv(OUT/'predictive_metrics.csv')
     merged=a.merge(b,on=['model','split'],suffixes=('_preserved','_recovered'))
+    merged.to_csv(OUT/'recovered_metrics_comparison.csv',index=False)
+    print('RECOVERED_METRIC_COMPARISON\n'+merged.to_string(index=False),flush=True)
     for col in ['n','log_loss','brier','zero_probabilities']:
         if not np.allclose(merged[col+'_preserved'],merged[col+'_recovered'],rtol=1e-10,atol=1e-10,equal_nan=True):raise AssertionError('Recovered metric mismatch: '+col)
     merged.to_csv(OUT/'recovered_metrics_comparison.csv',index=False)
