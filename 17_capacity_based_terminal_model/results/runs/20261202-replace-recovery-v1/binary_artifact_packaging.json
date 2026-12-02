@@ -1,6 +1,13 @@
 {
   "lossless": true,
-  "newly_split": [],
+  "newly_split": [
+    {
+      "filename": "adaptive_3x7_checkpoint.npz",
+      "bytes": 19334290,
+      "sha256": "29c47a4ce6148746472ebf64764c88deeb57843bfdb999327c0a72116340c5c3",
+      "parts": 3
+    }
+  ],
   "part_bytes": 8388608,
   "reconstruct_command": "python run.py capacity-terminal --run-id 20261202-replace-recovery-v1 --stage unpack"
 }
