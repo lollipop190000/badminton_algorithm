@@ -1,0 +1,16 @@
+model,split,n_success,false_infeasible,n_terminal_U,exact_failure_time_match,within_1,within_2,reason
+C_static,train,38208,0.0,1258,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_static,validation,9174,0.0,240,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_static,test,9030,0.0,327,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_no_recovery,train,38208,0.0,1258,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_no_recovery,validation,9174,0.0,240,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_no_recovery,test,9030,0.0,327,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_recovery,train,38208,0.0,1258,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_recovery,validation,9174,0.0,240,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_recovery,test,9030,0.0,327,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_long_short,train,38208,0.0,1258,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_long_short,validation,9174,0.0,240,,,,terminal required demand/time not observed; no verified capacity-cause failures
+C_long_short,test,9030,0.0,327,,,,terminal required demand/time not observed; no verified capacity-cause failures
+D1,train,38208,0.0,1258,,,,terminal required demand/time not observed; no verified capacity-cause failures
+D1,validation,9174,0.0,240,,,,terminal required demand/time not observed; no verified capacity-cause failures
+D1,test,9030,0.0,327,,,,terminal required demand/time not observed; no verified capacity-cause failures

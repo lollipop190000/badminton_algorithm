@@ -1,0 +1,802 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "observed_population",
+      "passed": true,
+      "evidence": {
+        "strokes": 63410,
+        "matches": 91,
+        "rallies": 5888
+      }
+    },
+    {
+      "check": "raw_class_counts",
+      "passed": true,
+      "evidence": {
+        "C": 57522,
+        "L": 3847,
+        "U": 1825,
+        "M": 183,
+        "X": 33
+      }
+    },
+    {
+      "check": "success_failure_separation",
+      "passed": true,
+      "evidence": "M/X excluded; U remains ambiguous and not a fatigue label"
+    },
+    {
+      "check": "frozen_192_candidates",
+      "passed": true,
+      "evidence": {
+        "rows": 192,
+        "variants": [
+          "long_short",
+          "no_recovery",
+          "recovery",
+          "static"
+        ]
+      }
+    },
+    {
+      "check": "selected_static",
+      "passed": true,
+      "evidence": {
+        "candidate": 0,
+        "false_infeasible": 0.0
+      }
+    },
+    {
+      "check": "selected_no_recovery",
+      "passed": true,
+      "evidence": {
+        "candidate": 60,
+        "false_infeasible": 0.0
+      }
+    },
+    {
+      "check": "selected_recovery",
+      "passed": true,
+      "evidence": {
+        "candidate": 104,
+        "false_infeasible": 0.0
+      }
+    },
+    {
+      "check": "selected_long_short",
+      "passed": true,
+      "evidence": {
+        "candidate": 156,
+        "false_infeasible": 0.0
+      }
+    },
+    {
+      "check": "unchanged_replay_C_static",
+      "passed": true,
+      "evidence": "Replayed frozen parameters; no refitting"
+    },
+    {
+      "check": "unchanged_replay_D1",
+      "passed": true,
+      "evidence": "Replayed frozen parameters; no refitting"
+    },
+    {
+      "check": "probability_A_test",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_A_test",
+      "passed": true,
+      "evidence": {
+        "n": 7143,
+        "log_loss": 0.3902352838783055,
+        "brier": 0.19658014130341234
+      }
+    },
+    {
+      "check": "common_rows_A_test",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_A_train",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_A_train",
+      "passed": true,
+      "evidence": {
+        "n": 30346,
+        "log_loss": 0.3787144684842438,
+        "brier": 0.19096777267528073
+      }
+    },
+    {
+      "check": "common_rows_A_train",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_A_validation",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_A_validation",
+      "passed": true,
+      "evidence": {
+        "n": 7461,
+        "log_loss": 0.35883556083659673,
+        "brier": 0.17782363413598892
+      }
+    },
+    {
+      "check": "common_rows_A_validation",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_B_existing_F1_M0_test",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_B_existing_F1_M0_test",
+      "passed": true,
+      "evidence": {
+        "n": 7143,
+        "log_loss": 0.39047400576709385,
+        "brier": 0.1967645454145335
+      }
+    },
+    {
+      "check": "common_rows_B_existing_F1_M0_test",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_B_existing_F1_M0_train",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_B_existing_F1_M0_train",
+      "passed": true,
+      "evidence": {
+        "n": 30346,
+        "log_loss": 0.3779549790302451,
+        "brier": 0.19070570090905448
+      }
+    },
+    {
+      "check": "common_rows_B_existing_F1_M0_train",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_B_existing_F1_M0_validation",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_B_existing_F1_M0_validation",
+      "passed": true,
+      "evidence": {
+        "n": 7461,
+        "log_loss": 0.3592600654928756,
+        "brier": 0.17795817734914077
+      }
+    },
+    {
+      "check": "common_rows_B_existing_F1_M0_validation",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_long_short_test",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_long_short_test",
+      "passed": true,
+      "evidence": {
+        "n": 7143,
+        "log_loss": 0.3902352838783055,
+        "brier": 0.19658014130341234
+      }
+    },
+    {
+      "check": "common_rows_C_long_short_test",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_long_short_train",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_long_short_train",
+      "passed": true,
+      "evidence": {
+        "n": 30346,
+        "log_loss": 0.3787144684842438,
+        "brier": 0.19096777267528073
+      }
+    },
+    {
+      "check": "common_rows_C_long_short_train",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_long_short_validation",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_long_short_validation",
+      "passed": true,
+      "evidence": {
+        "n": 7461,
+        "log_loss": 0.35883556083659673,
+        "brier": 0.17782363413598892
+      }
+    },
+    {
+      "check": "common_rows_C_long_short_validation",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_no_recovery_test",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_no_recovery_test",
+      "passed": true,
+      "evidence": {
+        "n": 7143,
+        "log_loss": 0.3902352838783055,
+        "brier": 0.19658014130341234
+      }
+    },
+    {
+      "check": "common_rows_C_no_recovery_test",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_no_recovery_train",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_no_recovery_train",
+      "passed": true,
+      "evidence": {
+        "n": 30346,
+        "log_loss": 0.3787144684842438,
+        "brier": 0.19096777267528073
+      }
+    },
+    {
+      "check": "common_rows_C_no_recovery_train",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_no_recovery_validation",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_no_recovery_validation",
+      "passed": true,
+      "evidence": {
+        "n": 7461,
+        "log_loss": 0.35883556083659673,
+        "brier": 0.17782363413598892
+      }
+    },
+    {
+      "check": "common_rows_C_no_recovery_validation",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_recovery_test",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_recovery_test",
+      "passed": true,
+      "evidence": {
+        "n": 7143,
+        "log_loss": 0.3902352838783055,
+        "brier": 0.19658014130341234
+      }
+    },
+    {
+      "check": "common_rows_C_recovery_test",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_recovery_train",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_recovery_train",
+      "passed": true,
+      "evidence": {
+        "n": 30346,
+        "log_loss": 0.3787144684842438,
+        "brier": 0.19096777267528073
+      }
+    },
+    {
+      "check": "common_rows_C_recovery_train",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_recovery_validation",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_recovery_validation",
+      "passed": true,
+      "evidence": {
+        "n": 7461,
+        "log_loss": 0.35883556083659673,
+        "brier": 0.17782363413598892
+      }
+    },
+    {
+      "check": "common_rows_C_recovery_validation",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_static_test",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_static_test",
+      "passed": true,
+      "evidence": {
+        "n": 7143,
+        "log_loss": 0.3902352838783055,
+        "brier": 0.19658014130341234
+      }
+    },
+    {
+      "check": "common_rows_C_static_test",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_static_train",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_static_train",
+      "passed": true,
+      "evidence": {
+        "n": 30346,
+        "log_loss": 0.3787144684842438,
+        "brier": 0.19096777267528073
+      }
+    },
+    {
+      "check": "common_rows_C_static_train",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_C_static_validation",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_C_static_validation",
+      "passed": true,
+      "evidence": {
+        "n": 7461,
+        "log_loss": 0.35883556083659673,
+        "brier": 0.17782363413598892
+      }
+    },
+    {
+      "check": "common_rows_C_static_validation",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_D1_test",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_D1_test",
+      "passed": true,
+      "evidence": {
+        "n": 7143,
+        "log_loss": 0.39099130805887067,
+        "brier": 0.1966843454073314
+      }
+    },
+    {
+      "check": "common_rows_D1_test",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_D1_train",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_D1_train",
+      "passed": true,
+      "evidence": {
+        "n": 30346,
+        "log_loss": 0.37870397996637384,
+        "brier": 0.1910364184332244
+      }
+    },
+    {
+      "check": "common_rows_D1_train",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "probability_D1_validation",
+      "passed": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "check": "recomputed_metrics_D1_validation",
+      "passed": true,
+      "evidence": {
+        "n": 7461,
+        "log_loss": 0.35857841956943376,
+        "brier": 0.17782158415898136
+      }
+    },
+    {
+      "check": "common_rows_D1_validation",
+      "passed": true,
+      "evidence": "Same ordered match/stroke identifiers as A"
+    },
+    {
+      "check": "no_invented_timing",
+      "passed": true,
+      "evidence": "Physical failure timing unidentified; NA preserved"
+    },
+    {
+      "check": "empirical_adoption_not_claimed",
+      "passed": true,
+      "evidence": "Validation log loss and match-bootstrap adoption rule unchanged"
+    },
+    {
+      "check": "training_scales_positive",
+      "passed": true,
+      "evidence": {
+        "Eunit": 1126.5965774735514,
+        "Sunit": 65.29876690945476,
+        "method": "training per-player rally cumulative transferred load 95th percentile; not physiological maximum"
+      }
+    },
+    {
+      "check": "unchanged_C_M0_v2.parquet",
+      "passed": true,
+      "evidence": {
+        "sha256": "611808b619d69560cf1a9a5aa60500c88768be75e41c14a155cd54dc547b8fa0",
+        "bytes": 16960581,
+        "rows": 2097152
+      }
+    },
+    {
+      "check": "unchanged_C_M3_v2.parquet",
+      "passed": true,
+      "evidence": {
+        "sha256": "0f82a7016bace6703007ac7011c4383db4837264f026f9bec8b4cc4083dd2dad",
+        "bytes": 17015567,
+        "rows": 2097152
+      }
+    },
+    {
+      "check": "frozen_M0_reproduction",
+      "passed": true,
+      "evidence": {
+        "A": 3.7903902239122544e-11,
+        "B": 3.4923175462608924e-11
+      }
+    },
+    {
+      "check": "bellman_bellman_checks.csv",
+      "passed": true,
+      "evidence": {
+        "rows": 10,
+        "max_residual": 7.567951043618848e-09
+      }
+    },
+    {
+      "check": "bellman_full_history_checks_e2_s3.csv",
+      "passed": true,
+      "evidence": {
+        "rows": 3,
+        "max_residual": 8.50837600374632e-09
+      }
+    },
+    {
+      "check": "bellman_policy_cross_evaluation.csv",
+      "passed": true,
+      "evidence": {
+        "rows": 90,
+        "max_residual": 9.088184760308591e-09
+      }
+    },
+    {
+      "check": "bellman_full_history_cross_e2_s3.csv",
+      "passed": true,
+      "evidence": {
+        "rows": 15,
+        "max_residual": 8.757379599266812e-09
+      }
+    },
+    {
+      "check": "bellman_policy_sensitivity.csv",
+      "passed": true,
+      "evidence": {
+        "rows": 14,
+        "max_residual": 7.224998599397736e-09
+      }
+    },
+    {
+      "check": "both_reduced_histories_finished",
+      "passed": true,
+      "evidence": {
+        "1": 45,
+        "2": 45
+      }
+    },
+    {
+      "check": "full_history_comparison_complete",
+      "passed": true,
+      "evidence": {
+        "rows": 15,
+        "start_rallies": [
+          830
+        ]
+      }
+    },
+    {
+      "check": "full_grid_A",
+      "passed": true,
+      "evidence": {
+        "value_shape": [
+          2,
+          4096,
+          6,
+          6
+        ],
+        "policy_shape": [
+          4096,
+          6,
+          6
+        ],
+        "value_min": 0.42243970467092595,
+        "value_max": 0.7358181747985338
+      }
+    },
+    {
+      "check": "full_grid_C_raw",
+      "passed": true,
+      "evidence": {
+        "value_shape": [
+          2,
+          4096,
+          6,
+          6
+        ],
+        "policy_shape": [
+          4096,
+          6,
+          6
+        ],
+        "value_min": 0.014293869957926576,
+        "value_max": 0.9899209891322315
+      }
+    },
+    {
+      "check": "full_grid_D1_scenario",
+      "passed": true,
+      "evidence": {
+        "value_shape": [
+          2,
+          4096,
+          6,
+          6
+        ],
+        "policy_shape": [
+          4096,
+          6,
+          6
+        ],
+        "value_min": 0.014293869957926574,
+        "value_max": 0.9899209891322315
+      }
+    },
+    {
+      "check": "bfmd_complete",
+      "passed": true,
+      "evidence": {
+        "matches": 12,
+        "rallies": 1053,
+        "manual_bounce_times": 964,
+        "landing_position_proxies": 898,
+        "return_failure_candidates": 27,
+        "classes": {
+          "other_or_ambiguous": 1019,
+          "U_candidate": 27,
+          "net_actor_loss": 7
+        },
+        "verified_fatigue_causes": 0,
+        "demand_scope": "landing-directed conditional proxies; earlier interception/initial velocity/reaction/reach not identified",
+        "independence": "all BFMD matches previously used for cost transfer development/evaluation; not independent end-to-end validation"
+      }
+    },
+    {
+      "check": "bfmd_bounce_times",
+      "passed": true,
+      "evidence": {
+        "manual_bounces": 964
+      }
+    },
+    {
+      "check": "bfmd_proxy_denominator",
+      "passed": true,
+      "evidence": {
+        "rows": 81,
+        "candidates": 27
+      }
+    },
+    {
+      "check": "bfmd_proxy_formula",
+      "passed": true,
+      "evidence": 0.0
+    },
+    {
+      "check": "no_false_cause_identification",
+      "passed": true,
+      "evidence": "All BFMD fatigue causes unverified"
+    },
+    {
+      "check": "external_frozen_three_matches",
+      "passed": true,
+      "evidence": {
+        "matches": 3,
+        "metric_denominator": [
+          1249,
+          1249,
+          1249,
+          1249,
+          1249,
+          1249,
+          1249
+        ]
+      }
+    },
+    {
+      "check": "external_metrics_A",
+      "passed": true,
+      "evidence": 1249
+    },
+    {
+      "check": "external_metrics_B_existing_F1_M0",
+      "passed": true,
+      "evidence": 1249
+    },
+    {
+      "check": "external_metrics_C_long_short",
+      "passed": true,
+      "evidence": 1249
+    },
+    {
+      "check": "external_metrics_C_no_recovery",
+      "passed": true,
+      "evidence": 1249
+    },
+    {
+      "check": "external_metrics_C_recovery",
+      "passed": true,
+      "evidence": 1249
+    },
+    {
+      "check": "external_metrics_C_static",
+      "passed": true,
+      "evidence": 1249
+    },
+    {
+      "check": "external_metrics_D1",
+      "passed": true,
+      "evidence": 1249
+    },
+    {
+      "check": "independent_stream_MC",
+      "passed": true,
+      "evidence": {
+        "rows": 120,
+        "depth_counts": {
+          "1": 90,
+          "3": 30
+        },
+        "max_z_error": 1.937382669363117,
+        "seeds": [
+          20261202,
+          20261203
+        ]
+      }
+    },
+    {
+      "check": "supplementary_scenarios",
+      "passed": true,
+      "evidence": {
+        "rows": 14,
+        "variables": [
+          "B_scale_assumption",
+          "D_beta",
+          "ceiling_power",
+          "initial_short_fraction",
+          "intensity_scale"
+        ]
+      }
+    },
+    {
+      "check": "original_MC_four_SE",
+      "passed": true,
+      "evidence": {
+        "rows": 70,
+        "max_z_error": 3.1542286075172474
+      }
+    },
+    {
+      "check": "figure_coverage",
+      "passed": true,
+      "evidence": {
+        "slots": 30,
+        "formats": [
+          "PNG",
+          "PDF"
+        ],
+        "unidentified": [
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "check": "synthetic_truth",
+      "passed": true,
+      "evidence": "Known parameter synthetic check only"
+    }
+  ],
+  "passed": 107,
+  "total": 107,
+  "fitting_repeated": false,
+  "full_history_bellman_repeated": false,
+  "limitations": "Numerical and provenance acceptance, not physiological identification or causal policy validation"
+}

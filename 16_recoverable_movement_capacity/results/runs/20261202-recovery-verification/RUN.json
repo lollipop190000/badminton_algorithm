@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-recovery-verification",
+  "status": "completed",
+  "code_commit": "b1a50d7c8d7f402f10d8a7a1d5cf0f3c0fab0eda",
+  "command": "python 16_recoverable_movement_capacity/code/scripts/verify_recovered_mc.py; python 16_recoverable_movement_capacity/code/scripts/complete_capacity_sensitivity.py; python 16_recoverable_movement_capacity/code/scripts/finalize_capacity_recovery.py",
+  "seed": 20261202,
+  "environment": {
+    "python": "3.12.16",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "matplotlib": "3.10.8",
+      "numba": "0.68.1",
+      "torch": "2.15.0+cpu"
+    },
+    "scope": "current verification environment; original fit environment not reconstructed"
+  },
+  "inputs": [
+    {
+      "path": "16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/C_selection_frozen.json",
+      "sha256": "58afd5d60261510800f8318552fc28af0abcc6778746b1983ed15621148038d2"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/capacity_development_grid.csv",
+      "sha256": "c3af7de78eeb5680ce5a699c52e2e269a854c6d4084ad98e0f55a8d2359dcf83"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/full_history_cross_e2_s3.csv",
+      "sha256": "e8d00d8554778c88e727a1c1813871ffd4ae5084b9db85f54dc70b6858c250d7"
+    }
+  ],
+  "config": {
+    "path": "16_recoverable_movement_capacity/code/configs/protocol.json",
+    "sha256": "b5c044f534c7c5d28166d457a2a63b3363185b197a194c447653733d57e02781"
+  },
+  "split": "unchanged historical train/validation/test; no parameter selection in recovery",
+  "metrics": {
+    "MC": "same-grid win probability, four-SE test",
+    "sensitivity": "structural only"
+  },
+  "outputs": [
+    {
+      "path": "mc_verification.csv",
+      "sha256": "7674c0491be019eb325a8ec9e56892942a0de7e3b5c5cfc6aa17bc28579b1279"
+    },
+    {
+      "path": "paired_mc_verification.csv",
+      "sha256": "6507f07fd806b0f7b32eb67cd5ca145685856a3e2d160abefd2ed4d4f15e2dce"
+    },
+    {
+      "path": "supplementary_sensitivity.csv",
+      "sha256": "975a53d40f8534c493486ef9cc2d9c006226db0cbb29267334d4eb9edbfacfb2"
+    },
+    {
+      "path": "preserved_results.csv",
+      "sha256": "7f8bc58358f1e106b37c5bcadb536d45869ef7e10264eaf04c22152ced6abc96"
+    },
+    {
+      "path": "research_questions.csv",
+      "sha256": "4af8409830a032acda1548f33f9725b6e39fb3d4fd481c2eeab0d48d2ea58f2a"
+    },
+    {
+      "path": "executed_code_snapshot.json",
+      "sha256": "dcf90cf56645d99c0635a19c6c82a55d0e976b86a1ff9c762f5bb741c9cb8f8b"
+    }
+  ],
+  "limitations": "No identified physiological capacity, verified fatigue cause or causal policy gain. Full history uses coarse resources. Unsupported quantities remain NA."
+}

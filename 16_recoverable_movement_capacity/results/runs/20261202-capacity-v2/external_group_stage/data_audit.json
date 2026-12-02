@@ -1,0 +1,50 @@
+{
+  "n_strokes": 1723,
+  "n_matches": 3,
+  "n_rallies": 156,
+  "classes": {
+    "C": 1567,
+    "L": 99,
+    "U": 54,
+    "M": 2,
+    "X": 1
+  },
+  "terminal_reason_raw": {
+    "對手落地致勝": 55,
+    "出界": 41,
+    "掛網": 35,
+    "未過網": 23,
+    "落點判斷失誤": 2
+  },
+  "eligible": 1249,
+  "valid_intervals": 1563,
+  "high_confidence_capacity_failure_labels": 0,
+  "verified_terminal_landing_times": 0,
+  "unknown_terminal_class": 1,
+  "fps": {
+    "25.0": 2,
+    "30.0": 1
+  },
+  "normalization_denominator": 2.117928286058064,
+  "beta": [
+    0,
+    1,
+    0.25,
+    0.6234
+  ],
+  "B_source": "correction_ridge_0.01_shot_1",
+  "primary_scope": "existing elite QF/SF/F subset; not entire upstream dataset",
+  "historical_test_reused": true,
+  "preserved_cost_tables": [
+    {
+      "file": "C_M0_v2.parquet",
+      "bytes": 16960581,
+      "sha256": "611808b619d69560cf1a9a5aa60500c88768be75e41c14a155cd54dc547b8fa0"
+    },
+    {
+      "file": "C_M3_v2.parquet",
+      "bytes": 17015567,
+      "sha256": "0f82a7016bace6703007ac7011c4383db4837264f026f9bec8b4cc4083dd2dad"
+    }
+  ]
+}

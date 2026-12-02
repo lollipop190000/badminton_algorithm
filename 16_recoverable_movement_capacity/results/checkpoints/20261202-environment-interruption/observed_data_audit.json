@@ -1,0 +1,40 @@
+{
+  "n_strokes": 63410,
+  "n_matches": 91,
+  "n_rallies": 5888,
+  "classes": {
+    "C": 57522,
+    "L": 3847,
+    "U": 1825,
+    "M": 183,
+    "X": 33
+  },
+  "terminal_reason_raw": {
+    "出界": 1888,
+    "對手落地致勝": 1830,
+    "掛網": 1388,
+    "未過網": 578,
+    "落點判斷失誤": 177,
+    "<MISSING>": 12,
+    "犯規": 9,
+    "對手落地判斷失誤": 6
+  },
+  "eligible": 44950,
+  "valid_intervals": 56412,
+  "verified_fatigue_failure_labels": 0,
+  "fps": {
+    "25": 17,
+    "30": 73,
+    "29.97002997002997": 1
+  },
+  "normalization_denominator": 2.117928286058064,
+  "beta": [
+    0,
+    1,
+    0.25,
+    0.6234
+  ],
+  "B_source": "correction_ridge_0.01_shot_1",
+  "scope": "Retained elite QF/SF/F subset; corrected v2 audit printed before environment failure.",
+  "historical_test_reused": true
+}

@@ -1,0 +1,57 @@
+{
+  "run_id": "20261202-capacity-v2",
+  "source": "Observed terminal output; full local grid/Parquet unavailable after execution environment disconnected",
+  "candidates_evaluated": 192,
+  "training_scales": {
+    "Eunit": 1126.5965774735514,
+    "Sunit": 65.29876690945476,
+    "definition": "Training per-player rally cumulative transferred load 95th percentile; not physiological maximum"
+  },
+  "minimum_validation_log_loss": 0.35883556083659673,
+  "C_variants_same_minimum": true,
+  "selected_variant": "static",
+  "selected_candidates": {
+    "static": {
+      "E0": 2253.193154947103,
+      "S0": 32.64938345472738,
+      "tau": 30,
+      "candidate": 0
+    },
+    "no_recovery": {
+      "E0": 2253.193154947103,
+      "S0": 261.195067637819,
+      "tau": 30,
+      "candidate": 60
+    },
+    "recovery": {
+      "E0": 2253.193154947103,
+      "S0": 130.5975338189095,
+      "tau": 30,
+      "candidate": 104
+    },
+    "long_short": {
+      "E0": 2253.193154947103,
+      "S0": 261.195067637819,
+      "tau": 30,
+      "candidate": 156
+    }
+  },
+  "physiological_E0_S0_tau_identified": false,
+  "confidence_intervals": null,
+  "long_short_near_optimal_grid_ranges": {
+    "E0": [
+      2253.193154947103,
+      11265.965774735514
+    ],
+    "S0": [
+      130.5975338189095,
+      261.195067637819
+    ],
+    "tau": [
+      30,
+      300
+    ],
+    "interpretation": "Grid compatibility ranges, NOT confidence intervals"
+  },
+  "additional_recovery_effect_adopted": false
+}

@@ -1,0 +1,34 @@
+figure,title,scope,sources,missing_reason,png,pdf
+1,Terminal label proportions,OBSERVED LABELS; U is not fatigue,data_audit.json,,figures/01_terminal_label_proportions.png,figures/01_terminal_label_proportions.pdf
+2,Success and terminal candidate counts,OBSERVED LABELS,data_audit.json,,figures/02_success_and_terminal_candidate_counts.png,figures/02_success_and_terminal_candidate_counts.pdf
+3,Long load proxy in an observed rally,FROZEN long_short REPLAY; not measured physiology,stroke_loads.parquet; C_selection_frozen.json,,figures/03_long_load_proxy_in_an_observed_rally.png,figures/03_long_load_proxy_in_an_observed_rally.pdf
+4,Short resource replay in an observed rally,FROZEN long_short REPLAY,stroke_loads.parquet; C_selection_frozen.json,,figures/04_short_resource_replay_in_an_observed_rally.png,figures/04_short_resource_replay_in_an_observed_rally.pdf
+5,Performed demand and available short resource,REPLAY + PERFORMED LOAD; terminal demand NA,stroke_loads.parquet,,figures/05_performed_demand_and_available_short_resource.png,figures/05_performed_demand_and_available_short_resource.pdf
+6,Observed terminal vs first predicted deficit,PARTLY UNIDENTIFIED,stroke_loads.parquet; failure_timing_metrics.csv,,figures/06_observed_terminal_vs_first_predicted_deficit.png,figures/06_observed_terminal_vs_first_predicted_deficit.pdf
+7,Successful reception margin,SUCCESS PERFORMED-LOAD MARGIN,C_static_stroke_capacity.parquet,,figures/07_successful_reception_margin.png,figures/07_successful_reception_margin.pdf
+8,Terminal candidate demand uncertainty,CONDITIONAL BFMD PROXY; not physical bounds,bfmd_terminal_demand_proxies.parquet,,figures/08_terminal_candidate_demand_uncertainty.png,figures/08_terminal_candidate_demand_uncertainty.pdf
+9,Premature deficit audit,OBSERVED SUCCESS CONTRADICTION AUDIT,premature_failure_rallies.csv,"0 premature deficit cases under the frozen candidate models.
+No counterexample is fabricated.",figures/09_premature_deficit_audit.png,figures/09_premature_deficit_audit.pdf
+10,Failure time difference is not identifiable,UNIDENTIFIED,failure_timing_metrics.csv,"Physical terminal demand/time and verified fatigue cause are unavailable.
+Exact and +/-1 or +/-2 stroke agreement are NA, not zero.",figures/10_failure_time_difference_is_not_identifiable.png,figures/10_failure_time_difference_is_not_identifiable.pdf
+11,Failure time agreement is not identifiable,UNIDENTIFIED,failure_timing_metrics.csv,"Physical terminal demand/time and verified fatigue cause are unavailable.
+Exact and +/-1 or +/-2 stroke agreement are NA, not zero.",figures/11_failure_time_agreement_is_not_identifiable.png,figures/11_failure_time_agreement_is_not_identifiable.pdf
+12,Capacity variants: validation likelihood,DEVELOPMENT; all best candidates equal baseline,capacity_development_grid.csv,,figures/12_capacity_variants:_validation_likelihood.png,figures/12_capacity_variants:_validation_likelihood.pdf
+13,Development loss surface,DEVELOPMENT GRID; no physiological confidence interval,capacity_development_grid.csv,,figures/13_development_loss_surface.png,figures/13_development_loss_surface.pdf
+14,Rally length: observed vs model scope,OBSERVED; model full-rally distribution unavailable,stroke_loads.parquet; policy_mc.csv,,figures/14_rally_length:_observed_vs_model_scope.png,figures/14_rally_length:_observed_vs_model_scope.pdf
+15,Stroke-index terminal hazard calibration,TEACHER-FORCED PREDICTION; common eligible rows,predictions.parquet,,figures/15_stroke-index_terminal_hazard_calibration.png,figures/15_stroke-index_terminal_hazard_calibration.pdf
+16,Movement cost components,TRANSFERRED PROXIES; raw B before normalization,stroke_loads.parquet,,figures/16_movement_cost_components.png,figures/16_movement_cost_components.pdf
+17,Distance and short load proxies,PERFORMED-LOAD TRANSFER,stroke_loads.parquet,,figures/17_distance_and_short_load_proxies.png,figures/17_distance_and_short_load_proxies.pdf
+18,Partial short-resource recovery,EXPLANATORY SCENARIO,capacity.py; tau=120,,figures/18_partial_short-resource_recovery.png,figures/18_partial_short-resource_recovery.pdf
+19,Energy-dependent recovery ceiling,EXPLANATORY SCENARIO; positive floor=.25,capacity.py,,figures/19_energy-dependent_recovery_ceiling.png,figures/19_energy-dependent_recovery_ceiling.pdf
+20,"Equal total load, different order",EXPLANATORY SCENARIO,equal_total_different_order.csv,,"figures/20_equal_total_load,_different_order.png","figures/20_equal_total_load,_different_order.pdf"
+21,Capacity threshold changes the probability kernel,EXPLANATORY KERNEL; equality feasible,capacity.py,,figures/21_capacity_threshold_changes_the_probability_kernel.png,figures/21_capacity_threshold_changes_the_probability_kernel.pdf
+22,A/B/C/D policies in a common environment,SCENARIO ONLY,policy_cross_evaluation.csv,,figures/22_a_b_c_d_policies_in_a_common_environment.png,figures/22_a_b_c_d_policies_in_a_common_environment.pdf
+23,Policy-environment cross evaluation,SCENARIO ONLY,policy_cross_evaluation.csv,,figures/23_policy-environment_cross_evaluation.png,figures/23_policy-environment_cross_evaluation.pdf
+24,Natural and capacity terminal mechanisms,GRID MONTE CARLO; not causal attribution,../20261202-recovery-verification/mc_verification.csv,,figures/24_natural_and_capacity_terminal_mechanisms.png,figures/24_natural_and_capacity_terminal_mechanisms.pdf
+25,Recommended shot vs short resource,SHOT-ONLY SCENARIO; target-zone recommendation UNIDENTIFIED,policy_grid_depth1.npz,,figures/25_recommended_shot_vs_short_resource.png,figures/25_recommended_shot_vs_short_resource.pdf
+26,Recommended shot vs long resource,SHOT-ONLY SCENARIO,policy_grid_depth1.npz,,figures/26_recommended_shot_vs_long_resource.png,figures/26_recommended_shot_vs_long_resource.pdf
+27,Computed buildup scenario,COMPUTED SCENARIO; longest of fixed 50 starts,computed_buildup_trace.csv; computed_buildup_alternatives.csv,,figures/27_computed_buildup_scenario.png,figures/27_computed_buildup_scenario.pdf
+28,Bellman vs immediate win policy,SCENARIO ONLY,full_history_cross_e2_s3.csv,,figures/28_bellman_vs_immediate_win_policy.png,figures/28_bellman_vs_immediate_win_policy.pdf
+29,Parameter and grid sensitivity,SCENARIO SENSITIVITY; not fit selection,policy_sensitivity.csv,,figures/29_parameter_and_grid_sensitivity.png,figures/29_parameter_and_grid_sensitivity.pdf
+30,Donor uncertainty and threshold sensitivity,CONDITIONAL PROXY UNCERTAINTY,bfmd_terminal_demand_proxies.parquet; policy_sensitivity.csv,,figures/30_donor_uncertainty_and_threshold_sensitivity.png,figures/30_donor_uncertainty_and_threshold_sensitivity.pdf
