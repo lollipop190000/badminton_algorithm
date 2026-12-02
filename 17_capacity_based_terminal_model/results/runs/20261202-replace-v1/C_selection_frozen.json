@@ -1,0 +1,59 @@
+{
+  "selected_variant": "long_short",
+  "choices": {
+    "long_short": {
+      "parameters": {
+        "E0": 11265.965774735514,
+        "S0": 8.0,
+        "tau": 1.0,
+        "floor": 0.25,
+        "variant": "long_short"
+      },
+      "candidate": 344,
+      "train_log_loss": 0.6213221098878452,
+      "validation_log_loss": 0.5469582590523212
+    },
+    "no_recovery": {
+      "parameters": {
+        "E0": 5632.982887367757,
+        "S0": 192.0,
+        "tau": 1.0,
+        "floor": 0.25,
+        "variant": "no_recovery"
+      },
+      "candidate": 32,
+      "train_log_loss": 3.4940520304276674,
+      "validation_log_loss": "inf"
+    },
+    "recovery": {
+      "parameters": {
+        "E0": 5632.982887367757,
+        "S0": 8.0,
+        "tau": 1.0,
+        "floor": 0.25,
+        "variant": "recovery"
+      },
+      "candidate": 56,
+      "train_log_loss": 0.6246731682434954,
+      "validation_log_loss": 0.5474301783221942
+    },
+    "static": {
+      "parameters": {
+        "E0": 5632.982887367757,
+        "S0": 6.0,
+        "tau": 1.0,
+        "floor": 0.25,
+        "variant": "static"
+      },
+      "candidate": 7,
+      "train_log_loss": 0.6174870380165527,
+      "validation_log_loss": 0.5490499323201384
+    }
+  },
+  "selection": "S0 minimum training W/L/C NLL within variant/E0/tau; validation minimum among those training optima; deterministic candidate order ties",
+  "frozen_before_test": true,
+  "physiological_identification": false,
+  "demand_sigma": 0.3118053068174625,
+  "policy_dynamic_variant": "long_short",
+  "policy_scope": "best dynamic long_short proxy; if not selected empirically, strategy is explicitly structural conditional scenario"
+}
