@@ -217,3 +217,9 @@ Wang의 실험 본문은24명, 피로표는24명, 수행표는25명/100행이다
 | M3_v2 | 353.97 J/kg | 403/813 (49.6%) | 46.5–52.7% |
 
 원래 순서에 따라 타구에서 실제 득실이 먼저 정해지면 이를 우선하고, 계속된 타구에서 이동 비용을 낸 뒤 처음 0에 닿은 시점만 셌다. 25분위 예산으로는 약 77~78%, 90분위 예산으로는 약 10~11%의 랠리가 일찍 끝났다. 이는 정해 놓은 예산이 실제 경기 경로와 얼마나 자주 충돌하는지를 나타낸다. [재생 기준과 출처](code/experiments/budget_replay/PROTOCOL.md) · [두 비용 모형의 전체 결과](results/runs/20261202-fixed-budget-replay/summary.csv) · [랠리별 최초 소진 시점과 실제 승자](results/runs/20261202-fixed-budget-replay/rallies.parquet) · [1~5차의 예측 변화 그림](results/runs/20261202-tactical-comparison-figures/round_comparison.png)
+
+### 이전 운동 부하가 같은 타구 상황의 실패 확률을 바꾸는가
+
+6차에서는 학습 62경기의 선수별 위치에서 이동량을 구해, 좌표가 없는 자료에서도 적용할 수 있는 구종·역할별 전형적인 부하를 추정했다. 검증 경기에서는 각 타구까지의 운동량과 확인 가능한 랠리 사이 시간을 사용했다. 누적만 하는 예산, 운동 중·휴식 중 회복률이 다른 예산, 빠른·느린 회복을 나눈 예산, 강도가 높은 구간의 초과 부하, 선수별 최근 부하 대비 상대적 소진 등 열 가지 구조를 비교했다. 각 구조에서 과거 타구의 기회와 간격은 동일하게 주고 개별 구간의 운동량 차이만 없앤 대조를 함께 적합했다. 어떤 후보도 완전히 소진된 선수를 자동으로 패배시키지 않는다. [열 가지 식과 판정 기준](code/experiments/fatigue_reserve/PROTOCOL.md)
+
+선택 14경기 7,482타에서 후보 1위는 구간별 운동량 중 경과시간에 비례한 기준을 초과한 몫을 누적하고 45초 시간상수로 줄인 모형이었다. 현재 상황 기준의 로그손실은 0.354827, 초과 부하 모형은 0.354664, 운동량 차이만 지운 대응 모형은 0.354661이었다. 열 후보 모두 해당 대조 모형보다 손실이 높았다. 초과 부하 모형과 대응 모형의 손실 차이는 +0.000003, 경기 단위 95% 구간은 −0.000078~+0.000092였다. 과거 Shuttle 시험에서 같은 차이는 −0.000032, BFMD 12경기에서는 +0.000047이었다. 두 구간 모두 0을 포함했다. 9경기의 새 확인 자료는 사전 기준에 따라 예측 점수를 구하지 않았다. [선택 순위](results/runs/20261202-fatigue-reserve-comparison/development_metrics.csv) · [모든 기전별 대조](results/runs/20261202-fatigue-reserve-comparison/development_paired_intervals.csv) · [기존 두 자료에서의 결과](results/runs/20261202-fatigue-reserve-comparison/confirmation/paired_intervals.csv) · [실행 기록](results/runs/20261202-fatigue-reserve-comparison/RUN.json)
