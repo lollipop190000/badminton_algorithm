@@ -251,6 +251,8 @@ Wang의 실험 본문은24명, 피로표는24명, 수행표는25명/100행이다
 
 과거 시험 15경기 7,172타에서도 양측 도달 한계 모형의 손실 0.387391은 대표 부하 대조의 0.387384와 가까웠다(차이 +0.000008, 경기 단위 95% 구간 −0.000001~+0.000019). 개발 경기에서 실제 부하와 대표 부하로 추정한 위험항의 상관은 양 역할 모두 약 0.997이었다. 현재까지 확보한 타구 간 위치와 시간에서는 누적 부하를 더 정밀하게 주어도, 같은 난이도의 공을 두 선수가 얼마나 다르게 받아내는지 구별하기 어려웠다. [과거 시험의 짝 비교](results/runs/20261202-capacity-challenge-comparison/retrospective/paired_intervals.csv) · [도달 한계 부근의 결과](results/runs/20261202-capacity-challenge-comparison/development_near_limit_quartile_metrics.csv) · [실행 기록](results/runs/20261202-capacity-challenge-comparison/RUN.json)
 
+7차와 8차의 20개 후보를 같은 검증 경기에서 각자의 대조와 비교했다. 그림의 가로선은 실제 운동량으로 바꿨을 때 로그손실이 얼마나 달라졌는지 보여준다. [후보별 짝 비교 그림](results/runs/20261202-measured-work-figures/measured_work_by_model.png) · [벡터 PDF](results/runs/20261202-measured-work-figures/measured_work_by_model.pdf) · [수치와 경기 단위 구간](results/runs/20261202-measured-work-figures/paired_gains.csv)
+
 ### 긴 랠리 뒤 휴식이 다음 랠리의 길이를 예측하는가
 
 Gómez 등이 2015년 대회에서 기록한 남자 867쌍과 여자 822쌍은 긴 랠리와 바로 다음 랠리를 연결한다. 긴 랠리의 실제 타수·지속시간과 다음 서브까지의 휴식시간을 이용해, 다음 랠리에서 k번째 타구까지 도달했을 때 그 타구로 끝날 확률을 예측했다. 각 대회의 남녀 경기를 통째로 제외하고 나머지 13개 대회에서 적합하는 과정을 14번 반복했다. 예측 시점에 알 수 있는 점수 상황과 타구 순번을 공통으로 주었다. [원자료와 변수 정의](https://doi.org/10.1371/journal.pone.0229604) · [부하와 휴식의 식 및 비교 기준](code/experiments/long_rally_recovery/PROTOCOL.md)

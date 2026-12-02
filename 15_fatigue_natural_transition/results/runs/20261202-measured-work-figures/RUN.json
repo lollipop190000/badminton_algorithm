@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-measured-work-figures",
+  "status": "completed",
+  "code_commit": "46740a5e013689466ea542f5d8c26f326da825ff",
+  "command": "python 15_fatigue_natural_transition/code/experiments/plot_measured_fatigue.py --output 15_fatigue_natural_transition/results/runs/20261202-measured-work-figures",
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.7",
+    "pandas": "3.0.1",
+    "numpy": "2.4.4",
+    "font": "Malgun Gothic"
+  },
+  "seed": 20261202,
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-observed-reserve-comparison/development_predictions.parquet",
+      "bytes": 5582512,
+      "sha256": "2d170aa54f633e1b5a0a4bc7bb37396f53127c33b7768ab873bbd2e7da0f8c7b"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-capacity-challenge-comparison/development_predictions.parquet",
+      "bytes": 4811447,
+      "sha256": "206b290ba283e11f2f5815fe8bb6cc4c17a9e1859c0f41786c51e49aca6f17ef"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/plot_measured_fatigue.py",
+    "bytes": 7531,
+    "sha256": "36ac34b6d8a06cc8960ca18258572d8422768ad956fded8c619ef48ad8bb851f"
+  },
+  "figure_helper": {
+    "path": "15_fatigue_natural_transition/code/experiments/compare_end_figures.py",
+    "bytes": 11570,
+    "sha256": "6f6949f7d3f62071bb639ce5004e6145236e0a0142603b41770b33817f88bb98"
+  },
+  "split": "Recorded paired predictions on the reused 14-match development cohort in each experiment",
+  "metrics": {
+    "table": "paired_gains.csv",
+    "whole_match_draws": 20000
+  },
+  "outputs": [
+    {
+      "path": "measured_work_by_model.pdf",
+      "bytes": 63120,
+      "sha256": "014fb3d8c86ef0424566963a1ca546b0486a08d5fbaf8bb87424ad49452775d2"
+    },
+    {
+      "path": "measured_work_by_model.png",
+      "bytes": 306385,
+      "sha256": "28fc49abd1f8c161b3e0260008abd99579c039d62670c276186eef41025b1ca2"
+    },
+    {
+      "path": "paired_gains.csv",
+      "bytes": 3656,
+      "sha256": "026f00075e4930be938823f95a64830f99b14d135a8f571b7074bf7a04fb7fcb"
+    }
+  ],
+  "limitations": [
+    "The two sets of models use slightly different eligible contacts and separate horizontal scales.",
+    "Descriptive group intervals; application decisions use the original experiment gate."
+  ]
+}
