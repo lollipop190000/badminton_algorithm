@@ -1,0 +1,22 @@
+{
+  "reference_comparisons": {
+    "B_add": {
+      "delta_nll_per_risk_stroke": 7.385035597545042e-05,
+      "ci_low": -2.488718639115542e-05,
+      "ci_high": 0.0002276938446147062,
+      "relative_improvement": -0.00022611296308052025,
+      "passes": false
+    },
+    "B_add_U": {
+      "delta_nll_per_risk_stroke": 5.6900614849949106e-05,
+      "ci_low": -4.225298882519714e-05,
+      "ci_high": 0.0002112363157071849,
+      "relative_improvement": -0.00017420767705427507,
+      "passes": false
+    }
+  },
+  "median_standardized_work_coefficient": 0.048594616784473,
+  "folds_positive_standardized_work_coefficient": 14,
+  "tournaments_with_varying_dose": 14,
+  "passes": false
+}
