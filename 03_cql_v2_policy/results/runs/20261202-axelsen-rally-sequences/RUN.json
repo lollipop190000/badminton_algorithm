@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-axelsen-rally-sequences",
+  "status": "completed",
+  "code_commit": "5b542ee98b941df8470f0a83a46ce6a0ce3f23ca",
+  "command": "See REPRODUCE.md for the extract_axelsen_rally_sequences and plot_axelsen_rally_sequences commands.",
+  "seed": null,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.4.4",
+    "matplotlib": "3.10.7",
+    "platform": "Windows"
+  },
+  "inputs": [
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/initial_distribution.csv",
+      "sha256": "bd8fd9f6850e7e0786b0d6b874af77bfe8bf9b513e2e9536d8ab5d46daa639a3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/metrics.csv",
+      "sha256": "7a3a948f2acf76f47bc751db339387b6dd00f1ce99b6f1e9e3fe57304ae472f7"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/grids/integrated_A.json",
+      "sha256": "f225e52a17ee5aa787c84381f66f50cde33905999393512f5cc6eac9400107ed"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/costs.npz",
+      "sha256": "22deb9d2c71fecc9ed616dc129f1905ff976200d7692930d4a8c1e6dba414af1"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/dataset_contract.json",
+      "sha256": "fb1dc595e4c5b490eff4d2247a7578dce0bc5d74d21193949f9ad6d9ba37694c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
+      "sha256": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277"
+    },
+    {
+      "path": "01_data_16zone/results/splits/train.csv",
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path": "05_energy_budget/results/fatigue_terminal/baseline_train.npz",
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db"
+    },
+    {
+      "path": "05_energy_budget/results/fatigue_terminal/models/strict_development/model.json",
+      "sha256": "82ebc068cc299d9c52a66d659a8be6571e4ebfd833c21c75c4dbe43510e72d0a"
+    },
+    {
+      "path": "05_energy_budget/results/fatigue_terminal/models/strict_development/parameters.npz",
+      "sha256": "f4e62e1365423b87454cbb8801bdf643b7627c8a2cd071fd2973e5f9fd50085c"
+    }
+  ],
+  "config": {
+    "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/config.json",
+    "sha256": "9d4a0727c6a2bd8454478eaaf88ed8cb3f6d74752bdb8be84a4430305a537af0"
+  },
+  "split": "Six most frequent A-to-hit training histories; ties ordered by state ID.",
+  "metrics": {
+    "histories": 6,
+    "initial_budget_per_player": 102.45277690887451,
+    "model": "M0",
+    "displayed_replies_per_history": 1,
+    "grid_prefix_intervals": 41
+  },
+  "outputs": [
+    {
+      "path": "sequences.json",
+      "sha256": "f89d45bf83946b6d1727372c2a4ef065fa04b0319b379136700e3f330b596e65"
+    },
+    {
+      "path": "axelsen-rally-sequences-player-movement.pdf",
+      "sha256": "b631d22cf7491423b852c807b31cde2a67b83d7083172ae00784cd12fa773182"
+    },
+    {
+      "path": "axelsen-rally-sequences-player-movement.png",
+      "sha256": "3764c4f41691c1aa09641ec3a0be223161bcb834993fb04f9442148edc0ab50c"
+    }
+  ],
+  "limitations": [
+    "Reply probabilities are conditional on play continuing to the next focal turn.",
+    "Player movement arrows represent changes between reception zones."
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "profile": "axelsen_three_zone",
+  "archive_sha256": "c39ae968b3633de61ac6c55730fe221203d749c00aa8cf7ff0101a41e57253d1",
+  "generic_train_sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc",
+  "profile_sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612",
+  "match_count": 20,
+  "matches": [
+    "ShuttleSet22:11",
+    "ShuttleSet22:16",
+    "ShuttleSet22:19",
+    "ShuttleSet22:21",
+    "ShuttleSet22:22",
+    "ShuttleSet22:32",
+    "ShuttleSet22:50",
+    "ShuttleSet22:51",
+    "ShuttleSet22:55",
+    "ShuttleSet:13",
+    "ShuttleSet:16",
+    "ShuttleSet:18",
+    "ShuttleSet:19",
+    "ShuttleSet:20",
+    "ShuttleSet:26",
+    "ShuttleSet:27",
+    "ShuttleSet:28",
+    "ShuttleSet:33",
+    "ShuttleSet:37",
+    "ShuttleSet:44"
+  ],
+  "preprocessing": {
+    "ShuttleSet": {
+      "raw_strokes": 7896,
+      "raw_rallies": 853,
+      "rallies_rejected_in_preprocessing": 336,
+      "rallies_with_no_verified_winner_after_preprocessing": 3
+    },
+    "ShuttleSet22": {
+      "raw_strokes": 8009,
+      "raw_rallies": 670,
+      "rallies_rejected_in_preprocessing": 112,
+      "rallies_with_no_verified_winner_after_preprocessing": 2
+    }
+  },
+  "eligible_archival_axelsen_shots": 4340,
+  "eligible_continuing_shots": 3938,
+  "populated_contexts_by_history": [
+    1,
+    16,
+    246,
+    1609
+  ],
+  "alphas": [
+    50.0,
+    200.0,
+    1000.0
+  ],
+  "generic_train_overlap_matches": [
+    "ShuttleSet22:19",
+    "ShuttleSet22:32",
+    "ShuttleSet22:51",
+    "ShuttleSet22:55",
+    "ShuttleSet:16",
+    "ShuttleSet:18",
+    "ShuttleSet:19",
+    "ShuttleSet:26",
+    "ShuttleSet:27",
+    "ShuttleSet:28",
+    "ShuttleSet:33",
+    "ShuttleSet:37"
+  ],
+  "validation": {
+    "folds": [
+      {
+        "match_id": "ShuttleSet22:11",
+        "axelsen": {
+          "shots": 334,
+          "continuing": 319,
+          "shot_nll_sum": 415.65665054407526,
+          "destination_nll_sum": 576.2485169349255
+        },
+        "generic": {
+          "shots": 334,
+          "continuing": 319,
+          "shot_nll_sum": 392.09475166537425,
+          "destination_nll_sum": 616.3736898979189
+        }
+      },
+      {
+        "match_id": "ShuttleSet22:16",
+        "axelsen": {
+          "shots": 304,
+          "continuing": 284,
+          "shot_nll_sum": 383.1014851425943,
+          "destination_nll_sum": 497.825962130767
+        },
+        "generic": {
+          "shots": 304,
+          "continuing": 284,
+          "shot_nll_sum": 386.82167199496945,
+          "destination_nll_sum": 515.148904147288
+        }
+      },
+      {
+        "match_id": "ShuttleSet22:19",
+        "axelsen": {
+          "shots": 346,
+          "continuing": 312,
+          "shot_nll_sum": 425.6104339792462,
+          "destination_nll_sum": 603.4135690506565
+        },
+        "generic": {
+          "shots": 346,
+          "continuing": 312,
+          "shot_nll_sum": 413.7866219957658,
+          "destination_nll_sum": 606.692921527914
+        }
+      },
+      {
+        "match_id": "ShuttleSet22:21",
+        "axelsen": {
+          "shots": 277,
+          "continuing": 247,
+          "shot_nll_sum": 378.4753668826021,
+          "destination_nll_sum": 521.7033113672857
+        },
+        "generic": {
+          "shots": 277,
+          "continuing": 247,
+          "shot_nll_sum": 363.44138818297046,
+          "destination_nll_sum": 491.63575720490644
+        }
+      },
+      {
+        "match_id": "ShuttleSet22:22",
+        "axelsen": {
+          "shots": 139,
+          "continuing": 127,
+          "shot_nll_sum": 173.20414211941454,
+          "destination_nll_sum": 296.8976333807272
+        },
+        "generic": {
+          "shots": 139,
+          "continuing": 127,
+          "shot_nll_sum": 173.6431355825949,
+          "destination_nll_sum": 281.5503287375014
+        }
+      },
+      {
+        "match_id": "ShuttleSet22:32",
+        "axelsen": {
+          "shots": 373,
+          "continuing": 348,
+          "shot_nll_sum": 479.65574526642285,
+          "destination_nll_sum": 690.9923281056158
+        },
+        "generic": {
+          "shots": 373,
+          "continuing": 348,
+          "shot_nll_sum": 480.31420965243217,
+          "destination_nll_sum": 677.2138928859283
+        }
+      },
+      {
+        "match_id": "ShuttleSet22:50",
+        "axelsen": {
+          "shots": 248,
+          "continuing": 217,
+          "shot_nll_sum": 299.5975799619894,
+          "destination_nll_sum": 314.5640812697112
+        },
+        "generic": {
+          "shots": 248,
+          "continuing": 217,
+          "shot_nll_sum": 305.08058349266184,
+          "destination_nll_sum": 368.081539014177
+        }
+      },
+      {
+        "match_id": "ShuttleSet22:51",
+        "axelsen": {
+          "shots": 246,
+          "continuing": 226,
+          "shot_nll_sum": 305.44900751978525,
+          "destination_nll_sum": 434.55458987135825
+        },
+        "generic": {
+          "shots": 246,
+          "continuing": 226,
+          "shot_nll_sum": 310.07770974429013,
+          "destination_nll_sum": 465.46968041415045
+        }
+      },
+      {
+        "match_id": "ShuttleSet22:55",
+        "axelsen": {
+          "shots": 215,
+          "continuing": 196,
+          "shot_nll_sum": 284.77372549386075,
+          "destination_nll_sum": 472.44687363716054
+        },
+        "generic": {
+          "shots": 215,
+          "continuing": 196,
+          "shot_nll_sum": 277.73565733878206,
+          "destination_nll_sum": 424.6504840979416
+        }
+      },
+      {
+        "match_id": "ShuttleSet:13",
+        "axelsen": {
+          "shots": 253,
+          "continuing": 234,
+          "shot_nll_sum": 360.2149252537522,
+          "destination_nll_sum": 422.38905811270797
+        },
+        "generic": {
+          "shots": 253,
+          "continuing": 234,
+          "shot_nll_sum": 331.3130403408567,
+          "destination_nll_sum": 446.627564418082
+        }
+      },
+      {
+        "match_id": "ShuttleSet:16",
+        "axelsen": {
+          "shots": 155,
+          "continuing": 130,
+          "shot_nll_sum": 193.2656414682304,
+          "destination_nll_sum": 248.47286266848675
+        },
+        "generic": {
+          "shots": 155,
+          "continuing": 130,
+          "shot_nll_sum": 207.0308697099833,
+          "destination_nll_sum": 251.49888028355213
+        }
+      },
+      {
+        "match_id": "ShuttleSet:18",
+        "axelsen": {
+          "shots": 53,
+          "continuing": 46,
+          "shot_nll_sum": 67.74227360924215,
+          "destination_nll_sum": 104.48253226238832
+        },
+        "generic": {
+          "shots": 53,
+          "continuing": 46,
+          "shot_nll_sum": 70.41529428932105,
+          "destination_nll_sum": 98.33599150178328
+        }
+      },
+      {
+        "match_id": "ShuttleSet:19",
+        "axelsen": {
+          "shots": 311,
+          "continuing": 266,
+          "shot_nll_sum": 371.83242906921384,
+          "destination_nll_sum": 507.28287810492486
+        },
+        "generic": {
+          "shots": 311,
+          "continuing": 266,
+          "shot_nll_sum": 379.4157053037261,
+          "destination_nll_sum": 508.2682645653807
+        }
+      },
+      {
+        "match_id": "ShuttleSet:20",
+        "axelsen": {
+          "shots": 195,
+          "continuing": 175,
+          "shot_nll_sum": 253.06854607685295,
+          "destination_nll_sum": 302.5649005442932
+        },
+        "generic": {
+          "shots": 195,
+          "continuing": 175,
+          "shot_nll_sum": 255.81103442205628,
+          "destination_nll_sum": 306.4665059081142
+        }
+      },
+      {
+        "match_id": "ShuttleSet:26",
+        "axelsen": {
+          "shots": 96,
+          "continuing": 89,
+          "shot_nll_sum": 110.0636474816997,
+          "destination_nll_sum": 142.04626976666802
+        },
+        "generic": {
+          "shots": 96,
+          "continuing": 89,
+          "shot_nll_sum": 115.52955747070668,
+          "destination_nll_sum": 156.08542063067674
+        }
+      },
+      {
+        "match_id": "ShuttleSet:27",
+        "axelsen": {
+          "shots": 113,
+          "continuing": 105,
+          "shot_nll_sum": 170.6094532619121,
+          "destination_nll_sum": 179.2488752437249
+        },
+        "generic": {
+          "shots": 113,
+          "continuing": 105,
+          "shot_nll_sum": 161.5218081859177,
+          "destination_nll_sum": 195.713017951573
+        }
+      },
+      {
+        "match_id": "ShuttleSet:28",
+        "axelsen": {
+          "shots": 155,
+          "continuing": 144,
+          "shot_nll_sum": 199.19383738137208,
+          "destination_nll_sum": 279.4320738613801
+        },
+        "generic": {
+          "shots": 155,
+          "continuing": 144,
+          "shot_nll_sum": 201.243613908304,
+          "destination_nll_sum": 277.9965936429532
+        }
+      },
+      {
+        "match_id": "ShuttleSet:33",
+        "axelsen": {
+          "shots": 101,
+          "continuing": 92,
+          "shot_nll_sum": 113.6514247818574,
+          "destination_nll_sum": 149.02741282589972
+        },
+        "generic": {
+          "shots": 101,
+          "continuing": 92,
+          "shot_nll_sum": 123.9676237973433,
+          "destination_nll_sum": 158.74253400388443
+        }
+      },
+      {
+        "match_id": "ShuttleSet:37",
+        "axelsen": {
+          "shots": 168,
+          "continuing": 156,
+          "shot_nll_sum": 249.75845694828945,
+          "destination_nll_sum": 316.070391200142
+        },
+        "generic": {
+          "shots": 168,
+          "continuing": 156,
+          "shot_nll_sum": 253.78700796753031,
+          "destination_nll_sum": 329.97313744550866
+        }
+      },
+      {
+        "match_id": "ShuttleSet:44",
+        "axelsen": {
+          "shots": 258,
+          "continuing": 225,
+          "shot_nll_sum": 329.52072386195834,
+          "destination_nll_sum": 393.5921821804164
+        },
+        "generic": {
+          "shots": 258,
+          "continuing": 225,
+          "shot_nll_sum": 345.67524335485535,
+          "destination_nll_sum": 407.75725085141005
+        }
+      }
+    ],
+    "summary": {
+      "axelsen": {
+        "shot_nll": 1.2821302986415601,
+        "destination_nll": 1.8926501530013307,
+        "shots": 4340,
+        "continuing": 3938
+      },
+      "generic": {
+        "shot_nll": 1.2785038083871987,
+        "destination_nll": 1.9259223867777155,
+        "shots": 4340,
+        "continuing": 3938
+      }
+    }
+  }
+}

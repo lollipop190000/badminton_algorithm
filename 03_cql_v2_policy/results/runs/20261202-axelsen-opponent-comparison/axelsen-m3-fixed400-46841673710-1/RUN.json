@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "run_id": "axelsen-m3-fixed400-46841673710-1",
+  "status": "completed",
+  "code_commit": "66d8394d2a81b595e6b2ad7df606877eac4127d9",
+  "command": "python run.py budget-cql-compare --run-id 20261104-budget-cql-integrated-M3-codex --training-id 20261104-full-5seeds --comparison-id axelsen-m3-fixed400-46841673710-1 --grid-intervals 400 --max-grid-intervals 400 --mean-only-grid --axelsen-profile 03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz --recreate-fixed-grid 03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/m3_grid_reference.json --cpu",
+  "seed": 20261104,
+  "environment": {
+    "python": "3.12.16 (main, Nov 24 2026, 07:54:53) [GCC 12.2.0]",
+    "torch": "2.13.0+cpu",
+    "device": "cpu"
+  },
+  "inputs": [
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/RUN.json",
+      "sha256": "a93c28f4a3c064e0d1b0175840473b8796a836b131a046335ff4a838af33e5b5"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/training/20261104-full-5seeds/RUN.json",
+      "sha256": "a94c5b45f5a4a1179acc0da65d851d62c6ac5375ddb5d73683dcb72cccc30436"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/costs.npz",
+      "sha256": "bcfb856d5dc2406d249477e270d27fdf0c67a5e92f1055d7b61b3e228009626e"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/training/20261104-full-5seeds/policy_seed42.pt",
+      "sha256": "35fc99510742c4909bf09f3331bf1c2c8597e392410611634d2c928954297f33"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/training/20261104-full-5seeds/policy_seed43.pt",
+      "sha256": "a41685cbb9878d22f68fc00acb50f6a07ae1c8cc2f09c8b8d04aaf1e9a4d278d"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/training/20261104-full-5seeds/policy_seed44.pt",
+      "sha256": "f34d9600bd87d1fb3ef93e30909901e05a3cc0ca01c6c84fa30f3941b477eae5"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/training/20261104-full-5seeds/policy_seed45.pt",
+      "sha256": "6c794a12af668b13f2085b12fa4440f88e21dd56904ac2b6987d5ad945a42d35"
+    },
+    {
+      "path": ".runtime/outputs/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/training/20261104-full-5seeds/policy_seed46.pt",
+      "sha256": "487e8fe16c26da107c654089f06b600011ecb95c3fb6bfc1dab25117cb0e2ca6"
+    },
+    {
+      "path": ".runtime/outputs/fatigue_terminal/baseline_train.npz",
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db"
+    },
+    {
+      "path": ".runtime/data/splits/train.csv",
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path": ".runtime/outputs/fatigue_terminal/models/strict_development/model.json",
+      "sha256": "82ebc068cc299d9c52a66d659a8be6571e4ebfd833c21c75c4dbe43510e72d0a"
+    },
+    {
+      "path": ".runtime/outputs/fatigue_terminal/models/strict_development/parameters.npz",
+      "sha256": "f4e62e1365423b87454cbb8801bdf643b7627c8a2cd071fd2973e5f9fd50085c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/m3_grid_reference.json",
+      "sha256": "e5170a963ed567b4ec5b571d5d751c6ab3c18d46a391d3b03b6f98306433e4ea"
+    },
+    {
+      "path": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/terminal_lookup.parquet",
+      "sha256": "737ee318e40f08ffbc792980fbac915b6b4370461d96c1542cc85259702a2987"
+    }
+  ],
+  "config": {
+    "path": "config.json",
+    "sha256": "f1445964c6dce36cfcc875b0fa9ef1e9845d984a250f35006616070c1aa9f8f4"
+  },
+  "split": "train-fitted comparison kernel and train initial distribution; frozen policies; no test tuning",
+  "metrics": {
+    "numerical_checks_passed": false,
+    "monte_carlo_checks_passed": true,
+    "fixed_resolution_override": true,
+    "conditions": 32,
+    "policy_conditions": 192
+  },
+  "limitations": [
+    "achieved-zone control assumption",
+    "costs are proxies, not measured metabolism",
+    "same-model optimization comparison, not independent match evaluation",
+    "MC intervals exclude model and cost estimation uncertainty",
+    "cross-model energy accuracy has not been established",
+    "200-to-400 grid refinement exceeded 0.02; fixed 400-grid assessment with separate Monte Carlo validation"
+  ],
+  "source_sha256": {
+    "scripts/compare_integrated_cql.py": "026f7facfb46bd1d1f7f229b90d699a8a2a029d7e31007ff93d1e6a0fa46411b",
+    "src/budget_policy_comparison.py": "b0ea696149c547b0a9965286ab276b5a9977ab254236c88cecfa1c6024acb4e4",
+    "src/energy_strategy.py": "9913e0ad0366a67c75d97acd92e7cded3ca0ad5ab745f240634f6958e6b07ef8",
+    "src/budget_cql_contract.py": "e25582770cc887a38848aaee4d22c211848b389de7f22081bae551eef955000e",
+    "src/cql_model.py": "feb8c8d5f62fa935f520878bfad241b2081df0fbdf44e6f0fabe4b3852c09b69",
+    "src/fatigue_baseline.py": "209a80428ae8bbad53230f029023a2e95c1514c911f5087208fe044121e9afd1",
+    "src/build_fatigue_transition.py": "260975e056f5d09829740a886ea0b3ddcdcb48e293c89e800e21198104f28f6b",
+    "src/fit_fatigue_terminal.py": "42eb2f18539547ec6df48296121b644bc9fc6d0695444a9da16038432402a49e",
+    "src/budget_value_grid.py": "841eb0dbbe218e043fb7f5e42e7c3f0998ec12603f87fce749067b449944e07d",
+    "src/opponent_profile.py": "3eb76873547e067576ecf37a7fe4509cbcfd42e59a209c1b089d76c8088d6638",
+    "src/axelsen_opponent.py": "b13b081ae52154d0429566a82728e31d0263817c6d3284b9a01ae237e598c57d"
+  },
+  "omitted_large_artifacts": [
+    {
+      "path": "grids/integrated_A.npy",
+      "bytes": 10538254464,
+      "sha256": "7a41bd670082498560f0bf84003b2d6767b66fcf1e313001626e50a0894454b1"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "comparison_summary.json",
+      "sha256": "12986fc231c8ffe3e15156b02b6a265775186498ecbcb4a1dcb4a38700da84f4"
+    },
+    {
+      "path": "config.json",
+      "sha256": "f1445964c6dce36cfcc875b0fa9ef1e9845d984a250f35006616070c1aa9f8f4"
+    },
+    {
+      "path": "grids/grid_status.json",
+      "sha256": "3017dd638527ea37b062facb73488c5b316a462849a70110c7fcdd6cc1b71a71"
+    },
+    {
+      "path": "grids/integrated_A.json",
+      "sha256": "7a68b71cc87270807ea75fc8425dc00ca074e3eb76115d9c9b29e1989a4af194"
+    },
+    {
+      "path": "initial_distribution.csv",
+      "sha256": "bd8fd9f6850e7e0786b0d6b874af77bfe8bf9b513e2e9536d8ab5d46daa639a3"
+    },
+    {
+      "path": "large_artifacts.json",
+      "sha256": "42d44938e08a9b43f4e051a4177153af5857bed7794c42e904ce9a0dd1d789f1"
+    },
+    {
+      "path": "metrics.csv",
+      "sha256": "3e92ff87a09cb91eceb25fd695d9e9f0676523241ec01be5125d511e44c3e852"
+    },
+    {
+      "path": "numeric_validation.csv",
+      "sha256": "f46df72243ccc5e86dd9b878a8dc8f78ae0a4b041a28b621ce5c342872204348"
+    },
+    {
+      "path": "paired_differences.csv",
+      "sha256": "7d72730fbe78f24295957886a968b38b183b26c61ed38e653d76b29e36e54f48"
+    },
+    {
+      "path": "paired_episodes/condition_000.npz",
+      "sha256": "a8c1cab128bc6e91bcc3c0f7fa7c3ab51f9dc89cce7eb1708ea5cf6d55df5267"
+    },
+    {
+      "path": "paired_episodes/condition_001.npz",
+      "sha256": "27d0b00078caf8facaa13223a66da4045091e021f7b1d32d549b00f5372a6d99"
+    },
+    {
+      "path": "paired_episodes/condition_002.npz",
+      "sha256": "32a7e793fc00adb63776d7687bf2557ba85920acf5e6373eb761e0f3167db397"
+    },
+    {
+      "path": "paired_episodes/condition_003.npz",
+      "sha256": "8620b8a1f92e5d034dc884ffc16902d868727c05fd7ab4b582ada9c83c471357"
+    },
+    {
+      "path": "paired_episodes/condition_004.npz",
+      "sha256": "252d8e9da090a421c29ddd9521222dc2d26c40ce9b5028517055ed34eddf2bd3"
+    },
+    {
+      "path": "paired_episodes/condition_005.npz",
+      "sha256": "d0c7f8b37bbb362b04e6d075eb38fda1fcd5a545d9c00de7a88a3b315dd7c2aa"
+    },
+    {
+      "path": "paired_episodes/condition_006.npz",
+      "sha256": "3391a197d4ddf1fd4cd038f8e1d18a534fcf4d3691d421f333618fd5beca8a68"
+    },
+    {
+      "path": "paired_episodes/condition_007.npz",
+      "sha256": "b9962e2bde3b17194b7d186183702f3892bebc142df7436ee226c61eb48e1dec"
+    },
+    {
+      "path": "paired_episodes/condition_008.npz",
+      "sha256": "28a8d2fe4095c9fa6dfc478d9039d64bd161540e7d7ae088ca1d0f1123de4d78"
+    },
+    {
+      "path": "paired_episodes/condition_009.npz",
+      "sha256": "885bddad3d24c42e9a9d50c300c45cdbfde30ce20a17152c819ce3668e3a35be"
+    },
+    {
+      "path": "paired_episodes/condition_010.npz",
+      "sha256": "b0f499669609c94d843944a8794b8dcb50a5467e5e5b7776e4f1beb25eab218f"
+    },
+    {
+      "path": "paired_episodes/condition_011.npz",
+      "sha256": "2c474fd92b0b754a02166b66e337a7a6a050115433808972c31997cd179520ef"
+    },
+    {
+      "path": "paired_episodes/condition_012.npz",
+      "sha256": "1bef7bc32c70dc6d25253e66a780f1cbf34335bbb3739321ebba6902fe599582"
+    },
+    {
+      "path": "paired_episodes/condition_013.npz",
+      "sha256": "305456b46995a75b6d6bbbdbb2e29e1a6b7a0df0228ac2f9ee88aa6e90519d56"
+    },
+    {
+      "path": "paired_episodes/condition_014.npz",
+      "sha256": "a8675a642b9a6660f91fe43fdc256914865d07d4b26a06ce781db01f8a49b0a5"
+    },
+    {
+      "path": "paired_episodes/condition_015.npz",
+      "sha256": "36b1ae8c9d4e7aa84cd37860a13322f83ebe1c1061b25052957afeb6681dbf22"
+    },
+    {
+      "path": "paired_episodes/condition_016.npz",
+      "sha256": "0db34c28bb76026a045e27548c1ea6cdaddba46443bf42df3aeebc8c287f16d3"
+    },
+    {
+      "path": "paired_episodes/condition_017.npz",
+      "sha256": "e51bec5da7933d3407e90c03ffa3a614b66187a4944d483b34675768be3a4f2e"
+    },
+    {
+      "path": "paired_episodes/condition_018.npz",
+      "sha256": "e37f2d5895444ec94239703524e9ad488a64ccea3ca5eeafe6d94101f3258fd8"
+    },
+    {
+      "path": "paired_episodes/condition_019.npz",
+      "sha256": "91aabbafe655370eb797a48de0b1ea6314a06340c56c508b507130ea3ee985e5"
+    },
+    {
+      "path": "paired_episodes/condition_020.npz",
+      "sha256": "4cc6b02dbbc41eaaecd5514338e4120335cf00e54a211bcd6e8f475c748a27ed"
+    },
+    {
+      "path": "paired_episodes/condition_021.npz",
+      "sha256": "b4723c12a48eb87f9f629dad2099204d14d0b5fcb63cbd624e39b3b0e5f32eb1"
+    },
+    {
+      "path": "paired_episodes/condition_022.npz",
+      "sha256": "02ee35b71aea72fa661e3ca7d65b4e12a96f7e4b58d6bdb9673564dc489f1332"
+    },
+    {
+      "path": "paired_episodes/condition_023.npz",
+      "sha256": "8c4433043efc40bfe3fa78b9dc4fc17a19402e89e0e318cc5f84655507928dfa"
+    },
+    {
+      "path": "paired_episodes/condition_024.npz",
+      "sha256": "64904813930d339e4f505475dfb0d9ce5b5e7f5f56c2d7cedd11859200757fdc"
+    },
+    {
+      "path": "paired_episodes/condition_025.npz",
+      "sha256": "7004ccd28bf26fda2fde0c1c5a066f96e39b36c827c17a251e4a60585e92d170"
+    },
+    {
+      "path": "paired_episodes/condition_026.npz",
+      "sha256": "2e7f92caacb4dcae3651ea9697b91f20481f96fc6a12cd392c799e8cdcaa57fa"
+    },
+    {
+      "path": "paired_episodes/condition_027.npz",
+      "sha256": "e7d5547a4690078cbca7f7d0cd44309ddde0b4b2734d9a8ccd42d42feca7c620"
+    },
+    {
+      "path": "paired_episodes/condition_028.npz",
+      "sha256": "b18c333bbde9f7150e140df8d727c1d6a66ca953cc395d3c71ea75011b2d44c4"
+    },
+    {
+      "path": "paired_episodes/condition_029.npz",
+      "sha256": "6d101e95eed785dd5ba43d4d85d4b45d80e5a89391281ded752b74412317551a"
+    },
+    {
+      "path": "paired_episodes/condition_030.npz",
+      "sha256": "dd119737721019419a301646d2668a32701a252765a0401937f0141d3c6b2113"
+    },
+    {
+      "path": "paired_episodes/condition_031.npz",
+      "sha256": "73737351d68c836687bb98c3aa7902e33fee33ba97a1286566df0990c43878e9"
+    },
+    {
+      "path": "specialist_aggregate.json",
+      "sha256": "ba7f155597d437c42d16602efe247bb6f69af4b7fc60b6024c61425861564705"
+    },
+    {
+      "path": "specialist_paired.csv",
+      "sha256": "f94c20536235abf5ea2af05b361ef79569f79e150577843d0d6fc7400f943fa2"
+    }
+  ],
+  "publication": {
+    "source_actions_run": "46841673710",
+    "source_run_sha256": "12e6ab0135d79555cab6513f0845a6157270f686d8e2602ff6a20ad4d6465c61",
+    "source_config_sha256": "f1551d80e32208908f1d8030e5a857e64be8215245ac6196c57d117c72a780cd",
+    "worker_elapsed_seconds": 1286.682529449463,
+    "worker_files_verified": 47,
+    "runtime_paths": "normalized to repository-relative paths; source means/actions and binary episodes preserved"
+  }
+}

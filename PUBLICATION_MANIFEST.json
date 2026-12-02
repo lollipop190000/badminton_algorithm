@@ -939,8 +939,28 @@
     },
     {
       "path": "03_cql_v2_policy/code/scripts/compare_integrated_cql.py",
-      "bytes": 19607,
-      "sha256": "dc644a949a96d3269011ddedd68246dea70b10a7df509182a8b357e315c507c1"
+      "bytes": 24392,
+      "sha256": "682534334fa9f5c90990f6a088da407a2bbedc75a0fc73aca56365eb2f9701a4"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/download_axelsen_source.py",
+      "bytes": 2416,
+      "sha256": "634230a9b322e94f35a342059960f29a0180fe35ceabdf70f95932a25b56e48d"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/extract_axelsen_rally_sequences.py",
+      "bytes": 5181,
+      "sha256": "4b7ce9c6aead7ccc589eabc0b632ec629af628b55dc139edbf9118d9a7865cb8"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/plot_axelsen_rally_sequences.py",
+      "bytes": 7220,
+      "sha256": "a05159f6e4c0db953906e8cf5f8790174f5610c909765ec8de7185e21750b5e6"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/prepare_axelsen_profile.py",
+      "bytes": 9595,
+      "sha256": "ef11b6680e3116cdd64ae23f046361bb32487ee48cc3e415a88100e6e5e83193"
     },
     {
       "path": "03_cql_v2_policy/code/scripts/summarize_integrated_comparison.py",
@@ -951,6 +971,11 @@
       "path": "03_cql_v2_policy/code/scripts/summarize_smash_results.py",
       "bytes": 7776,
       "sha256": "87a67c2d9b6f06a1c78e3ce55d2b03b57a5870f9a1b2687604015b51028e5a74"
+    },
+    {
+      "path": "03_cql_v2_policy/code/src/axelsen_opponent.py",
+      "bytes": 1583,
+      "sha256": "b13b081ae52154d0429566a82728e31d0263817c6d3284b9a01ae237e598c57d"
     },
     {
       "path": "03_cql_v2_policy/code/src/budget_cql_contract.py",
@@ -1008,6 +1033,11 @@
       "sha256": "ced410f784237d10cece898eea278236888aa2775a7304cb3dc8f4a30be7f7ec"
     },
     {
+      "path": "03_cql_v2_policy/code/tests/test_axelsen_opponent.py",
+      "bytes": 2022,
+      "sha256": "28ace3e763b93c9b21afa1187c24b97b99e4d80f60d75302c49065f4be4523c0"
+    },
+    {
       "path": "03_cql_v2_policy/code/tests/test_budget_cql.py",
       "bytes": 10833,
       "sha256": "046a018898235a4b6bbc723f9e75cff00e2a3ae1bce9f88bf209ea8d70e4e1c6"
@@ -1034,8 +1064,8 @@
     },
     {
       "path": "03_cql_v2_policy/REPORT.md",
-      "bytes": 32875,
-      "sha256": "ed4a66f1cd9d07a44da998b8efb56fa5f3dfd54b28981878cf989f62047f99ae"
+      "bytes": 37361,
+      "sha256": "0fe22984c9cc0c0444475f549a67e74d883479a909216cdf95411af6ffdab59c"
     },
     {
       "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
@@ -3396,6 +3426,516 @@
       "path": "03_cql_v2_policy/results/runs/20261126-smash-initial-action-audit/zone_comparison.csv",
       "bytes": 2067,
       "sha256": "9750915f485fc38306368f25a70aa9a4b15704bfa620af27ce6e3768759be530"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/comparison_summary.json",
+      "bytes": 2331,
+      "sha256": "bc53216878ff5b7cfb66d45b5d222c360b5c99ca8acd16c6cb247ea65d7301a7"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/config.json",
+      "bytes": 3067,
+      "sha256": "9d4a0727c6a2bd8454478eaaf88ed8cb3f6d74752bdb8be84a4430305a537af0"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/grids/grid_status.json",
+      "bytes": 1750,
+      "sha256": "a9e3ecdb1b1c9a7b5c27ac1551723bd1b9c3fcb0d367c0741128ecfd14d10b10"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/grids/integrated_A.json",
+      "bytes": 173,
+      "sha256": "f225e52a17ee5aa787c84381f66f50cde33905999393512f5cc6eac9400107ed"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/initial_distribution.csv",
+      "bytes": 41863,
+      "sha256": "bd8fd9f6850e7e0786b0d6b874af77bfe8bf9b513e2e9536d8ab5d46daa639a3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/large_artifacts.json",
+      "bytes": 266,
+      "sha256": "d977890cc9a65fcfe1779133ad657f2eb59a40ed69f78aaf4a0eda64143cebc9"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/metrics.csv",
+      "bytes": 39455,
+      "sha256": "7a3a948f2acf76f47bc751db339387b6dd00f1ce99b6f1e9e3fe57304ae472f7"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/numeric_validation.csv",
+      "bytes": 1866,
+      "sha256": "be288001068252e278a75a646f6fc4aaf923c26b80a26a33a715dc2526be0cc5"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_differences.csv",
+      "bytes": 14866,
+      "sha256": "dcbdd069cddb1658d44b52c100e7d81b960a70ac1f6ddad509225badb85cdb25"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_000.npz",
+      "bytes": 973746,
+      "sha256": "7d4510739c7317c0d2d76cc0b691b35f5c96495ce217cc91129344f8d20123b1"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_001.npz",
+      "bytes": 969782,
+      "sha256": "2b17c0f6ecefa4dda63966828e564ac293a43dae8aede7ba152616800fee0025"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_002.npz",
+      "bytes": 942161,
+      "sha256": "9cb9d81f75c8595b3e10f39ae1ec9cba5421e8d4541c4a673006c3d4d3cddb05"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_003.npz",
+      "bytes": 957106,
+      "sha256": "ff6dbc53a49be79ddc6cc3c3d9833bc08e4abbb0b899b39d61ce0ef98eb2733f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_004.npz",
+      "bytes": 945498,
+      "sha256": "b4200628a6598ba3da5799c161927b39b87f1842d17090df11fb97430ef778cc"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_005.npz",
+      "bytes": 946427,
+      "sha256": "c9788e561794b7f085ae914292fab24662f2f8e457c1470cae5b722be501c9ed"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_006.npz",
+      "bytes": 936673,
+      "sha256": "d93d6e44c00a03063631ceedade0e12ec676b7522fdffecce68803d669dcc6a7"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_007.npz",
+      "bytes": 940646,
+      "sha256": "34db5d5e4d26e8c4b59177027e1dd79fb3e309eccc91d08d4d03cba4cf6c4960"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_008.npz",
+      "bytes": 968906,
+      "sha256": "10c2c5ccd9675484c044562861e32c0e772fdc91c366b9ed4372eb83087cc549"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_009.npz",
+      "bytes": 968581,
+      "sha256": "35f815163f7f1da43c6609c5690f3c68bb73ef9075fa5c60bc836cf9403af5c8"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_010.npz",
+      "bytes": 1150625,
+      "sha256": "5d8635f56c4b7d8a9ff20d96340184240c82fa8c7f9bf586cf642bdb5ccabad0"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_011.npz",
+      "bytes": 1148869,
+      "sha256": "c63d70a799fc560f94f61ee1edba90960eb09e7d16d64ea5aa815e9215a4d992"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_012.npz",
+      "bytes": 1135627,
+      "sha256": "43fa945704da9a6cb1fe6e246eba61bed1ea387c712bf991506a3f8503d2837a"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_013.npz",
+      "bytes": 1112547,
+      "sha256": "dbb4cac253d9ee50b2f03e8ef27ea7e14fb7f9d4247d238a75bab8ee170121e3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_014.npz",
+      "bytes": 1143035,
+      "sha256": "434c5f57b0a86fbbe5f8db2485286181f1484e6cb5c95e17247561ef6d6de590"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_015.npz",
+      "bytes": 1097991,
+      "sha256": "740a06c130ec1615aa882bf2224b472a31cc2551f548d726563bbb53a255b26f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_016.npz",
+      "bytes": 954630,
+      "sha256": "6d84f39753ce87e7e797c405064f0f4989cacd8addf2d5952c69a34f8fe1c1b7"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_017.npz",
+      "bytes": 966243,
+      "sha256": "1a63116f19904589a4b016b936065df05aee240c792e3cd2dcacab7ef345c8f3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_018.npz",
+      "bytes": 1110515,
+      "sha256": "87545dcada6d49a83fcf530f3643ccb68430d0c4c5ec77e27d71e9f685352c66"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_019.npz",
+      "bytes": 1147447,
+      "sha256": "e8c7658a731bca831940edfd9e64a5b53213ae73a6f09bd2ce4ef12a39811d74"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_020.npz",
+      "bytes": 1177841,
+      "sha256": "d6edd08977d10b01a88b2f0299e0cd9c06cb550b79d3f47508ae68a4fd5f357a"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_021.npz",
+      "bytes": 1186373,
+      "sha256": "e28f8b0f3b52b40bcbcd9f9f2c7da8ade871f15d558f277144ff6993369d54d1"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_022.npz",
+      "bytes": 1179822,
+      "sha256": "0101def94b9a1bbdc6d27fe7ecb01d02d0b976ffac28584cd1b306877d24ade0"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_023.npz",
+      "bytes": 1157234,
+      "sha256": "2490057d4c1673d683113572d512d43f095e995df7f1b540ee997239ecd75526"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_024.npz",
+      "bytes": 953648,
+      "sha256": "e39140b6872a457eb9dde78b2c55d533c2a192f1f6218c6b0d6c41344645b88e"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_025.npz",
+      "bytes": 962575,
+      "sha256": "df706f1f2409458e80edcf06f5f278ae8112ec1514746078243c207023413b09"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_026.npz",
+      "bytes": 1098825,
+      "sha256": "100e43ae72e7171a6e4e82ea0858bbc3f4fee1acb9a1425be588b3879ed83c66"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_027.npz",
+      "bytes": 1152174,
+      "sha256": "1869df04f16cdd460dc996a2a9ec1a54d34bf1760948074556f0751e48d3a05b"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_028.npz",
+      "bytes": 1157695,
+      "sha256": "59ff4f1764f1ad094ede7bd2f6d0dd10688b26207ca73cc1071aa4257b1ad4cc"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_029.npz",
+      "bytes": 1195486,
+      "sha256": "e51f7798aa2e6a0388ae25032cbdada628a0427c12841bd2dd1afb926e92e850"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_030.npz",
+      "bytes": 1192929,
+      "sha256": "3ec0b0fb5c242da3e643c827fe2f0f646d44fe5995694827ee94fd177e10c1cc"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/paired_episodes/condition_031.npz",
+      "bytes": 1195073,
+      "sha256": "8d214e53a6879dff9c04670279ec27a72564364bf907ab01587996a204283f5f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/RUN.json",
+      "bytes": 12185,
+      "sha256": "3826c1b40d885405a0dc49110f18844ae90a51a387ee08d1b6a4fcfc478709a5"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/specialist_aggregate.json",
+      "bytes": 444,
+      "sha256": "65034fb4abfe1c818a20ae388f6947ee317507c49bd84076b843ff0c99f0e168"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/specialist_paired.csv",
+      "bytes": 3160,
+      "sha256": "3ede7d72ce825121e14c3b86883b91ff729228a2fc5da3a953469f7ec1a5a1fb"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/comparison_summary.json",
+      "bytes": 2550,
+      "sha256": "12986fc231c8ffe3e15156b02b6a265775186498ecbcb4a1dcb4a38700da84f4"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/config.json",
+      "bytes": 3194,
+      "sha256": "f1445964c6dce36cfcc875b0fa9ef1e9845d984a250f35006616070c1aa9f8f4"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/grids/grid_status.json",
+      "bytes": 1890,
+      "sha256": "3017dd638527ea37b062facb73488c5b316a462849a70110c7fcdd6cc1b71a71"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/grids/integrated_A.json",
+      "bytes": 173,
+      "sha256": "7a68b71cc87270807ea75fc8425dc00ca074e3eb76115d9c9b29e1989a4af194"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/initial_distribution.csv",
+      "bytes": 41863,
+      "sha256": "bd8fd9f6850e7e0786b0d6b874af77bfe8bf9b513e2e9536d8ab5d46daa639a3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/large_artifacts.json",
+      "bytes": 267,
+      "sha256": "42d44938e08a9b43f4e051a4177153af5857bed7794c42e904ce9a0dd1d789f1"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/metrics.csv",
+      "bytes": 39352,
+      "sha256": "3e92ff87a09cb91eceb25fd695d9e9f0676523241ec01be5125d511e44c3e852"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/numeric_validation.csv",
+      "bytes": 1870,
+      "sha256": "f46df72243ccc5e86dd9b878a8dc8f78ae0a4b041a28b621ce5c342872204348"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_differences.csv",
+      "bytes": 14890,
+      "sha256": "7d72730fbe78f24295957886a968b38b183b26c61ed38e653d76b29e36e54f48"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_000.npz",
+      "bytes": 957700,
+      "sha256": "a8c1cab128bc6e91bcc3c0f7fa7c3ab51f9dc89cce7eb1708ea5cf6d55df5267"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_001.npz",
+      "bytes": 964034,
+      "sha256": "27d0b00078caf8facaa13223a66da4045091e021f7b1d32d549b00f5372a6d99"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_002.npz",
+      "bytes": 923857,
+      "sha256": "32a7e793fc00adb63776d7687bf2557ba85920acf5e6373eb761e0f3167db397"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_003.npz",
+      "bytes": 969593,
+      "sha256": "8620b8a1f92e5d034dc884ffc16902d868727c05fd7ab4b582ada9c83c471357"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_004.npz",
+      "bytes": 929358,
+      "sha256": "252d8e9da090a421c29ddd9521222dc2d26c40ce9b5028517055ed34eddf2bd3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_005.npz",
+      "bytes": 956197,
+      "sha256": "d0c7f8b37bbb362b04e6d075eb38fda1fcd5a545d9c00de7a88a3b315dd7c2aa"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_006.npz",
+      "bytes": 923671,
+      "sha256": "3391a197d4ddf1fd4cd038f8e1d18a534fcf4d3691d421f333618fd5beca8a68"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_007.npz",
+      "bytes": 947969,
+      "sha256": "b9962e2bde3b17194b7d186183702f3892bebc142df7436ee226c61eb48e1dec"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_008.npz",
+      "bytes": 973959,
+      "sha256": "28a8d2fe4095c9fa6dfc478d9039d64bd161540e7d7ae088ca1d0f1123de4d78"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_009.npz",
+      "bytes": 964802,
+      "sha256": "885bddad3d24c42e9a9d50c300c45cdbfde30ce20a17152c819ce3668e3a35be"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_010.npz",
+      "bytes": 1156597,
+      "sha256": "b0f499669609c94d843944a8794b8dcb50a5467e5e5b7776e4f1beb25eab218f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_011.npz",
+      "bytes": 1161186,
+      "sha256": "2c474fd92b0b754a02166b66e337a7a6a050115433808972c31997cd179520ef"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_012.npz",
+      "bytes": 1139950,
+      "sha256": "1bef7bc32c70dc6d25253e66a780f1cbf34335bbb3739321ebba6902fe599582"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_013.npz",
+      "bytes": 1119295,
+      "sha256": "305456b46995a75b6d6bbbdbb2e29e1a6b7a0df0228ac2f9ee88aa6e90519d56"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_014.npz",
+      "bytes": 1144913,
+      "sha256": "a8675a642b9a6660f91fe43fdc256914865d07d4b26a06ce781db01f8a49b0a5"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_015.npz",
+      "bytes": 1102983,
+      "sha256": "36b1ae8c9d4e7aa84cd37860a13322f83ebe1c1061b25052957afeb6681dbf22"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_016.npz",
+      "bytes": 961242,
+      "sha256": "0db34c28bb76026a045e27548c1ea6cdaddba46443bf42df3aeebc8c287f16d3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_017.npz",
+      "bytes": 958443,
+      "sha256": "e51bec5da7933d3407e90c03ffa3a614b66187a4944d483b34675768be3a4f2e"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_018.npz",
+      "bytes": 1113696,
+      "sha256": "e37f2d5895444ec94239703524e9ad488a64ccea3ca5eeafe6d94101f3258fd8"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_019.npz",
+      "bytes": 1159813,
+      "sha256": "91aabbafe655370eb797a48de0b1ea6314a06340c56c508b507130ea3ee985e5"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_020.npz",
+      "bytes": 1182337,
+      "sha256": "4cc6b02dbbc41eaaecd5514338e4120335cf00e54a211bcd6e8f475c748a27ed"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_021.npz",
+      "bytes": 1200433,
+      "sha256": "b4723c12a48eb87f9f629dad2099204d14d0b5fcb63cbd624e39b3b0e5f32eb1"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_022.npz",
+      "bytes": 1184211,
+      "sha256": "02ee35b71aea72fa661e3ca7d65b4e12a96f7e4b58d6bdb9673564dc489f1332"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_023.npz",
+      "bytes": 1162925,
+      "sha256": "8c4433043efc40bfe3fa78b9dc4fc17a19402e89e0e318cc5f84655507928dfa"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_024.npz",
+      "bytes": 963005,
+      "sha256": "64904813930d339e4f505475dfb0d9ce5b5e7f5f56c2d7cedd11859200757fdc"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_025.npz",
+      "bytes": 947300,
+      "sha256": "7004ccd28bf26fda2fde0c1c5a066f96e39b36c827c17a251e4a60585e92d170"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_026.npz",
+      "bytes": 1101514,
+      "sha256": "2e7f92caacb4dcae3651ea9697b91f20481f96fc6a12cd392c799e8cdcaa57fa"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_027.npz",
+      "bytes": 1166059,
+      "sha256": "e7d5547a4690078cbca7f7d0cd44309ddde0b4b2734d9a8ccd42d42feca7c620"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_028.npz",
+      "bytes": 1158995,
+      "sha256": "b18c333bbde9f7150e140df8d727c1d6a66ca953cc395d3c71ea75011b2d44c4"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_029.npz",
+      "bytes": 1212938,
+      "sha256": "6d101e95eed785dd5ba43d4d85d4b45d80e5a89391281ded752b74412317551a"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_030.npz",
+      "bytes": 1191306,
+      "sha256": "dd119737721019419a301646d2668a32701a252765a0401937f0141d3c6b2113"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/paired_episodes/condition_031.npz",
+      "bytes": 1205672,
+      "sha256": "73737351d68c836687bb98c3aa7902e33fee33ba97a1286566df0990c43878e9"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/RUN.json",
+      "bytes": 12716,
+      "sha256": "2f4bd146038733d46ceade62c19564fca4b91ebe20e80728ba03224dba92b37c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/specialist_aggregate.json",
+      "bytes": 439,
+      "sha256": "ba7f155597d437c42d16602efe247bb6f69af4b7fc60b6024c61425861564705"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/specialist_paired.csv",
+      "bytes": 3089,
+      "sha256": "f94c20536235abf5ea2af05b361ef79569f79e150577843d0d6fc7400f943fa2"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/comparison.csv",
+      "bytes": 583,
+      "sha256": "1fb7c44be0de2772168d5ee789a4139d20251bf048d2a6af7bc19c971ae1cf62"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/config.json",
+      "bytes": 469,
+      "sha256": "17ff3a5a01016e141f65188e68b1d8d4b573d291a9d1118bd410d6e7e721ccaf"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/file_checksums.csv",
+      "bytes": 19523,
+      "sha256": "20083c35515fefc8852bc66302edd87902e85f2b6eff1bee18e6c0b65c52617c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/m3_grid_reference.json",
+      "bytes": 1752,
+      "sha256": "e5170a963ed567b4ec5b571d5d751c6ab3c18d46a391d3b03b6f98306433e4ea"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/matches.csv",
+      "bytes": 3738,
+      "sha256": "d05b777ed95ff773293831f1cbee57b172767f30970b4b08883512e3f8502e75"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "bytes": 1698819,
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile_provenance.json",
+      "bytes": 10846,
+      "sha256": "376c63d3ac8e1062ef299b4db93d6dbd73dcc3d77cb7b5da03d7b19fd780710f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/REPRODUCE.md",
+      "bytes": 3109,
+      "sha256": "ca4575875e69a6884ba4260efdfc16a639263c6b01b2f93230e2b36b4c9fec83"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/RUN.json",
+      "bytes": 19135,
+      "sha256": "93873d1d467adc2ef8f951bdc0245408d6946cfabca54e6452600fa050fa794f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-rally-sequences/axelsen-rally-sequences-player-movement.pdf",
+      "bytes": 50008,
+      "sha256": "b631d22cf7491423b852c807b31cde2a67b83d7083172ae00784cd12fa773182"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-rally-sequences/axelsen-rally-sequences-player-movement.png",
+      "bytes": 517711,
+      "sha256": "3764c4f41691c1aa09641ec3a0be223161bcb834993fb04f9442148edc0ab50c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-rally-sequences/REPRODUCE.md",
+      "bytes": 1249,
+      "sha256": "39ff9029502e790ae191932dde0534a0b609a4b5e2e35b3870beebb9a483e759"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-rally-sequences/RUN.json",
+      "bytes": 3768,
+      "sha256": "9036c1f8531795c6f431fde8a898e8b90560776433b6aa6ce949f02aef3f6e60"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-rally-sequences/sequences.json",
+      "bytes": 139045,
+      "sha256": "f89d45bf83946b6d1727372c2a4ef065fa04b0319b379136700e3f330b596e65"
     },
     {
       "path": "04_markov_parity/code/DETAILS.md",
@@ -11774,8 +12314,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8707,
-      "sha256": "91403c5f54578c4adea143912327be9ed1215d7c7fa02f0f89c7b12907184577"
+      "bytes": 8825,
+      "sha256": "b664ecfbc030c4a4e13d0414750f17208296eae2e76c284b040cb441ed685454"
     },
     {
       "path": "requirements-ci.txt",
@@ -11813,5 +12353,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2061036161
+  "uploaded_content_bytes": 2132119724
 }
