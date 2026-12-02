@@ -195,7 +195,7 @@ def main():
         draw_groups(summary[args.detail], all_groups[args.detail], stage)
         run = {"schema_version": 1, "run_id": out.name, "code_commit": commit, "status": "completed",
                "command": command, "seed": SEED, "split": "Stored out-of-training forecasts; cohort and group unit in comparison.csv.",
-               "config": [record(src) for src in tracked], "inputs": list(inputs.values()),
+               "config": record(tracked[-1]), "source": [record(HERE)], "inputs": list(inputs.values()),
                "environment": {"python": platform.python_version(), "numpy": np.__version__,
                                "pandas": pd.__version__, "matplotlib": matplotlib.__version__},
                "metrics": {"table": "comparison.csv", "groups": "groups.csv", "paired_draws": DRAWS},

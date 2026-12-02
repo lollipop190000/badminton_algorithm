@@ -234,3 +234,7 @@ Wang의 실험 본문은24명, 피로표는24명, 수행표는25명/100행이다
 | 공통 상황 + 전술 + 초과 부하 | 0.381668 |
 
 전술을 넣으면 공통 상황 대비 손실이 2.16% 줄었다. 여기에 실제 이동량으로 계산한 초과 부하를 더한 효과는 **0.030%**였다. 타구당 차이는 −0.000114였고, 경기 단위 95% 구간은 −0.000195~−0.000021이었다. 시험 15경기 중 12경기에서 같은 방향이었고, 선택 14경기에서는 0.040% 줄었다. 구종별 전형적인 이동량으로 같은 시험을 되풀이하면 추가 감소는 0.009%였고 구간에 0이 포함됐다. 실제 위치를 사용하면 소폭 개선이 보이지만 사전 기준인 2%에는 미달한다. [네 모형의 동일 조건](code/experiments/fatigue_context/PROTOCOL.md) · [예측 지표](results/runs/20261202-fatigue-context-factorial/metrics.csv) · [짝 비교와 신뢰구간](results/runs/20261202-fatigue-context-factorial/paired_intervals.csv) · [실행 기록](results/runs/20261202-fatigue-context-factorial/RUN.json)
+
+예산을 바꾸어 조기 종료 비율이 얼마나 변하는지, 체력 이력만으로 실제 타구 예측이 얼마나 개선되는지를 한 그림에 나타냈다. [체력 예산과 예측력 그림](results/runs/20261202-fatigue-budget-figures/fatigue_budget_and_prediction.png) · [벡터 PDF](results/runs/20261202-fatigue-budget-figures/fatigue_budget_and_prediction.pdf) · [상대 감소율과 경기별 불확실성](results/runs/20261202-fatigue-budget-figures/history_panel.csv)
+
+**원고 연결 위치.** §7.4 ‘체력 의존 종료 모형의 검증’에는 같은 전술 조건에서 과거 운동량을 더한 비교가 대응한다. §7.12 ‘타구로 정해지는 득실과 이동 비용’ 끝에는 관측 랠리에 예산을 적용한 재생 결과와 실제 타구별 확률 예측을 연결할 수 있다. §7.10~7.11의 정책·첫 타구 모의실험은 별도로 해석한다.

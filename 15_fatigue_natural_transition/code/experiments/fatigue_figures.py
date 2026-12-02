@@ -89,7 +89,8 @@ def main(release, output):
         cmd = f"python {script.relative_to(ROOT).as_posix()} --release {release.relative_to(ROOT).as_posix()} --output {output.relative_to(ROOT).as_posix()}"
         run = {"schema_version": 1, "run_id": output.name, "status": "completed", "seed": SEED,
                "code_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
-               "command": cmd, "config": [record(f) for f in source], "inputs": list(inputs.values()),
+               "command": cmd, "config": record(release), "source": [record(f) for f in source[:-1]],
+               "inputs": list(inputs.values()),
                "environment": {"python": platform.python_version(), "numpy": np.__version__, "pandas": pd.__version__},
                "metrics": {"budget": "budget_panel.csv", "history": "history_panel.csv", "paired_draws": DRAWS},
                "split": "Same recorded histories within each printed cohort; comparison arms use identical strokes.",

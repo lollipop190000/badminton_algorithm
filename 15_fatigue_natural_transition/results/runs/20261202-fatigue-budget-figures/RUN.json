@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-fatigue-budget-figures",
+  "status": "completed",
+  "seed": 20261202,
+  "code_commit": "68c2017af8745f85d4d6290956687d2eedf1aeba",
+  "command": "python 15_fatigue_natural_transition/code/experiments/fatigue_figures.py --release 15_fatigue_natural_transition/code/experiments/fatigue_figure_rows.json --output 15_fatigue_natural_transition/results/runs/20261202-fatigue-budget-figures",
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/fatigue_figure_rows.json",
+    "bytes": 877,
+    "sha256": "99dcbea1348e32aebfbad09c24dece63e2703505726bedb4a7babb505bb7eb10"
+  },
+  "inputs": [
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fixed-budget-replay/summary.csv",
+      "bytes": 1835,
+      "sha256": "a03c90812ce861f23a77041c1d3e2764484aaefa7877633dc86daabf80dd93b8"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/development_predictions.parquet",
+      "bytes": 4814320,
+      "sha256": "89a4efe5eada1e28455fc63ddb7853e6483438e04d20ca8e458ff97bc84311df"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-reserve-comparison/confirmation/predictions.parquet",
+      "bytes": 2067381,
+      "sha256": "d410443060d7c3290f25e1c4770536577c703c0e661ff8e3eef80a4c49ec8b61"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261202-fatigue-context-factorial/predictions.parquet",
+      "bytes": 4762418,
+      "sha256": "34380de38609453e08b535281db110d790f702f250e55fd27069d56de2f73626"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.4.4",
+    "pandas": "3.0.1"
+  },
+  "metrics": {
+    "budget": "budget_panel.csv",
+    "history": "history_panel.csv",
+    "paired_draws": 20000
+  },
+  "split": "Same recorded histories within each printed cohort; comparison arms use identical strokes.",
+  "outputs": [
+    {
+      "path": "budget_panel.csv",
+      "bytes": 1039,
+      "sha256": "558471cdef40bcb554dedc6476bd65bdc57cade678382677d3f6232f07e335f6"
+    },
+    {
+      "path": "fatigue_budget_and_prediction.pdf",
+      "bytes": 29301,
+      "sha256": "db7e2da937af9cf79c259c2096175a183961961a0adebc958a07f2af9dbc7e19"
+    },
+    {
+      "path": "fatigue_budget_and_prediction.png",
+      "bytes": 279128,
+      "sha256": "28078226be6ddea2cd6ac0bf1cc29779e6dcc67ce6ecbd429b680ff673beccb0"
+    },
+    {
+      "path": "history_panel.csv",
+      "bytes": 1229,
+      "sha256": "af02bc5f7bd3d95ea0f7832e4e716500a6db18c5f0ef6f9a4648f14d40bffacb"
+    }
+  ],
+  "limitations": [
+    "Descriptive 95% intervals; consult the registered run for adoption tests.",
+    "Early stopping in a replay is distinct from predictive improvement attributable to workload."
+  ],
+  "source": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/fatigue_figures.py",
+      "bytes": 6742,
+      "sha256": "ab348b34561c085d0338108aaeefb0f036e616390b4aae881f180ff8ba5a4abb"
+    },
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/compare_end_figures.py",
+      "bytes": 11557,
+      "sha256": "cc7fdb6bd39077abf3727e35fd5d403352cb95c5c9cc5a4411f3c540e936aef8"
+    }
+  ],
+  "metadata_note": "Split the original file records into source and config for the repository schema; recorded source revision, input and output digests are preserved."
+}

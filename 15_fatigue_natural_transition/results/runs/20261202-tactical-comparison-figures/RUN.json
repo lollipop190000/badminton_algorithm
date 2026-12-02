@@ -6,18 +6,11 @@
   "command": "python 15_fatigue_natural_transition/code/experiments/compare_end_figures.py --output 15_fatigue_natural_transition/results/runs/20261202-tactical-comparison-figures --detail 6 --release 15_fatigue_natural_transition/code/experiments/stroke_mechanics_figure_rows.json",
   "seed": 20261202,
   "split": "Stored out-of-training forecasts; cohort and group unit in comparison.csv.",
-  "config": [
-    {
-      "path": "15_fatigue_natural_transition/code/experiments/compare_end_figures.py",
-      "bytes": 11557,
-      "sha256": "cc7fdb6bd39077abf3727e35fd5d403352cb95c5c9cc5a4411f3c540e936aef8"
-    },
-    {
-      "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics_figure_rows.json",
-      "bytes": 475,
-      "sha256": "e07471f3f33257d80b5ee4df72a4580e9d61704471ee99e6281c3b4b146b8082"
-    }
-  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/stroke_mechanics_figure_rows.json",
+    "bytes": 475,
+    "sha256": "e07471f3f33257d80b5ee4df72a4580e9d61704471ee99e6281c3b4b146b8082"
+  },
   "inputs": [
     {
       "path": "15_fatigue_natural_transition/results/runs/20261202-movement-end-comparison/confirmation/predictions.parquet",
@@ -101,5 +94,13 @@
       "bytes": 305135,
       "sha256": "18e18ebc0d28eeb6310eba338d0e32ca2f3299ce21bbfa32b25628eb05337fb5"
     }
-  ]
+  ],
+  "source": [
+    {
+      "path": "15_fatigue_natural_transition/code/experiments/compare_end_figures.py",
+      "bytes": 11557,
+      "sha256": "cc7fdb6bd39077abf3727e35fd5d403352cb95c5c9cc5a4411f3c540e936aef8"
+    }
+  ],
+  "metadata_note": "Split the original file records into source and config for the repository schema; recorded source revision, input and output digests are preserved."
 }

@@ -1,0 +1,6 @@
+label,predictions,cohort,reference,full,candidate,n_strokes,n_groups,favorable,baseline_nll,candidate_nll,gain_pct,lower_pct,upper_pct
+Shuttle · selection,20261202-fatigue-reserve-comparison/development_predictions.parquet,validation,critical_work_no_load,critical_work,critical_work,7482,14,7,0.3546611766512546,0.35466392524041807,-0.0007749901439749438,-0.024984943874903024,0.022270961161698438
+Shuttle · earlier test,20261202-fatigue-reserve-comparison/confirmation/predictions.parquet,shuttle_reused_test,critical_work_no_load,critical_work,critical_work,7177,15,8,0.39052927516832064,0.39049694477839664,0.008278608539684176,-0.0045881877998216825,0.021663480567275215
+BFMD · earlier test,20261202-fatigue-reserve-comparison/confirmation/predictions.parquet,bfmd_reused_context,critical_work_no_load,critical_work,critical_work,7772,12,4,0.39093671665797497,0.3909834559936307,-0.011955729319894049,-0.030109294026813158,0.005390408620220636
+"Shuttle · measured work
+with tactical controls",20261202-fatigue-context-factorial/predictions.parquet,shuttle_test:measured,tactics,tactics_dose,tactics_dose,6304,15,12,0.38178173036636054,0.381667812135712,0.02983857570638738,0.005769074143753877,0.050739622848938744
