@@ -1,0 +1,51 @@
+{
+  "status": "blocked_environment_unavailable",
+  "environment_id": "ccarenv_b64_Y2NhcmVudl82YTk4MDM1NjM2NTg4MTkxODM5NmJhZTU4MzJlOThjOA",
+  "workspace": "/workspace/scratch/9665fed553e8",
+  "repository": "/workspace/scratch/9665fed553e8/github_publish",
+  "local_branch": "research/recoverable-movement-capacity",
+  "baseline_commit": "2ec5c059b3108a6a1e6992086fb2885a0efa04a7",
+  "confirmed_local_commit_abbreviations": [
+    "6c7bbc5",
+    "5edb7ca"
+  ],
+  "latest_local_commit_not_known": true,
+  "local_run_directory": "/workspace/scratch/9665fed553e8/github_publish/16_recoverable_movement_capacity/results/runs/20261202-capacity-v2",
+  "other_recovery_paths": [
+    "/workspace/scratch/9665fed553e8/upstream_raw",
+    "/workspace/scratch/9665fed553e8/external_canonical.parquet",
+    "/workspace/scratch/9665fed553e8/bfmd_terminal_all",
+    "/workspace/scratch/9665fed553e8/failed_run_v1"
+  ],
+  "files_written_but_not_completely_published": [
+    "code/src/data_audit.py",
+    "code/src/fitting.py",
+    "code/src/policy.py",
+    "code/src/full_history.py",
+    "code/src/diagnostics.py",
+    "code/src/upstream_audit.py",
+    "code/src/external_validation.py",
+    "code/src/bfmd_terminals.py",
+    "code/src/continuous_capacity.py",
+    "code/src/literature.py",
+    "code/src/report.py",
+    "code/scripts/run_capacity.py"
+  ],
+  "not_exported": [
+    "Complete per-stroke/terminal Parquets and 192-candidate grid",
+    "Full policies, value grids, cross evaluations, MC and sensitivities",
+    "BFMD terminal reconstruction retry output",
+    "Final figures/reports/full test logs/Git bundle"
+  ],
+  "not_exported_bytes": null,
+  "not_exported_sha256": null,
+  "reason": "Final local files cannot be read while environment is unavailable; do not invent sizes/hashes or treat checkpoint as full data.",
+  "resume_order": [
+    "Confirm workspace/local repo still exist before recalculation.",
+    "Inspect git status and original source/v2 files; do not overwrite with this smaller checkpoint.",
+    "Check full_history/policy/BFMD/research_tests logs.",
+    "Finish figures/report/verification after reading actual outputs.",
+    "Publish exact remaining files and preserve actual local commit mapping when recoverable.",
+    "Do not recalculate unchanged full M0/M3 tables or merge main automatically."
+  ]
+}

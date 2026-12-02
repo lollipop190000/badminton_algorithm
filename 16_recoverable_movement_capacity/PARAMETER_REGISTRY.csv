@@ -1,0 +1,11 @@
+parameter,meaning,unit,value_or_range,classification,source,identification
+kL_side,measured side-step net cost,J/kg/m,19.59,LITERATURE_MEASURED,Pugliese2025,external benchmark
+kL_run,measured running-step net cost,J/kg/m,20.38,LITERATURE_MEASURED,Pugliese2025,external benchmark
+kL,M0 benchmark average,J/kg/m,19.985,PHYSICALLY_DERIVED,mean of 19.59 and 20.38,not measured personal cost
+kS,short-resource scaling,resource_m/equivalent_m,1,SCENARIO_ASSUMPTION,scale convention,only kS/S0 matters
+E0,long-resource proxy scale,J/kg,2253.193 to11265.966 grid,SCENARIO_ASSUMPTION,training rally Q95 multiples,physiology UNIDENTIFIED
+S0,short-capacity proxy scale,equivalent_m,32.649 to261.195 grid,SCENARIO_ASSUMPTION,training rally Q95 multiples,physiology UNIDENTIFIED
+tau,recovery time scale,s,30 to300,LITERATURE_INFORMED_PRIOR,Dawson and CP recovery literature,not measured badminton tau
+floor,positive ceiling fraction,1,0.25,SCENARIO_ASSUMPTION,research16,not measured
+B_hat,conditional performed-load transfer,equivalent_m,frozen topic11 Gamma,DATA_FITTED,BFMD train,not minimum required movement
+failure_cause,fatigue as cause,event,NA,UNIDENTIFIED,terminal annotation,no confirmed physiological positives

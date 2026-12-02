@@ -199,6 +199,15 @@
       "tests": [
         "test_natural_transition.py"
       ]
+    },
+    "16_recoverable_movement_capacity": {
+      "title": "회복 가능한 운동 용량 연구 — 환경 중단 체크포인트",
+      "code": [
+        "src/recoverable_capacity_checkpoint.py"
+      ],
+      "tests": [
+        "test_recoverable_capacity_checkpoint.py"
+      ]
     }
   },
   "schema_version": 1,
@@ -11743,6 +11752,91 @@
       "sha256": "4b33ad274d88e55029b932141a65c2b765c9afa09327dafffd9e31c17cd5156e"
     },
     {
+      "path": "16_recoverable_movement_capacity/code/src/recoverable_capacity_checkpoint.py",
+      "bytes": 3025,
+      "sha256": "014659bcfbef83f22bb23843a9c13ca7b04863d541713b70c22174d556f3d83f"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/code/tests/test_recoverable_capacity_checkpoint.py",
+      "bytes": 2522,
+      "sha256": "2c0c87680794a65046b678506eeffc58b35062c2111e5b975a0000df510fa71a"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/LITERATURE_REVIEW.md",
+      "bytes": 2017,
+      "sha256": "5425bfa7802aaf91e83de127172ac72e852e17231b814d656e32288473ad186e"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/MODEL_DEFINITION.md",
+      "bytes": 2642,
+      "sha256": "d02584292a6a8c4731f4f7240f6bcce859beacfb697c606b228c9e87b49ffc09"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/PARAMETER_REGISTRY.csv",
+      "bytes": 1210,
+      "sha256": "802f3e909db6d6addb3dc2a5b4273a22c91089483666a0b8b0266222facab94a"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/REPORT.md",
+      "bytes": 5202,
+      "sha256": "b59aee3c782516ee5bcc43b5d1a81d0ae1d48e5cad0f2ce41bb8987a381c781d"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/external_metrics.csv",
+      "bytes": 433,
+      "sha256": "c42399599696f293303148115aeed26476867810caed6e7b8f70f1303402e02e"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/laboratory_reaudit.json",
+      "bytes": 496,
+      "sha256": "72aae4ac896f1a977eeed73f03a4be8dbad1e3d864ac7165463b7b7e799a4ac0"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/observed_data_audit.json",
+      "bytes": 828,
+      "sha256": "445be567aed36f17e9f9f6e201a9fe827118e277f93d1d14935b66c48c170bb8"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/paired_prediction_differences.csv",
+      "bytes": 918,
+      "sha256": "f68c92331a954f6765d0f34db4d4f112950a06f8c2e7d66ccd9734e65411f34e"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/pr_dependencies.json",
+      "bytes": 2123,
+      "sha256": "e42a3f1c8d997e9123e9d44fa06c046b4bf0bf40a7759facb8c4040a297ba371"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/preserved_original_cost_tables.json",
+      "bytes": 495,
+      "sha256": "f738daf7da6176e6e6949ed5e4b3811f9b8845d3f870c28a13b6406459810342"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/recovery.json",
+      "bytes": 2322,
+      "sha256": "78eb7ee0e08211f3278b4ee4a5b5a51921e424d04bca9d68820e0cae37717345"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/stage_status.csv",
+      "bytes": 1003,
+      "sha256": "d03063659b2d5afc1b33dc41e80ce8e86b34bc309eea20bbea3bff7ee6fb08a4"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/verified_development_results.json",
+      "bytes": 1482,
+      "sha256": "44a7e518788bcb56b329f5890b472a4cf93f7ca5f75ecf0a9ce4a1bc2606f2e1"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/results/checkpoints/20261202-environment-interruption/verified_full_history_convergence.csv",
+      "bytes": 336,
+      "sha256": "c7f82825a893170beb5cd4036b98b72905d4d53fd469557c4dc279064bbc164e"
+    },
+    {
+      "path": "16_recoverable_movement_capacity/RESUME.md",
+      "bytes": 2194,
+      "sha256": "032c1e73c891a1deb691e6785b0b6fd5fa9a488093e6cff664b8225859a3d462"
+    },
+    {
       "path": "AGENTS.md",
       "bytes": 4605,
       "sha256": "0ce2627da4c793966340b27b936a53e39f40f3808064ab0072f5aeeaba3f1de8"
@@ -11774,8 +11868,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8707,
-      "sha256": "91403c5f54578c4adea143912327be9ed1215d7c7fa02f0f89c7b12907184577"
+      "bytes": 8950,
+      "sha256": "238b169614b30c376ea444164349ed3d7cb58f764f84e09ab08348c95e3546f8"
     },
     {
       "path": "requirements-ci.txt",
@@ -11813,5 +11907,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2061036161
+  "uploaded_content_bytes": 2061065652
 }
