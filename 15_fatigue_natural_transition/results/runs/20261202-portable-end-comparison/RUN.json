@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "run_id": "20261202-portable-end-comparison",
+  "status": "completed",
+  "code_commit": "8db58d90ddd6f128a1ab6eb554185a7e8be602ec",
+  "seed": 20261202,
+  "command": "python 15_fatigue_natural_transition/code/experiments/portable_end/evaluate_portable.py develop --output 15_fatigue_natural_transition/results/runs/20261202-portable-end-comparison",
+  "reproduction": "Use a unique run directory and pass its newly printed freeze SHA256 to confirm.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "pyarrow": "26.0.1",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "bytes": 30493466,
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9"
+    },
+    {
+      "path": "01_data_16zone/results/splits/match_split_manifest.csv",
+      "bytes": 16653,
+      "sha256": "792fe54f6ff757494d99041977d751cb8dd25f37fcef2e916d627425456eeb68"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/clock_audit.csv",
+      "bytes": 6235,
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/excluded_rallies.csv",
+      "bytes": 2635,
+      "sha256": "a0bb63210569f35c7f4b8282d6b8a876083d4767e395d83a417b65a10a72cc23"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/predictions.parquet",
+      "bytes": 11046971,
+      "sha256": "a26a6cc606e79f0737a65344df7a5ef92c82320d4761584dfa761fd738392f52"
+    },
+    {
+      "path": "15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "bytes": 2929100,
+      "sha256": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+    }
+  ],
+  "config": {
+    "path": "15_fatigue_natural_transition/code/experiments/portable_end/PROTOCOL.md",
+    "bytes": 7470,
+    "sha256": "141fc21eb55555cb823f342722d651273bdec7a83074aeb2b5474d96a4c5f45e"
+  },
+  "metrics": "development_metrics.csv; development_paired_intervals.csv; development_paired_matches.csv; development_predictions.parquet; training_crossfit_matches.csv",
+  "split": "Official Shuttle match train and validation only in development. BadmintonDB fresh, Shuttle reused test and BFMD contextual in confirmation.",
+  "outputs": [
+    {
+      "path": "development_coverage.csv",
+      "bytes": 446,
+      "sha256": "57281807fc42bd21bd2477c1c51a57b5f86bc6f3be20b1657a3b319652239cc6"
+    },
+    {
+      "path": "development_match_metrics.csv",
+      "bytes": 15327,
+      "sha256": "f37dd3a5d558f5de1cec0cefcb38069a203b21d579d27adfb5808db3f61ef08a"
+    },
+    {
+      "path": "development_metrics.csv",
+      "bytes": 1591,
+      "sha256": "e0112e575ddd7629bae15b8cbc9e3a2b7f2c362331d569c60042a93a4606d570"
+    },
+    {
+      "path": "development_paired_intervals.csv",
+      "bytes": 4373,
+      "sha256": "2ea0ddf80c0edf0cc46f497cc97539e086a5b3a011d9fbb88e4077b5f264d3bf"
+    },
+    {
+      "path": "development_paired_matches.csv",
+      "bytes": 44542,
+      "sha256": "06d546b1675543e7b0e4d7432f2a712b00ab3f7bbca27e3158c928dba66477e2"
+    },
+    {
+      "path": "development_per_class.csv",
+      "bytes": 4458,
+      "sha256": "19492eb6fa040acc5190d3c97635b87e09b836c24aeb856f6b6980213d69fccc"
+    },
+    {
+      "path": "development_predictions.parquet",
+      "bytes": 2654133,
+      "sha256": "439b3387d9f34aeb51eb89929045b5bfdc727c60424c7e7a702f5ef24dbc415a"
+    },
+    {
+      "path": "selection_frozen.json",
+      "bytes": 182528,
+      "sha256": "1cc53f46ec838cb01c800b9d77adc1ce07e4e815eb68ade317ab235da9e6271b"
+    },
+    {
+      "path": "training_crossfit_matches.csv",
+      "bytes": 1292,
+      "sha256": "a3a63031d2a79d08330c2296e9a357aef375138237aa508f531f3749a39c214f"
+    }
+  ],
+  "limitations": [
+    "Portable predictors measure contact timing and action labels. Movement demand imputed from Shuttle training contact locations is not measured external motion or physiology.",
+    "Observation and terminal-label conventions differ by source.",
+    "The fresh fixed BadmintonDB cohort consists of nine matches from one player pairing.",
+    "Shuttle reused test and BFMD are contextual after the fresh comparison.",
+    "The development gate did not meet both requirements; fresh predictions were not scored."
+  ]
+}
