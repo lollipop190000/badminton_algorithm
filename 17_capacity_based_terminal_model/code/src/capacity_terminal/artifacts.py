@@ -22,7 +22,7 @@ def package(out,threshold=12*1024*1024,part_size=8*1024*1024):
     """Only split newly generated own outputs; retain every original byte."""
     records=[]
     for p in sorted(out.glob('*.npz')):
-        if 'checkpoint' in p.name or p.stat().st_size<=threshold:continue
+        if p.stat().st_size<=threshold:continue
         sha=digest(p);size=p.stat().st_size;parts=[]
         with p.open('rb') as stream:
             for number in range((size+part_size-1)//part_size):

@@ -7,6 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from src.capacity_terminal import ROOT,TOPIC,PRIOR,KEY,digest,write_json
 from src.capacity_terminal.demand import estimate
 from src.capacity_terminal.fitting import run as fit,load
+from src.capacity_terminal.recovery import audit_metrics
 from src.capacity_terminal.model import Parameters
 from src.capacity_terminal.numerics import run_grids,load_solution,transition_cache,step
 from src.capacity_terminal.refinement import run as refine,mc_highest
@@ -28,7 +29,7 @@ def checkpoint(stage):
       original_checkpoint='fc819a80a2ceaf60dc85e8696598c88fdcee8a6d',
       github_run=os.environ.get('GITHUB_RUN_ID'),original_environment='unavailable',
       last_original_5x11_iteration=106,last_original_5x11_delta=1.2112678970943591e-8))
-    shell(['git','add','17_capacity_based_terminal_model'])
+    shell(['git','add','-A','17_capacity_based_terminal_model'])
     if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode:
         shell(['git','commit','-m','research(17): recoverable '+stage+' checkpoint'])
         shell(['git','push','origin','HEAD:refs/heads/'+BRANCH])
@@ -114,13 +115,10 @@ def main():
         fit(OUT)  # all 416 copied candidate rows are skipped by the fitter
     newfreeze=json.loads((OUT/'C_selection_frozen.json').read_text())
     if newfreeze!=oldfreeze:raise AssertionError('Frozen selection changed during recovery')
-    a=pd.read_csv(OLD/'predictive_metrics.csv');b=pd.read_csv(OUT/'predictive_metrics.csv')
-    merged=a.merge(b,on=['model','split'],suffixes=('_preserved','_recovered'))
-    merged.to_csv(OUT/'recovered_metrics_comparison.csv',index=False)
-    print('RECOVERED_METRIC_COMPARISON\n'+merged.to_string(index=False),flush=True)
-    for col in ['n','log_loss','brier','zero_probabilities']:
-        if not np.allclose(merged[col+'_preserved'],merged[col+'_recovered'],rtol=1e-10,atol=1e-10,equal_nan=True):raise AssertionError('Recovered metric mismatch: '+col)
-    merged.to_csv(OUT/'recovered_metrics_comparison.csv',index=False)
+    audit_metrics(OLD,OUT)
+    # Publish after every completed grid and each 25 Bellman iterations.
+    import src.capacity_terminal.numerics as numerics
+    numerics.CHECKPOINT_HOOK = lambda stage: checkpoint(stage)
     seed_completed_grids()
     checkpoint('demand-fit-and-preserved-3x5')
     run_grids(OUT)

@@ -338,6 +338,8 @@ occupancy/threshold/combined 및 균일 같은 상태 수를 비교합니다. �
     
     summary+='\n원본 실패 타구의 착지 좌표는1825건 전부 존재하며, 좌표 기반 별도 proxy도1825건에 계산했습니다. 주 패턴 추정은1768건입니다. 5×11 자원 격자24780800상태와 donor1/3/5/9 수치 비교를 추가했지만 연속 가치의0.001 정확도는 별도 미확인으로 남겼습니다.\n'
     summary+='\nWork 환경 중단의 원 checkpoint는 results/runs/20261202-replace-v1/RUN.json에 보존했습니다. 복구는 새 run ID이며 416후보 탐색을 반복하지 않았습니다. GitHub Actions에서 누락된 큰 배열/궤적만 재구성했습니다.\n'
+    if (out/'recovery_metric_audit.json').exists():
+        summary+='\n복구 과정에서 과거 관측 보조 재생의 공유 이동시간 입력 변경을 정확히 재현했습니다. 416후보와 선택 파라미터는 유지했고, 회복 모형 및 C_additive의 수정 common 재생 지표를 원 지표와 구분합니다. 주 long_short 지표와 정책 연산자는 변하지 않았습니다. [복구 감사](results/runs/'+out.name+'/recovery_metric_audit.json), [전체 비교](results/runs/'+out.name+'/recovered_metrics_comparison.csv), [복구 경위](RECOVERY_EXECUTION.md).\n'
     (TOPIC/'REPORT.md').write_text(summary,encoding='utf-8')
 
     (TOPIC/'RESUME.md').write_text(f'''# 재개 및 결과 검사
@@ -354,8 +356,8 @@ run={out.name}. 완료된 demand/fit/grids/analysis 결과를 재계산하지 �
     source=[dict(path=str(x.relative_to(ROOT)),sha256=digest(x)) for x in (TOPIC/'code').rglob('*.py') if '__pycache__' not in x.parts]
     write_json(out/'executed_code_snapshot.json',source)
     write_json(out/'RUN.json',dict(schema_version=1,run_id=out.name,status='completed',code_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-      command=f'python run.py capacity-terminal --run-id {out.name} --stage all',seed=20261202,
-      environment=dict(python=platform.python_version(),platform=platform.platform(),initial_fit_grid='numpy2.3.5,numba0.68.1 before CI dependency installation; later verification uses pinned requirements-ci'),
+      command='python 17_capacity_based_terminal_model/code/scripts/recover_capacity_terminal_on_github.py' if (out/'recovery_seed.json').exists() else f'python run.py capacity-terminal --run-id {out.name} --stage all',seed=20261202,
+      environment=dict(python=platform.python_version(),platform=platform.platform(),packages={name:__import__('importlib.metadata',fromlist=['version']).version(name) for name in ['numpy','pandas','scipy','pyarrow','numba','matplotlib']},initial_fit_grid='preserved 416-candidate checkpoint; no repeated search'),
       inputs=audit['source_files'],config=dict(path=str((TOPIC/'code/configs/capacity_terminal.json').relative_to(ROOT)),sha256=digest(TOPIC/'code/configs/capacity_terminal.json')),
       split='frozen historical match train/validation/test; old test reused',metrics=dict(failures_estimated=int(failure.B_req.notna().sum()),test_NLL_C=float(dynamic.log_loss),test_NLL_A=float(aval.log_loss),timing_exact=float(one.exact),grid_count=len(gc)),
       outputs=[dict(path=str(x.relative_to(out)),sha256=digest(x)) for x in sorted(out.rglob('*')) if x.is_file() and x.name not in ['RUN.json','verification.json','publication.json'] and not x.name.startswith('environment_')],

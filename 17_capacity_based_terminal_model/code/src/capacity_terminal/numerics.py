@@ -14,6 +14,8 @@ from . import TOPIC,ENERGY,RALLY,write_json
 from .model import Parameters,DemandCDF,advance,ceiling,replay
 from .fitting import load
 
+CHECKPOINT_HOOK = None
+
 def bracket(grid,x):
     x=np.clip(x,grid[0],grid[-1]);ix=np.clip(np.searchsorted(grid,x,side='right')-1,0,len(grid)-2)
     w=(x-grid[ix])/(grid[ix+1]-grid[ix]);return ix,w
@@ -125,8 +127,9 @@ def step(value,event,dest,support,pi,ih,wh,ir,wr,success,mode,fixed):
 def solve(k,dest,tr,mode,out,label,tol=1e-8,fixed=None,initial=None):
     nf=len(tr[-1]);v=np.zeros((2,4096,nf,nf)) if initial is None else initial.copy()
     checkpoint=out/(label+'_checkpoint.npz');start=time.time();offset=0
-    if checkpoint.exists():
-        ch=np.load(checkpoint);v=ch['value'];offset=int(ch['iteration'])
+    if checkpoint.exists() or checkpoint.with_name(checkpoint.name+'.parts.json').exists():
+        from .artifacts import array_path
+        ch=np.load(array_path(out,checkpoint.name));v=ch['value'];offset=int(ch['iteration'])
     fixed=np.empty((0,0,0,0)) if fixed is None else fixed
     last=0
     for it in range(offset,1000):
@@ -135,6 +138,8 @@ def solve(k,dest,tr,mode,out,label,tol=1e-8,fixed=None,initial=None):
         if it%5==0:
             np.savez_compressed(checkpoint,value=v,iteration=last)
             print('Bellman',label,last,'delta',err,'seconds',round(time.time()-start,1),flush=True)
+            if CHECKPOINT_HOOK is not None and (last==1 or (last-1)%25==0):
+                CHECKPOINT_HOOK(label+'-iteration-'+str(last))
         if err<=tol:break
     else:raise RuntimeError('Nonconvergence '+label)
     vn,qa=step(v,k['event'],dest,k['support'],k['empirical'],*tr[:5],mode,fixed)
@@ -165,6 +170,11 @@ def save_solution(out,label,v,qa,eg,sg,diag,p,nd):
       interpolation='four-dimensional tensor linear in normalized E and S/Smax; conditional demand quadrature; exact failure mass'))
     cp=out/(label+'_checkpoint.npz')
     if cp.exists():cp.unlink()
+    manifest=cp.with_name(cp.name+'.parts.json')
+    if manifest.exists():
+        for part in json.loads(manifest.read_text())['parts']:(out/part['path']).unlink(missing_ok=True)
+        manifest.unlink()
+    if CHECKPOINT_HOOK is not None:CHECKPOINT_HOOK(label+'-completed')
 
 def load_solution(out,label):
     from .artifacts import array_path

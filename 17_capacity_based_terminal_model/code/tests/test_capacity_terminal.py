@@ -5,7 +5,22 @@ import numpy as np
 import pandas as pd
 HERE=Path(__file__).resolve();sys.path.insert(0,str(HERE.parents[1]))
 from src.capacity_terminal import TOPIC,PRIOR,KEY,RALLY
-from src.capacity_terminal.model import Parameters,ceiling,advance,replacement,replay_arrays,timing_rows,DemandCDF
+from src.capacity_terminal.model import Parameters,ceiling,advance,replacement,replay_arrays,timing_rows,DemandCDF,replay
+
+class ReplayIsolationTests(unittest.TestCase):
+    def test_observed_replay_does_not_change_later_common_replay(self):
+        f=pd.DataFrame(dict(match_id=['m']*3,set_id=[1]*3,rally_id=[1]*3,
+            hitter=['A','B','A'],B_req=[2.]*3,B_req_H=[1.]*3,L_req=[1.]*3,
+            cL_req_H=[10.]*3,dt_req=[.2,.3,.4],dt=[2.,3.,4.],
+            B_A=[.8]*3,B_B=[.9]*3,cL_A=[11.]*3,cL_B=[12.]*3,
+            cshot_A=[1.,0.,1.],cshot_B=[0.,1.,0.],valid=[True]*3,
+            interval_valid=[True]*3,**{'class':['C','C','U']}))
+        original=f.copy(deep=True);p=Parameters(100.,8.,1.)
+        before=replay(f,p)[1]
+        replay(f,p,'observed_assisted')
+        after=replay(f,p)[1]
+        pd.testing.assert_frame_equal(f,original)
+        np.testing.assert_array_equal(before,after)
 from src.capacity_terminal.numerics import bracket,project,interpolate,step
 from src.capacity_terminal.demand import transfer
 
