@@ -612,6 +612,11 @@
       "sha256": "ec1964212f81fd76c1df2cabf827fc4552f1b812ce11095a177280ac1fa459cc"
     },
     {
+      "path": ".github/workflows/research17-publication.yml",
+      "bytes": 3827,
+      "sha256": "f243791a97948458143b022f8b1b2083a83294c2224318bb215bbbf0e80e4775"
+    },
+    {
       "path": ".github/workflows/research17-recovery.yml",
       "bytes": 2146,
       "sha256": "ddb6a039b3f862fa83efdcd74fe9416eab9d26bdc23cfb7dff704e0365d0fd36"
@@ -13123,8 +13128,8 @@
     },
     {
       "path": "17_capacity_based_terminal_model/REPORT.md",
-      "bytes": 6973,
-      "sha256": "66b872625c70a148df3463a70c0629caa55e39432c7c17203a83ee1bd7e2e434"
+      "bytes": 7318,
+      "sha256": "3fc03e51fa47c536d3d2fe98d749245840c51778b551d83a9b26ae836c045588"
     },
     {
       "path": "17_capacity_based_terminal_model/REQUEST.md",
@@ -14523,8 +14528,8 @@
     },
     {
       "path": "17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/publication.json",
-      "bytes": 283,
-      "sha256": "8013b5557a168984ca7996b49554840376c5ae1731f58c8d5dd709900011b122"
+      "bytes": 463,
+      "sha256": "63407fbb077a41ba6a2f1ef2be310fc70154198afcf54962634701458651d957"
     },
     {
       "path": "17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/pure_replay_verified_metrics.csv",
@@ -14600,6 +14605,11 @@
       "path": "17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/request_stage_coverage.csv",
       "bytes": 2499,
       "sha256": "71d0e1521d19914bd2dc88f787bbd21414fd6bcb52d14879777266d9b0a2249a"
+    },
+    {
+      "path": "17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/research_tests.log",
+      "bytes": 37067,
+      "sha256": "955b614f12a454dadc45435ccd643673f569b488f40fcb7664f138646f1605ad"
     },
     {
       "path": "17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/resource_conditioned_shot_counts.csv",
@@ -14690,6 +14700,11 @@
       "path": "17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/resource_update_order_audit.json",
       "bytes": 428,
       "sha256": "1dd8b2e54120c46d4ccc08e6db93051552fe54a54fe86e7264feff3a9ffc10d6"
+    },
+    {
+      "path": "17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/rule_tests.log",
+      "bytes": 1020,
+      "sha256": "4ca35d65bb1725003f36689834db4e58efdd0824f9c6857dafcdb17c4cd6fddd"
     },
     {
       "path": "17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/RUN.json",
@@ -15337,5 +15352,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 3145502507
+  "uploaded_content_bytes": 3145544946
 }
