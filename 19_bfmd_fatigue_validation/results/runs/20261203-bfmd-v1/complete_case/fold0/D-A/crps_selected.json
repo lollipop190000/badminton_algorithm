@@ -1,0 +1,61 @@
+{
+  "theta": [
+    6997.418740580708,
+    674.1215015905779,
+    33.2750344863328
+  ],
+  "inner_objective": 0.8335794607058182,
+  "inner_metrics": [
+    {
+      "stroke_nll": 0.9247450231637654,
+      "joint_nll": 2.5386529091099286,
+      "stroke_brier": 0.4994719369070871,
+      "crps": 0.5201955782312925,
+      "winner_brier": 0.2921626984126985,
+      "p_A": 0.6540178571428571,
+      "pred_mean_length": 2.513392857142857
+    },
+    {
+      "stroke_nll": 0.7973521278575008,
+      "joint_nll": 3.0363825149571313,
+      "stroke_brier": 0.4680501043278051,
+      "crps": 1.9583333333333333,
+      "winner_brier": 0.2827380952380953,
+      "p_A": 0.53125,
+      "pred_mean_length": 2.2916666666666665
+    }
+  ],
+  "objective": "crps",
+  "mc": 64,
+  "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+  "candidate_count": 952,
+  "optimization_status": "finite budget; global convergence unproven",
+  "optimizers": [
+    {
+      "objective": "crps",
+      "restart": 0,
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "iterations": 24,
+      "nfev": 450,
+      "value": 0.8337537615577757
+    },
+    {
+      "objective": "crps",
+      "restart": 1,
+      "success": false,
+      "message": "Maximum number of iterations has been exceeded.",
+      "iterations": 24,
+      "nfev": 450,
+      "value": 0.8511602398618687
+    },
+    {
+      "objective": "crps",
+      "method": "local_Powell",
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "nfev": 53,
+      "value": 0.8352233019924034
+    }
+  ]
+}
