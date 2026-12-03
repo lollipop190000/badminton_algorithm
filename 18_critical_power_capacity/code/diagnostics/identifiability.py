@@ -18,12 +18,15 @@ def objective(ex,model,theta,mask=None,labels=None):
 def profile(ex,out):
     theta=np.asarray(frozen()['models']['M-Logistic']);scale=np.array([277.0738114579193,39.19986412069602,42.52639996211296])
     center=np.r_[np.log(theta[:3]/scale),theta[3:]];bounds=[(-9.21,13.82)]*3+[(0,30)]*2
-    rows=[];probs=[];rng=np.random.default_rng(SEED)
+    rows=pd.read_csv(out/'F_profiles.csv').to_dict('records') if (out/'F_profiles.csv').exists() else []
+    probs=[];rng=np.random.default_rng(SEED)
     # Local multistart and finite-budget PROFILE, not one-coordinate sensitivity.
     for j,name in enumerate(['E0','S0','Pc','beta_e','beta_f']):
         vals=center[j]+np.array([-2.,0,2.]) if j<3 else np.array([0.,theta[j],min(30.,theta[j]*2+2)])
         rest=np.array([i for i in range(5) if i!=j])
         for fixed in vals:
+            physical=scale[j]*np.exp(fixed) if j<3 else fixed
+            if any(r['parameter']==name and np.isclose(r['fixed'],physical,rtol=1e-12) for r in rows):continue
             best=None
             for start in (center[rest],center[rest]+rng.normal(0,.6,4)):
                 def fun(v):
@@ -213,7 +216,7 @@ def recovery(ex,out,models=(1,2,3)):
             print('synthetic',name,level,flush=True)
 
 def run(ex,out):
-    if not (out/'F_profiles.csv').exists():profile(ex,out)
+    if not (out/'F_profiles.csv').exists() or len(pd.read_csv(out/'F_profiles.csv'))<15:profile(ex,out)
     if not (out/'D_valid_parameter_region.csv').exists():validity(ex,out)
     recovery(ex,out)
     consolidate_synthetic(out)
