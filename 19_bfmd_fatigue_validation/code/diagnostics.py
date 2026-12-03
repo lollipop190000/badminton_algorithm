@@ -236,7 +236,7 @@ def controls(run,fold):
     if (folder/'DONE.json').exists():return
     d,fc,off=load(run);test=d.match.isin(folds(d)[fold]).to_numpy();train=~test;prior=prior_kernel(run);fr=json.loads((run/f'fold{fold}/FROZEN.json').read_text());ch=fr['baseline'];names=sorted(d.loc[train,'match'].unique())
     theta0=np.array(fr['models']['C-L']['equal']['theta']);selected={};rows=[]
-    for control in ('representative','constant_cost','constant_power','B_refit'):
+    for control in ('representative','constant_cost','constant_power','conditional_donor','B_refit'):
         contexts=[]
         for va_names in (names[::2],names[1::2]):
             va=d.match.isin(va_names).to_numpy();contexts.append(Context(d,fc,off,train&~va,va,3 if control=='B_refit' else 1,4,ch['alpha'],prior,ch['prior_strength'],None if control=='B_refit' else control))

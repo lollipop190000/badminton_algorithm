@@ -195,6 +195,32 @@ def save_evaluation(ex,theta,model,path,mc,seeds,objective):
     dump(path/'DONE.json',dict(theta=list(theta),model=model,kind=ex.kind,mc=mc,seeds=seeds,probability_sha256=digest(path/'stroke.parquet'),rally_sha256=digest(path/'rally.parquet')))
 
 
+def training_feasibility_guard(ex,model,selections,search_folder):
+    """Filter exclusively by refit TRAINING probability constraints.
+
+    Inner-admissible Calibrated parameters can become inadmissible after
+    rebuilding donors/calibration on all outer training matches. No held-out
+    outcomes or scores are consulted when selecting the next inner-ranked fit.
+    """
+    if model!=3:return selections
+    design=json.loads((search_folder/'search_design.json').read_text());baselines=design['baseline']
+    records=[json.loads(s) for s in (search_folder/'candidates.jsonl').read_text().splitlines()]
+    output={}
+    for obj,old in selections.items():
+        try:ex.fit(old['theta'],model);output[obj]=old;continue
+        except ValueError as exc:reason=str(exc)
+        pool=[r for r in records if r['mc']==old['mc'] and r['metrics'] is not None]
+        pool.sort(key=lambda r:objective_value(r['metrics'],baselines,OBJECTIVES[obj]))
+        invalid=0;chosen=None
+        for record in pool:
+            try:ex.fit(record['theta'],model);chosen=record;break
+            except ValueError:invalid+=1
+        if chosen is None:raise ValueError('No outer-training admissible Calibrated candidate')
+        rec=dict(old);rec.update(theta=chosen['theta'],inner_metrics=chosen['metrics'],inner_objective=objective_value(chosen['metrics'],baselines,OBJECTIVES[obj]),selection='minimum inner objective among candidates admissible after calibration on all outer TRAINING matches',training_feasibility_guard=dict(unfiltered_inner_theta=old['theta'],reason=reason,rejected_inner_ranked_candidates=invalid,test_outcomes_consulted=False))
+        output[obj]=rec
+    return output
+
+
 def run_fold(args):
     run=args.run;run.mkdir(parents=True,exist_ok=True)
     d,fc,off=load(run);outer=folds(d);fold=args.fold;folder=run/f'fold{fold}'
@@ -215,6 +241,13 @@ def run_fold(args):
             frozen['models'][name]=selection;dump(frozen_path,frozen)
     # All requested model decisions are now frozen before any test metrics.
     if len(frozen['models'])<len(args.kinds)*3:raise ValueError('Incomplete freeze')
+    # Rebuilding the TRAIN donor/calibration law can change its feasible set.
+    for kind in args.kinds:
+        check_ex=Context(d,fc,off,tr,test,kind,args.donors,choice['alpha'],prior,choice['prior_strength'])
+        name=KIND_NAMES[kind]+'-C'
+        frozen['models'][name]=training_feasibility_guard(check_ex,3,frozen['models'][name],folder/name)
+    frozen['scope']='imputation-dependent full-cohort analysis; 13 complete rallies analyzed separately'
+    dump(frozen_path,frozen)
     for kind in args.kinds:
         ex=Context(d,fc,off,tr,test,kind,args.donors,choice['alpha'],prior,choice['prior_strength'])
         dump(folder/f'input_{KIND_NAMES[kind]}.json',dict(train_matches=sorted(d.loc[tr,'match'].unique()),test_matches=outer[fold],transfer=ex.transfer_model,scales=ex.scales,imputed_intervals=int(ex.imputed.sum()),donor_levels={str(k):int(v) for k,v in zip(*np.unique(ex.level,return_counts=True))}))

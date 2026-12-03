@@ -346,7 +346,15 @@ class Context:
         else:self.transfer_model=None
         if control is not None:
             good=np.flatnonzero(self.train&~self.terminal);a=d.action.to_numpy()
+            original_cost=self.cost.copy()
             for i in np.flatnonzero(~self.terminal):
+                if control=='conditional_donor':
+                    g=self.groups[i] if self.groups[i]>=0 else max(0,int(a[i]));z=max(0,int(d.next_action.iloc[i]));pool=self.donors[g,z]
+                    src=int(pool[np.argmin(abs(self.dt[pool]-self.dt[i]))])
+                    for role in (0,1):
+                        dst=self.h[i] if role==0 else 1-self.h[i];source=self.h[src] if role==0 else 1-self.h[src]
+                        self.cost[i,dst]=original_cost[src,source]
+                    continue
                 pool=good[a[good]==a[i]] if control=='representative' else good
                 if control=='representative' and self.groups[i]>=0:
                     exact=pool[self.groups[pool]==self.groups[i]]
@@ -371,7 +379,8 @@ class Context:
         for i in np.flatnonzero(cont):
             lo,hi=off[i:i+2];peaks[i]=self.frames[lo:hi].max(0)*(hi-lo)/self.dt[i]
         self.cost=np.column_stack([self.cost,peaks])
-        self.maxpower=float(peaks[cont].max() if kind==2 else (self.cost[cont,:2]/self.dt[cont,None]).max())
+        future_ids=np.unique(self.donors)
+        self.maxpower=float(peaks[future_ids].max() if kind==2 else (self.cost[future_ids,:2]/self.dt[future_ids,None]).max())
         # Exact equivalence classes, not an approximation or visit subsample.
         unique={};canonical=[]
         for g in range(G):

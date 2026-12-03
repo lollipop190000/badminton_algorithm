@@ -117,9 +117,15 @@ def regression_data(d,ep,sp,theta,train,posthoc=False):
     return pd.concat(frames,ignore_index=True),np.vstack([x[0] for x in matrices]),np.vstack([x[1] for x in matrices])
 
 
-def reg_fit_predict(x,y,train,test,alpha):
+def reg_fit_predict(x,y,train,test,alpha,return_model=False):
     model=make_pipeline(SimpleImputer(strategy='median',add_indicator=True,keep_empty_features=True),StandardScaler(),Ridge(alpha=alpha))
-    model.fit(x[train],y[train]);return model.predict(x[test])
+    model.fit(x[train],y[train]);pred=model.predict(x[test])
+    return (pred,model) if return_model else pred
+
+
+def link_parameters(model):
+    imp=model.named_steps['simpleimputer'];scale=model.named_steps['standardscaler'];ridge=model.named_steps['ridge']
+    return json_safe(dict(imputer_statistics=imp.statistics_,missing_indicators=imp.indicator_.features_ if imp.indicator_ is not None else [],mean=scale.mean_,scale=scale.scale_,coef=ridge.coef_,intercept=float(ridge.intercept_)))
 
 
 def choose_ridge(meta,x,y,train):
@@ -136,7 +142,7 @@ def kinematic_validation(run):
     for fold in range(6):
         output=folder/f'fold{fold}_predictions.parquet'
         if output.exists():predictions.append(pd.read_parquet(output));continue
-        fr=json.loads((run/f'fold{fold}/FROZEN.json').read_text());test=d.match.isin(outer[fold]).to_numpy();tr=~test;choice=fr['baseline'];allrows=[]
+        fr=json.loads((run/f'fold{fold}/FROZEN.json').read_text());test=d.match.isin(outer[fold]).to_numpy();tr=~test;choice=fr['baseline'];allrows=[];links=[]
         for kind in (0,1,2):
             ex=Context(d,fc,off,tr,test,kind,4,choice['alpha'],prior,choice['prior_strength'])
             for model in (1,2,3):
@@ -150,10 +156,11 @@ def kinematic_validation(run):
                         alpha=choose_ridge(meta,xx,y,train)
                         for fatigue in (False,True):
                             cov=np.column_stack([xx,extra]) if fatigue else xx
-                            pred=reg_fit_predict(cov,y,train,testmask,alpha)
+                            pred,reg=reg_fit_predict(cov,y,train,testmask,alpha,True)
+                            links.append(dict(model=name,target=target,posthoc=posthoc,fatigue=fatigue,alpha=alpha,player_vocabulary=sorted(d.loc[tr,'hitter_name'].unique()),parameters=link_parameters(reg)))
                             rr=meta.loc[testmask,['match','rally_id','stroke_no','row','player','player_name','observed_pair']].copy()
                             rr['fold']=fold;rr['model']=name;rr['target']=target;rr['posthoc']=posthoc;rr['fatigue']=fatigue;rr['alpha']=alpha;rr['actual']=y[testmask];rr['prediction']=pred;rr['squared_error']=(pred-y[testmask])**2;rr['absolute_error']=abs(pred-y[testmask]);allrows.append(rr)
-        result=pd.concat(allrows,ignore_index=True);result.to_parquet(output,index=False,compression='zstd');predictions.append(result);print('kinematic prediction fold',fold,flush=True)
+        result=pd.concat(allrows,ignore_index=True);result.to_parquet(output,index=False,compression='zstd');dump(folder/f'fold{fold}_links.json',links);predictions.append(result);print('kinematic prediction fold',fold,flush=True)
     full=pd.concat(predictions,ignore_index=True);full.to_parquet(folder/'oof_predictions.parquet',index=False,compression='zstd')
     summaries=[];comparisons=[]
     keys=['model','target','posthoc']
@@ -215,17 +222,48 @@ def auxiliary_fit(run,fold):
             res=differential_evolution(fun,[(-6.9,9.21)]*3,seed=SEED+fold*10+restart,maxiter=20,popsize=6,polish=False,tol=2e-4)
             optim.append(dict(objective=name,restart=restart,message=str(res.message),success=bool(res.success),nfev=int(res.nfev)))
         best=min(cache.values(),key=lambda r:r['kinematic_objective'] if name=='kinematic' else (r['kinematic_objective']+r['ending_objective'])/2);selected[name]=best
+    profiles=[]
+    for name,center_rec in selected.items():
+        center=np.log(np.array(center_rec['theta'][:3])/scales)
+        for axis in range(3):
+            free=[j for j in range(3) if j!=axis]
+            for shift in (-3.,-1.5,0.,1.5,3.):
+                fixed=center[axis]+shift
+                def prof_fun(v):
+                    x=center.copy();x[axis]=fixed;x[free]=v;r=evaluate(scales*np.exp(x))
+                    return r['kinematic_objective'] if name=='kinematic' else (r['kinematic_objective']+r['ending_objective'])/2
+                opt=minimize(prof_fun,center[free],method='Powell',bounds=[(-9,12)]*2,options={'maxfev':60,'xtol':1e-3,'ftol':1e-6})
+                profiles.append(dict(fit=name,axis=axis,fixed=float(scales[axis]*np.exp(fixed)),log_shift=shift,objective=float(opt.fun),success=bool(opt.success),nfev=int(opt.nfev)))
+                pd.DataFrame(profiles).to_csv(folder/'profile.csv',index=False)
+    # Profile search remains entirely inside training matches.
+    for name in selected:
+        selected[name]=min(cache.values(),key=lambda r:r['kinematic_objective'] if name=='kinematic' else (r['kinematic_objective']+r['ending_objective'])/2)
     dump(folder/'FROZEN.json',dict(selected=selected,optimizers=optim,link='Ridge on prospective task + four pre-transition fatigue covariates',free_physical_parameters=3,terminal_beta='fixed from the end-event inner-selected Logistic model',kinematic_targets=['speed95','accel95']))
     ex=Context(d,fc,off,train,test,1,4,choice['alpha'],prior,choice['prior_strength']);results=[]
+    jac=[];links=[]
     for name,rec in dict(ending=dict(theta=theta_end.tolist()),**selected).items():
         theta=rec['theta'];tt,ep,sp,*_=ex.fit(theta,1);meta,x,extra=regression_data(d,ep,sp,tt,train)
         for target in ('speed95','accel95'):
             y=meta[target].to_numpy();good=np.isfinite(y);tr=meta.train.to_numpy()&good;va=~meta.train.to_numpy()&good;alpha=choose_ridge(meta,x,y,tr)
             for fatigue in (False,True):
-                pred=reg_fit_predict(np.column_stack([x,extra]) if fatigue else x,y,tr,va,alpha)
+                pred,reg=reg_fit_predict(np.column_stack([x,extra]) if fatigue else x,y,tr,va,alpha,True)
+                links.append(dict(fit=name,target=target,fatigue=fatigue,alpha=alpha,parameters=link_parameters(reg)))
                 r=meta.loc[va,['match','rally_id','stroke_no','player']].copy();r['fit']=name;r['target']=target;r['fatigue']=fatigue;r['actual']=y[va];r['prediction']=pred;r['fold']=fold;results.append(r)
+            derivatives=[]
+            for axis in range(3):
+                pp=[]
+                for shift in (-.005,.005):
+                    pert=np.array(theta);pert[axis]*=np.exp(shift)
+                    ee,ss,_=replay(ex.new,ex.h,ex.terminal,ex.cost,ex.dt,ex.frames,ex.off,pert,1)
+                    ix=meta.row.to_numpy(int);pl=meta.player.to_numpy(int);cap=pert[1]*ee[ix,pl]/pert[0]
+                    fx=np.column_stack([ee[ix,pl]/pert[0],ss[ix,pl]/pert[1],np.divide(ss[ix,pl],cap,out=np.zeros(len(ix)),where=cap>1e-12),(cap<=1e-12).astype(float)])
+                    pp.append(reg_fit_predict(np.column_stack([x,fx]),y,tr,va,alpha))
+                derivatives.append((pp[1]-pp[0])/.01)
+            values=np.linalg.svd(np.column_stack(derivatives),compute_uv=False)
+            for j,s in enumerate(values):jac.append(dict(fit=name,target=target,index=j,singular_value=float(s),condition=float(values[0]/values[-1]) if values[-1]>0 else None,rank=int((values>values[0]*1e-8).sum())))
         save_evaluation(ex,theta,1,folder/'ending_evaluation'/name,512,[SEED+901],'auxiliary_'+name)
     pd.concat(results,ignore_index=True).to_parquet(folder/'predictions.parquet',index=False,compression='zstd')
+    pd.DataFrame(jac).to_csv(folder/'jacobian.csv',index=False);dump(folder/'link_parameters.json',links)
     dump(folder/'DONE.json',dict(fold=fold,candidates=len(cache),FROZEN_sha256=digest(folder/'FROZEN.json')))
 
 

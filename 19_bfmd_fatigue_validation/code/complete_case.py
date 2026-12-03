@@ -28,6 +28,10 @@ def run_fold(run,fold):
             freeze['models'][name]=fit_model(contexts,model,kind,folder/name,args,SEED+90000+fold*1000+kind*100+model)
             dump(folder/'FROZEN.json',freeze)
     for kind in (0,1,2):
+        check_ex=Context(d,frames,new_off,train,test,kind,4,choice['alpha'],prior,choice['prior_strength'])
+        name=KIND_NAMES[kind]+'-C';freeze['models'][name]=training_feasibility_guard(check_ex,3,freeze['models'][name],folder/name)
+    dump(folder/'FROZEN.json',freeze)
+    for kind in (0,1,2):
         ex=Context(d,frames,new_off,train,test,kind,4,choice['alpha'],prior,choice['prior_strength'])
         for model in (1,2,3):
             name=KIND_NAMES[kind]+'-'+MODEL_NAMES[model]

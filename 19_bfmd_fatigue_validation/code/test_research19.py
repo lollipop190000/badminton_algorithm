@@ -1,6 +1,8 @@
 """Numerical, causal, accounting and leakage invariants for research19."""
 import sys
 import unittest
+import tempfile
+import json
 from pathlib import Path
 import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parent))
@@ -10,6 +12,28 @@ from core import advance, additional, calibrated
 
 
 class NumericalTests(unittest.TestCase):
+    def test_training_only_feasibility_guard(self):
+        from fit import training_feasibility_guard
+        class TrainLaw:
+            def fit(self,theta,model):
+                if theta[0]<1:raise ValueError('training law inadmissible')
+        with tempfile.TemporaryDirectory() as temp:
+            p=Path(temp)
+            (p/'search_design.json').write_text(json.dumps(dict(baseline=[dict(stroke_nll=1.,crps=1.,winner_brier=1.)])))
+            records=[dict(theta=[.1,2,3],mc=0,metrics=[dict(stroke_nll=.8)]),dict(theta=[2,2,3],mc=0,metrics=[dict(stroke_nll=.9)])]
+            (p/'candidates.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in records))
+            old=dict(nll=dict(theta=[.1,2,3],mc=0,inner_objective=.8))
+            selected=training_feasibility_guard(TrainLaw(),3,old,p)
+            self.assertEqual(selected['nll']['theta'],[2,2,3])
+            self.assertFalse(selected['nll']['training_feasibility_guard']['test_outcomes_consulted'])
+
+    def test_recovery_can_precede_gross_demand(self):
+        E0=1e9;S0=5.;Pc=2.
+        e,s=update(E0,0.,0.,5.,E0,S0,Pc,64)
+        self.assertGreater(s,1.)
+        self.assertTrue(raw_feasible(e,s,3.,1.,E0,S0,Pc))
+        self.assertGreater(3-Pc,0.) # gross load exceeds initial S=0
+
     def test_infeasible_candidate_has_explicit_penalty(self):
         from fit import objective_value
         self.assertEqual(objective_value(None,[{}],np.ones(3)),1e8)
@@ -85,6 +109,15 @@ class DatasetTests(unittest.TestCase):
         for model in (1,2,3):
             got=self.ex.evaluate(theta,model)
             for key in expected:self.assertAlmostEqual(got[key],expected[key],places=9)
+
+    def test_evaluation_history_cannot_change_training_calibration(self):
+        theta=np.r_[self.ex.scales,[2,3]];original=self.ex.cost.copy()
+        before=self.ex.fit(theta,1)
+        try:
+            self.ex.cost[~self.tr,:2]*=100
+            after=self.ex.fit(theta,1)
+            np.testing.assert_array_equal(before[3],after[3]);np.testing.assert_array_equal(before[4],after[4])
+        finally:self.ex.cost=original
 
 
 if __name__=='__main__':unittest.main()
