@@ -23,7 +23,7 @@ def main():
         dump(p,dict(token=token,source=source,status='completed',
              compatibility_review='Measured outputs retained. Final changes add receipt/consolidation or reporting; changed beta controls and audit were executed separately.',
              original_execution_source=old.get('source'),seconds=old.get('seconds')))
-    dump(out/'EXECUTION_SOURCE_HISTORY.json',original)
+    if not (out/'EXECUTION_SOURCE_HISTORY.json').exists():dump(out/'EXECUTION_SOURCE_HISTORY.json',original)
     cfg=dict(seed=SEED,baseline_commit='1893e81f101eb12f2eadf9eeecc8bba77e43d1ab',
         physical_models_frozen=True,mc=[48,128,256,512,1024,2048],mc_seeds=[SEED+21,SEED+22,SEED+23],
         synthetic_datasets=24,synthetic_rng_shards=[[1],[2,3]],protocol_sha256=digest(out/'DIAGNOSTIC_PROTOCOL.md'))

@@ -26,7 +26,7 @@ def dump(path, obj):
 
 def digest(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def resume_token(phase,source,inputs,out):
-    value=dict(source=source,inputs=inputs)
+    value=dict(source=source,inputs=sorted(inputs,key=lambda x:x['path']))
     if phase=='report':
         names=['F_synthetic_recovery.json','G_synthetic_power.csv','F_profiles.csv','B_cost_controls.csv',
                'D_valid_parameter_region.csv','D_probability_changes.csv','C_saturation.csv','A_numerical.json',
