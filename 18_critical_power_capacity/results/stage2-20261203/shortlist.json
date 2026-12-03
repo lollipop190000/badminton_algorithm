@@ -1,0 +1,1075 @@
+{
+  "M-Logistic": [
+    {
+      "model": "M-Logistic",
+      "theta": [
+        100978.9032487483,
+        174.51630170094123,
+        38258.65432129439,
+        19.54077415487526,
+        21.16233516457177
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.37907385383702,
+        "joint_nll": 1.9938115057541397,
+        "stroke_brier": 0.1911899908759137,
+        "crps": 4.425629340277778,
+        "winner_brier": 0.2547960069444445,
+        "mean_length": 8.9984375,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        154683.58259783933,
+        1.9463942457311754,
+        2190.6203003521036,
+        29.250063276882607,
+        14.520720726913677
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.37908536815455096,
+        "joint_nll": 1.9938230200716704,
+        "stroke_brier": 0.1911958554246629,
+        "crps": 4.427739800347222,
+        "winner_brier": 0.2543484157986111,
+        "mean_length": 9.00078125,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        29916.70468909951,
+        33284.682547079814,
+        2.8938193367903615,
+        6.091915621018977,
+        1.4106989586026337
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.3790938687935437,
+        "joint_nll": 1.9938315207106632,
+        "stroke_brier": 0.19119954188383945,
+        "crps": 4.426215277777777,
+        "winner_brier": 0.2548638237847222,
+        "mean_length": 9.016666666666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        269643.41520739475,
+        1.1459102929147211,
+        3225.610496924648,
+        27.53142900055517,
+        11.616356930699968
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.3791502115589458,
+        "joint_nll": 1.9938878634760653,
+        "stroke_brier": 0.19121774324541435,
+        "crps": 4.432877604166667,
+        "winner_brier": 0.25578884548611114,
+        "mean_length": 9.048177083333334,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        16.15899839429857,
+        868.1181739638893,
+        1.3439988888062817,
+        12.910763796562213,
+        13.21235489021201
+      ],
+      "source": "stage1 best NLL",
+      "metrics": {
+        "stroke_nll": 0.3791768186937439,
+        "joint_nll": 1.9939144706108634,
+        "stroke_brier": 0.19122732766207823,
+        "crps": 4.4396782769097225,
+        "winner_brier": 0.2550808376736111,
+        "mean_length": 9.097005208333334,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        47.915466469838954,
+        0.1445261770727595,
+        20.96087966235154,
+        20.194006303955916,
+        13.317612269903666
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.379773326022662,
+        "joint_nll": 1.9945109779397814,
+        "stroke_brier": 0.1913098632528116,
+        "crps": 4.423334418402779,
+        "winner_brier": 0.2565049913194445,
+        "mean_length": 9.03671875,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        39937.05303351559,
+        222.43027035154793,
+        17192.82355059773,
+        28.183502335783295,
+        13.914019386763439
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.37952271917808394,
+        "joint_nll": 1.9942603710952034,
+        "stroke_brier": 0.19134259247120394,
+        "crps": 4.431317816840278,
+        "winner_brier": 0.2575900607638889,
+        "mean_length": 8.987109375,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        77.41589431720507,
+        1.921300339324337,
+        1319.3311137148135,
+        14.306167212740078,
+        6.634460325916978
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.4015216496686753,
+        "joint_nll": 2.016259301585795,
+        "stroke_brier": 0.19598638367400986,
+        "crps": 4.575906032986111,
+        "winner_brier": 0.245947265625,
+        "mean_length": 8.737239583333333,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        71.8605710138014,
+        0.05870398776691975,
+        8229.351785950712,
+        18.013963796948453,
+        2.6398630066582527
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.40270677612620404,
+        "joint_nll": 2.0174444280433237,
+        "stroke_brier": 0.19509015853860742,
+        "crps": 4.541891818576389,
+        "winner_brier": 0.2474853515625,
+        "mean_length": 8.641015625,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        118406.32254377232,
+        2223.2442591356776,
+        0.07916498707883439,
+        24.06736324782809,
+        28.204722458999132
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.6961269954385778,
+        "joint_nll": 2.310864647355697,
+        "stroke_brier": 0.2464163030083111,
+        "crps": 5.131380208333333,
+        "winner_brier": 0.24760470920138888,
+        "mean_length": 10.535416666666666,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        97.56772547457626,
+        0.46319371020813566,
+        182.90366207337388,
+        19.73672889853488,
+        17.11773699642938
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.4555869744278571,
+        "joint_nll": 2.0703246263449766,
+        "stroke_brier": 0.20429790493513006,
+        "crps": 4.741305881076389,
+        "winner_brier": 0.24868706597222223,
+        "mean_length": 8.642578125,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        70.43302350830116,
+        1.638339442194736,
+        4000.9098768812737,
+        23.384024548636614,
+        17.689058395028614
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.4256569719925639,
+        "joint_nll": 2.0403946239096835,
+        "stroke_brier": 0.1993554510682375,
+        "crps": 4.639854600694444,
+        "winner_brier": 0.24901258680555557,
+        "mean_length": 8.631510416666666,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        27.42734925014286,
+        0.1449509068662768,
+        604.649794031074,
+        28.89544986041014,
+        5.755491262089933
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.38063853590504704,
+        "joint_nll": 1.9953761878221663,
+        "stroke_brier": 0.19151639196010822,
+        "crps": 4.4633219401041675,
+        "winner_brier": 0.2502170138888889,
+        "mean_length": 9.007421875,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        16.994791930815666,
+        226.9814648957053,
+        126.33437267969225,
+        6.858618967569008,
+        5.478780626466516
+      ],
+      "source": "stage1 best NLL",
+      "metrics": {
+        "stroke_nll": 0.37920362134737073,
+        "joint_nll": 1.9939412732644903,
+        "stroke_brier": 0.19123337392034212,
+        "crps": 4.4434814453125,
+        "winner_brier": 0.25283745659722223,
+        "mean_length": 9.099088541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        28.47258684583569,
+        0.1445261770727595,
+        836.8080400151733,
+        22.993745749684457,
+        5.440629328924633
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.38035934457651255,
+        "joint_nll": 1.995096996493632,
+        "stroke_brier": 0.1914784411554765,
+        "crps": 4.46923828125,
+        "winner_brier": 0.25101725260416663,
+        "mean_length": 9.011979166666666,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Logistic",
+      "theta": [
+        28.47258684583569,
+        29.752727214803322,
+        11156.392904577608,
+        22.993745749684457,
+        5.782328450275973
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.38036670668411293,
+        "joint_nll": 1.9951043586012323,
+        "stroke_brier": 0.19148188410386194,
+        "crps": 4.469813368055556,
+        "winner_brier": 0.2513400607638889,
+        "mean_length": 9.017708333333333,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    }
+  ],
+  "M-Additional": [
+    {
+      "model": "M-Additional",
+      "theta": [
+        20.214516916938845,
+        49.70214879339927,
+        1689.7198826297933
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.3792687867499202,
+        "joint_nll": 1.9940060416569845,
+        "stroke_brier": 0.1912557570171252,
+        "crps": 4.441316731770834,
+        "winner_brier": 0.255126953125,
+        "mean_length": 9.067838541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        2.899959914198052,
+        5401.96999156465,
+        1689.7198826297933
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.37926880318425815,
+        "joint_nll": 1.9940060411058926,
+        "stroke_brier": 0.19125575266087258,
+        "crps": 4.441316731770834,
+        "winner_brier": 0.255126953125,
+        "mean_length": 9.067838541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        60.32533334240427,
+        21326.20794647275,
+        748.6843836103477
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.3792691412310199,
+        "joint_nll": 1.9940033315645613,
+        "stroke_brier": 0.19125695573389354,
+        "crps": 4.438015407986112,
+        "winner_brier": 0.2548068576388889,
+        "mean_length": 9.06484375,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        57.239036388261475,
+        6.522606929081745,
+        621.99289283143
+      ],
+      "source": "stage1 best NLL",
+      "metrics": {
+        "stroke_nll": 0.37926960469735577,
+        "joint_nll": 1.9940161823956781,
+        "stroke_brier": 0.1912606874655363,
+        "crps": 4.4345079210069445,
+        "winner_brier": 0.2553493923611111,
+        "mean_length": 9.055338541666666,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        6.973495415690411,
+        12575.280291264355,
+        1738.735080337474
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.37926960726876685,
+        "joint_nll": 1.9940071659843048,
+        "stroke_brier": 0.19125577838382374,
+        "crps": 4.441316731770834,
+        "winner_brier": 0.255126953125,
+        "mean_length": 9.067838541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        39.1747776459496,
+        0.6267864104630173,
+        108.7388215304673
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.3815512244947525,
+        "joint_nll": 1.997270086449963,
+        "stroke_brier": 0.19162543896158174,
+        "crps": 4.400442165798611,
+        "winner_brier": 0.2552517361111111,
+        "mean_length": 8.714713541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        9.335097450738077,
+        49.70214879339927,
+        108.7388215304673
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.3815538861657687,
+        "joint_nll": 1.9972806290910121,
+        "stroke_brier": 0.1916264239946987,
+        "crps": 4.401746961805555,
+        "winner_brier": 0.2551188151041667,
+        "mean_length": 8.71328125,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        70.42022451423342,
+        0.06485767704088816,
+        121.88314136547835
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.3799696650502643,
+        "joint_nll": 1.9951126966091846,
+        "stroke_brier": 0.19136832127097497,
+        "crps": 4.429698350694444,
+        "winner_brier": 0.2527045355902778,
+        "mean_length": 8.873697916666666,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        1.913661272365031,
+        1309.8944650398166,
+        477.89170534710524
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.3793557310289138,
+        "joint_nll": 1.9941338943606335,
+        "stroke_brier": 0.19126678923951648,
+        "crps": 4.43203125,
+        "winner_brier": 0.2555067274305555,
+        "mean_length": 9.042708333333334,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        1.2056706863722888,
+        361.4808529983683,
+        480.0280446812364
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.3793557325763649,
+        "joint_nll": 1.9941339206792146,
+        "stroke_brier": 0.19126679175441383,
+        "crps": 4.43203125,
+        "winner_brier": 0.2555067274305555,
+        "mean_length": 9.042708333333334,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        824.2885405475121,
+        13.829843760496683,
+        70.47628055375775
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.45124374099958225,
+        "joint_nll": null,
+        "stroke_brier": 0.22587606781496006,
+        "crps": 4.998158094618056,
+        "winner_brier": 0.25270724826388885,
+        "mean_length": 5.597005208333333,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        1.3024356560692016,
+        652.5777720062637,
+        102.042533397658
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.38397488240105104,
+        "joint_nll": 2.0000701044562326,
+        "stroke_brier": 0.1920633679734482,
+        "crps": 4.442862955729167,
+        "winner_brier": 0.2533582899305556,
+        "mean_length": 8.438151041666666,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        3412.371037361765,
+        4.377746613398285,
+        142.24804272951707
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.3794455777856534,
+        "joint_nll": 1.9943855286542713,
+        "stroke_brier": 0.19126322724205902,
+        "crps": 4.4376844618055555,
+        "winner_brier": 0.2534586588541667,
+        "mean_length": 8.995052083333333,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        12.073728942296293,
+        37526.11469894758,
+        154.87683165732722
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.3794598518747728,
+        "joint_nll": 1.994379534552295,
+        "stroke_brier": 0.1912790087176922,
+        "crps": 4.442222764756944,
+        "winner_brier": 0.2536322699652778,
+        "mean_length": 9.013932291666666,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        4.737029405529947,
+        63.23059058253255,
+        156.24077015493646
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.3794568875776,
+        "joint_nll": 1.9944180580845898,
+        "stroke_brier": 0.19127251105205437,
+        "crps": 4.435791015625,
+        "winner_brier": 0.25383572048611114,
+        "mean_length": 8.9984375,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        2.57393034002219,
+        123.53523994566503,
+        156.24077015493646
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.3794568875776,
+        "joint_nll": 1.9944180580845898,
+        "stroke_brier": 0.19127251105205437,
+        "crps": 4.435791015625,
+        "winner_brier": 0.25383572048611114,
+        "mean_length": 8.9984375,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Additional",
+      "theta": [
+        1.9821369445331931,
+        8714.144006231669,
+        156.24077015493646
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.3794568875776,
+        "joint_nll": 1.9944180580845898,
+        "stroke_brier": 0.19127251105205437,
+        "crps": 4.435791015625,
+        "winner_brier": 0.25383572048611114,
+        "mean_length": 8.9984375,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    }
+  ],
+  "M-Calibrated": [
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        53.97022211270794,
+        682.9981754675753,
+        1330.4326380448583
+      ],
+      "source": "crps",
+      "metrics": {
+        "stroke_nll": 0.37927077057874203,
+        "joint_nll": 1.9940084094959054,
+        "stroke_brier": 0.19125576411658152,
+        "crps": 4.441316731770834,
+        "winner_brier": 0.255126953125,
+        "mean_length": 9.067838541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        36.417851066931526,
+        259.2198246231189,
+        1523.0040585776073
+      ],
+      "source": "stage1 best NLL",
+      "metrics": {
+        "stroke_nll": 0.37927078666898795,
+        "joint_nll": 1.9940084353476633,
+        "stroke_brier": 0.19125579731561732,
+        "crps": 4.441316731770834,
+        "winner_brier": 0.255126953125,
+        "mean_length": 9.067838541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        16674.280105305355,
+        30.477894968754345,
+        633.1463679884998
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.37927078672012887,
+        "joint_nll": 1.9940084300335474,
+        "stroke_brier": 0.19125579978808754,
+        "crps": 4.441316731770834,
+        "winner_brier": 0.255126953125,
+        "mean_length": 9.067838541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        4426.559375909169,
+        4.410436737981617,
+        1402.056389664796
+      ],
+      "source": "equal",
+      "metrics": {
+        "stroke_nll": 0.37927078713920515,
+        "joint_nll": 1.994008439078811,
+        "stroke_brier": 0.19125579959329694,
+        "crps": 4.441316731770834,
+        "winner_brier": 0.255126953125,
+        "mean_length": 9.067838541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        55.391170537771,
+        34.0338146347039,
+        1484.9949777566674
+      ],
+      "source": "stage1 best NLL",
+      "metrics": {
+        "stroke_nll": 0.3792707873010402,
+        "joint_nll": 1.9940084373803006,
+        "stroke_brier": 0.19125579933045458,
+        "crps": 4.441316731770834,
+        "winner_brier": 0.255126953125,
+        "mean_length": 9.067838541666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        1541.1123310873897,
+        3571.8711988327523,
+        0.6122142230648677
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.3792707874825267,
+        "joint_nll": 1.9940084393996462,
+        "stroke_brier": 0.19125579963900832,
+        "crps": 4.440825737847223,
+        "winner_brier": 0.25515407986111105,
+        "mean_length": 9.048958333333333,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        199092.14551304336,
+        3230.0106890181387,
+        0.19325607462698416
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.3792707874825267,
+        "joint_nll": 1.9940084393996462,
+        "stroke_brier": 0.19125579963900832,
+        "crps": 4.441132269965278,
+        "winner_brier": 0.2550591362847222,
+        "mean_length": 9.060807291666666,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        199092.14551304336,
+        3230.0106890181387,
+        1.1306251075300424
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.3792707874825267,
+        "joint_nll": 1.9940084393996462,
+        "stroke_brier": 0.19125579963900832,
+        "crps": 4.441167534722222,
+        "winner_brier": 0.2552815755208333,
+        "mean_length": 9.061979166666667,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        3309.308600468958,
+        71.03129418609514,
+        212.9085327683992
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.37927094813948165,
+        "joint_nll": 1.9940132899873355,
+        "stroke_brier": 0.19125595751340332,
+        "crps": 4.4412245008680555,
+        "winner_brier": 0.2553982204861111,
+        "mean_length": 9.064192708333334,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        2272.060383573401,
+        4131.100995771987,
+        0.06807262111806607
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.3792707874825267,
+        "joint_nll": 1.9940084393996462,
+        "stroke_brier": 0.19125579963900832,
+        "crps": 4.441281467013889,
+        "winner_brier": 0.2548665364583333,
+        "mean_length": 9.06640625,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        697.136354522741,
+        737.3993840128832,
+        119.04019475999786
+      ],
+      "source": "brier",
+      "metrics": {
+        "stroke_nll": 0.379271524943294,
+        "joint_nll": 1.9940091316887631,
+        "stroke_brier": 0.19125581704873862,
+        "crps": 4.441351996527778,
+        "winner_brier": 0.25496690538194444,
+        "mean_length": 9.070052083333334,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    },
+    {
+      "model": "M-Calibrated",
+      "theta": [
+        277.0738114579193,
+        39199864.12069602,
+        42.52639996211296
+      ],
+      "source": "stage1 best NLL",
+      "metrics": {
+        "stroke_nll": 0.3792707874825267,
+        "joint_nll": 1.9940084393996462,
+        "stroke_brier": 0.19125579963900832,
+        "crps": 4.441314019097222,
+        "winner_brier": 0.2550265842013889,
+        "mean_length": 9.067708333333334,
+        "actual_mean_length": 9.7875,
+        "rallies": 160,
+        "mc": 48,
+        "n_strokes": 30005,
+        "censored": 0
+      },
+      "error": null
+    }
+  ]
+}

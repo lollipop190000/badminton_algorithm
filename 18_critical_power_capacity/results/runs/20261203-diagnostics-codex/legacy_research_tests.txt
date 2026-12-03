@@ -1,0 +1,398 @@
+Runtime: /workspace/scratch/e79ab9b55ce8/github_publish/.runtime
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_load_rejects_probabilities_that_do_not_sum_to_one (test_axelsen_opponent.AxelsenOpponentTests.test_load_rejects_probabilities_that_do_not_sum_to_one) ... ok
+test_replaces_one_roles_probabilities_without_changing_the_environment (test_axelsen_opponent.AxelsenOpponentTests.test_replaces_one_roles_probabilities_without_changing_the_environment) ... ok
+test_bfmd_zago (unittest.loader._FailedTest.test_bfmd_zago) ... ERROR
+test_cost_bundle_rejects_invalid_components_and_roundtrips (test_budget_cql.BudgetContractTests.test_cost_bundle_rejects_invalid_components_and_roundtrips) ... ok
+test_encoding_has_only_history_turn_and_remaining_resources (test_budget_cql.BudgetContractTests.test_encoding_has_only_history_turn_and_remaining_resources) ... ok
+test_evaluation_rejects_changed_checkpoint_config_and_dataset (test_budget_cql.BudgetContractTests.test_evaluation_rejects_changed_checkpoint_config_and_dataset) ... ok
+test_fqe_evaluates_frozen_action_instead_of_maximizing (test_budget_cql.BudgetContractTests.test_fqe_evaluates_frozen_action_instead_of_maximizing) ... ERROR
+test_gaps_and_uncertain_chronology_are_not_compressed (test_budget_cql.BudgetContractTests.test_gaps_and_uncertain_chronology_are_not_compressed) ... ok
+test_known_terminal_target_survives_markov_terminal_null_zone (test_budget_cql.BudgetContractTests.test_known_terminal_target_survives_markov_terminal_null_zone) ... ok
+test_macro_charges_both_turns_and_keeps_origin_player_reward (test_budget_cql.BudgetContractTests.test_macro_charges_both_turns_and_keeps_origin_player_reward) ... ok
+test_masked_bellman_targets_never_bootstrap_a_terminal (test_budget_cql.BudgetContractTests.test_masked_bellman_targets_never_bootstrap_a_terminal) ... ERROR
+test_no_transitions_survive_budget_cutoff (test_budget_cql.BudgetContractTests.test_no_transitions_survive_budget_cutoff) ... ok
+test_policy_cannot_cross_cost_or_mask_versions (test_budget_cql.BudgetContractTests.test_policy_cannot_cross_cost_or_mask_versions) ... ok
+test_quantiles_are_fitted_from_training_episode_costs (test_budget_cql.BudgetContractTests.test_quantiles_are_fitted_from_training_episode_costs) ... ok
+test_resource_exhaustion_and_natural_outcome_priority (test_budget_cql.BudgetContractTests.test_resource_exhaustion_and_natural_outcome_priority) ... ok
+test_scoped_sync_preserves_other_omission_records (test_budget_cql.BudgetContractTests.test_scoped_sync_preserves_other_omission_records) ... ok
+test_sliding_history_and_fixed_player_costs (test_budget_cql.BudgetContractTests.test_sliding_history_and_fixed_player_costs) ... ok
+test_terminal_marginalization_uses_supplied_train_distribution (test_budget_cql.BudgetContractTests.test_terminal_marginalization_uses_supplied_train_distribution) ... ok
+test_terminal_prior_uses_one_population_across_supported_zones (test_budget_cql.BudgetContractTests.test_terminal_prior_uses_one_population_across_supported_zones) ... ok
+test_training_masks_and_fractional_weights (test_budget_cql.BudgetContractTests.test_training_masks_and_fractional_weights) ... ERROR
+test_batch_energy_policy_matches_legacy_scalar_action_scores (test_budget_policy_comparison.CommonEnvironmentTests.test_batch_energy_policy_matches_legacy_scalar_action_scores) ... ok
+test_cached_grid_requires_same_sources_and_unchanged_arrays (test_budget_policy_comparison.CommonEnvironmentTests.test_cached_grid_requires_same_sources_and_unchanged_arrays) ... ok
+test_censored_rollouts_raise_instead_of_assigning_winners (test_budget_policy_comparison.CommonEnvironmentTests.test_censored_rollouts_raise_instead_of_assigning_winners) ... ok
+test_comparison_summary_rejects_mislabeled_cost_model_or_fingerprint (test_budget_policy_comparison.CommonEnvironmentTests.test_comparison_summary_rejects_mislabeled_cost_model_or_fingerprint) ... ok
+test_failed_refinement_stops_before_policy_comparison (test_budget_policy_comparison.CommonEnvironmentTests.test_failed_refinement_stops_before_policy_comparison) ... ok
+test_identical_policies_have_exactly_zero_paired_difference (test_budget_policy_comparison.CommonEnvironmentTests.test_identical_policies_have_exactly_zero_paired_difference) ... ok
+test_refinement_reuses_only_matching_coarse_grid_dependencies (test_budget_policy_comparison.CommonEnvironmentTests.test_refinement_reuses_only_matching_coarse_grid_dependencies) ... ERROR
+test_symmetric_tiny_model_matches_analytic_natural_win_probability (test_budget_policy_comparison.CommonEnvironmentTests.test_symmetric_tiny_model_matches_analytic_natural_win_probability) ... ok
+test_terminal_cost_is_included_without_outgoing_movement (test_budget_policy_comparison.CommonEnvironmentTests.test_terminal_cost_is_included_without_outgoing_movement) ... ok
+test_training_input_binding_rejects_an_edited_source (test_budget_policy_comparison.CommonEnvironmentTests.test_training_input_binding_rejects_an_edited_source) ... ok
+test_vector_step_matches_scalar_natural_and_resource_outcomes (test_budget_policy_comparison.CommonEnvironmentTests.test_vector_step_matches_scalar_natural_and_resource_outcomes) ... ok
+test_comparison_checks_space_before_any_new_bellman_solve (test_budget_value_grid.MeanValueGridTests.test_comparison_checks_space_before_any_new_bellman_solve) ... ERROR
+test_matches_legacy_win_value_for_both_players_and_exhaustion_boundaries (test_budget_value_grid.MeanValueGridTests.test_matches_legacy_win_value_for_both_players_and_exhaustion_boundaries) ... ok
+test_multiple_refinement_levels_reserve_all_retained_files_before_solving (test_budget_value_grid.MeanValueGridTests.test_multiple_refinement_levels_reserve_all_retained_files_before_solving) ... ERROR
+test_preallocated_file_grid_is_promoted_only_after_complete_solve (test_budget_value_grid.MeanValueGridTests.test_preallocated_file_grid_is_promoted_only_after_complete_solve) ... ok
+test_read_reload_preserves_values_and_rejects_overwriting_completed_grid (test_budget_value_grid.MeanValueGridTests.test_read_reload_preserves_values_and_rejects_overwriting_completed_grid) ... ok
+test_space_guard_accounts_full_float64_array_and_reserve (test_budget_value_grid.MeanValueGridTests.test_space_guard_accounts_full_float64_array_and_reserve) ... ok
+test_zero_cost_cycle_matches_independent_analytic_value (test_budget_value_grid.MeanValueGridTests.test_zero_cost_cycle_matches_independent_analytic_value) ... ok
+test_eligible_drops_invalid_and_missing (test_cost_transfer_summary.ExcessDistanceSummaryTests.test_eligible_drops_invalid_and_missing) ... ok
+test_group_tables (test_cost_transfer_summary.ExcessDistanceSummaryTests.test_group_tables) ... ok
+test_metrics (test_cost_transfer_summary.ExcessDistanceSummaryTests.test_metrics) ... ok
+test_run_record_hashes_outputs_and_refuses_overwrite (test_cost_transfer_summary.ExcessDistanceSummaryTests.test_run_record_hashes_outputs_and_refuses_overwrite) ... ok
+test_cql_v2_pipeline (unittest.loader._FailedTest.test_cql_v2_pipeline) ... ERROR
+test_energy_api (unittest.loader._FailedTest.test_energy_api) ... ERROR
+test_actual_full_lookup_beta_zero_identity_and_structural_keys (test_energy_bfmd.BFMDStrategyAdapterTests.test_actual_full_lookup_beta_zero_identity_and_structural_keys) ... ok
+test_focal_b_and_save_reload (test_energy_strategy.StrategyTests.test_focal_b_and_save_reload) ... ok
+test_rare_supported_action_is_not_discounted_by_behavior_frequency (test_energy_strategy.StrategyTests.test_rare_supported_action_is_not_discounted_by_behavior_frequency) ... ok
+test_single_exhaustion_and_double_exhaustion (test_energy_strategy.StrategyTests.test_single_exhaustion_and_double_exhaustion) ... ok
+test_tie_break_and_action_frequency_removed (test_energy_strategy.StrategyTests.test_tie_break_and_action_frequency_removed) ... ok
+test_train_support_backoff_and_valid_cost_gate (test_energy_strategy.StrategyTests.test_train_support_backoff_and_valid_cost_gate) ... ok
+test_zero_cost_cycle_matches_analytic_solution_and_fallback (test_energy_strategy.StrategyTests.test_zero_cost_cycle_matches_analytic_solution_and_fallback) ... ok
+test_conflict_excludes_entire_rally (test_fatigue_terminal.EnergyTests.test_conflict_excludes_entire_rally) ... ok
+test_incoming_interval_is_included_and_future_does_not_leak (test_fatigue_terminal.EnergyTests.test_incoming_interval_is_included_and_future_does_not_leak) ... ok
+test_missing_first_strokes_do_not_get_a_silent_zero_anchor (test_fatigue_terminal.EnergyTests.test_missing_first_strokes_do_not_get_a_silent_zero_anchor) ... ok
+test_missing_zero_is_imputed_and_explicitly_flagged (test_fatigue_terminal.EnergyTests.test_missing_zero_is_imputed_and_explicitly_flagged) ... ok
+test_nonincreasing_frames_exclude_rally_and_not_used_as_observed_cost (test_fatigue_terminal.EnergyTests.test_nonincreasing_frames_exclude_rally_and_not_used_as_observed_cost) ... ok
+test_rally_reset (test_fatigue_terminal.EnergyTests.test_rally_reset) ... ok
+test_train_validation_imputation_model_is_rejected (test_fatigue_terminal.EnergyTests.test_train_validation_imputation_model_is_rejected) ... ok
+test_fast_prediction_matches_fitting_design_for_nonlinear_shot_slopes (test_fatigue_terminal.ProbabilityTests.test_fast_prediction_matches_fitting_design_for_nonlinear_shot_slopes) ... ok
+test_fatigue_inputs_and_short_history (test_fatigue_terminal.ProbabilityTests.test_fatigue_inputs_and_short_history) ... ok
+test_pooled_name_exchange_preserves_actor_predictions_and_costs (test_fatigue_terminal.ProbabilityTests.test_pooled_name_exchange_preserves_actor_predictions_and_costs) ... ok
+test_role_mapping_mass_and_roundtrip (test_fatigue_terminal.ProbabilityTests.test_role_mapping_mass_and_roundtrip) ... ok
+test_u_fits_valid_events_only (test_fatigue_terminal.ProbabilityTests.test_u_fits_valid_events_only) ... ok
+test_zero_continuation_falls_back_without_impossible_edges (test_fatigue_terminal.ProbabilityTests.test_zero_continuation_falls_back_without_impossible_edges) ... ok
+test_interrupted_grid_save_preserves_completed_checkpoint (test_fatigue_terminal.StaminaTests.test_interrupted_grid_save_preserves_completed_checkpoint) ... ok
+test_invalid_budget_and_cost (test_fatigue_terminal.StaminaTests.test_invalid_budget_and_cost) ... ok
+test_simultaneous_exhaustion_bounds (test_fatigue_terminal.StaminaTests.test_simultaneous_exhaustion_bounds) ... ok
+test_single_and_exact_exhaustion (test_fatigue_terminal.StaminaTests.test_single_and_exact_exhaustion) ... ok
+test_sparse_compressed_rows_preserve_cross_state_transitions (test_fatigue_terminal.StaminaTests.test_sparse_compressed_rows_preserve_cross_state_transitions) ... ok
+test_sparse_static_solver_equals_general_edge_solver (test_fatigue_terminal.StaminaTests.test_sparse_static_solver_equals_general_edge_solver) ... ok
+test_terminal_costs_are_separate (test_fatigue_terminal.StaminaTests.test_terminal_costs_are_separate) ... ok
+test_zero_cost_matches_analytic_alternating_chain (test_fatigue_terminal.StaminaTests.test_zero_cost_matches_analytic_alternating_chain) ... ok
+test_crossfit_offset_excludes_held_match_outcome (test_fixed_q_terminal.FixedQTests.test_crossfit_offset_excludes_held_match_outcome) ... ok
+test_fit_has_no_smash_clear_order_constraint (test_fixed_q_terminal.FixedQTests.test_fit_has_no_smash_clear_order_constraint) ... ok
+test_identity_zero_mass_reload_and_invalid_queries (test_fixed_q_terminal.FixedQTests.test_identity_zero_mass_reload_and_invalid_queries) ... ok
+test_mass_q_role_mapping_and_monotonicity (test_fixed_q_terminal.FixedQTests.test_mass_q_role_mapping_and_monotonicity) ... ok
+test_outcomes_do_not_depend_on_reason_labels (test_fixed_q_terminal.FixedQTests.test_outcomes_do_not_depend_on_reason_labels) ... ok
+test_sparse_budget_solver_matches_analytic_boundary_and_mc (test_fixed_q_terminal.FixedQTests.test_sparse_budget_solver_matches_analytic_boundary_and_mc) ... ok
+test_variable_reward_grid_zero_cost_matches_alternating_equations (test_fixed_q_terminal.FixedQTests.test_variable_reward_grid_zero_cost_matches_alternating_equations) ... ok
+test_frozen_models_selected_by_validation_and_fixed_beta (test_integrated_energy.IntegratedArtifactTests.test_frozen_models_selected_by_validation_and_fixed_beta) ... ok
+test_full_keys_values_parity_exchange_and_shot_contract (test_integrated_energy.IntegratedArtifactTests.test_full_keys_values_parity_exchange_and_shot_contract) ... ok
+test_hashes_and_01_10_unchanged (test_integrated_energy.IntegratedArtifactTests.test_hashes_and_01_10_unchanged) ... ok
+test_match_splits_and_no_test_fit (test_integrated_energy.IntegratedArtifactTests.test_match_splits_and_no_test_fit) ... ok
+test_terminal_table_and_size_policy (test_integrated_energy.IntegratedArtifactTests.test_terminal_table_and_size_policy) ... ok
+test_original_artifact_change_still_fails_even_with_new_inventory (test_integrated_energy.PreservationScopeTests.test_original_artifact_change_still_fails_even_with_new_inventory) ... ok
+test_report_update_uses_current_inventory_without_rewriting_historical_hash (test_integrated_energy.PreservationScopeTests.test_report_update_uses_current_inventory_without_rewriting_historical_hash) ... ok
+test_unregistered_report_edit_is_rejected (test_integrated_energy.PreservationScopeTests.test_unregistered_report_edit_is_rejected) ... ok
+test_m3_components_use_the_new_length_and_fixed_normalization (test_integrated_energy.TransferContractTests.test_m3_components_use_the_new_length_and_fixed_normalization) ... ok
+test_missing_zero_short_and_extrapolation (test_integrated_energy.TransferContractTests.test_missing_zero_short_and_extrapolation) ... ok
+test_targets_and_player_identity_cannot_leak_into_features (test_integrated_energy.TransferContractTests.test_targets_and_player_identity_cannot_leak_into_features) ... ok
+test_terminal_accounting_no_extra_interval (test_integrated_energy.TransferContractTests.test_terminal_accounting_no_extra_interval) ... ok
+test_cost_is_charged_on_arrival_and_resets_at_each_rally (test_integrated_stamina_refit.IntegratedStaminaRefitTests.test_cost_is_charged_on_arrival_and_resets_at_each_rally) ... ok
+test_unpenalized_fit_cannot_be_worse_than_its_nested_intercept (test_integrated_stamina_refit.IntegratedStaminaRefitTests.test_unpenalized_fit_cannot_be_worse_than_its_nested_intercept) ... ok
+test_entry_requires_both_budgets_strictly_positive (test_ledger.TestLedger.test_entry_requires_both_budgets_strictly_positive) ... ok
+test_event_cost_uses_the_following_arrival_and_last_swing (test_ledger.TestLedger.test_event_cost_uses_the_following_arrival_and_last_swing) ... ok
+test_current_split_event_counts_match_audited_dataset (test_markov_q.MarkovQDataIntegrationTests.test_current_split_event_counts_match_audited_dataset) ... ok
+test_alpha_selection_uses_train_counts_and_validation_events (test_markov_q.MarkovQUnitTests.test_alpha_selection_uses_train_counts_and_validation_events) ... ok
+test_backoff_is_finite_normalized_and_aggregates_exactly (test_markov_q.MarkovQUnitTests.test_backoff_is_finite_normalized_and_aggregates_exactly) ... ok
+test_known_counts_and_actor_centric_terminal_outcomes (test_markov_q.MarkovQUnitTests.test_known_counts_and_actor_centric_terminal_outcomes) ... ok
+test_nonterminal_z0_excludes_whole_rally_and_first_three_are_omitted (test_markov_q.MarkovQUnitTests.test_nonterminal_z0_excludes_whole_rally_and_first_three_are_omitted) ... ok
+test_drag_and_gravity_flight (test_natural_transition.NaturalPhysicsTest.test_drag_and_gravity_flight) ... ok
+test_event_mass_with_out_interception (test_natural_transition.NaturalPhysicsTest.test_event_mass_with_out_interception) ... ok
+test_exact_workload_semigroup_and_zero_load (test_natural_transition.NaturalPhysicsTest.test_exact_workload_semigroup_and_zero_load) ... ok
+test_reach_boundary_monotonicity (test_natural_transition.NaturalPhysicsTest.test_reach_boundary_monotonicity) ... ok
+test_zone_mass_covariance_scaling_boundary_risk (test_natural_transition.NaturalPhysicsTest.test_zone_mass_covariance_scaling_boundary_risk) ... ok
+test_censor_never_assigned_loss (test_natural_transition.NaturalPolicyTest.test_censor_never_assigned_loss) ... ok
+test_exact_two_role_solution (test_natural_transition.NaturalPolicyTest.test_exact_two_role_solution) ... ok
+test_history_transition (test_natural_transition.NaturalPolicyTest.test_history_transition) ... ok
+test_metadata_clocks (test_natural_transition.NaturalPolicyTest.test_metadata_clocks) ... ok
+test_optimizer_supported_and_mc (test_natural_transition.NaturalPolicyTest.test_optimizer_supported_and_mc) ... ok
+test_ope (unittest.loader._FailedTest.test_ope) ... ERROR
+test_extreme_terminal_probabilities (test_opponent_profile.SpecialistTests.test_extreme_terminal_probabilities) ... ok
+test_predictor_matches_kernel_transform (test_opponent_profile.SpecialistTests.test_predictor_matches_kernel_transform) ... ok
+test_preference_normalizes_only_the_opponent (test_opponent_profile.SpecialistTests.test_preference_normalizes_only_the_opponent) ... ok
+test_specialized_roles_are_mirrored_and_do_not_mutate_original (test_opponent_profile.SpecialistTests.test_specialized_roles_are_mirrored_and_do_not_mutate_original) ... ok
+test_terminal_odds_preserve_continuation_and_terminal_mass (test_opponent_profile.SpecialistTests.test_terminal_odds_preserve_continuation_and_terminal_mass) ... ok
+test_real_splits_have_valid_parity_and_movement (test_parity_markov.ParityMarkovDataIntegrationTests.test_real_splits_have_valid_parity_and_movement) ... ok
+test_block_value_solver_matches_two_equation_solution (test_parity_markov.ParityMarkovUnitTests.test_block_value_solver_matches_two_equation_solution) ... ok
+test_nonalternating_hitter_excludes_entire_rally (test_parity_markov.ParityMarkovUnitTests.test_nonalternating_hitter_excludes_entire_rally) ... ok
+test_parity_labels_flip_and_terminal_outcomes_use_fixed_player_a (test_parity_markov.ParityMarkovUnitTests.test_parity_labels_flip_and_terminal_outcomes_use_fixed_player_a) ... ok
+test_probability_mass_cost_counts_and_energy_conversion (test_parity_markov.ParityMarkovUnitTests.test_probability_mass_cost_counts_and_energy_conversion) ... ok
+test_pipeline (unittest.loader._FailedTest.test_pipeline) ... ERROR
+test_research_paper_figures (unittest.loader._FailedTest.test_research_paper_figures) ... ERROR
+test_research_tactics (unittest.loader._FailedTest.test_research_tactics) ... ERROR
+test_research_validation (unittest.loader._FailedTest.test_research_validation) ... ERROR
+test_simulator_app (unittest.loader._FailedTest.test_simulator_app) ... ERROR
+test_archived_float32_costs_keep_float64_interpolation_residual (test_stamina_bellman.StaminaBellmanTest.test_archived_float32_costs_keep_float64_interpolation_residual) ... ok
+test_closed_form_cycle_uses_current_actor_load (test_stamina_bellman.StaminaBellmanTest.test_closed_form_cycle_uses_current_actor_load) ... ok
+test_focal_swap_switches_hitter_and_load_roles (test_stamina_bellman.StaminaBellmanTest.test_focal_swap_switches_hitter_and_load_roles) ... ok
+test_natural_win_takes_precedence_over_both_exhausting (test_stamina_bellman.StaminaBellmanTest.test_natural_win_takes_precedence_over_both_exhausting) ... ok
+test_positive_successor_at_exhaustion_edge_preserves_next_natural_finish (test_stamina_bellman.StaminaBellmanTest.test_positive_successor_at_exhaustion_edge_preserves_next_natural_finish) ... ok
+test_rectangular_grid_uses_each_axis_resolution (test_stamina_bellman.StaminaBellmanTest.test_rectangular_grid_uses_each_axis_resolution) ... ok
+test_zero_slopes_restore_static_terminal_equation (test_stamina_bellman.StaminaBellmanTest.test_zero_slopes_restore_static_terminal_equation) ... ok
+test_macro_transition_keeps_recorded_opening_load_and_same_hitter (test_stamina_cql.StaminaCQLTest.test_macro_transition_keeps_recorded_opening_load_and_same_hitter) ... ok
+test_natural_outcome_precedes_exhaustion_and_terminal_targets_share_weight (test_stamina_cql.StaminaCQLTest.test_natural_outcome_precedes_exhaustion_and_terminal_targets_share_weight) ... ok
+test_opening_exclusion_and_continuing_exhaustion_cut_later_strokes (test_stamina_cql.StaminaCQLTest.test_opening_exclusion_and_continuing_exhaustion_cut_later_strokes) ... ok
+test_state_encoding_uses_absolute_player_order_and_train_only_scales (test_stamina_cql.StaminaCQLTest.test_state_encoding_uses_absolute_player_order_and_train_only_scales) ... ok
+test_retains_q_and_conditional_terminal_mass (test_stamina_environment.StaminaEnvironmentTest.test_retains_q_and_conditional_terminal_mass) ... ok
+test_rollout_uses_opening_load_and_excludes_ineligible (test_stamina_environment.StaminaEnvironmentTest.test_rollout_uses_opening_load_and_excludes_ineligible) ... ok
+test_terminal_swing_precedes_budget_and_preserves_signed_balance (test_stamina_environment.StaminaEnvironmentTest.test_terminal_swing_precedes_budget_and_preserves_signed_balance) ... ok
+test_shared_paths_preserve_different_stopping_hits_and_terminal_swings (test_stamina_paired_rollout.TestPairedRollout.test_shared_paths_preserve_different_stopping_hits_and_terminal_swings) ... ok
+test_stamina_policy_compare (unittest.loader._FailedTest.test_stamina_policy_compare) ... ERROR
+test_transition_energy (unittest.loader._FailedTest.test_transition_energy) ... ERROR
+
+======================================================================
+ERROR: test_bfmd_zago (unittest.loader._FailedTest.test_bfmd_zago)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_bfmd_zago
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_bfmd_zago.py", line 4, in <module>
+    from bfmd_zago.kinematics import derive,smooth,movement_mask,summarize,m3,LOW_SPEED
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/bfmd_zago/kinematics.py", line 4, in <module>
+    from .data_bfmd import finite_segments
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/bfmd_zago/data_bfmd.py", line 6, in <module>
+    import cv2, ijson
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_fqe_evaluates_frozen_action_instead_of_maximizing (test_budget_cql.BudgetContractTests.test_fqe_evaluates_frozen_action_instead_of_maximizing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_budget_cql.py", line 134, in test_fqe_evaluates_frozen_action_instead_of_maximizing
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+======================================================================
+ERROR: test_masked_bellman_targets_never_bootstrap_a_terminal (test_budget_cql.BudgetContractTests.test_masked_bellman_targets_never_bootstrap_a_terminal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_budget_cql.py", line 160, in test_masked_bellman_targets_never_bootstrap_a_terminal
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+======================================================================
+ERROR: test_training_masks_and_fractional_weights (test_budget_cql.BudgetContractTests.test_training_masks_and_fractional_weights)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_budget_cql.py", line 145, in test_training_masks_and_fractional_weights
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+======================================================================
+ERROR: test_refinement_reuses_only_matching_coarse_grid_dependencies (test_budget_policy_comparison.CommonEnvironmentTests.test_refinement_reuses_only_matching_coarse_grid_dependencies)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_budget_policy_comparison.py", line 25, in test_refinement_reuses_only_matching_coarse_grid_dependencies
+    from scripts.compare_integrated_cql import load_coarse_grid
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/scripts/compare_integrated_cql.py", line 14, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+======================================================================
+ERROR: test_comparison_checks_space_before_any_new_bellman_solve (test_budget_value_grid.MeanValueGridTests.test_comparison_checks_space_before_any_new_bellman_solve)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_budget_value_grid.py", line 27, in test_comparison_checks_space_before_any_new_bellman_solve
+    from scripts.compare_integrated_cql import prepare_grids
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/scripts/compare_integrated_cql.py", line 14, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+======================================================================
+ERROR: test_multiple_refinement_levels_reserve_all_retained_files_before_solving (test_budget_value_grid.MeanValueGridTests.test_multiple_refinement_levels_reserve_all_retained_files_before_solving)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_budget_value_grid.py", line 73, in test_multiple_refinement_levels_reserve_all_retained_files_before_solving
+    from scripts.compare_integrated_cql import prepare_grids
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/scripts/compare_integrated_cql.py", line 14, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+======================================================================
+ERROR: test_cql_v2_pipeline (unittest.loader._FailedTest.test_cql_v2_pipeline)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_cql_v2_pipeline
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_cql_v2_pipeline.py", line 10, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_energy_api (unittest.loader._FailedTest.test_energy_api)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_energy_api
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_energy_api.py", line 8, in <module>
+    from app.main import app
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/app/main.py", line 12, in <module>
+    from app.simulator import RallySimulator
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/app/simulator.py", line 10, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_ope (unittest.loader._FailedTest.test_ope)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_ope
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_ope.py", line 7, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_pipeline (unittest.loader._FailedTest.test_pipeline)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pipeline
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_pipeline.py", line 9, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_research_paper_figures (unittest.loader._FailedTest.test_research_paper_figures)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_research_paper_figures
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_research_paper_figures.py", line 5, in <module>
+    from src.research_paper_figures import budget_gap_grid
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/src/research_paper_figures.py", line 16, in <module>
+    from src.research_validation import COMPARISON, DATA
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/src/research_validation.py", line 11, in <module>
+    from src.stamina_historical import finish_run, new_run, write_json
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/src/stamina_historical.py", line 12, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_research_tactics (unittest.loader._FailedTest.test_research_tactics)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_research_tactics
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_research_tactics.py", line 6, in <module>
+    from src.research_tactics import landing_targets, placement
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/src/research_tactics.py", line 8, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_research_validation (unittest.loader._FailedTest.test_research_validation)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_research_validation
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_research_validation.py", line 5, in <module>
+    from src.research_validation import categorical_scores, terminal_value
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/src/research_validation.py", line 11, in <module>
+    from src.stamina_historical import finish_run, new_run, write_json
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/src/stamina_historical.py", line 12, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_simulator_app (unittest.loader._FailedTest.test_simulator_app)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_simulator_app
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_simulator_app.py", line 15, in <module>
+    from app.main import app  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/app/main.py", line 12, in <module>
+    from app.simulator import RallySimulator
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/app/simulator.py", line 10, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_stamina_policy_compare (unittest.loader._FailedTest.test_stamina_policy_compare)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_stamina_policy_compare
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_stamina_policy_compare.py", line 6, in <module>
+    from src.stamina_policy_compare import sample_entries, summarize
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/src/stamina_policy_compare.py", line 13, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+======================================================================
+ERROR: test_transition_energy (unittest.loader._FailedTest.test_transition_energy)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_transition_energy
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/e79ab9b55ce8/github_publish/.runtime/tests/test_transition_energy.py", line 9, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+
+
+----------------------------------------------------------------------
+Ran 143 tests in 39.998s
+
+FAILED (errors=17)
+Copied current runtime results to topic results folders. Large files remain in .runtime.

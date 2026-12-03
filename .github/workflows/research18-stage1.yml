@@ -1,0 +1,53 @@
+name: Research18 preliminary NLL
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/18-critical-power-capacity
+    paths:
+      - '.github/workflows/research18-stage1.yml'
+concurrency:
+  group: research18-stage1
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  stroke-nll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 18_critical_power_capacity
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: python -m pip install numpy scipy pandas pyarrow numba
+      - name: Core unit tests
+        working-directory: 18_critical_power_capacity
+        run: python -m unittest -v test_core
+      - name: Retrieve pinned inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/research18-inputs results18
+          BASE=https://raw.githubusercontent.com/lollipop190000/badminton_algorithm
+          REF=fc71bc99aaf52489ee43b2271128c23f0734fcb1
+          PRIOR=b92d041a0809e6608c83b6a4ba76036d32759604
+          curl --fail --retry 3 -L "$BASE/$REF/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M3_v2.parquet" -o /tmp/research18-inputs/C_M3_v2.parquet
+          curl --fail --retry 3 -L "$BASE/$REF/15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz" -o /tmp/research18-inputs/natural_kernel.npz
+          curl --fail --retry 3 -L "$BASE/$PRIOR/16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/stroke_loads.parquet" -o /tmp/research18-inputs/stroke_loads.parquet
+          sha256sum /tmp/research18-inputs/* | tee results18/input_sha256.txt
+          python -m pip freeze > results18/environment.txt
+      - name: Preliminary stroke optimization (not final)
+        shell: bash
+        run: |
+          set -o pipefail
+          python -u 18_critical_power_capacity/stage1.py --inputs /tmp/research18-inputs --out results18 --maxiter 8 --popsize 5 2>&1 | tee results18/stage1.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research18-stage1-checkpoint
+          path: results18/
+          if-no-files-found: warn

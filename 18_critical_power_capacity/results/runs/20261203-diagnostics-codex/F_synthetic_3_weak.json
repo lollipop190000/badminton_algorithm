@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "model": "M-Calibrated",
+      "level_requested": "weak",
+      "regime": "fixed_path",
+      "true_theta": [
+        6.629026894195206,
+        33.898012579233274,
+        3220.438252200117
+      ],
+      "estimated_theta": [
+        222.77440614156885,
+        7041.924647748998,
+        1306.529086976286
+      ],
+      "actual_probability_effect": 4.652740561399028e-18,
+      "parameter_log_RMSE": 3.725715981174424,
+      "state_MAE": 0.24447689208215487,
+      "probability_MAE": 3.2938748633408324e-09,
+      "delta_nll": 1.0446728146816302e-08,
+      "lo95": -7.341323297996135e-11,
+      "hi95": 2.919842602199074e-08,
+      "truth_train_nll": 0.38680924833611646,
+      "fit_train_nll": 0.3868092483102575,
+      "nfev": 36,
+      "optimizer_success": true,
+      "validation_matches": 14
+    },
+    {
+      "model": "M-Calibrated",
+      "level_requested": "weak",
+      "regime": "free_terminated",
+      "true_theta": [
+        6.629026894195206,
+        33.898012579233274,
+        3220.438252200117
+      ],
+      "estimated_theta": [
+        130546.14291310524,
+        4409.921245884385,
+        332.02384234719756
+      ],
+      "actual_probability_effect": 4.707615238756713e-18,
+      "parameter_log_RMSE": 6.497056160840544,
+      "state_MAE": 0.9961834215648413,
+      "probability_MAE": 0.0,
+      "delta_nll": -2.6672024615619376e-18,
+      "lo95": -3.3683637570652796e-17,
+      "hi95": 2.3033485555036098e-17,
+      "truth_train_nll": 0.3836088883738868,
+      "fit_train_nll": 0.3836088883738868,
+      "nfev": 36,
+      "optimizer_success": true,
+      "validation_matches": 14
+    }
+  ],
+  "power": [
+    {
+      "model": "M-Calibrated",
+      "requested_level": "weak",
+      "regime": "fixed_path",
+      "actual_effect": 4.652740561399028e-18,
+      "replicates": 30,
+      "detection_rate": 0.0,
+      "mean_delta_nll": 1.2024166325423316e-17,
+      "oracle": true
+    },
+    {
+      "model": "M-Calibrated",
+      "requested_level": "weak",
+      "regime": "free_terminated",
+      "actual_effect": 4.707615238756713e-18,
+      "replicates": 30,
+      "detection_rate": 0.0,
+      "mean_delta_nll": 1.1279033439726316e-17,
+      "oracle": true
+    }
+  ],
+  "rng_state_before": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 183662775950788057094203995212449912610,
+      "inc": 78088695783551449397188252822823702339
+    },
+    "has_uint32": 0,
+    "uinteger": 2116015066
+  },
+  "rng_state_after": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 114178547376467509684744210629786681895,
+      "inc": 78088695783551449397188252822823702339
+    },
+    "has_uint32": 0,
+    "uinteger": 5881942
+  },
+  "original_shard": [
+    2,
+    3
+  ]
+}

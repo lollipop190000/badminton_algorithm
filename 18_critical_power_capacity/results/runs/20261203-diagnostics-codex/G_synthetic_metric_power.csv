@@ -1,0 +1,25 @@
+model,level,metric,delta,lo95,hi95,minimum_detectable_improvement_80pct,power_bootstrap,match_clusters,oracle,interpretation,zero_contrast_MDE_unidentifiable
+M-Logistic,medium,crps,-0.0643256216338186,-0.1132282744858976,-0.0261352104941019,0.0701476392417342,0.85,14,True,synthetic conditional planning; not biological effect size,False
+M-Logistic,medium,winner_brier,-0.0022619295183063,-0.0036003743754805,-0.0010250278973671,0.0027174384839634,0.92,14,True,synthetic conditional planning; not biological effect size,False
+M-Logistic,none,crps,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Logistic,none,winner_brier,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Logistic,strong,crps,-0.34284181557154,-0.3963162593981321,-0.2830014866289135,0.0782018959596796,1.0,14,True,synthetic conditional planning; not biological effect size,False
+M-Logistic,strong,winner_brier,-0.0036233994957643,-0.0092311395127592,0.0023289447250318,0.0086759002897407,0.34,14,True,synthetic conditional planning; not biological effect size,False
+M-Logistic,weak,crps,-0.0095644462092905,-0.0202055795845282,0.0014591054361479,0.0157910547013279,0.29,14,True,synthetic conditional planning; not biological effect size,False
+M-Logistic,weak,winner_brier,-0.0005372742262125,-0.0020957388754075,0.0010392480950373,0.0021875883113545,0.23,14,True,synthetic conditional planning; not biological effect size,False
+M-Additional,medium,crps,-0.0112185069851881,-0.0181724664322226,-0.0025342402300164,0.0162537828562805,0.24,14,True,synthetic conditional planning; not biological effect size,False
+M-Additional,medium,winner_brier,-0.0002130701921988,-0.0009328547065725,0.0004951514485891,0.0011482153608258,0.15,14,True,synthetic conditional planning; not biological effect size,False
+M-Additional,none,crps,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Additional,none,winner_brier,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Additional,strong,crps,-0.9628601476294878,-1.042365111463983,-0.8925969632117194,0.136764463128133,1.0,14,True,synthetic conditional planning; not biological effect size,False
+M-Additional,strong,winner_brier,-0.0132256408610991,-0.0176470231850491,-0.0090795906347197,0.008072179713,1.0,14,True,synthetic conditional planning; not biological effect size,False
+M-Additional,weak,crps,0.0002669483933681,-0.0003893303962955,0.0012847885410705,0.0015383612572379,0.01,14,True,synthetic conditional planning; not biological effect size,False
+M-Additional,weak,winner_brier,-1.802306244338768e-05,-0.0001140678151661,7.556970181191989e-05,0.0001907342608101,0.1,14,True,synthetic conditional planning; not biological effect size,False
+M-Calibrated,medium,crps,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Calibrated,medium,winner_brier,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Calibrated,none,crps,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Calibrated,none,winner_brier,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Calibrated,strong,crps,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Calibrated,strong,winner_brier,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Calibrated,weak,crps,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True
+M-Calibrated,weak,winner_brier,0.0,0.0,0.0,,0.0,14,True,synthetic conditional planning; not biological effect size,True

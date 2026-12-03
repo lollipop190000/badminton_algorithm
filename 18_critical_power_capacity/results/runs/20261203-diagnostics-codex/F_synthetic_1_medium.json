@@ -1,0 +1,109 @@
+{
+  "rows": [
+    {
+      "model": "M-Logistic",
+      "level_requested": "medium",
+      "regime": "fixed_path",
+      "true_theta": [
+        277.0,
+        100.0,
+        42.0,
+        2.0,
+        2.0
+      ],
+      "estimated_theta": [
+        89.04029974981165,
+        115516.08784050465,
+        104.12415028277415,
+        5.226827987705516,
+        6.468817494715897
+      ],
+      "actual_probability_effect": 0.004170764372209155,
+      "parameter_log_RMSE": 3.2907075375588652,
+      "state_MAE": 0.16514215922370953,
+      "probability_MAE": 0.0017804177698475395,
+      "delta_nll": -0.010633009132669229,
+      "lo95": -0.014054222092692182,
+      "hi95": -0.0076040799070230805,
+      "truth_train_nll": 0.3803490479989959,
+      "fit_train_nll": 0.38248134485270835,
+      "nfev": 120,
+      "optimizer_success": false,
+      "validation_matches": 14
+    },
+    {
+      "model": "M-Logistic",
+      "level_requested": "medium",
+      "regime": "free_terminated",
+      "true_theta": [
+        277.0,
+        100.0,
+        42.0,
+        2.0,
+        2.0
+      ],
+      "estimated_theta": [
+        46.8285102461011,
+        3009.4762459932763,
+        44.99032954973437,
+        9.805326139263357,
+        11.940785001259652
+      ],
+      "actual_probability_effect": 0.0040665753462312505,
+      "parameter_log_RMSE": 2.0235626344732194,
+      "state_MAE": 0.228352925692647,
+      "probability_MAE": 0.0026976234667416615,
+      "delta_nll": -0.004650857367808519,
+      "lo95": -0.007682586488502962,
+      "hi95": -0.0022776620015971826,
+      "truth_train_nll": 0.37665927349584466,
+      "fit_train_nll": 0.3811422084954534,
+      "nfev": 120,
+      "optimizer_success": false,
+      "validation_matches": 14
+    }
+  ],
+  "power": [
+    {
+      "model": "M-Logistic",
+      "requested_level": "medium",
+      "regime": "fixed_path",
+      "actual_effect": 0.004170764372209155,
+      "replicates": 30,
+      "detection_rate": 1.0,
+      "mean_delta_nll": -0.01173862882315249,
+      "oracle": true
+    },
+    {
+      "model": "M-Logistic",
+      "requested_level": "medium",
+      "regime": "free_terminated",
+      "actual_effect": 0.0040665753462312505,
+      "replicates": 30,
+      "detection_rate": 1.0,
+      "mean_delta_nll": -0.01123194068393425,
+      "oracle": true
+    }
+  ],
+  "rng_state_before": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 127180360618790948355461417942347842293,
+      "inc": 78088695783551449397188252822823702339
+    },
+    "has_uint32": 0,
+    "uinteger": 2985121983
+  },
+  "rng_state_after": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 98351906745701500733849245772746470258,
+      "inc": 78088695783551449397188252822823702339
+    },
+    "has_uint32": 0,
+    "uinteger": 1796416957
+  },
+  "original_shard": [
+    1
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "model": "M-Additional",
+      "level_requested": "weak",
+      "regime": "fixed_path",
+      "true_theta": [
+        277.0,
+        500,
+        180
+      ],
+      "estimated_theta": [
+        254.78409388976192,
+        0.7487117937864771,
+        4381.795578873943
+      ],
+      "actual_probability_effect": 1.0606616409510931e-05,
+      "parameter_log_RMSE": 4.183285407394582,
+      "state_MAE": 0.021486975898169405,
+      "probability_MAE": 1.060661640950683e-05,
+      "delta_nll": 4.499688021987935e-18,
+      "lo95": -1.5293949015195696e-17,
+      "hi95": 2.7361931511770398e-17,
+      "truth_train_nll": 0.39529795030757536,
+      "fit_train_nll": 0.3952827504730567,
+      "nfev": 36,
+      "optimizer_success": true,
+      "validation_matches": 14
+    },
+    {
+      "model": "M-Additional",
+      "level_requested": "weak",
+      "regime": "free_terminated",
+      "true_theta": [
+        277.0,
+        500,
+        180
+      ],
+      "estimated_theta": [
+        254.78409388976192,
+        0.7487117937864771,
+        4381.795578873943
+      ],
+      "actual_probability_effect": 6.421401042753982e-06,
+      "parameter_log_RMSE": 4.183285407394582,
+      "state_MAE": 0.021814709730757983,
+      "probability_MAE": 6.421401042749804e-06,
+      "delta_nll": 3.366332197152231e-17,
+      "lo95": 1.6038678500176215e-17,
+      "hi95": 4.905634555065722e-17,
+      "truth_train_nll": 0.3839728060942107,
+      "fit_train_nll": 0.3839752198582087,
+      "nfev": 36,
+      "optimizer_success": true,
+      "validation_matches": 14
+    }
+  ],
+  "power": [
+    {
+      "model": "M-Additional",
+      "requested_level": "weak",
+      "regime": "fixed_path",
+      "actual_effect": 1.0606616409510931e-05,
+      "replicates": 30,
+      "detection_rate": 0.06666666666666667,
+      "mean_delta_nll": -7.759524116033263e-05,
+      "oracle": true
+    },
+    {
+      "model": "M-Additional",
+      "requested_level": "weak",
+      "regime": "free_terminated",
+      "actual_effect": 6.421401042753982e-06,
+      "replicates": 30,
+      "detection_rate": 0.0,
+      "mean_delta_nll": -3.519420440364086e-05,
+      "oracle": true
+    }
+  ],
+  "rng_state_before": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 68003566292756055672627821783102923472,
+      "inc": 78088695783551449397188252822823702339
+    },
+    "has_uint32": 0,
+    "uinteger": 1060427698
+  },
+  "rng_state_after": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 232892266535398390120873863716783138253,
+      "inc": 78088695783551449397188252822823702339
+    },
+    "has_uint32": 0,
+    "uinteger": 1496865150
+  },
+  "original_shard": [
+    2,
+    3
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "seed": 20261203,
+  "baseline_commit": "1893e81f101eb12f2eadf9eeecc8bba77e43d1ab",
+  "physical_models_frozen": true,
+  "mc": [
+    48,
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "mc_seeds": [
+    20261224,
+    20261225,
+    20261226
+  ],
+  "synthetic_datasets": 24,
+  "synthetic_rng_shards": [
+    [
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "protocol_sha256": "e4e6127c88069118afaf12cccf17fa3218bb5f6387fa1dd1b8d72a363edfa613"
+}
