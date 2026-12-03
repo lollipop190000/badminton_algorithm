@@ -216,6 +216,14 @@ def run(ex,out):
     if not (out/'F_profiles.csv').exists():profile(ex,out)
     if not (out/'D_valid_parameter_region.csv').exists():validity(ex,out)
     recovery(ex,out)
+    consolidate_synthetic(out)
+
+def consolidate_synthetic(out):
+    rows=[];power=[]
+    for m in [1,2,3]:
+        for level in ['none','weak','medium','strong']:
+            d=json.loads((out/f'F_synthetic_{m}_{level}.json').read_text());rows.extend(d['rows']);power.extend(d['power'])
+    dump(out/'F_synthetic_recovery.json',rows);pd.DataFrame(power).to_csv(out/'G_synthetic_power.csv',index=False)
 
 def attach_rng_provenance(ex,out):
     """Record original shard streams without refitting or changing measurements.

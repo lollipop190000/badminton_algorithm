@@ -20,7 +20,7 @@ def main():
               'identifiability':['identifiability.py'],'mc':['montecarlo.py'],'supplement':['supplement.py'],
               'clock':['predictors.py'],'synthetic_metrics':['identifiability.py'],'report':['reporting.py']}[phase]
         phase_source={name:source[name] for name in ['common.py',*deps]}
-        token=hashlib.sha256(json.dumps(dict(source=phase_source,inputs=inputs),sort_keys=True).encode()).hexdigest()
+        token=resume_token(phase,phase_source,inputs,a.out)
         done=a.out/(phase+'_DONE.json')
         if done.exists() and json.loads(done.read_text()).get('token')==token:
             print('RESUME: retained',phase,flush=True);continue

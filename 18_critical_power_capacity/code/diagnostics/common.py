@@ -25,6 +25,15 @@ def dump(path, obj):
     tmp.replace(path)
 
 def digest(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def resume_token(phase,source,inputs,out):
+    value=dict(source=source,inputs=inputs)
+    if phase=='report':
+        names=['F_synthetic_recovery.json','G_synthetic_power.csv','F_profiles.csv','B_cost_controls.csv',
+               'D_valid_parameter_region.csv','D_probability_changes.csv','C_saturation.csv','A_numerical.json',
+               'A_index_and_order.json','E_next_state_action.csv','E_next_shot_clock_control.csv','E_flexible_links.csv',
+               'E_alternative_link.csv','H_mc_convergence.csv','H_mc_paired.csv','A_integration_metric_sensitivity.csv']
+        value['artifacts']={name:digest(out/name) for name in names}
+    return hashlib.sha256(json.dumps(value,sort_keys=True).encode()).hexdigest()
 def frozen(): return json.loads((TOP/'results/stage2-20261203/FROZEN.json').read_text())
 def summary(x):
     x=np.asarray(x).ravel();x=x[np.isfinite(x)]
