@@ -1,0 +1,9 @@
+model,requested_level,regime,actual_effect,replicates,detection_rate,mean_delta_nll,oracle
+M-Logistic,none,fixed_path,2.590309900281959e-16,30,0.0,4.207817633311697e-17,True
+M-Logistic,none,free_terminated,2.5514048210987855e-16,30,0.0,6.4041592167656256e-18,True
+M-Logistic,weak,fixed_path,0.001071458340123983,30,0.43333333333333335,-0.0007926161233992538,True
+M-Logistic,weak,free_terminated,0.0010854468156420397,30,0.43333333333333335,-0.0007678046780214737,True
+M-Logistic,medium,fixed_path,0.004170764372209155,30,1.0,-0.01173862882315249,True
+M-Logistic,medium,free_terminated,0.0040665753462312505,30,1.0,-0.01123194068393425,True
+M-Logistic,strong,fixed_path,0.011017010352291436,30,1.0,-0.089847777106521,True
+M-Logistic,strong,free_terminated,0.009565210396325055,30,1.0,-0.06399224483197659,True

@@ -1,0 +1,250 @@
+[
+  {
+    "model": "M-Logistic",
+    "level_requested": "none",
+    "regime": "fixed_path",
+    "true_theta": [
+      277.0,
+      100.0,
+      42.0,
+      0.0,
+      0.0
+    ],
+    "estimated_theta": [
+      19.027311604196612,
+      0.9366584900250741,
+      151.66284955732553,
+      6.5270670253232,
+      0.23088926849800728
+    ],
+    "actual_probability_effect": 2.590309900281959e-16,
+    "parameter_log_RMSE": 12.083514210246774,
+    "state_MAE": 0.23283839879945403,
+    "probability_MAE": 4.8215306812384186e-05,
+    "delta_nll": -5.8259160580879776e-05,
+    "lo95": -0.00014806218342551343,
+    "hi95": 2.1553750871268593e-05,
+    "truth_train_nll": 0.39232187710030686,
+    "fit_train_nll": 0.3922996661380171,
+    "nfev": 120,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Logistic",
+    "level_requested": "none",
+    "regime": "free_terminated",
+    "true_theta": [
+      277.0,
+      100.0,
+      42.0,
+      0.0,
+      0.0
+    ],
+    "estimated_theta": [
+      276027.286792465,
+      0.9637397322138177,
+      39296.290088624424,
+      19.338936630321754,
+      14.514349229900354
+    ],
+    "actual_probability_effect": 2.5514048210987855e-16,
+    "parameter_log_RMSE": 14.270792604436908,
+    "state_MAE": 0.7674645186312117,
+    "probability_MAE": 0.00021043625511593398,
+    "delta_nll": 4.834430703641804e-05,
+    "lo95": -0.00021730108670924827,
+    "hi95": 0.00034231433280670546,
+    "truth_train_nll": 0.3925670053428026,
+    "fit_train_nll": 0.3925395917941226,
+    "nfev": 120,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Logistic",
+    "level_requested": "weak",
+    "regime": "fixed_path",
+    "true_theta": [
+      277.0,
+      100.0,
+      42.0,
+      0.5,
+      0.5
+    ],
+    "estimated_theta": [
+      25873.135719769798,
+      10359.41344112346,
+      64730.64906595368,
+      5.920913411141027,
+      6.212792215248926
+    ],
+    "actual_probability_effect": 0.001071458340123983,
+    "parameter_log_RMSE": 4.657389603212684,
+    "state_MAE": 0.7476675709300772,
+    "probability_MAE": 0.0007861491393135047,
+    "delta_nll": -0.0004531132312012959,
+    "lo95": -0.001418768504326436,
+    "hi95": 0.00040595079254644533,
+    "truth_train_nll": 0.3974423105599062,
+    "fit_train_nll": 0.39758678333052433,
+    "nfev": 120,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Logistic",
+    "level_requested": "weak",
+    "regime": "free_terminated",
+    "true_theta": [
+      277.0,
+      100.0,
+      42.0,
+      0.5,
+      0.5
+    ],
+    "estimated_theta": [
+      84196.63376860766,
+      188590.0935789575,
+      6.810459635825457,
+      16.04961267516218,
+      19.378755223451442
+    ],
+    "actual_probability_effect": 0.0010854468156420397,
+    "parameter_log_RMSE": 4.863854368018796,
+    "state_MAE": 0.7580991702766258,
+    "probability_MAE": 0.0007634941498178684,
+    "delta_nll": -0.000191303608007174,
+    "lo95": -0.0009569546492984928,
+    "hi95": 0.0007870394506492795,
+    "truth_train_nll": 0.3916963310709125,
+    "fit_train_nll": 0.39185920772745925,
+    "nfev": 120,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Logistic",
+    "level_requested": "medium",
+    "regime": "fixed_path",
+    "true_theta": [
+      277.0,
+      100.0,
+      42.0,
+      2.0,
+      2.0
+    ],
+    "estimated_theta": [
+      89.04029974981165,
+      115516.08784050465,
+      104.12415028277415,
+      5.226827987705516,
+      6.468817494715897
+    ],
+    "actual_probability_effect": 0.004170764372209155,
+    "parameter_log_RMSE": 3.2907075375588652,
+    "state_MAE": 0.16514215922370953,
+    "probability_MAE": 0.0017804177698475395,
+    "delta_nll": -0.010633009132669229,
+    "lo95": -0.014054222092692182,
+    "hi95": -0.0076040799070230805,
+    "truth_train_nll": 0.3803490479989959,
+    "fit_train_nll": 0.38248134485270835,
+    "nfev": 120,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Logistic",
+    "level_requested": "medium",
+    "regime": "free_terminated",
+    "true_theta": [
+      277.0,
+      100.0,
+      42.0,
+      2.0,
+      2.0
+    ],
+    "estimated_theta": [
+      46.8285102461011,
+      3009.4762459932763,
+      44.99032954973437,
+      9.805326139263357,
+      11.940785001259652
+    ],
+    "actual_probability_effect": 0.0040665753462312505,
+    "parameter_log_RMSE": 2.0235626344732194,
+    "state_MAE": 0.228352925692647,
+    "probability_MAE": 0.0026976234667416615,
+    "delta_nll": -0.004650857367808519,
+    "lo95": -0.007682586488502962,
+    "hi95": -0.0022776620015971826,
+    "truth_train_nll": 0.37665927349584466,
+    "fit_train_nll": 0.3811422084954534,
+    "nfev": 120,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Logistic",
+    "level_requested": "strong",
+    "regime": "fixed_path",
+    "true_theta": [
+      277.0,
+      100.0,
+      42.0,
+      6.0,
+      6.0
+    ],
+    "estimated_theta": [
+      197.25138378456518,
+      136323.37102366725,
+      13.71906261591855,
+      7.018891646664985,
+      4.485923484460855
+    ],
+    "actual_probability_effect": 0.011017010352291436,
+    "parameter_log_RMSE": 3.2732346374313424,
+    "state_MAE": 0.06517272718623413,
+    "probability_MAE": 0.003938036628305441,
+    "delta_nll": -0.07559943190211366,
+    "lo95": -0.08811599702618404,
+    "hi95": -0.06325916096207611,
+    "truth_train_nll": 0.3492609963084529,
+    "fit_train_nll": 0.353975912347879,
+    "nfev": 120,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Logistic",
+    "level_requested": "strong",
+    "regime": "free_terminated",
+    "true_theta": [
+      277.0,
+      100.0,
+      42.0,
+      6.0,
+      6.0
+    ],
+    "estimated_theta": [
+      103.97696108041116,
+      4909.72849378134,
+      7.478971453394888,
+      10.058348020096627,
+      9.37058184517166
+    ],
+    "actual_probability_effect": 0.009565210396325055,
+    "parameter_log_RMSE": 1.9781349244972828,
+    "state_MAE": 0.1731343789870952,
+    "probability_MAE": 0.0038892195776888084,
+    "delta_nll": -0.05606912133883231,
+    "lo95": -0.06176182449992663,
+    "hi95": -0.05012786943348971,
+    "truth_train_nll": 0.32787587237657556,
+    "fit_train_nll": 0.33985415041920114,
+    "nfev": 120,
+    "optimizer_success": false,
+    "validation_matches": 14
+  }
+]

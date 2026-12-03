@@ -1,0 +1,14 @@
+{
+  "rows": 63410,
+  "eligible": 44461,
+  "state_shift_errors": 0,
+  "excluded_incomplete_history_shift_aliases": 51,
+  "scalar_cap_roundoff_max": 7.275957614183426e-12,
+  "repeated_hitter_errors": 0,
+  "prefix_rows": 16224,
+  "prefix_cost_error": 0.0,
+  "current_future_perturb_prestate_error": 0.0,
+  "description": "pre-event S is stored before current cost/time or event; every interval updates A and B once",
+  "prefix_limit": "Archived first-three cost proxy retained; fixed A/B coordinates verified in upstream merge_datasets.py lines 134-166.",
+  "prefix_source_sha256": "200c9631fc7add644056f8fd59ee31a0f8f02fe3c1f4d1132ea66266523a7493"
+}
