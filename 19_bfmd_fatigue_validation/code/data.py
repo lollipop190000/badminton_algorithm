@@ -38,6 +38,32 @@ def digest(p):
     return h.hexdigest()
 
 
+def score_labels(d, raw):
+    """Resolve null winner fields only from an unambiguous +1 score change."""
+    d=d.copy();audit=[]
+    for name in sorted(d.match.unique()):
+        meta=load_metadata(raw/'annotations/metadata'/(name+'.json'))
+        identities=dict(zip(sorted([meta['player1_name'],meta['player2_name']],key=lambda x:re.sub(r'[^a-z0-9]','',x.lower())),[0,1]))
+        for game_key,game in meta['games'].items():
+            gn=int(re.sub(r'\D','',game_key));previous=np.array([0,0])
+            for ri,ral in enumerate(game['rallies']):
+                rows=[s for s in game.get('score_events',[]) if s['rally_start']==ral['start'] and s['rally_end']==ral['end']]
+                winner=None;method='unavailable'
+                if len(rows)==1:
+                    s=rows[0];current=np.array([s['score_after_rally']['player1'],s['score_after_rally']['player2']]);delta=current-previous
+                    if s.get('winner') in ('player1','player2'):
+                        winner=s['winner'];method='explicit'
+                    elif np.array_equal(delta,[1,0]):winner='player1';method='score_increment'
+                    elif np.array_equal(delta,[0,1]):winner='player2';method='score_increment'
+                    previous=current
+                mask=(d.match==name)&(d.game==gn)&(d.rally==ri)
+                if winner is not None:
+                    code=identities[meta[winner+'_name']];d.loc[mask,'winner']=code
+                    terminal=mask&d.terminal;d.loc[terminal,'event']=np.where(d.loc[terminal,'hitter']==code,1,0)
+                audit.append(dict(match=name,game=gn,rally=ri,method=method,winner=winner))
+    return d,pd.DataFrame(audit)
+
+
 def dump(p,x):
     p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
     tmp=p.with_suffix(p.suffix+'.tmp');tmp.write_text(json.dumps(x,indent=2,ensure_ascii=False,allow_nan=False)+'\n');tmp.replace(p)
@@ -166,6 +192,8 @@ def reconstruct(raw,out):
         with np.load(p.with_suffix('.npz')) as f:
             traces.append(f['cost']);offset.extend((f['offset'][1:]+offset[-1]).tolist())
     d=pd.concat(tables,ignore_index=True)
+    d,label_audit=score_labels(d,raw)
+    label_audit.to_csv(out/'winner_label_audit.csv',index=False)
     d['observed_pair']=np.isfinite(d[['cost0','cost1']]).all(1)
     d['valid_event']=(d.group>=0)&(d.event>=0)&((d.event!=2)|(d.next_action>=0))
     audits=[]
