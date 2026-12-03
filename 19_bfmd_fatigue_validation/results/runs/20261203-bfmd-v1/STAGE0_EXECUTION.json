@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "run_id": "20261203-bfmd-v1",
+  "status": "completed",
+  "code_commit": "b8a9bd3d02534e92199421ea1a2dd509787a4152",
+  "command": "python 19_bfmd_fatigue_validation/code/data.py --raw RAW19 --out 19_bfmd_fatigue_validation/results/runs/20261203-bfmd-v1",
+  "seed": 190312,
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "08_bfmd_kinematics/results/source_audit/download_audit.json",
+      "sha256": "fdd61b31e1e6c1084f25065436735918fe595da66100ed181f492cb7e8194546"
+    },
+    {
+      "path": "08_bfmd_kinematics/results/bfmd_zago/motion_features.parquet",
+      "sha256": "870175c133c48762b6e6c020c0388b255f52d7f9a3aafd378ec2f10969ab880f"
+    },
+    {
+      "path": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M3_v2.parquet",
+      "sha256": "0f82a7016bace6703007ac7011c4383db4837264f026f9bec8b4cc4083dd2dad"
+    }
+  ],
+  "config": {
+    "path": "19_bfmd_fatigue_validation/code/data.py",
+    "sha256": "04640507ddb0278561cc7f007d05201157d94e721d1907e2a6b69c698ae2a6c4"
+  },
+  "split": "Stage0 extraction only; twelve BFMD matches; no parameter fitting result asserted",
+  "metrics": {
+    "matches": 12,
+    "recorded_hits": 10989,
+    "archived_player_rows": 19922,
+    "archived_mid_rows": 14088,
+    "archived_complete_T": 7444,
+    "archived_complete_features": 7206,
+    "rallies": 1028,
+    "complete_pair_rallies": 68,
+    "complete_rallies_4plus": 13,
+    "observed_pair_transitions": 3244,
+    "missing_pair_transitions": 6717,
+    "common_state": "last three shot types; current type conditioned; Q next shot type; N=10; no synthetic landing labels",
+    "D_status": "available_with_explicit_100ms_swing_allocation_assumption",
+    "causality": "one-sided court sample; exponential position filter; backward derivatives; upstream bbox/hit annotations may be inferred offline",
+    "M3": {
+      "beta": [
+        0.0,
+        1.0,
+        0.25,
+        0.6234
+      ],
+      "denominator": 2.117928286058064,
+      "v0": 3.0492896829408895,
+      "kappa": 9.436107979461633
+    },
+    "normalization_limitation": "frozen imported BFMD normalization uses historical 8 matches; preserved by instruction, not fold-estimated",
+    "swing_service_proxy": "mean of frozen eight mid-rally swing costs, positive; not measured service cost"
+  },
+  "outputs": [
+    {
+      "path": "winner_label_audit.csv",
+      "sha256": "f847d6a3c38c1cbb04ca1ba7d11200372510bbe77fa6dea9fddd8e0e05377ecc"
+    },
+    {
+      "path": "data_audit.json",
+      "sha256": "5c6518c61e08c50a85b450218b5b3a698de960e55d615145739f3470f3b1dbc4"
+    },
+    {
+      "path": "events.parquet",
+      "sha256": "25f3c6fd9058c8418215a4bb4802ef208cafc4d5b8a7391989d5d8af58ceb15c"
+    },
+    {
+      "path": "shuttleset_common_prior.npz",
+      "sha256": "a92788dba162450f6f5131c30903e007d6ce377a35815ff692db03d76079a992"
+    },
+    {
+      "path": "frame_costs.npz",
+      "sha256": "61525ccc500b89e49ffeafd421c425ad5355aaef323730458f13ee1f65912fce"
+    },
+    {
+      "path": "dataset_overlap.json",
+      "sha256": "37dba98ac0c1569603dcd1ae87a0849f08e5ab6848c8aa66de81145ff7e5f518"
+    },
+    {
+      "path": "rally_audit.csv",
+      "sha256": "39a8ee9fb23969dc689341fbd090fb0dcb136f261f4e1b14197f43f0a1090a77"
+    }
+  ],
+  "limitations": [
+    "No causal complete-case rally with four or more hits",
+    "Inherited BFMD normalization is fixed by instruction",
+    "Exact spatial lookup unavailable without landing histories",
+    "Fits currently running separately"
+  ]
+}
