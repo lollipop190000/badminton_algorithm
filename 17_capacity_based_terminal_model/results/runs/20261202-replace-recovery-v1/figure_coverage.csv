@@ -1,0 +1,45 @@
+required_panel,title,figure,panel,status
+1,Available fields by event,figures/figure_01.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+2,Failed-return estimation coverage,figures/figure_01.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+3,Table versus donor demand,figures/figure_01.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+4,Masked endpoint MAE,figures/figure_01.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+5,BFMD transfer versus acceleration proxy,figures/figure_02.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+6,Successful and failed reception demand,figures/figure_02.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+7,Demand by shot type,figures/figure_02.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+8,Donor uncertainty by shot,figures/figure_02.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+9,Sparse-context backoff,figures/figure_03.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+10,Receiver margin by observed event,figures/figure_03.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+11,Capacity classification comparison,figures/figure_03.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+12,Exact terminal timing agreement,figures/figure_03.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+13,First deficit timing error,figures/figure_04.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+14,Terminal deficit missed,figures/figure_04.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+15,Successful returns called impossible,figures/figure_04.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+16,Exact timing versus rally length,figures/figure_04.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+17,Observed rally demand and resource,figures/figure_05.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+18,Training/validation parameter search,figures/figure_05.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+19,Terminal and premature errors,figures/figure_05.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+20,Terminal probability mass by model,figures/figure_05.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+21,W as receiver capacity changes,figures/figure_06.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+22,Q as receiver capacity changes,figures/figure_06.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+23,Mean W versus archived W0,figures/figure_06.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+24,Mean Q versus archived Q0,figures/figure_06.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+25,Held-out log loss and Brier,figures/figure_07.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+26,Held-out W/L/C calibration,figures/figure_07.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+27,Long-resource occupancy,figures/figure_07.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+28,Short-resource occupancy,figures/figure_07.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+29,Zero long-resource frequency,figures/figure_08.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+30,Uniform and nonuniform E grids,figures/figure_08.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+31,Demand thresholds and S grid,figures/figure_08.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+32,Grid value refinement,figures/figure_08.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+33,Policy agreement on common starts,figures/figure_09.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+34,Runtime and peak memory,figures/figure_09.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+35,Equal-state grids versus finest,figures/figure_09.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+36,"Bellman, grid MC, continuous MC",figures/figure_09.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+37,Common-environment policy evaluation,figures/figure_10.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+38,Resource-dependent shot recommendations,figures/figure_10.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+39,Archived A versus new policy,figures/figure_10.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+40,Generated buildup long resources,figures/figure_10.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+41,Generated buildup short resources,figures/figure_11.png,1,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+42,Generated demands and available capacity,figures/figure_11.png,2,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+43,Immediate W and Bellman action value,figures/figure_11.png,3,COMPUTED_PROXY_OR_NUMERICAL_RESULT
+44,Frozen-policy sensitivity,figures/figure_11.png,4,COMPUTED_PROXY_OR_NUMERICAL_RESULT

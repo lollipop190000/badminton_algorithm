@@ -1,0 +1,60 @@
+name: Research17 recovery
+on:
+  push:
+    branches: [research/17-capacity-based-terminal]
+    paths: [.github/workflows/research17-recovery.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: research17-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: research/17-capacity-based-terminal
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+      - name: Install pinned verification dependencies
+        run: python -m pip install -r requirements-ci.txt
+      - name: Restore the preceding recovery artifact
+        uses: actions/download-artifact@v5
+        with:
+          name: research17-recovery
+          run-id: 46877914433
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/research17-recovery
+      - name: Configure branch-only result publication
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.version HTTP/1.1
+      - name: Compile recovery source
+        run: python -m compileall -q 17_capacity_based_terminal_model/code
+      - name: Reuse completed fits and recover only missing outputs
+        env:
+          MPLBACKEND: Agg
+          OMP_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '2'
+          PYTHONUNBUFFERED: '1'
+          RECOVERY_ARTIFACT: ${{ runner.temp }}/research17-recovery
+        run: python 17_capacity_based_terminal_model/code/scripts/recover_capacity_terminal_on_github.py
+      - name: Preserve results even on an interrupted computation
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: research17-recovery
+          path: |
+            17_capacity_based_terminal_model
+            !17_capacity_based_terminal_model/**/__pycache__/**
+          retention-days: 30
+          compression-level: 1

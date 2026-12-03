@@ -1,0 +1,9 @@
+{
+  "n": 58643,
+  "affected_intervals": 18,
+  "max_S_difference": 0.0005351332856724511,
+  "mean_S_difference": 8.550301246009657e-08,
+  "max_fraction_of_S0": 6.689166070905639e-05,
+  "scope": "one-step teacher-forced observed states; inherited Bellman advance clips S to post-swing ceiling before B; ledger/simulation clips after B; not a bound on long-horizon value error",
+  "frozen_fits_and_saved_operator_changed": false
+}

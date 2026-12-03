@@ -1,0 +1,13 @@
+{
+  "reason": "4x9 vs3x7 mean absolute start-value difference0.0011389; refine without changing tolerance or capacity selection",
+  "tol": 1e-08,
+  "value_tolerance": 0.001,
+  "specs": [
+    "adaptive_3x7",
+    "combined_5x11",
+    "combined_3x5_d1",
+    "combined_3x5_d5",
+    "combined_3x5_d9"
+  ],
+  "uses_test_for_parameter_selection": false
+}

@@ -1,0 +1,69 @@
+name: Research17 publication repair
+on:
+  push:
+    branches: [research/17-capacity-based-terminal]
+    paths: [.github/workflows/research17-publication.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: research17-publication
+  cancel-in-progress: false
+jobs:
+  publish_logs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: research/17-capacity-based-terminal
+          fetch-depth: 1
+      - uses: actions/download-artifact@v5
+        with:
+          name: research17-recovery
+          run-id: 46879570848
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/research17-final
+      - name: Restore exact test logs without recalculation
+        env:
+          RECOVERY_FOLDER: ${{ runner.temp }}/research17-final
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import os, json, hashlib, shutil
+          topic=Path('17_capacity_based_terminal_model')
+          out=topic/'results/runs/20261202-replace-recovery-v1'
+          source=next(p for p in Path(os.environ['RECOVERY_FOLDER']).rglob(out.name) if p.is_dir() and p.parent.name=='runs')
+          expected={r['path']:r['sha256'] for r in json.loads((out/'RUN.json').read_text())['outputs']}
+          for name in ['research_tests.log','rule_tests.log']:
+              data=(source/name).read_bytes()
+              if hashlib.sha256(data).hexdigest()!=expected[name]:raise ValueError('Test log hash mismatch: '+name)
+              shutil.copyfile(source/name,out/name)
+              print(name, len(data), expected[name])
+              print(data.decode('utf-8')[-2000:])
+          pub=json.loads((out/'publication.json').read_text())
+          pub.update(status='results_and_exact_test_logs_published',publication_workflow_run=os.environ['GITHUB_RUN_ID'],validation_scope='Preserve completed numerical results; restore two ignored logs by their existing RUN hashes; refresh inventory')
+          (out/'publication.json').write_text(json.dumps(pub,ensure_ascii=False,indent=2)+'\n')
+          report=topic/'REPORT.md'
+          report.write_text(report.read_text()+'\n실제 실행한 [전체 연구 테스트 로그](results/runs/20261202-replace-recovery-v1/research_tests.log)와 [저장소 규칙 테스트 로그](results/runs/20261202-replace-recovery-v1/rule_tests.log)를 RUN.json의 원 SHA256와 대조해 게시했습니다. 이 단계에서는 계산과 테스트를 재실행하지 않았습니다.\n')
+          PY
+      - name: Validate and publish log restoration
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f 17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/research_tests.log 17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/rule_tests.log
+          python tools/update_manifest.py
+          python tools/check_repository.py
+          git add 17_capacity_based_terminal_model/REPORT.md 17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/publication.json PUBLICATION_MANIFEST.json
+          git commit -m "research(17): publish exact test logs and verified inventory"
+          git push origin HEAD:refs/heads/research/17-capacity-based-terminal
+      - name: Preserve the exact small test logs
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: research17-test-logs
+          path: |
+            17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/research_tests.log
+            17_capacity_based_terminal_model/results/runs/20261202-replace-recovery-v1/rule_tests.log
+          retention-days: 30

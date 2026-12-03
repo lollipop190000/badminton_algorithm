@@ -2,7 +2,7 @@ name: Team validation
 
 on:
   pull_request:
-    branches: [main]
+    branches: [main, research/recoverable-movement-capacity]
   push:
     branches: [main]
   workflow_dispatch:

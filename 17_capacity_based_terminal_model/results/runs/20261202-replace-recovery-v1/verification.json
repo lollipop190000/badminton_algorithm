@@ -1,0 +1,5672 @@
+{
+  "checks": 1133,
+  "passed": 1133,
+  "failed": 0,
+  "items": [
+    {
+      "name": "preserved_16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/stroke_loads.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "preserved_11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M0_v2.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "preserved_11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M3_v2.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "preserved_11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/transfer_models.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_match_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_set_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_rally_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_stroke_no",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_dataset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_split",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_video",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_hitter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_actor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_receiver",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_class",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_event",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_eligible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_interval_valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_terminal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_z1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_z2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_z3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_next_zone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_shot_type_standardized",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_fps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_dt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_player_x",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_player_y",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_opponent_x",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_opponent_y",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_target_landing_x_center_m",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_target_landing_y_center_m",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_cL_A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_B_A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_cshot_A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_fallback_A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_M3_A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_cL_B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_B_B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_cshot_B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_fallback_B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_M3_B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_B_H",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_cL_H",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_cshot_H",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_B_R",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_cL_R",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "observed_column_cshot_R",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "failure_coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "failure_not_capacity_adjusted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "donors_train_only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "donors_positive_B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "joint_positive_time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "A_prob_mass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "A_prob_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "A_L_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "A_test_denominator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_additive_prob_mass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_additive_prob_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_additive_L_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_additive_test_denominator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_long_short_prob_mass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_long_short_prob_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_long_short_L_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_long_short_test_denominator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_no_recovery_prob_mass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_no_recovery_prob_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_no_recovery_L_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_no_recovery_test_denominator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_recovery_prob_mass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_recovery_prob_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_recovery_L_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_recovery_test_denominator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_static_prob_mass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_static_prob_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_static_L_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C_replace_static_test_denominator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_postterminal_invented",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_only_at_observed_T",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "missing_prediction_remains_missing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "adaptive_3x7_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "adaptive_3x7_residual",
+      "passed": true,
+      "detail": "8.100931592203153e-09"
+    },
+    {
+      "name": "adaptive_3x7_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "adaptive_3x7_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "adaptive_3x7_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "adaptive_3x7_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "adaptive_3x7_action_value_consistency",
+      "passed": true,
+      "detail": "5.817187731516071e-09"
+    },
+    {
+      "name": "adaptive_3x7_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "additive_combined_3x5_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "additive_combined_3x5_residual",
+      "passed": true,
+      "detail": "8.0902035071162e-09"
+    },
+    {
+      "name": "additive_combined_3x5_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "additive_combined_3x5_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "additive_combined_3x5_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "additive_combined_3x5_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "additive_combined_3x5_action_value_consistency",
+      "passed": true,
+      "detail": "8.0902035071162e-09"
+    },
+    {
+      "name": "additive_combined_3x5_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_residual",
+      "passed": true,
+      "detail": "7.25261417588996e-09"
+    },
+    {
+      "name": "combined_3x5_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_action_value_consistency",
+      "passed": true,
+      "detail": "3.912444479503563e-09"
+    },
+    {
+      "name": "combined_3x5_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d1_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d1_residual",
+      "passed": true,
+      "detail": "8.367176507206864e-09"
+    },
+    {
+      "name": "combined_3x5_d1_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d1_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d1_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d1_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d1_action_value_consistency",
+      "passed": true,
+      "detail": "8.367176507206864e-09"
+    },
+    {
+      "name": "combined_3x5_d1_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d5_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d5_residual",
+      "passed": true,
+      "detail": "8.282469599052433e-09"
+    },
+    {
+      "name": "combined_3x5_d5_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d5_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d5_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d5_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d5_action_value_consistency",
+      "passed": true,
+      "detail": "8.282469599052433e-09"
+    },
+    {
+      "name": "combined_3x5_d5_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d9_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d9_residual",
+      "passed": true,
+      "detail": "7.389713174710266e-09"
+    },
+    {
+      "name": "combined_3x5_d9_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d9_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d9_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d9_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x5_d9_action_value_consistency",
+      "passed": true,
+      "detail": "7.389713174710266e-09"
+    },
+    {
+      "name": "combined_3x5_d9_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x7_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x7_residual",
+      "passed": true,
+      "detail": "7.857068329286676e-09"
+    },
+    {
+      "name": "combined_3x7_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x7_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x7_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x7_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_3x7_action_value_consistency",
+      "passed": true,
+      "detail": "7.857068329286676e-09"
+    },
+    {
+      "name": "combined_3x7_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_4x9_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_4x9_residual",
+      "passed": true,
+      "detail": "8.326304090644499e-09"
+    },
+    {
+      "name": "combined_4x9_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_4x9_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_4x9_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_4x9_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_4x9_action_value_consistency",
+      "passed": true,
+      "detail": "8.326304090644499e-09"
+    },
+    {
+      "name": "combined_4x9_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_5x11_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_5x11_residual",
+      "passed": true,
+      "detail": "7.368327392676122e-09"
+    },
+    {
+      "name": "combined_5x11_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_5x11_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_5x11_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_5x11_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "combined_5x11_action_value_consistency",
+      "passed": true,
+      "detail": "7.368327392676122e-09"
+    },
+    {
+      "name": "combined_5x11_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "constant_capacity_3x5_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "constant_capacity_3x5_residual",
+      "passed": true,
+      "detail": "8.48236825223836e-09"
+    },
+    {
+      "name": "constant_capacity_3x5_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "constant_capacity_3x5_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "constant_capacity_3x5_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "constant_capacity_3x5_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "constant_capacity_3x5_action_value_consistency",
+      "passed": true,
+      "detail": "8.48236825223836e-09"
+    },
+    {
+      "name": "constant_capacity_3x5_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "occupancy_3x5_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "occupancy_3x5_residual",
+      "passed": true,
+      "detail": "7.86019738185928e-09"
+    },
+    {
+      "name": "occupancy_3x5_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "occupancy_3x5_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "occupancy_3x5_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "occupancy_3x5_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "occupancy_3x5_action_value_consistency",
+      "passed": true,
+      "detail": "7.86019738185928e-09"
+    },
+    {
+      "name": "occupancy_3x5_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "threshold_3x5_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "threshold_3x5_residual",
+      "passed": true,
+      "detail": "7.553394687498383e-09"
+    },
+    {
+      "name": "threshold_3x5_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "threshold_3x5_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "threshold_3x5_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "threshold_3x5_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "threshold_3x5_action_value_consistency",
+      "passed": true,
+      "detail": "7.249803313236214e-09"
+    },
+    {
+      "name": "threshold_3x5_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uncoupled_recovery_3x5_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uncoupled_recovery_3x5_residual",
+      "passed": true,
+      "detail": "8.303577492263514e-09"
+    },
+    {
+      "name": "uncoupled_recovery_3x5_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uncoupled_recovery_3x5_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uncoupled_recovery_3x5_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uncoupled_recovery_3x5_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uncoupled_recovery_3x5_action_value_consistency",
+      "passed": true,
+      "detail": "8.303577492263514e-09"
+    },
+    {
+      "name": "uncoupled_recovery_3x5_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_2x3_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_2x3_residual",
+      "passed": true,
+      "detail": "7.437977567192888e-09"
+    },
+    {
+      "name": "uniform_2x3_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_2x3_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_2x3_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_2x3_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_2x3_action_value_consistency",
+      "passed": true,
+      "detail": "6.84229006786552e-09"
+    },
+    {
+      "name": "uniform_2x3_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_3x5_full_history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_3x5_residual",
+      "passed": true,
+      "detail": "7.947052904633267e-09"
+    },
+    {
+      "name": "uniform_3x5_strict_E_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_3x5_strict_S_grid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_3x5_value_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_3x5_value_shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "uniform_3x5_action_value_consistency",
+      "passed": true,
+      "detail": "7.947052904633267e-09"
+    },
+    {
+      "name": "uniform_3x5_argmax_policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public_raw_all_frames_matched",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "coordinate_proxy_all_failure_candidates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "44_required_panels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_01_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_01_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_02_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_02_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_03_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_03_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_04_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_04_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_05_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_05_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_06_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_06_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_07_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_07_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_08_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_08_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_09_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_09_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_10_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_10_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_11_png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_11_pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_policy_environments",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_cross_censoring",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "continuous_grid_mc.csv_grid_MC_pass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "continuous_grid_mc.csv_no_censor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "finest_continuous_grid_mc.csv_grid_MC_pass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "finest_continuous_grid_mc.csv_no_censor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "full_joint_probability_mass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "full_joint_probability_nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "joint_Q_sums_to_C",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "full_joint_prediction_coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "joint_p_L_matches_saved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "joint_p_W_matches_saved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "joint_p_C_matches_saved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "constant_and_uncoupled_optimal_policy_ablations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "controlled_same_3x5_state_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "same_grid_donor_comparison",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_generated_path_alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "request_stages_0_to13",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "twelve_strategy_questions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "416_candidate_search_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen_parameters_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_4x9_value_role0.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_4x9_value_role0.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_4x9_value_role0.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_4x9_value_role0.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_4x9_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_4x9_value_role1.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_4x9_value_role1.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_4x9_value_role1.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_4x9_value_role1.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_4x9_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_0000.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_0000.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_0000.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_0000.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_0512.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_0512.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_0512.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_0512.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_1024.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_1024.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_1024.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_1024.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_1536.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_1536.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_1536.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_1536.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_2048.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_2048.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_2048.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_2560.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_2560.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_2560.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_3072.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_3072.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_3072.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_3072.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_3584.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_3584.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_3584.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_actions_3584.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part004",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part005",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part006",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part007",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role0.npz.part008",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part004",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part005",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part006",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part007",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part008",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_part_combined_5x11_value_role1.npz.part009",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "binary_reconstruction_combined_5x11_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_.github/workflows/research17-recovery.yml",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M0_v2.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M3_v2.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/shot_costs.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/transfer_models.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/bfmd_terminal_demand_proxies.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/donor_kernel.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/stroke_loads.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/training_scales.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/upstream_source_manifest.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/REQUEST.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/code/configs/capacity_terminal.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/C_selection_frozen.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/additive_combined_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/capacity_development_grid.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/combined_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/grid_convergence.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "input_sha_17_capacity_based_terminal_model/results/runs/20261202-replace-v1/predictive_metrics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_C_selection_frozen.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_RECOVERY_PROGRESS.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_accuracy_vs_finest.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_adaptive_3x7_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_additive_combined_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_all_buildup_action_alternatives.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_ambiguous_label_sensitivity.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_analysis_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_baseline_compatibility.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_bfmd_transfer_comparison.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_binary_artifact_packaging.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_buildup_action_alternatives.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_buildup_path_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_calibration.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_capacity_development_grid.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_classification_metrics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d1_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_d9_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_3x7_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role0.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role0.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role0.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role0.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role0.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role1.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role1.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role1.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role1.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_4x9_value_role1.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0000.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0000.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0000.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0000.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0000.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0512.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0512.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0512.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0512.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_0512.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1024.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1024.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1024.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1024.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1024.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1536.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1536.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1536.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1536.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_1536.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_2048.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_2048.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_2048.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_2048.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_2560.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_2560.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_2560.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_2560.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3072.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3072.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3072.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3072.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3072.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3584.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3584.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3584.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3584.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_actions_3584.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part004",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part005",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part006",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part007",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.part008",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role0.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part001",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part002",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part003",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part004",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part005",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part006",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part007",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part008",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.part009",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_combined_5x11_value_role1.npz.parts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_constant_capacity_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_continuous_grid_mc.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_controlled_policy_ablations.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_coordinate_extension_summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_coordinate_terminal_extension.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_data_availability.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_demand_distribution_summary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_demand_uncertainty.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_dependency_input_manifest.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_donor_contexts.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_donor_resolution_convergence.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_equal_total_different_order.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_estimated_stroke_demands.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_executed_code_snapshot.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_failed_return_demands.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_failure_exclusion_detail.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_failure_timing_by_rally.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_failure_timing_metrics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figure_coverage.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_01.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_01.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_02.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_02.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_03.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_03.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_04.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_04.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_05.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_05.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_06.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_06.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_07.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_07.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_08.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_08.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_09.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_09.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_10.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_10.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_11.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_figures/figure_11.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_finest_continuous_grid_mc.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_fit_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_generated_policy_traces.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_grid_convergence.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_grids_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_joint_demand_donors.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_joint_demand_kernel.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_joint_donor_support.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_largest_policy_differences.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_legacy_input_mutation_reproduction.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_legacy_three_donor_comparison.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_masked_endpoint_metrics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_match_losses.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_numerical_accuracy_judgement.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_numerical_refinement.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_numerical_refinement_protocol.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_observed_success_donor_kernel.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_occupancy_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_paired_match_intervals.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_paired_mc_trials.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_paired_policy_mc.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_policy_cross_evaluation.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_policy_mechanism_map.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_policy_sensitivity.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_predictions.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_predictive_metrics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_pure_replay_verified_metrics.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_ranking_controls.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_raw_duplicate_source_keys.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_raw_failure_fields.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_raw_field_audit_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_raw_field_availability.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_raw_public_source_manifest.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_recovered_metrics_comparison.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_recovery_metric_audit.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_recovery_seed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_refinement_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_representative_buildup.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_request_completion_audit.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_request_stage_coverage.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_research_tests.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_conditioned_shot_counts.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_occupancy.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_policy_map.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0000000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0040000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0080000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0120000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0160000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0200000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0240000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0280000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0320000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0360000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0400000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0440000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectories.parquet/part_0480000.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_trajectory_partition.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_resource_update_order_audit.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_rule_tests.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_selected_candidates.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_sensitivity.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_stage0_audit.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_state_action_probability_compatibility.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_stationary_A.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_strategy_mechanism_summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_stroke_joint_probabilities.parquet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_supplement_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_terminal_probability_kernel.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_threshold_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_timing_by_T.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_timing_by_player.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_timing_by_shot.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_unavailable_failure_reasons.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uncoupled_recovery_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_2x3_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_completed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_policy.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_start_values.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_value_role0.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_uniform_3x5_value_role1.npz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_sha_visited_state_convergence.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/tests/test_capacity_terminal.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/scripts/run_capacity_terminal.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/scripts/recover_capacity_terminal_on_github.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/model.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/__init__.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/recovery.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/supplement.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/artifacts.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/fitting.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/numerics.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/reporting.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/source_fields.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/analysis.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/verification.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/demand.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/refinement.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "executed_source_17_capacity_based_terminal_model/code/src/capacity_terminal/completion.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "studies01_to16_unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3072.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": "1727773"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part007",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": "1403400"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_actions_1024.npz",
+      "passed": true,
+      "detail": "3539631"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_completed.json",
+      "passed": true,
+      "detail": "618"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_actions_2048.npz",
+      "passed": true,
+      "detail": "3193249"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_actions_1536.npz",
+      "passed": true,
+      "detail": "277257"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part003",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role0.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": "1323856"
+    },
+    {
+      "name": "under_50MiB_recovery_seed.json",
+      "passed": true,
+      "detail": "301"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": "325958"
+    },
+    {
+      "name": "under_50MiB_accuracy_vs_finest.csv",
+      "passed": true,
+      "detail": "1022"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_actions_1024.npz",
+      "passed": true,
+      "detail": "1729215"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_2048.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_failed_return_demands.parquet",
+      "passed": true,
+      "detail": "444880"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": "1727559"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_actions_1536.npz",
+      "passed": true,
+      "detail": "1745977"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": "1623099"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_actions_3584.npz",
+      "passed": true,
+      "detail": "12119024"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part003",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": "1841040"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_value_role1.npz",
+      "passed": true,
+      "detail": "5077370"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": "1917989"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_actions_2048.npz",
+      "passed": true,
+      "detail": "1509803"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_actions_2048.npz",
+      "passed": true,
+      "detail": "10260697"
+    },
+    {
+      "name": "under_50MiB_dependency_input_manifest.json",
+      "passed": true,
+      "detail": "8751"
+    },
+    {
+      "name": "under_50MiB_continuous_grid_mc.csv",
+      "passed": true,
+      "detail": "317"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_value_role0.npz",
+      "passed": true,
+      "detail": "4363556"
+    },
+    {
+      "name": "under_50MiB_timing_by_player.csv",
+      "passed": true,
+      "detail": "42128"
+    },
+    {
+      "name": "under_50MiB_failure_timing_by_rally.parquet",
+      "passed": true,
+      "detail": "126612"
+    },
+    {
+      "name": "under_50MiB_finest_continuous_grid_mc.csv",
+      "passed": true,
+      "detail": "399"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": "1194009"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_policy.npz",
+      "passed": true,
+      "detail": "89727"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_actions_0512.npz",
+      "passed": true,
+      "detail": "3662416"
+    },
+    {
+      "name": "under_50MiB_unavailable_failure_reasons.csv",
+      "passed": true,
+      "detail": "538"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_value_role0.npz",
+      "passed": true,
+      "detail": "4297707"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": "1712237"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0000.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_value_role1.npz",
+      "passed": true,
+      "detail": "5435467"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": "311834"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_actions_1536.npz",
+      "passed": true,
+      "detail": "11499728"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": "1594181"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_policy.npz",
+      "passed": true,
+      "detail": "23021"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_policy.npz",
+      "passed": true,
+      "detail": "15832"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3584.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_numerical_accuracy_judgement.json",
+      "passed": true,
+      "detail": "170"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_policy.npz",
+      "passed": true,
+      "detail": "23195"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_value_role0.npz",
+      "passed": true,
+      "detail": "8808267"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_start_values.csv",
+      "passed": true,
+      "detail": "22655"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part006",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_value_role1.npz",
+      "passed": true,
+      "detail": "4815316"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1536.npz.part003",
+      "passed": true,
+      "detail": "2750389"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": "309129"
+    },
+    {
+      "name": "under_50MiB_sensitivity.csv",
+      "passed": true,
+      "detail": "7150"
+    },
+    {
+      "name": "under_50MiB_selected_candidates.csv",
+      "passed": true,
+      "detail": "1195"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_completed.json",
+      "passed": true,
+      "detail": "572"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": "1744668"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_actions_3584.npz",
+      "passed": true,
+      "detail": "3776960"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0000.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_paired_policy_mc.csv",
+      "passed": true,
+      "detail": "4876"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_2560.npz.part002",
+      "passed": true,
+      "detail": "7727975"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": "1727921"
+    },
+    {
+      "name": "under_50MiB_C_selection_frozen.json",
+      "passed": true,
+      "detail": "1679"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1024.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_2560.npz.parts.json",
+      "passed": true,
+      "detail": "697"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_policy.npz",
+      "passed": true,
+      "detail": "15542"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_actions_2560.npz",
+      "passed": true,
+      "detail": "10099268"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_actions_3584.npz",
+      "passed": true,
+      "detail": "3806714"
+    },
+    {
+      "name": "under_50MiB_failure_exclusion_detail.csv",
+      "passed": true,
+      "detail": "86"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_value_role1.npz",
+      "passed": true,
+      "detail": "5035333"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_policy.npz",
+      "passed": true,
+      "detail": "14801"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_actions_2560.npz",
+      "passed": true,
+      "detail": "3168017"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_start_values.csv",
+      "passed": true,
+      "detail": "22668"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_policy.npz",
+      "passed": true,
+      "detail": "15582"
+    },
+    {
+      "name": "under_50MiB_resource_trajectory_partition.json",
+      "passed": true,
+      "detail": "2297"
+    },
+    {
+      "name": "under_50MiB_policy_mechanism_map.csv",
+      "passed": true,
+      "detail": "209640"
+    },
+    {
+      "name": "under_50MiB_failure_timing_metrics.csv",
+      "passed": true,
+      "detail": "8467"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_actions_0000.npz",
+      "passed": true,
+      "detail": "1714915"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_actions_0512.npz",
+      "passed": true,
+      "detail": "1730207"
+    },
+    {
+      "name": "under_50MiB_buildup_action_alternatives.csv",
+      "passed": true,
+      "detail": "3947"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": "1818398"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": "1786864"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_actions_0000.npz",
+      "passed": true,
+      "detail": "1714143"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": "2037551"
+    },
+    {
+      "name": "under_50MiB_policy_sensitivity.csv",
+      "passed": true,
+      "detail": "2016"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_actions_3072.npz",
+      "passed": true,
+      "detail": "3771964"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_completed.json",
+      "passed": true,
+      "detail": "618"
+    },
+    {
+      "name": "under_50MiB_environment_request-audit.json",
+      "passed": true,
+      "detail": "3061"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_actions_2560.npz",
+      "passed": true,
+      "detail": "1486635"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_actions_3072.npz",
+      "passed": true,
+      "detail": "288851"
+    },
+    {
+      "name": "under_50MiB_raw_failure_fields.parquet",
+      "passed": true,
+      "detail": "61692"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role0.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": "1981288"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_value_role0.npz",
+      "passed": true,
+      "detail": "5126127"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_actions_2560.npz",
+      "passed": true,
+      "detail": "243944"
+    },
+    {
+      "name": "under_50MiB_supplement_completed.json",
+      "passed": true,
+      "detail": "104"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_actions_0512.npz",
+      "passed": true,
+      "detail": "1789480"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": "1367810"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_actions_2560.npz",
+      "passed": true,
+      "detail": "1537054"
+    },
+    {
+      "name": "under_50MiB_masked_endpoint_metrics.csv",
+      "passed": true,
+      "detail": "974"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": "1784728"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_value_role1.npz",
+      "passed": true,
+      "detail": "5076256"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_actions_1536.npz",
+      "passed": true,
+      "detail": "3605534"
+    },
+    {
+      "name": "under_50MiB_binary_artifact_packaging.json",
+      "passed": true,
+      "detail": "182"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": "1311504"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_2560.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_RUN.json",
+      "passed": true,
+      "detail": "65504"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": "1634565"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_completed.json",
+      "passed": true,
+      "detail": "615"
+    },
+    {
+      "name": "under_50MiB_predictions.parquet",
+      "passed": true,
+      "detail": "7780537"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part009",
+      "passed": true,
+      "detail": "4636577"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_value_role0.npz",
+      "passed": true,
+      "detail": "704057"
+    },
+    {
+      "name": "under_50MiB_demand_distribution_summary.csv",
+      "passed": true,
+      "detail": "672"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_start_values.csv",
+      "passed": true,
+      "detail": "22648"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": "1840117"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_actions_1536.npz",
+      "passed": true,
+      "detail": "3575468"
+    },
+    {
+      "name": "under_50MiB_RECOVERY_PROGRESS.json",
+      "passed": true,
+      "detail": "164"
+    },
+    {
+      "name": "under_50MiB_figure_coverage.csv",
+      "passed": true,
+      "detail": "4103"
+    },
+    {
+      "name": "under_50MiB_request_completion_audit.json",
+      "passed": true,
+      "detail": "338"
+    },
+    {
+      "name": "under_50MiB_representative_buildup.csv",
+      "passed": true,
+      "detail": "8072"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0512.npz.part003",
+      "passed": true,
+      "detail": "3392290"
+    },
+    {
+      "name": "under_50MiB_observed_success_donor_kernel.npz",
+      "passed": true,
+      "detail": "496536"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": "1712640"
+    },
+    {
+      "name": "under_50MiB_joint_demand_kernel.npz",
+      "passed": true,
+      "detail": "1005347"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": "314685"
+    },
+    {
+      "name": "under_50MiB_raw_public_source_manifest.csv",
+      "passed": true,
+      "detail": "55569"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1024.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_actions_2048.npz",
+      "passed": true,
+      "detail": "3219917"
+    },
+    {
+      "name": "under_50MiB_legacy_input_mutation_reproduction.csv",
+      "passed": true,
+      "detail": "1273"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_start_values.csv",
+      "passed": true,
+      "detail": "22658"
+    },
+    {
+      "name": "under_50MiB_numerical_refinement_protocol.json",
+      "passed": true,
+      "detail": "348"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part008",
+      "passed": true,
+      "detail": "5936922"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1536.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_raw_duplicate_source_keys.csv",
+      "passed": true,
+      "detail": "330"
+    },
+    {
+      "name": "under_50MiB_analysis_completed.json",
+      "passed": true,
+      "detail": "749"
+    },
+    {
+      "name": "under_50MiB_all_buildup_action_alternatives.parquet",
+      "passed": true,
+      "detail": "47697"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_actions_3072.npz",
+      "passed": true,
+      "detail": "1826836"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_completed.json",
+      "passed": true,
+      "detail": "667"
+    },
+    {
+      "name": "under_50MiB_bfmd_transfer_comparison.parquet",
+      "passed": true,
+      "detail": "18094"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": "1337530"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3072.npz.parts.json",
+      "passed": true,
+      "detail": "873"
+    },
+    {
+      "name": "under_50MiB_paired_mc_trials.parquet",
+      "passed": true,
+      "detail": "2301832"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1536.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_demand_uncertainty.json",
+      "passed": true,
+      "detail": "328"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_actions_2048.npz",
+      "passed": true,
+      "detail": "247764"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_value_role1.npz",
+      "passed": true,
+      "detail": "771453"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_actions_2560.npz",
+      "passed": true,
+      "detail": "1536287"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_2560.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_strategy_mechanism_summary.json",
+      "passed": true,
+      "detail": "309"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_completed.json",
+      "passed": true,
+      "detail": "528"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role0.npz.parts.json",
+      "passed": true,
+      "detail": "863"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": "1899903"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": "1822542"
+    },
+    {
+      "name": "under_50MiB_state_action_probability_compatibility.parquet",
+      "passed": true,
+      "detail": "17798079"
+    },
+    {
+      "name": "under_50MiB_data_availability.csv",
+      "passed": true,
+      "detail": "1600"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0000.npz.part003",
+      "passed": true,
+      "detail": "2211784"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_value_role0.npz",
+      "passed": true,
+      "detail": "3466002"
+    },
+    {
+      "name": "under_50MiB_buildup_path_summary.csv",
+      "passed": true,
+      "detail": "4524"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role1.npz.parts.json",
+      "passed": true,
+      "detail": "863"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_policy.npz",
+      "passed": true,
+      "detail": "11254"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.parts.json",
+      "passed": true,
+      "detail": "1743"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": "1392211"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": "1800326"
+    },
+    {
+      "name": "under_50MiB_donor_contexts.csv",
+      "passed": true,
+      "detail": "324111"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_value_role0.npz",
+      "passed": true,
+      "detail": "9007749"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": "1558992"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": "1899521"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": "1175878"
+    },
+    {
+      "name": "under_50MiB_predictive_metrics.csv",
+      "passed": true,
+      "detail": "1273"
+    },
+    {
+      "name": "under_50MiB_legacy_three_donor_comparison.json",
+      "passed": true,
+      "detail": "168"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_actions_1024.npz",
+      "passed": true,
+      "detail": "1730135"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": "1597564"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role0.npz.part003",
+      "passed": true,
+      "detail": "4398259"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_completed.json",
+      "passed": true,
+      "detail": "615"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.parts.json",
+      "passed": true,
+      "detail": "1918"
+    },
+    {
+      "name": "under_50MiB_paired_match_intervals.csv",
+      "passed": true,
+      "detail": "893"
+    },
+    {
+      "name": "under_50MiB_research_tests.log",
+      "passed": true,
+      "detail": "37067"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_actions_3584.npz",
+      "passed": true,
+      "detail": "1843435"
+    },
+    {
+      "name": "under_50MiB_largest_policy_differences.csv",
+      "passed": true,
+      "detail": "2258"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_value_role1.npz",
+      "passed": true,
+      "detail": "10485476"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3584.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1536.npz.parts.json",
+      "passed": true,
+      "detail": "873"
+    },
+    {
+      "name": "under_50MiB_grid_convergence.csv",
+      "passed": true,
+      "detail": "1322"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_value_role1.npz",
+      "passed": true,
+      "detail": "5078562"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_actions_0000.npz",
+      "passed": true,
+      "detail": "3508623"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1024.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": "321415"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": "1559222"
+    },
+    {
+      "name": "under_50MiB_raw_field_availability.csv",
+      "passed": true,
+      "detail": "1592"
+    },
+    {
+      "name": "under_50MiB_donor_resolution_convergence.csv",
+      "passed": true,
+      "detail": "265"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_completed.json",
+      "passed": true,
+      "detail": "593"
+    },
+    {
+      "name": "under_50MiB_stage0_audit.json",
+      "passed": true,
+      "detail": "1537"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_value_role0.npz",
+      "passed": true,
+      "detail": "3991173"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_policy.npz",
+      "passed": true,
+      "detail": "9062"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_start_values.csv",
+      "passed": true,
+      "detail": "22653"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_actions_1024.npz",
+      "passed": true,
+      "detail": "1579403"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0000.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3072.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part007",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part005",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_visited_state_convergence.csv",
+      "passed": true,
+      "detail": "627720"
+    },
+    {
+      "name": "under_50MiB_refinement_completed.json",
+      "passed": true,
+      "detail": "51"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0512.npz.parts.json",
+      "passed": true,
+      "detail": "873"
+    },
+    {
+      "name": "under_50MiB_baseline_compatibility.csv",
+      "passed": true,
+      "detail": "1683"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_actions_2048.npz",
+      "passed": true,
+      "detail": "1561408"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_actions_0000.npz",
+      "passed": true,
+      "detail": "271965"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_actions_1024.npz",
+      "passed": true,
+      "detail": "11384620"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_policy.npz",
+      "passed": true,
+      "detail": "18158"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_start_values.csv",
+      "passed": true,
+      "detail": "22658"
+    },
+    {
+      "name": "under_50MiB_match_losses.csv",
+      "passed": true,
+      "detail": "32468"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": "1917153"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_actions_0512.npz",
+      "passed": true,
+      "detail": "11770153"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part006",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3584.npz.part003",
+      "passed": true,
+      "detail": "4224401"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_actions_0512.npz",
+      "passed": true,
+      "detail": "3691527"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_value_role1.npz",
+      "passed": true,
+      "detail": "10522528"
+    },
+    {
+      "name": "under_50MiB_resource_occupancy.csv",
+      "passed": true,
+      "detail": "4058"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": "1786818"
+    },
+    {
+      "name": "under_50MiB_resource_policy_map.csv",
+      "passed": true,
+      "detail": "121563"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_value_role1.npz",
+      "passed": true,
+      "detail": "3792365"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_actions_3584.npz",
+      "passed": true,
+      "detail": "1842618"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_value_role0.npz",
+      "passed": true,
+      "detail": "4616939"
+    },
+    {
+      "name": "under_50MiB_ranking_controls.csv",
+      "passed": true,
+      "detail": "281"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_policy.npz",
+      "passed": true,
+      "detail": "22626"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": "328755"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_start_values.csv",
+      "passed": true,
+      "detail": "22666"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_start_values.csv",
+      "passed": true,
+      "detail": "22661"
+    },
+    {
+      "name": "under_50MiB_ambiguous_label_sensitivity.csv",
+      "passed": true,
+      "detail": "440"
+    },
+    {
+      "name": "under_50MiB_controlled_policy_ablations.csv",
+      "passed": true,
+      "detail": "538"
+    },
+    {
+      "name": "under_50MiB_coordinate_terminal_extension.parquet",
+      "passed": true,
+      "detail": "125880"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_actions_3072.npz",
+      "passed": true,
+      "detail": "3742847"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_completed.json",
+      "passed": true,
+      "detail": "615"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part004",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0512.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_actions_0512.npz",
+      "passed": true,
+      "detail": "1861795"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_2048.npz.part002",
+      "passed": true,
+      "detail": "8117387"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_completed.json",
+      "passed": true,
+      "detail": "662"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_actions_0000.npz",
+      "passed": true,
+      "detail": "3537906"
+    },
+    {
+      "name": "under_50MiB_calibration.csv",
+      "passed": true,
+      "detail": "14892"
+    },
+    {
+      "name": "under_50MiB_timing_by_shot.csv",
+      "passed": true,
+      "detail": "14793"
+    },
+    {
+      "name": "under_50MiB_terminal_probability_kernel.npz",
+      "passed": true,
+      "detail": "5179578"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_actions_3072.npz",
+      "passed": true,
+      "detail": "1825957"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_actions_3072.npz",
+      "passed": true,
+      "detail": "12007212"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_completed.json",
+      "passed": true,
+      "detail": "740"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": "1534998"
+    },
+    {
+      "name": "under_50MiB_grids_completed.json",
+      "passed": true,
+      "detail": "214"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": "1824054"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_policy.npz",
+      "passed": true,
+      "detail": "50260"
+    },
+    {
+      "name": "under_50MiB_pure_replay_verified_metrics.csv",
+      "passed": true,
+      "detail": "1273"
+    },
+    {
+      "name": "under_50MiB_request_stage_coverage.csv",
+      "passed": true,
+      "detail": "2499"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_value_role1.npz",
+      "passed": true,
+      "detail": "874822"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role0.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_2048.npz.parts.json",
+      "passed": true,
+      "detail": "697"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": "2018350"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_start_values.csv",
+      "passed": true,
+      "detail": "22670"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_start_values.csv",
+      "passed": true,
+      "detail": "22669"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3584.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": "1426542"
+    },
+    {
+      "name": "under_50MiB_stationary_A.npz",
+      "passed": true,
+      "detail": "152985"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_actions_3072.npz",
+      "passed": true,
+      "detail": "1675049"
+    },
+    {
+      "name": "under_50MiB_raw_field_audit_completed.json",
+      "passed": true,
+      "detail": "307"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0512.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_completed.json",
+      "passed": true,
+      "detail": "619"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_value_role0.npz",
+      "passed": true,
+      "detail": "3748084"
+    },
+    {
+      "name": "under_50MiB_uncoupled_recovery_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": "1405428"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0512.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3072.npz.part003",
+      "passed": true,
+      "detail": "3947717"
+    },
+    {
+      "name": "under_50MiB_stroke_joint_probabilities.parquet",
+      "passed": true,
+      "detail": "32358546"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": "1700270"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_value_role0.npz",
+      "passed": true,
+      "detail": "4303297"
+    },
+    {
+      "name": "under_50MiB_classification_metrics.csv",
+      "passed": true,
+      "detail": "3989"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1536.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_actions_0000.npz",
+      "passed": true,
+      "detail": "11280322"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part008",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3072.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_resource_update_order_audit.json",
+      "passed": true,
+      "detail": "428"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_value_role0.npz",
+      "passed": true,
+      "detail": "4286905"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_actions_0512.npz",
+      "passed": true,
+      "detail": "1788506"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": "1744355"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_start_values.csv",
+      "passed": true,
+      "detail": "22645"
+    },
+    {
+      "name": "under_50MiB_capacity_development_grid.csv",
+      "passed": true,
+      "detail": "93241"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_actions_1024.npz",
+      "passed": true,
+      "detail": "274469"
+    },
+    {
+      "name": "under_50MiB_policy_cross_evaluation.csv",
+      "passed": true,
+      "detail": "4157"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_actions_3584.npz",
+      "passed": true,
+      "detail": "1690058"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_3584.npz.parts.json",
+      "passed": true,
+      "detail": "873"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_actions_2048.npz",
+      "passed": true,
+      "detail": "282632"
+    },
+    {
+      "name": "under_50MiB_joint_demand_donors.parquet",
+      "passed": true,
+      "detail": "296687"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_policy.npz",
+      "passed": true,
+      "detail": "15575"
+    },
+    {
+      "name": "under_50MiB_joint_donor_support.csv",
+      "passed": true,
+      "detail": "64157"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role1.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_actions_3584.npz",
+      "passed": true,
+      "detail": "291507"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1024.npz.part003",
+      "passed": true,
+      "detail": "2469136"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_actions_0000.npz",
+      "passed": true,
+      "detail": "1565806"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_completed.json",
+      "passed": true,
+      "detail": "810"
+    },
+    {
+      "name": "under_50MiB_numerical_refinement.csv",
+      "passed": true,
+      "detail": "650"
+    },
+    {
+      "name": "under_50MiB_threshold_3x5_start_values.csv",
+      "passed": true,
+      "detail": "22655"
+    },
+    {
+      "name": "under_50MiB_equal_total_different_order.csv",
+      "passed": true,
+      "detail": "452"
+    },
+    {
+      "name": "under_50MiB_fit_completed.json",
+      "passed": true,
+      "detail": "254"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_0000.npz.parts.json",
+      "passed": true,
+      "detail": "873"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_value_role1.npz",
+      "passed": true,
+      "detail": "5208023"
+    },
+    {
+      "name": "under_50MiB_timing_by_T.csv",
+      "passed": true,
+      "detail": "56933"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_policy.npz",
+      "passed": true,
+      "detail": "4747"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role1.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_actions_0000.npz",
+      "passed": true,
+      "detail": "1657989"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part004",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_coordinate_extension_summary.json",
+      "passed": true,
+      "detail": "168"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_actions_3584.npz",
+      "passed": true,
+      "detail": "1785732"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_completed.json",
+      "passed": true,
+      "detail": "618"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_2048.npz.part001",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_actions_1536.npz",
+      "passed": true,
+      "detail": "1687869"
+    },
+    {
+      "name": "under_50MiB_recovery_metric_audit.json",
+      "passed": true,
+      "detail": "835"
+    },
+    {
+      "name": "under_50MiB_executed_code_snapshot.json",
+      "passed": true,
+      "detail": "3033"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_policy.npz",
+      "passed": true,
+      "detail": "15628"
+    },
+    {
+      "name": "under_50MiB_combined_3x7_actions_1024.npz",
+      "passed": true,
+      "detail": "3569536"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_actions_1024.npz.parts.json",
+      "passed": true,
+      "detail": "873"
+    },
+    {
+      "name": "under_50MiB_rule_tests.log",
+      "passed": true,
+      "detail": "1020"
+    },
+    {
+      "name": "under_50MiB_additive_combined_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": "1534790"
+    },
+    {
+      "name": "under_50MiB_estimated_stroke_demands.parquet",
+      "passed": true,
+      "detail": "17229106"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role1.npz.part000",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_uniform_2x3_actions_0512.npz",
+      "passed": true,
+      "detail": "283524"
+    },
+    {
+      "name": "under_50MiB_occupancy_3x5_actions_1536.npz",
+      "passed": true,
+      "detail": "1937233"
+    },
+    {
+      "name": "under_50MiB_uniform_3x5_completed.json",
+      "passed": true,
+      "detail": "557"
+    },
+    {
+      "name": "under_50MiB_generated_policy_traces.parquet",
+      "passed": true,
+      "detail": "108547"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role1.npz.part002",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_start_values.csv",
+      "passed": true,
+      "detail": "22654"
+    },
+    {
+      "name": "under_50MiB_combined_5x11_value_role0.npz.part005",
+      "passed": true,
+      "detail": "8388608"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_value_role0.npz",
+      "passed": true,
+      "detail": "800377"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d5_actions_2048.npz",
+      "passed": true,
+      "detail": "1560743"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_start_values.csv",
+      "passed": true,
+      "detail": "22657"
+    },
+    {
+      "name": "under_50MiB_resource_conditioned_shot_counts.csv",
+      "passed": true,
+      "detail": "1844"
+    },
+    {
+      "name": "under_50MiB_adaptive_3x7_actions_2560.npz",
+      "passed": true,
+      "detail": "3142445"
+    },
+    {
+      "name": "under_50MiB_combined_4x9_value_role1.npz.part003",
+      "passed": true,
+      "detail": "7979150"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_value_role1.npz",
+      "passed": true,
+      "detail": "5075804"
+    },
+    {
+      "name": "under_50MiB_constant_capacity_3x5_actions_2560.npz",
+      "passed": true,
+      "detail": "278493"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_actions_1024.npz",
+      "passed": true,
+      "detail": "1672024"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d9_actions_1536.npz",
+      "passed": true,
+      "detail": "1746999"
+    },
+    {
+      "name": "under_50MiB_combined_3x5_d1_actions_3072.npz",
+      "passed": true,
+      "detail": "1769586"
+    },
+    {
+      "name": "under_50MiB_recovered_metrics_comparison.csv",
+      "passed": true,
+      "detail": "2169"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0200000.parquet",
+      "passed": true,
+      "detail": "4668485"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0360000.parquet",
+      "passed": true,
+      "detail": "3806566"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0080000.parquet",
+      "passed": true,
+      "detail": "4650383"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0480000.parquet",
+      "passed": true,
+      "detail": "2268999"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0120000.parquet",
+      "passed": true,
+      "detail": "4401974"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0400000.parquet",
+      "passed": true,
+      "detail": "2746354"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0160000.parquet",
+      "passed": true,
+      "detail": "4352179"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0280000.parquet",
+      "passed": true,
+      "detail": "4259455"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0320000.parquet",
+      "passed": true,
+      "detail": "4688804"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0240000.parquet",
+      "passed": true,
+      "detail": "4478390"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0040000.parquet",
+      "passed": true,
+      "detail": "4435034"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0000000.parquet",
+      "passed": true,
+      "detail": "4289096"
+    },
+    {
+      "name": "under_50MiB_resource_trajectories.parquet/part_0440000.parquet",
+      "passed": true,
+      "detail": "3322445"
+    },
+    {
+      "name": "under_50MiB_figures/figure_07.png",
+      "passed": true,
+      "detail": "128613"
+    },
+    {
+      "name": "under_50MiB_figures/figure_09.pdf",
+      "passed": true,
+      "detail": "22998"
+    },
+    {
+      "name": "under_50MiB_figures/figure_10.png",
+      "passed": true,
+      "detail": "165773"
+    },
+    {
+      "name": "under_50MiB_figures/figure_04.pdf",
+      "passed": true,
+      "detail": "20313"
+    },
+    {
+      "name": "under_50MiB_figures/figure_07.pdf",
+      "passed": true,
+      "detail": "25810"
+    },
+    {
+      "name": "under_50MiB_figures/figure_03.png",
+      "passed": true,
+      "detail": "104375"
+    },
+    {
+      "name": "under_50MiB_figures/figure_08.png",
+      "passed": true,
+      "detail": "129035"
+    },
+    {
+      "name": "under_50MiB_figures/figure_10.pdf",
+      "passed": true,
+      "detail": "27204"
+    },
+    {
+      "name": "under_50MiB_figures/figure_06.png",
+      "passed": true,
+      "detail": "205904"
+    },
+    {
+      "name": "under_50MiB_figures/figure_03.pdf",
+      "passed": true,
+      "detail": "22712"
+    },
+    {
+      "name": "under_50MiB_figures/figure_05.png",
+      "passed": true,
+      "detail": "360750"
+    },
+    {
+      "name": "under_50MiB_figures/figure_09.png",
+      "passed": true,
+      "detail": "174813"
+    },
+    {
+      "name": "under_50MiB_figures/figure_04.png",
+      "passed": true,
+      "detail": "97446"
+    },
+    {
+      "name": "under_50MiB_figures/figure_01.png",
+      "passed": true,
+      "detail": "165623"
+    },
+    {
+      "name": "under_50MiB_figures/figure_11.pdf",
+      "passed": true,
+      "detail": "25220"
+    },
+    {
+      "name": "under_50MiB_figures/figure_06.pdf",
+      "passed": true,
+      "detail": "135399"
+    },
+    {
+      "name": "under_50MiB_figures/figure_08.pdf",
+      "passed": true,
+      "detail": "24597"
+    },
+    {
+      "name": "under_50MiB_figures/figure_05.pdf",
+      "passed": true,
+      "detail": "1338806"
+    },
+    {
+      "name": "under_50MiB_figures/figure_01.pdf",
+      "passed": true,
+      "detail": "47203"
+    },
+    {
+      "name": "under_50MiB_figures/figure_02.pdf",
+      "passed": true,
+      "detail": "24331"
+    },
+    {
+      "name": "under_50MiB_figures/figure_02.png",
+      "passed": true,
+      "detail": "112788"
+    },
+    {
+      "name": "under_50MiB_figures/figure_11.png",
+      "passed": true,
+      "detail": "216503"
+    }
+  ]
+}

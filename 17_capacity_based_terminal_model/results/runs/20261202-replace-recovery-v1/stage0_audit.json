@@ -1,0 +1,31 @@
+{
+  "base": "b92d041a0809e6608c83b6a4ba76036d32759604",
+  "main": "2ec5c059b3108a6a1e6992086fb2885a0efa04a7",
+  "previous_history": "i=(z1-1)*256+(z2-1)*16+(z3-1); j=((i*16)+destination-1)%4096",
+  "parity": "archive r=1 A hitter; local role 0 A hitter; r=1-role",
+  "endpoint": "current shot_target_zone is next receiver destination; terminal landing used as airborne reception spatial proxy",
+  "B_identity": "denominator*C_M3_movement/19.985-estimated_L_m; not M3-M0",
+  "player_coordinates": "fixed A top: A (x,y); B (-x,13.4-y); receiver-centred y subtract3.35",
+  "table_rows": 2097152,
+  "source_files": [
+    {
+      "path": "16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/stroke_loads.parquet",
+      "sha256": "31eb959ffd4e6bbae0cb79873e91bb628d4b995c12e189b2508388fb44284477"
+    },
+    {
+      "path": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M0_v2.parquet",
+      "sha256": "611808b619d69560cf1a9a5aa60500c88768be75e41c14a155cd54dc547b8fa0"
+    },
+    {
+      "path": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M3_v2.parquet",
+      "sha256": "0f82a7016bace6703007ac7011c4383db4837264f026f9bec8b4cc4083dd2dad"
+    },
+    {
+      "path": "11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/transfer_models.json",
+      "sha256": "a4342aef6f8e616d4312410b93ee13bbfd4dad801fdbd70d58df4d9cf9943361"
+    }
+  ],
+  "n_failure": 1825,
+  "n_failure_estimated": 1768,
+  "sigma": 0.3118053068174625
+}

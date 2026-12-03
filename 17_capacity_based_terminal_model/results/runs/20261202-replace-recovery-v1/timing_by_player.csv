@@ -1,0 +1,585 @@
+model,method,split,player,n,estimated,exact_n,early_n,missed_n,exact_rate
+C_replace_long_short,common,test,Akane YAMAGUCHI,12,12,0,3,9,0.0
+C_replace_long_short,common,test,Anders ANTONSEN,27,25,0,4,22,0.0
+C_replace_long_short,common,test,Anthony Sinisuka GINTING,5,5,0,1,4,0.0
+C_replace_long_short,common,test,CHOU Tien Chen,23,21,0,5,17,0.0
+C_replace_long_short,common,test,Carolina MARIN,11,11,0,1,10,0.0
+C_replace_long_short,common,test,Jonatan CHRISTIE,23,22,0,2,20,0.0
+C_replace_long_short,common,test,KIDAMBI Srikanth,12,12,0,0,12,0.0
+C_replace_long_short,common,test,Kento MOMOTA,31,30,0,8,22,0.0
+C_replace_long_short,common,test,Kodai NARAOKA,20,19,0,6,13,0.0
+C_replace_long_short,common,test,LEE Zii Jia,6,6,0,1,5,0.0
+C_replace_long_short,common,test,LOH Kean Yew,8,7,0,3,5,0.0
+C_replace_long_short,common,test,NG Ka Long Angus,41,40,0,4,36,0.0
+C_replace_long_short,common,test,Rasmus GEMKE,16,16,0,0,16,0.0
+C_replace_long_short,common,test,SHI Yuqi,33,31,0,3,28,0.0
+C_replace_long_short,common,test,Sameer VERMA,6,6,0,1,5,0.0
+C_replace_long_short,common,test,Viktor AXELSEN,53,52,0,8,44,0.0
+C_replace_long_short,common,train,Aakarshi KASHYAP,15,15,0,2,13,0.0
+C_replace_long_short,common,train,Akane YAMAGUCHI,28,28,0,5,23,0.0
+C_replace_long_short,common,train,An Se Young,76,71,1,12,59,0.014084507042253521
+C_replace_long_short,common,train,Anders ANTONSEN,56,56,0,11,45,0.0
+C_replace_long_short,common,train,Anthony Sinisuka GINTING,35,33,0,4,29,0.0
+C_replace_long_short,common,train,Busanan ONGBAMRUNGPHAN,38,36,0,7,30,0.0
+C_replace_long_short,common,train,CHEN Long,33,33,0,5,28,0.0
+C_replace_long_short,common,train,CHEN Yufei,92,83,0,23,61,0.0
+C_replace_long_short,common,train,CHOU Tien Chen,58,57,0,10,47,0.0
+C_replace_long_short,common,train,Carolina MARIN,21,21,0,3,18,0.0
+C_replace_long_short,common,train,Chico Aura DWI WARDOYO,28,28,0,5,23,0.0
+C_replace_long_short,common,train,Evgeniya KOSETSKAYA,9,9,0,0,9,0.0
+C_replace_long_short,common,train,Gregoria Mariska TUNJUNG,9,9,0,0,9,0.0
+C_replace_long_short,common,train,HE Bingjiao,60,55,0,11,44,0.0
+C_replace_long_short,common,train,Hans-Kristian Solberg VITTINGHUS,19,19,0,1,18,0.0
+C_replace_long_short,common,train,Jonatan CHRISTIE,42,37,0,2,35,0.0
+C_replace_long_short,common,train,KIDAMBI Srikanth,7,7,0,0,7,0.0
+C_replace_long_short,common,train,Kenta NISHIMOTO,13,13,0,6,7,0.0
+C_replace_long_short,common,train,Kento MOMOTA,62,62,0,10,52,0.0
+C_replace_long_short,common,train,Kodai NARAOKA,27,25,0,8,17,0.0
+C_replace_long_short,common,train,Kunlavut VITIDSARN,22,22,0,6,16,0.0
+C_replace_long_short,common,train,LEE Cheuk Yiu,40,39,1,8,30,0.02564102564102564
+C_replace_long_short,common,train,LEE Zii Jia,53,51,0,5,46,0.0
+C_replace_long_short,common,train,LI Shi Feng,23,23,0,6,17,0.0
+C_replace_long_short,common,train,LIEW Daren,27,27,0,3,24,0.0
+C_replace_long_short,common,train,LOH Kean Yew,10,10,0,1,9,0.0
+C_replace_long_short,common,train,LU Guang Zu,19,19,0,8,11,0.0
+C_replace_long_short,common,train,Lakshya SEN,11,11,0,2,9,0.0
+C_replace_long_short,common,train,Mia BLICHFELDT,3,2,0,0,2,0.0
+C_replace_long_short,common,train,Michelle LI,9,9,0,0,9,0.0
+C_replace_long_short,common,train,NG Ka Long Angus,33,31,0,2,29,0.0
+C_replace_long_short,common,train,PRANNOY H. S.,11,11,0,2,9,0.0
+C_replace_long_short,common,train,PUSARLA V. Sindhu,48,47,0,5,42,0.0
+C_replace_long_short,common,train,Pornpawee CHOCHUWONG,22,21,0,1,20,0.0
+C_replace_long_short,common,train,Rasmus GEMKE,22,20,0,3,17,0.0
+C_replace_long_short,common,train,Ratchanok INTANON,25,25,0,10,15,0.0
+C_replace_long_short,common,train,SHI Yuqi,17,17,0,0,17,0.0
+C_replace_long_short,common,train,Supanida KATETHONG,22,22,0,6,16,0.0
+C_replace_long_short,common,train,Viktor AXELSEN,71,65,0,8,58,0.0
+C_replace_long_short,common,train,WANG Zhi Yi,12,11,0,3,8,0.0
+C_replace_long_short,common,train,ZHAO Jun Peng,30,28,0,2,26,0.0
+C_replace_long_short,common,validation,Akane YAMAGUCHI,19,18,0,2,16,0.0
+C_replace_long_short,common,validation,An Se Young,44,43,0,10,34,0.0
+C_replace_long_short,common,validation,CHEN Yufei,14,14,0,3,11,0.0
+C_replace_long_short,common,validation,CHOU Tien Chen,10,10,0,5,5,0.0
+C_replace_long_short,common,validation,Carolina MARIN,13,13,0,0,13,0.0
+C_replace_long_short,common,validation,Jonatan CHRISTIE,16,16,0,0,16,0.0
+C_replace_long_short,common,validation,Kento MOMOTA,12,12,0,3,9,0.0
+C_replace_long_short,common,validation,Kunlavut VITIDSARN,9,8,0,1,7,0.0
+C_replace_long_short,common,validation,LEE Zii Jia,19,17,0,3,14,0.0
+C_replace_long_short,common,validation,Lakshya SEN,22,21,0,9,13,0.0
+C_replace_long_short,common,validation,Neslihan YIGIT,10,10,0,0,10,0.0
+C_replace_long_short,common,validation,PUSARLA V. Sindhu,7,6,0,1,5,0.0
+C_replace_long_short,common,validation,Pornpawee CHOCHUWONG,14,14,0,4,10,0.0
+C_replace_long_short,common,validation,Ratchanok INTANON,13,13,0,1,12,0.0
+C_replace_long_short,common,validation,Supanida KATETHONG,11,11,0,1,10,0.0
+C_replace_long_short,common,validation,Viktor AXELSEN,7,7,0,0,7,0.0
+C_replace_long_short,observed_assisted,test,Akane YAMAGUCHI,12,12,0,6,6,0.0
+C_replace_long_short,observed_assisted,test,Anders ANTONSEN,27,25,0,5,20,0.0
+C_replace_long_short,observed_assisted,test,Anthony Sinisuka GINTING,5,5,0,2,3,0.0
+C_replace_long_short,observed_assisted,test,CHOU Tien Chen,23,21,1,8,13,0.047619047619047616
+C_replace_long_short,observed_assisted,test,Carolina MARIN,11,11,0,1,10,0.0
+C_replace_long_short,observed_assisted,test,Jonatan CHRISTIE,23,22,0,5,17,0.0
+C_replace_long_short,observed_assisted,test,KIDAMBI Srikanth,12,12,0,2,10,0.0
+C_replace_long_short,observed_assisted,test,Kento MOMOTA,31,30,0,13,17,0.0
+C_replace_long_short,observed_assisted,test,Kodai NARAOKA,20,19,0,10,9,0.0
+C_replace_long_short,observed_assisted,test,LEE Zii Jia,6,6,0,1,5,0.0
+C_replace_long_short,observed_assisted,test,LOH Kean Yew,8,7,0,5,3,0.0
+C_replace_long_short,observed_assisted,test,NG Ka Long Angus,41,40,0,9,31,0.0
+C_replace_long_short,observed_assisted,test,Rasmus GEMKE,16,16,0,3,13,0.0
+C_replace_long_short,observed_assisted,test,SHI Yuqi,33,31,0,6,25,0.0
+C_replace_long_short,observed_assisted,test,Sameer VERMA,6,6,0,0,6,0.0
+C_replace_long_short,observed_assisted,test,Viktor AXELSEN,53,52,0,11,41,0.0
+C_replace_long_short,observed_assisted,train,Aakarshi KASHYAP,15,15,0,3,12,0.0
+C_replace_long_short,observed_assisted,train,Akane YAMAGUCHI,28,28,0,5,23,0.0
+C_replace_long_short,observed_assisted,train,An Se Young,76,71,1,14,57,0.014084507042253521
+C_replace_long_short,observed_assisted,train,Anders ANTONSEN,56,56,0,17,39,0.0
+C_replace_long_short,observed_assisted,train,Anthony Sinisuka GINTING,35,33,0,7,26,0.0
+C_replace_long_short,observed_assisted,train,Busanan ONGBAMRUNGPHAN,38,36,0,13,24,0.0
+C_replace_long_short,observed_assisted,train,CHEN Long,33,33,0,10,23,0.0
+C_replace_long_short,observed_assisted,train,CHEN Yufei,92,83,0,34,52,0.0
+C_replace_long_short,observed_assisted,train,CHOU Tien Chen,58,57,0,14,43,0.0
+C_replace_long_short,observed_assisted,train,Carolina MARIN,21,21,0,2,19,0.0
+C_replace_long_short,observed_assisted,train,Chico Aura DWI WARDOYO,28,28,0,10,18,0.0
+C_replace_long_short,observed_assisted,train,Evgeniya KOSETSKAYA,9,9,0,0,9,0.0
+C_replace_long_short,observed_assisted,train,Gregoria Mariska TUNJUNG,9,9,0,1,8,0.0
+C_replace_long_short,observed_assisted,train,HE Bingjiao,60,55,0,12,43,0.0
+C_replace_long_short,observed_assisted,train,Hans-Kristian Solberg VITTINGHUS,19,19,0,4,15,0.0
+C_replace_long_short,observed_assisted,train,Jonatan CHRISTIE,42,37,0,7,30,0.0
+C_replace_long_short,observed_assisted,train,KIDAMBI Srikanth,7,7,0,0,7,0.0
+C_replace_long_short,observed_assisted,train,Kenta NISHIMOTO,13,13,0,7,6,0.0
+C_replace_long_short,observed_assisted,train,Kento MOMOTA,62,62,0,20,42,0.0
+C_replace_long_short,observed_assisted,train,Kodai NARAOKA,27,25,0,7,18,0.0
+C_replace_long_short,observed_assisted,train,Kunlavut VITIDSARN,22,22,0,7,15,0.0
+C_replace_long_short,observed_assisted,train,LEE Cheuk Yiu,40,39,1,11,27,0.02564102564102564
+C_replace_long_short,observed_assisted,train,LEE Zii Jia,53,51,0,15,36,0.0
+C_replace_long_short,observed_assisted,train,LI Shi Feng,23,23,0,6,17,0.0
+C_replace_long_short,observed_assisted,train,LIEW Daren,27,27,0,7,20,0.0
+C_replace_long_short,observed_assisted,train,LOH Kean Yew,10,10,0,2,8,0.0
+C_replace_long_short,observed_assisted,train,LU Guang Zu,19,19,0,11,8,0.0
+C_replace_long_short,observed_assisted,train,Lakshya SEN,11,11,0,3,8,0.0
+C_replace_long_short,observed_assisted,train,Mia BLICHFELDT,3,2,0,0,2,0.0
+C_replace_long_short,observed_assisted,train,Michelle LI,9,9,0,0,9,0.0
+C_replace_long_short,observed_assisted,train,NG Ka Long Angus,33,31,0,7,24,0.0
+C_replace_long_short,observed_assisted,train,PRANNOY H. S.,11,11,0,3,8,0.0
+C_replace_long_short,observed_assisted,train,PUSARLA V. Sindhu,48,47,0,13,34,0.0
+C_replace_long_short,observed_assisted,train,Pornpawee CHOCHUWONG,22,21,0,1,20,0.0
+C_replace_long_short,observed_assisted,train,Rasmus GEMKE,22,20,0,6,14,0.0
+C_replace_long_short,observed_assisted,train,Ratchanok INTANON,25,25,0,13,12,0.0
+C_replace_long_short,observed_assisted,train,SHI Yuqi,17,17,0,0,17,0.0
+C_replace_long_short,observed_assisted,train,Supanida KATETHONG,22,22,0,5,17,0.0
+C_replace_long_short,observed_assisted,train,Viktor AXELSEN,71,65,0,16,50,0.0
+C_replace_long_short,observed_assisted,train,WANG Zhi Yi,12,11,0,3,9,0.0
+C_replace_long_short,observed_assisted,train,ZHAO Jun Peng,30,28,0,8,20,0.0
+C_replace_long_short,observed_assisted,validation,Akane YAMAGUCHI,19,18,0,2,16,0.0
+C_replace_long_short,observed_assisted,validation,An Se Young,44,43,0,16,28,0.0
+C_replace_long_short,observed_assisted,validation,CHEN Yufei,14,14,0,4,10,0.0
+C_replace_long_short,observed_assisted,validation,CHOU Tien Chen,10,10,0,6,4,0.0
+C_replace_long_short,observed_assisted,validation,Carolina MARIN,13,13,0,1,12,0.0
+C_replace_long_short,observed_assisted,validation,Jonatan CHRISTIE,16,16,0,1,15,0.0
+C_replace_long_short,observed_assisted,validation,Kento MOMOTA,12,12,0,5,7,0.0
+C_replace_long_short,observed_assisted,validation,Kunlavut VITIDSARN,9,8,0,0,8,0.0
+C_replace_long_short,observed_assisted,validation,LEE Zii Jia,19,17,0,7,10,0.0
+C_replace_long_short,observed_assisted,validation,Lakshya SEN,22,21,0,11,11,0.0
+C_replace_long_short,observed_assisted,validation,Neslihan YIGIT,10,10,0,4,6,0.0
+C_replace_long_short,observed_assisted,validation,PUSARLA V. Sindhu,7,6,0,0,6,0.0
+C_replace_long_short,observed_assisted,validation,Pornpawee CHOCHUWONG,14,14,0,5,9,0.0
+C_replace_long_short,observed_assisted,validation,Ratchanok INTANON,13,13,0,2,11,0.0
+C_replace_long_short,observed_assisted,validation,Supanida KATETHONG,11,11,0,3,8,0.0
+C_replace_long_short,observed_assisted,validation,Viktor AXELSEN,7,7,0,1,6,0.0
+C_replace_no_recovery,common,test,Akane YAMAGUCHI,12,12,0,0,12,0.0
+C_replace_no_recovery,common,test,Anders ANTONSEN,27,25,0,0,25,0.0
+C_replace_no_recovery,common,test,Anthony Sinisuka GINTING,5,5,0,0,5,0.0
+C_replace_no_recovery,common,test,CHOU Tien Chen,23,21,0,0,21,0.0
+C_replace_no_recovery,common,test,Carolina MARIN,11,11,0,0,11,0.0
+C_replace_no_recovery,common,test,Jonatan CHRISTIE,23,22,0,0,22,0.0
+C_replace_no_recovery,common,test,KIDAMBI Srikanth,12,12,0,0,12,0.0
+C_replace_no_recovery,common,test,Kento MOMOTA,31,30,0,0,30,0.0
+C_replace_no_recovery,common,test,Kodai NARAOKA,20,19,0,0,19,0.0
+C_replace_no_recovery,common,test,LEE Zii Jia,6,6,0,0,6,0.0
+C_replace_no_recovery,common,test,LOH Kean Yew,8,7,0,0,7,0.0
+C_replace_no_recovery,common,test,NG Ka Long Angus,41,40,0,0,40,0.0
+C_replace_no_recovery,common,test,Rasmus GEMKE,16,16,0,0,16,0.0
+C_replace_no_recovery,common,test,SHI Yuqi,33,31,0,0,31,0.0
+C_replace_no_recovery,common,test,Sameer VERMA,6,6,0,0,6,0.0
+C_replace_no_recovery,common,test,Viktor AXELSEN,53,52,0,0,52,0.0
+C_replace_no_recovery,common,train,Aakarshi KASHYAP,15,15,0,0,15,0.0
+C_replace_no_recovery,common,train,Akane YAMAGUCHI,28,28,0,0,28,0.0
+C_replace_no_recovery,common,train,An Se Young,76,71,0,0,71,0.0
+C_replace_no_recovery,common,train,Anders ANTONSEN,56,56,0,0,56,0.0
+C_replace_no_recovery,common,train,Anthony Sinisuka GINTING,35,33,0,0,33,0.0
+C_replace_no_recovery,common,train,Busanan ONGBAMRUNGPHAN,38,36,0,0,36,0.0
+C_replace_no_recovery,common,train,CHEN Long,33,33,0,0,33,0.0
+C_replace_no_recovery,common,train,CHEN Yufei,92,83,0,0,83,0.0
+C_replace_no_recovery,common,train,CHOU Tien Chen,58,57,0,0,57,0.0
+C_replace_no_recovery,common,train,Carolina MARIN,21,21,0,0,21,0.0
+C_replace_no_recovery,common,train,Chico Aura DWI WARDOYO,28,28,0,0,28,0.0
+C_replace_no_recovery,common,train,Evgeniya KOSETSKAYA,9,9,0,0,9,0.0
+C_replace_no_recovery,common,train,Gregoria Mariska TUNJUNG,9,9,0,0,9,0.0
+C_replace_no_recovery,common,train,HE Bingjiao,60,55,0,0,55,0.0
+C_replace_no_recovery,common,train,Hans-Kristian Solberg VITTINGHUS,19,19,0,0,19,0.0
+C_replace_no_recovery,common,train,Jonatan CHRISTIE,42,37,0,0,37,0.0
+C_replace_no_recovery,common,train,KIDAMBI Srikanth,7,7,0,0,7,0.0
+C_replace_no_recovery,common,train,Kenta NISHIMOTO,13,13,0,0,13,0.0
+C_replace_no_recovery,common,train,Kento MOMOTA,62,62,0,0,62,0.0
+C_replace_no_recovery,common,train,Kodai NARAOKA,27,25,0,0,25,0.0
+C_replace_no_recovery,common,train,Kunlavut VITIDSARN,22,22,0,0,22,0.0
+C_replace_no_recovery,common,train,LEE Cheuk Yiu,40,39,0,0,39,0.0
+C_replace_no_recovery,common,train,LEE Zii Jia,53,51,0,0,51,0.0
+C_replace_no_recovery,common,train,LI Shi Feng,23,23,0,0,23,0.0
+C_replace_no_recovery,common,train,LIEW Daren,27,27,0,0,27,0.0
+C_replace_no_recovery,common,train,LOH Kean Yew,10,10,0,0,10,0.0
+C_replace_no_recovery,common,train,LU Guang Zu,19,19,0,0,19,0.0
+C_replace_no_recovery,common,train,Lakshya SEN,11,11,0,0,11,0.0
+C_replace_no_recovery,common,train,Mia BLICHFELDT,3,2,0,0,2,0.0
+C_replace_no_recovery,common,train,Michelle LI,9,9,0,0,9,0.0
+C_replace_no_recovery,common,train,NG Ka Long Angus,33,31,0,0,31,0.0
+C_replace_no_recovery,common,train,PRANNOY H. S.,11,11,0,0,11,0.0
+C_replace_no_recovery,common,train,PUSARLA V. Sindhu,48,47,0,0,47,0.0
+C_replace_no_recovery,common,train,Pornpawee CHOCHUWONG,22,21,0,0,21,0.0
+C_replace_no_recovery,common,train,Rasmus GEMKE,22,20,0,0,20,0.0
+C_replace_no_recovery,common,train,Ratchanok INTANON,25,25,0,0,25,0.0
+C_replace_no_recovery,common,train,SHI Yuqi,17,17,0,0,17,0.0
+C_replace_no_recovery,common,train,Supanida KATETHONG,22,22,0,0,22,0.0
+C_replace_no_recovery,common,train,Viktor AXELSEN,71,65,0,0,65,0.0
+C_replace_no_recovery,common,train,WANG Zhi Yi,12,11,0,0,11,0.0
+C_replace_no_recovery,common,train,ZHAO Jun Peng,30,28,0,0,28,0.0
+C_replace_no_recovery,common,validation,Akane YAMAGUCHI,19,18,0,0,18,0.0
+C_replace_no_recovery,common,validation,An Se Young,44,43,0,0,43,0.0
+C_replace_no_recovery,common,validation,CHEN Yufei,14,14,0,0,14,0.0
+C_replace_no_recovery,common,validation,CHOU Tien Chen,10,10,0,0,10,0.0
+C_replace_no_recovery,common,validation,Carolina MARIN,13,13,0,0,13,0.0
+C_replace_no_recovery,common,validation,Jonatan CHRISTIE,16,16,0,0,16,0.0
+C_replace_no_recovery,common,validation,Kento MOMOTA,12,12,0,0,12,0.0
+C_replace_no_recovery,common,validation,Kunlavut VITIDSARN,9,8,0,0,8,0.0
+C_replace_no_recovery,common,validation,LEE Zii Jia,19,17,0,0,17,0.0
+C_replace_no_recovery,common,validation,Lakshya SEN,22,21,0,0,21,0.0
+C_replace_no_recovery,common,validation,Neslihan YIGIT,10,10,0,0,10,0.0
+C_replace_no_recovery,common,validation,PUSARLA V. Sindhu,7,6,0,0,6,0.0
+C_replace_no_recovery,common,validation,Pornpawee CHOCHUWONG,14,14,0,0,14,0.0
+C_replace_no_recovery,common,validation,Ratchanok INTANON,13,13,0,0,13,0.0
+C_replace_no_recovery,common,validation,Supanida KATETHONG,11,11,0,0,11,0.0
+C_replace_no_recovery,common,validation,Viktor AXELSEN,7,7,0,0,7,0.0
+C_replace_no_recovery,observed_assisted,test,Akane YAMAGUCHI,12,12,0,0,12,0.0
+C_replace_no_recovery,observed_assisted,test,Anders ANTONSEN,27,25,0,0,25,0.0
+C_replace_no_recovery,observed_assisted,test,Anthony Sinisuka GINTING,5,5,0,0,5,0.0
+C_replace_no_recovery,observed_assisted,test,CHOU Tien Chen,23,21,0,0,21,0.0
+C_replace_no_recovery,observed_assisted,test,Carolina MARIN,11,11,0,0,11,0.0
+C_replace_no_recovery,observed_assisted,test,Jonatan CHRISTIE,23,22,0,0,22,0.0
+C_replace_no_recovery,observed_assisted,test,KIDAMBI Srikanth,12,12,0,0,12,0.0
+C_replace_no_recovery,observed_assisted,test,Kento MOMOTA,31,30,0,0,30,0.0
+C_replace_no_recovery,observed_assisted,test,Kodai NARAOKA,20,19,0,0,19,0.0
+C_replace_no_recovery,observed_assisted,test,LEE Zii Jia,6,6,0,0,6,0.0
+C_replace_no_recovery,observed_assisted,test,LOH Kean Yew,8,7,0,0,7,0.0
+C_replace_no_recovery,observed_assisted,test,NG Ka Long Angus,41,40,0,0,40,0.0
+C_replace_no_recovery,observed_assisted,test,Rasmus GEMKE,16,16,0,0,16,0.0
+C_replace_no_recovery,observed_assisted,test,SHI Yuqi,33,31,0,0,31,0.0
+C_replace_no_recovery,observed_assisted,test,Sameer VERMA,6,6,0,0,6,0.0
+C_replace_no_recovery,observed_assisted,test,Viktor AXELSEN,53,52,0,0,52,0.0
+C_replace_no_recovery,observed_assisted,train,Aakarshi KASHYAP,15,15,0,0,15,0.0
+C_replace_no_recovery,observed_assisted,train,Akane YAMAGUCHI,28,28,0,0,28,0.0
+C_replace_no_recovery,observed_assisted,train,An Se Young,76,71,0,0,71,0.0
+C_replace_no_recovery,observed_assisted,train,Anders ANTONSEN,56,56,0,0,56,0.0
+C_replace_no_recovery,observed_assisted,train,Anthony Sinisuka GINTING,35,33,0,0,33,0.0
+C_replace_no_recovery,observed_assisted,train,Busanan ONGBAMRUNGPHAN,38,36,0,0,36,0.0
+C_replace_no_recovery,observed_assisted,train,CHEN Long,33,33,0,0,33,0.0
+C_replace_no_recovery,observed_assisted,train,CHEN Yufei,92,83,0,0,83,0.0
+C_replace_no_recovery,observed_assisted,train,CHOU Tien Chen,58,57,0,0,57,0.0
+C_replace_no_recovery,observed_assisted,train,Carolina MARIN,21,21,0,0,21,0.0
+C_replace_no_recovery,observed_assisted,train,Chico Aura DWI WARDOYO,28,28,0,0,28,0.0
+C_replace_no_recovery,observed_assisted,train,Evgeniya KOSETSKAYA,9,9,0,0,9,0.0
+C_replace_no_recovery,observed_assisted,train,Gregoria Mariska TUNJUNG,9,9,0,0,9,0.0
+C_replace_no_recovery,observed_assisted,train,HE Bingjiao,60,55,0,0,55,0.0
+C_replace_no_recovery,observed_assisted,train,Hans-Kristian Solberg VITTINGHUS,19,19,0,0,19,0.0
+C_replace_no_recovery,observed_assisted,train,Jonatan CHRISTIE,42,37,0,0,37,0.0
+C_replace_no_recovery,observed_assisted,train,KIDAMBI Srikanth,7,7,0,0,7,0.0
+C_replace_no_recovery,observed_assisted,train,Kenta NISHIMOTO,13,13,0,0,13,0.0
+C_replace_no_recovery,observed_assisted,train,Kento MOMOTA,62,62,0,0,62,0.0
+C_replace_no_recovery,observed_assisted,train,Kodai NARAOKA,27,25,0,0,25,0.0
+C_replace_no_recovery,observed_assisted,train,Kunlavut VITIDSARN,22,22,0,0,22,0.0
+C_replace_no_recovery,observed_assisted,train,LEE Cheuk Yiu,40,39,0,0,39,0.0
+C_replace_no_recovery,observed_assisted,train,LEE Zii Jia,53,51,0,0,51,0.0
+C_replace_no_recovery,observed_assisted,train,LI Shi Feng,23,23,0,0,23,0.0
+C_replace_no_recovery,observed_assisted,train,LIEW Daren,27,27,0,0,27,0.0
+C_replace_no_recovery,observed_assisted,train,LOH Kean Yew,10,10,0,0,10,0.0
+C_replace_no_recovery,observed_assisted,train,LU Guang Zu,19,19,0,0,19,0.0
+C_replace_no_recovery,observed_assisted,train,Lakshya SEN,11,11,0,0,11,0.0
+C_replace_no_recovery,observed_assisted,train,Mia BLICHFELDT,3,2,0,0,2,0.0
+C_replace_no_recovery,observed_assisted,train,Michelle LI,9,9,0,0,9,0.0
+C_replace_no_recovery,observed_assisted,train,NG Ka Long Angus,33,31,0,0,31,0.0
+C_replace_no_recovery,observed_assisted,train,PRANNOY H. S.,11,11,0,0,11,0.0
+C_replace_no_recovery,observed_assisted,train,PUSARLA V. Sindhu,48,47,0,0,47,0.0
+C_replace_no_recovery,observed_assisted,train,Pornpawee CHOCHUWONG,22,21,0,0,21,0.0
+C_replace_no_recovery,observed_assisted,train,Rasmus GEMKE,22,20,0,0,20,0.0
+C_replace_no_recovery,observed_assisted,train,Ratchanok INTANON,25,25,0,0,25,0.0
+C_replace_no_recovery,observed_assisted,train,SHI Yuqi,17,17,0,0,17,0.0
+C_replace_no_recovery,observed_assisted,train,Supanida KATETHONG,22,22,0,0,22,0.0
+C_replace_no_recovery,observed_assisted,train,Viktor AXELSEN,71,65,0,0,65,0.0
+C_replace_no_recovery,observed_assisted,train,WANG Zhi Yi,12,11,0,0,11,0.0
+C_replace_no_recovery,observed_assisted,train,ZHAO Jun Peng,30,28,0,0,28,0.0
+C_replace_no_recovery,observed_assisted,validation,Akane YAMAGUCHI,19,18,0,0,18,0.0
+C_replace_no_recovery,observed_assisted,validation,An Se Young,44,43,0,0,43,0.0
+C_replace_no_recovery,observed_assisted,validation,CHEN Yufei,14,14,0,0,14,0.0
+C_replace_no_recovery,observed_assisted,validation,CHOU Tien Chen,10,10,0,0,10,0.0
+C_replace_no_recovery,observed_assisted,validation,Carolina MARIN,13,13,0,0,13,0.0
+C_replace_no_recovery,observed_assisted,validation,Jonatan CHRISTIE,16,16,0,0,16,0.0
+C_replace_no_recovery,observed_assisted,validation,Kento MOMOTA,12,12,0,0,12,0.0
+C_replace_no_recovery,observed_assisted,validation,Kunlavut VITIDSARN,9,8,0,0,8,0.0
+C_replace_no_recovery,observed_assisted,validation,LEE Zii Jia,19,17,0,0,17,0.0
+C_replace_no_recovery,observed_assisted,validation,Lakshya SEN,22,21,1,0,20,0.047619047619047616
+C_replace_no_recovery,observed_assisted,validation,Neslihan YIGIT,10,10,0,0,10,0.0
+C_replace_no_recovery,observed_assisted,validation,PUSARLA V. Sindhu,7,6,0,0,6,0.0
+C_replace_no_recovery,observed_assisted,validation,Pornpawee CHOCHUWONG,14,14,0,0,14,0.0
+C_replace_no_recovery,observed_assisted,validation,Ratchanok INTANON,13,13,0,0,13,0.0
+C_replace_no_recovery,observed_assisted,validation,Supanida KATETHONG,11,11,0,0,11,0.0
+C_replace_no_recovery,observed_assisted,validation,Viktor AXELSEN,7,7,0,0,7,0.0
+C_replace_recovery,common,test,Akane YAMAGUCHI,12,12,0,2,10,0.0
+C_replace_recovery,common,test,Anders ANTONSEN,27,25,0,3,23,0.0
+C_replace_recovery,common,test,Anthony Sinisuka GINTING,5,5,0,1,4,0.0
+C_replace_recovery,common,test,CHOU Tien Chen,23,21,0,4,18,0.0
+C_replace_recovery,common,test,Carolina MARIN,11,11,0,1,10,0.0
+C_replace_recovery,common,test,Jonatan CHRISTIE,23,22,0,2,20,0.0
+C_replace_recovery,common,test,KIDAMBI Srikanth,12,12,0,0,12,0.0
+C_replace_recovery,common,test,Kento MOMOTA,31,30,0,2,28,0.0
+C_replace_recovery,common,test,Kodai NARAOKA,20,19,0,5,14,0.0
+C_replace_recovery,common,test,LEE Zii Jia,6,6,0,1,5,0.0
+C_replace_recovery,common,test,LOH Kean Yew,8,7,0,3,5,0.0
+C_replace_recovery,common,test,NG Ka Long Angus,41,40,0,3,37,0.0
+C_replace_recovery,common,test,Rasmus GEMKE,16,16,0,0,16,0.0
+C_replace_recovery,common,test,SHI Yuqi,33,31,0,2,29,0.0
+C_replace_recovery,common,test,Sameer VERMA,6,6,0,1,5,0.0
+C_replace_recovery,common,test,Viktor AXELSEN,53,52,0,5,47,0.0
+C_replace_recovery,common,train,Aakarshi KASHYAP,15,15,0,1,14,0.0
+C_replace_recovery,common,train,Akane YAMAGUCHI,28,28,0,3,25,0.0
+C_replace_recovery,common,train,An Se Young,76,71,1,9,62,0.014084507042253521
+C_replace_recovery,common,train,Anders ANTONSEN,56,56,0,10,46,0.0
+C_replace_recovery,common,train,Anthony Sinisuka GINTING,35,33,0,3,30,0.0
+C_replace_recovery,common,train,Busanan ONGBAMRUNGPHAN,38,36,0,6,31,0.0
+C_replace_recovery,common,train,CHEN Long,33,33,0,5,28,0.0
+C_replace_recovery,common,train,CHEN Yufei,92,83,0,22,61,0.0
+C_replace_recovery,common,train,CHOU Tien Chen,58,57,0,7,50,0.0
+C_replace_recovery,common,train,Carolina MARIN,21,21,0,3,18,0.0
+C_replace_recovery,common,train,Chico Aura DWI WARDOYO,28,28,0,5,23,0.0
+C_replace_recovery,common,train,Evgeniya KOSETSKAYA,9,9,0,0,9,0.0
+C_replace_recovery,common,train,Gregoria Mariska TUNJUNG,9,9,0,0,9,0.0
+C_replace_recovery,common,train,HE Bingjiao,60,55,0,7,48,0.0
+C_replace_recovery,common,train,Hans-Kristian Solberg VITTINGHUS,19,19,0,1,18,0.0
+C_replace_recovery,common,train,Jonatan CHRISTIE,42,37,0,1,36,0.0
+C_replace_recovery,common,train,KIDAMBI Srikanth,7,7,0,0,7,0.0
+C_replace_recovery,common,train,Kenta NISHIMOTO,13,13,0,5,8,0.0
+C_replace_recovery,common,train,Kento MOMOTA,62,62,0,8,54,0.0
+C_replace_recovery,common,train,Kodai NARAOKA,27,25,0,5,20,0.0
+C_replace_recovery,common,train,Kunlavut VITIDSARN,22,22,0,4,18,0.0
+C_replace_recovery,common,train,LEE Cheuk Yiu,40,39,1,7,31,0.02564102564102564
+C_replace_recovery,common,train,LEE Zii Jia,53,51,0,3,48,0.0
+C_replace_recovery,common,train,LI Shi Feng,23,23,0,4,19,0.0
+C_replace_recovery,common,train,LIEW Daren,27,27,0,3,24,0.0
+C_replace_recovery,common,train,LOH Kean Yew,10,10,0,1,9,0.0
+C_replace_recovery,common,train,LU Guang Zu,19,19,0,7,12,0.0
+C_replace_recovery,common,train,Lakshya SEN,11,11,0,2,9,0.0
+C_replace_recovery,common,train,Mia BLICHFELDT,3,2,0,0,2,0.0
+C_replace_recovery,common,train,Michelle LI,9,9,0,0,9,0.0
+C_replace_recovery,common,train,NG Ka Long Angus,33,31,0,1,30,0.0
+C_replace_recovery,common,train,PRANNOY H. S.,11,11,0,1,10,0.0
+C_replace_recovery,common,train,PUSARLA V. Sindhu,48,47,0,2,45,0.0
+C_replace_recovery,common,train,Pornpawee CHOCHUWONG,22,21,0,1,20,0.0
+C_replace_recovery,common,train,Rasmus GEMKE,22,20,0,1,19,0.0
+C_replace_recovery,common,train,Ratchanok INTANON,25,25,0,4,21,0.0
+C_replace_recovery,common,train,SHI Yuqi,17,17,0,0,17,0.0
+C_replace_recovery,common,train,Supanida KATETHONG,22,22,0,6,16,0.0
+C_replace_recovery,common,train,Viktor AXELSEN,71,65,0,5,61,0.0
+C_replace_recovery,common,train,WANG Zhi Yi,12,11,0,2,9,0.0
+C_replace_recovery,common,train,ZHAO Jun Peng,30,28,0,1,27,0.0
+C_replace_recovery,common,validation,Akane YAMAGUCHI,19,18,0,2,16,0.0
+C_replace_recovery,common,validation,An Se Young,44,43,0,9,35,0.0
+C_replace_recovery,common,validation,CHEN Yufei,14,14,0,3,11,0.0
+C_replace_recovery,common,validation,CHOU Tien Chen,10,10,0,5,5,0.0
+C_replace_recovery,common,validation,Carolina MARIN,13,13,0,0,13,0.0
+C_replace_recovery,common,validation,Jonatan CHRISTIE,16,16,0,0,16,0.0
+C_replace_recovery,common,validation,Kento MOMOTA,12,12,0,2,10,0.0
+C_replace_recovery,common,validation,Kunlavut VITIDSARN,9,8,0,1,7,0.0
+C_replace_recovery,common,validation,LEE Zii Jia,19,17,0,3,14,0.0
+C_replace_recovery,common,validation,Lakshya SEN,22,21,0,8,14,0.0
+C_replace_recovery,common,validation,Neslihan YIGIT,10,10,0,0,10,0.0
+C_replace_recovery,common,validation,PUSARLA V. Sindhu,7,6,0,0,6,0.0
+C_replace_recovery,common,validation,Pornpawee CHOCHUWONG,14,14,0,3,11,0.0
+C_replace_recovery,common,validation,Ratchanok INTANON,13,13,0,0,13,0.0
+C_replace_recovery,common,validation,Supanida KATETHONG,11,11,0,0,11,0.0
+C_replace_recovery,common,validation,Viktor AXELSEN,7,7,0,0,7,0.0
+C_replace_recovery,observed_assisted,test,Akane YAMAGUCHI,12,12,0,6,6,0.0
+C_replace_recovery,observed_assisted,test,Anders ANTONSEN,27,25,0,4,21,0.0
+C_replace_recovery,observed_assisted,test,Anthony Sinisuka GINTING,5,5,0,2,3,0.0
+C_replace_recovery,observed_assisted,test,CHOU Tien Chen,23,21,1,7,14,0.047619047619047616
+C_replace_recovery,observed_assisted,test,Carolina MARIN,11,11,0,1,10,0.0
+C_replace_recovery,observed_assisted,test,Jonatan CHRISTIE,23,22,0,5,17,0.0
+C_replace_recovery,observed_assisted,test,KIDAMBI Srikanth,12,12,0,2,10,0.0
+C_replace_recovery,observed_assisted,test,Kento MOMOTA,31,30,0,13,17,0.0
+C_replace_recovery,observed_assisted,test,Kodai NARAOKA,20,19,0,10,9,0.0
+C_replace_recovery,observed_assisted,test,LEE Zii Jia,6,6,0,1,5,0.0
+C_replace_recovery,observed_assisted,test,LOH Kean Yew,8,7,0,5,3,0.0
+C_replace_recovery,observed_assisted,test,NG Ka Long Angus,41,40,0,9,31,0.0
+C_replace_recovery,observed_assisted,test,Rasmus GEMKE,16,16,0,3,13,0.0
+C_replace_recovery,observed_assisted,test,SHI Yuqi,33,31,0,6,25,0.0
+C_replace_recovery,observed_assisted,test,Sameer VERMA,6,6,0,0,6,0.0
+C_replace_recovery,observed_assisted,test,Viktor AXELSEN,53,52,0,10,42,0.0
+C_replace_recovery,observed_assisted,train,Aakarshi KASHYAP,15,15,0,2,13,0.0
+C_replace_recovery,observed_assisted,train,Akane YAMAGUCHI,28,28,0,4,24,0.0
+C_replace_recovery,observed_assisted,train,An Se Young,76,71,1,12,59,0.014084507042253521
+C_replace_recovery,observed_assisted,train,Anders ANTONSEN,56,56,0,17,39,0.0
+C_replace_recovery,observed_assisted,train,Anthony Sinisuka GINTING,35,33,0,7,26,0.0
+C_replace_recovery,observed_assisted,train,Busanan ONGBAMRUNGPHAN,38,36,0,12,25,0.0
+C_replace_recovery,observed_assisted,train,CHEN Long,33,33,0,10,23,0.0
+C_replace_recovery,observed_assisted,train,CHEN Yufei,92,83,0,31,55,0.0
+C_replace_recovery,observed_assisted,train,CHOU Tien Chen,58,57,1,13,43,0.017543859649122806
+C_replace_recovery,observed_assisted,train,Carolina MARIN,21,21,0,2,19,0.0
+C_replace_recovery,observed_assisted,train,Chico Aura DWI WARDOYO,28,28,0,9,19,0.0
+C_replace_recovery,observed_assisted,train,Evgeniya KOSETSKAYA,9,9,0,0,9,0.0
+C_replace_recovery,observed_assisted,train,Gregoria Mariska TUNJUNG,9,9,0,0,9,0.0
+C_replace_recovery,observed_assisted,train,HE Bingjiao,60,55,0,12,43,0.0
+C_replace_recovery,observed_assisted,train,Hans-Kristian Solberg VITTINGHUS,19,19,0,3,16,0.0
+C_replace_recovery,observed_assisted,train,Jonatan CHRISTIE,42,37,0,6,31,0.0
+C_replace_recovery,observed_assisted,train,KIDAMBI Srikanth,7,7,0,0,7,0.0
+C_replace_recovery,observed_assisted,train,Kenta NISHIMOTO,13,13,0,6,7,0.0
+C_replace_recovery,observed_assisted,train,Kento MOMOTA,62,62,0,16,46,0.0
+C_replace_recovery,observed_assisted,train,Kodai NARAOKA,27,25,0,4,21,0.0
+C_replace_recovery,observed_assisted,train,Kunlavut VITIDSARN,22,22,0,7,15,0.0
+C_replace_recovery,observed_assisted,train,LEE Cheuk Yiu,40,39,1,11,27,0.02564102564102564
+C_replace_recovery,observed_assisted,train,LEE Zii Jia,53,51,0,14,37,0.0
+C_replace_recovery,observed_assisted,train,LI Shi Feng,23,23,0,5,18,0.0
+C_replace_recovery,observed_assisted,train,LIEW Daren,27,27,0,7,20,0.0
+C_replace_recovery,observed_assisted,train,LOH Kean Yew,10,10,0,2,8,0.0
+C_replace_recovery,observed_assisted,train,LU Guang Zu,19,19,0,10,9,0.0
+C_replace_recovery,observed_assisted,train,Lakshya SEN,11,11,0,3,8,0.0
+C_replace_recovery,observed_assisted,train,Mia BLICHFELDT,3,2,0,0,2,0.0
+C_replace_recovery,observed_assisted,train,Michelle LI,9,9,0,0,9,0.0
+C_replace_recovery,observed_assisted,train,NG Ka Long Angus,33,31,0,4,27,0.0
+C_replace_recovery,observed_assisted,train,PRANNOY H. S.,11,11,0,3,8,0.0
+C_replace_recovery,observed_assisted,train,PUSARLA V. Sindhu,48,47,0,9,38,0.0
+C_replace_recovery,observed_assisted,train,Pornpawee CHOCHUWONG,22,21,0,1,20,0.0
+C_replace_recovery,observed_assisted,train,Rasmus GEMKE,22,20,0,6,14,0.0
+C_replace_recovery,observed_assisted,train,Ratchanok INTANON,25,25,0,13,12,0.0
+C_replace_recovery,observed_assisted,train,SHI Yuqi,17,17,0,0,17,0.0
+C_replace_recovery,observed_assisted,train,Supanida KATETHONG,22,22,0,5,17,0.0
+C_replace_recovery,observed_assisted,train,Viktor AXELSEN,71,65,0,14,52,0.0
+C_replace_recovery,observed_assisted,train,WANG Zhi Yi,12,11,0,3,9,0.0
+C_replace_recovery,observed_assisted,train,ZHAO Jun Peng,30,28,0,7,21,0.0
+C_replace_recovery,observed_assisted,validation,Akane YAMAGUCHI,19,18,0,1,17,0.0
+C_replace_recovery,observed_assisted,validation,An Se Young,44,43,0,14,30,0.0
+C_replace_recovery,observed_assisted,validation,CHEN Yufei,14,14,0,4,10,0.0
+C_replace_recovery,observed_assisted,validation,CHOU Tien Chen,10,10,0,6,4,0.0
+C_replace_recovery,observed_assisted,validation,Carolina MARIN,13,13,0,0,13,0.0
+C_replace_recovery,observed_assisted,validation,Jonatan CHRISTIE,16,16,0,1,15,0.0
+C_replace_recovery,observed_assisted,validation,Kento MOMOTA,12,12,0,4,8,0.0
+C_replace_recovery,observed_assisted,validation,Kunlavut VITIDSARN,9,8,0,0,8,0.0
+C_replace_recovery,observed_assisted,validation,LEE Zii Jia,19,17,0,6,11,0.0
+C_replace_recovery,observed_assisted,validation,Lakshya SEN,22,21,0,11,11,0.0
+C_replace_recovery,observed_assisted,validation,Neslihan YIGIT,10,10,0,3,7,0.0
+C_replace_recovery,observed_assisted,validation,PUSARLA V. Sindhu,7,6,0,0,6,0.0
+C_replace_recovery,observed_assisted,validation,Pornpawee CHOCHUWONG,14,14,0,4,10,0.0
+C_replace_recovery,observed_assisted,validation,Ratchanok INTANON,13,13,0,1,12,0.0
+C_replace_recovery,observed_assisted,validation,Supanida KATETHONG,11,11,0,3,8,0.0
+C_replace_recovery,observed_assisted,validation,Viktor AXELSEN,7,7,0,1,6,0.0
+C_replace_static,common,test,Akane YAMAGUCHI,12,12,0,6,6,0.0
+C_replace_static,common,test,Anders ANTONSEN,27,25,0,9,17,0.0
+C_replace_static,common,test,Anthony Sinisuka GINTING,5,5,0,2,3,0.0
+C_replace_static,common,test,CHOU Tien Chen,23,21,1,10,11,0.047619047619047616
+C_replace_static,common,test,Carolina MARIN,11,11,0,3,8,0.0
+C_replace_static,common,test,Jonatan CHRISTIE,23,22,0,8,14,0.0
+C_replace_static,common,test,KIDAMBI Srikanth,12,12,1,6,5,0.08333333333333333
+C_replace_static,common,test,Kento MOMOTA,31,30,0,12,18,0.0
+C_replace_static,common,test,Kodai NARAOKA,20,19,0,8,11,0.0
+C_replace_static,common,test,LEE Zii Jia,6,6,0,1,5,0.0
+C_replace_static,common,test,LOH Kean Yew,8,7,0,3,5,0.0
+C_replace_static,common,test,NG Ka Long Angus,41,40,0,14,26,0.0
+C_replace_static,common,test,Rasmus GEMKE,16,16,0,3,13,0.0
+C_replace_static,common,test,SHI Yuqi,33,31,0,11,20,0.0
+C_replace_static,common,test,Sameer VERMA,6,6,0,3,3,0.0
+C_replace_static,common,test,Viktor AXELSEN,53,52,0,15,37,0.0
+C_replace_static,common,train,Aakarshi KASHYAP,15,15,0,4,11,0.0
+C_replace_static,common,train,Akane YAMAGUCHI,28,28,0,10,18,0.0
+C_replace_static,common,train,An Se Young,76,71,1,24,47,0.014084507042253521
+C_replace_static,common,train,Anders ANTONSEN,56,56,0,17,39,0.0
+C_replace_static,common,train,Anthony Sinisuka GINTING,35,33,0,9,24,0.0
+C_replace_static,common,train,Busanan ONGBAMRUNGPHAN,38,36,0,12,25,0.0
+C_replace_static,common,train,CHEN Long,33,33,0,12,21,0.0
+C_replace_static,common,train,CHEN Yufei,92,83,0,45,43,0.0
+C_replace_static,common,train,CHOU Tien Chen,58,57,0,20,37,0.0
+C_replace_static,common,train,Carolina MARIN,21,21,0,4,17,0.0
+C_replace_static,common,train,Chico Aura DWI WARDOYO,28,28,0,13,15,0.0
+C_replace_static,common,train,Evgeniya KOSETSKAYA,9,9,0,0,9,0.0
+C_replace_static,common,train,Gregoria Mariska TUNJUNG,9,9,0,0,9,0.0
+C_replace_static,common,train,HE Bingjiao,60,55,0,24,31,0.0
+C_replace_static,common,train,Hans-Kristian Solberg VITTINGHUS,19,19,0,5,14,0.0
+C_replace_static,common,train,Jonatan CHRISTIE,42,37,0,9,28,0.0
+C_replace_static,common,train,KIDAMBI Srikanth,7,7,0,1,6,0.0
+C_replace_static,common,train,Kenta NISHIMOTO,13,13,0,6,7,0.0
+C_replace_static,common,train,Kento MOMOTA,62,62,0,23,39,0.0
+C_replace_static,common,train,Kodai NARAOKA,27,25,0,12,13,0.0
+C_replace_static,common,train,Kunlavut VITIDSARN,22,22,0,11,11,0.0
+C_replace_static,common,train,LEE Cheuk Yiu,40,39,2,10,27,0.05128205128205128
+C_replace_static,common,train,LEE Zii Jia,53,51,1,17,34,0.0196078431372549
+C_replace_static,common,train,LI Shi Feng,23,23,0,15,8,0.0
+C_replace_static,common,train,LIEW Daren,27,27,0,14,13,0.0
+C_replace_static,common,train,LOH Kean Yew,10,10,0,4,6,0.0
+C_replace_static,common,train,LU Guang Zu,19,19,1,14,4,0.05263157894736842
+C_replace_static,common,train,Lakshya SEN,11,11,0,3,8,0.0
+C_replace_static,common,train,Mia BLICHFELDT,3,2,0,1,1,0.0
+C_replace_static,common,train,Michelle LI,9,9,0,0,9,0.0
+C_replace_static,common,train,NG Ka Long Angus,33,31,0,7,24,0.0
+C_replace_static,common,train,PRANNOY H. S.,11,11,0,4,7,0.0
+C_replace_static,common,train,PUSARLA V. Sindhu,48,47,0,15,32,0.0
+C_replace_static,common,train,Pornpawee CHOCHUWONG,22,21,0,2,19,0.0
+C_replace_static,common,train,Rasmus GEMKE,22,20,0,6,14,0.0
+C_replace_static,common,train,Ratchanok INTANON,25,25,0,12,13,0.0
+C_replace_static,common,train,SHI Yuqi,17,17,0,3,14,0.0
+C_replace_static,common,train,Supanida KATETHONG,22,22,0,9,13,0.0
+C_replace_static,common,train,Viktor AXELSEN,71,65,0,20,48,0.0
+C_replace_static,common,train,WANG Zhi Yi,12,11,0,7,5,0.0
+C_replace_static,common,train,ZHAO Jun Peng,30,28,0,10,18,0.0
+C_replace_static,common,validation,Akane YAMAGUCHI,19,18,0,4,15,0.0
+C_replace_static,common,validation,An Se Young,44,43,0,16,28,0.0
+C_replace_static,common,validation,CHEN Yufei,14,14,0,6,8,0.0
+C_replace_static,common,validation,CHOU Tien Chen,10,10,0,5,5,0.0
+C_replace_static,common,validation,Carolina MARIN,13,13,0,2,11,0.0
+C_replace_static,common,validation,Jonatan CHRISTIE,16,16,0,4,12,0.0
+C_replace_static,common,validation,Kento MOMOTA,12,12,0,4,8,0.0
+C_replace_static,common,validation,Kunlavut VITIDSARN,9,8,0,1,7,0.0
+C_replace_static,common,validation,LEE Zii Jia,19,17,0,7,10,0.0
+C_replace_static,common,validation,Lakshya SEN,22,21,0,12,10,0.0
+C_replace_static,common,validation,Neslihan YIGIT,10,10,0,3,7,0.0
+C_replace_static,common,validation,PUSARLA V. Sindhu,7,6,0,2,4,0.0
+C_replace_static,common,validation,Pornpawee CHOCHUWONG,14,14,0,4,10,0.0
+C_replace_static,common,validation,Ratchanok INTANON,13,13,0,3,10,0.0
+C_replace_static,common,validation,Supanida KATETHONG,11,11,0,3,8,0.0
+C_replace_static,common,validation,Viktor AXELSEN,7,7,0,2,5,0.0
+C_replace_static,observed_assisted,test,Akane YAMAGUCHI,12,12,0,7,5,0.0
+C_replace_static,observed_assisted,test,Anders ANTONSEN,27,25,0,9,16,0.0
+C_replace_static,observed_assisted,test,Anthony Sinisuka GINTING,5,5,0,2,3,0.0
+C_replace_static,observed_assisted,test,CHOU Tien Chen,23,21,1,8,13,0.047619047619047616
+C_replace_static,observed_assisted,test,Carolina MARIN,11,11,0,5,6,0.0
+C_replace_static,observed_assisted,test,Jonatan CHRISTIE,23,22,1,7,14,0.045454545454545456
+C_replace_static,observed_assisted,test,KIDAMBI Srikanth,12,12,1,5,6,0.08333333333333333
+C_replace_static,observed_assisted,test,Kento MOMOTA,31,30,0,14,16,0.0
+C_replace_static,observed_assisted,test,Kodai NARAOKA,20,19,0,13,7,0.0
+C_replace_static,observed_assisted,test,LEE Zii Jia,6,6,0,2,4,0.0
+C_replace_static,observed_assisted,test,LOH Kean Yew,8,7,0,6,2,0.0
+C_replace_static,observed_assisted,test,NG Ka Long Angus,41,40,0,14,26,0.0
+C_replace_static,observed_assisted,test,Rasmus GEMKE,16,16,0,5,11,0.0
+C_replace_static,observed_assisted,test,SHI Yuqi,33,31,0,12,19,0.0
+C_replace_static,observed_assisted,test,Sameer VERMA,6,6,0,1,5,0.0
+C_replace_static,observed_assisted,test,Viktor AXELSEN,53,52,0,21,31,0.0
+C_replace_static,observed_assisted,train,Aakarshi KASHYAP,15,15,0,4,11,0.0
+C_replace_static,observed_assisted,train,Akane YAMAGUCHI,28,28,0,13,15,0.0
+C_replace_static,observed_assisted,train,An Se Young,76,71,1,26,45,0.014084507042253521
+C_replace_static,observed_assisted,train,Anders ANTONSEN,56,56,0,26,30,0.0
+C_replace_static,observed_assisted,train,Anthony Sinisuka GINTING,35,33,0,11,22,0.0
+C_replace_static,observed_assisted,train,Busanan ONGBAMRUNGPHAN,38,36,0,14,23,0.0
+C_replace_static,observed_assisted,train,CHEN Long,33,33,0,16,17,0.0
+C_replace_static,observed_assisted,train,CHEN Yufei,92,83,0,47,41,0.0
+C_replace_static,observed_assisted,train,CHOU Tien Chen,58,57,0,24,33,0.0
+C_replace_static,observed_assisted,train,Carolina MARIN,21,21,0,4,17,0.0
+C_replace_static,observed_assisted,train,Chico Aura DWI WARDOYO,28,28,0,16,12,0.0
+C_replace_static,observed_assisted,train,Evgeniya KOSETSKAYA,9,9,0,0,9,0.0
+C_replace_static,observed_assisted,train,Gregoria Mariska TUNJUNG,9,9,0,1,8,0.0
+C_replace_static,observed_assisted,train,HE Bingjiao,60,55,0,20,35,0.0
+C_replace_static,observed_assisted,train,Hans-Kristian Solberg VITTINGHUS,19,19,0,8,11,0.0
+C_replace_static,observed_assisted,train,Jonatan CHRISTIE,42,37,0,10,27,0.0
+C_replace_static,observed_assisted,train,KIDAMBI Srikanth,7,7,0,0,7,0.0
+C_replace_static,observed_assisted,train,Kenta NISHIMOTO,13,13,0,7,6,0.0
+C_replace_static,observed_assisted,train,Kento MOMOTA,62,62,0,28,34,0.0
+C_replace_static,observed_assisted,train,Kodai NARAOKA,27,25,0,14,12,0.0
+C_replace_static,observed_assisted,train,Kunlavut VITIDSARN,22,22,0,9,13,0.0
+C_replace_static,observed_assisted,train,LEE Cheuk Yiu,40,39,1,17,21,0.02564102564102564
+C_replace_static,observed_assisted,train,LEE Zii Jia,53,51,1,26,25,0.0196078431372549
+C_replace_static,observed_assisted,train,LI Shi Feng,23,23,0,14,9,0.0
+C_replace_static,observed_assisted,train,LIEW Daren,27,27,0,9,18,0.0
+C_replace_static,observed_assisted,train,LOH Kean Yew,10,10,0,6,4,0.0
+C_replace_static,observed_assisted,train,LU Guang Zu,19,19,1,14,4,0.05263157894736842
+C_replace_static,observed_assisted,train,Lakshya SEN,11,11,0,6,5,0.0
+C_replace_static,observed_assisted,train,Mia BLICHFELDT,3,2,0,1,1,0.0
+C_replace_static,observed_assisted,train,Michelle LI,9,9,0,0,9,0.0
+C_replace_static,observed_assisted,train,NG Ka Long Angus,33,31,0,11,20,0.0
+C_replace_static,observed_assisted,train,PRANNOY H. S.,11,11,0,5,6,0.0
+C_replace_static,observed_assisted,train,PUSARLA V. Sindhu,48,47,0,17,30,0.0
+C_replace_static,observed_assisted,train,Pornpawee CHOCHUWONG,22,21,0,4,17,0.0
+C_replace_static,observed_assisted,train,Rasmus GEMKE,22,20,0,6,14,0.0
+C_replace_static,observed_assisted,train,Ratchanok INTANON,25,25,0,15,10,0.0
+C_replace_static,observed_assisted,train,SHI Yuqi,17,17,0,4,13,0.0
+C_replace_static,observed_assisted,train,Supanida KATETHONG,22,22,0,6,16,0.0
+C_replace_static,observed_assisted,train,Viktor AXELSEN,71,65,0,29,39,0.0
+C_replace_static,observed_assisted,train,WANG Zhi Yi,12,11,0,6,6,0.0
+C_replace_static,observed_assisted,train,ZHAO Jun Peng,30,28,0,13,15,0.0
+C_replace_static,observed_assisted,validation,Akane YAMAGUCHI,19,18,0,4,14,0.0
+C_replace_static,observed_assisted,validation,An Se Young,44,43,0,20,24,0.0
+C_replace_static,observed_assisted,validation,CHEN Yufei,14,14,0,5,9,0.0
+C_replace_static,observed_assisted,validation,CHOU Tien Chen,10,10,0,8,2,0.0
+C_replace_static,observed_assisted,validation,Carolina MARIN,13,13,0,2,11,0.0
+C_replace_static,observed_assisted,validation,Jonatan CHRISTIE,16,16,0,3,13,0.0
+C_replace_static,observed_assisted,validation,Kento MOMOTA,12,12,0,7,5,0.0
+C_replace_static,observed_assisted,validation,Kunlavut VITIDSARN,9,8,0,0,8,0.0
+C_replace_static,observed_assisted,validation,LEE Zii Jia,19,17,0,8,9,0.0
+C_replace_static,observed_assisted,validation,Lakshya SEN,22,21,0,14,8,0.0
+C_replace_static,observed_assisted,validation,Neslihan YIGIT,10,10,0,4,6,0.0
+C_replace_static,observed_assisted,validation,PUSARLA V. Sindhu,7,6,0,2,4,0.0
+C_replace_static,observed_assisted,validation,Pornpawee CHOCHUWONG,14,14,0,5,9,0.0
+C_replace_static,observed_assisted,validation,Ratchanok INTANON,13,13,0,3,10,0.0
+C_replace_static,observed_assisted,validation,Supanida KATETHONG,11,11,0,3,8,0.0
+C_replace_static,observed_assisted,validation,Viktor AXELSEN,7,7,0,2,5,0.0
