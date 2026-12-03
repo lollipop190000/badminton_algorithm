@@ -348,6 +348,9 @@ class Context:
             good=np.flatnonzero(self.train&~self.terminal);a=d.action.to_numpy()
             for i in np.flatnonzero(~self.terminal):
                 pool=good[a[good]==a[i]] if control=='representative' else good
+                if control=='representative' and self.groups[i]>=0:
+                    exact=pool[self.groups[pool]==self.groups[i]]
+                    if len(exact)>=3:pool=exact
                 if len(pool)==0:pool=good
                 for role in (0,1):
                     p=self.h[i] if role==0 else 1-self.h[i];q=np.where(self.h[pool]==0,role,1-role)

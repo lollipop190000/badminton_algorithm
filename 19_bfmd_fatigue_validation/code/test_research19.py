@@ -10,6 +10,10 @@ from core import advance, additional, calibrated
 
 
 class NumericalTests(unittest.TestCase):
+    def test_infeasible_candidate_has_explicit_penalty(self):
+        from fit import objective_value
+        self.assertEqual(objective_value(None,[{}],np.ones(3)),1e8)
+
     def test_scalar_matches_original_core(self):
         for c,t,pc in [(20.,1.,4.),(2.,1.,20.),(30.,.5,60.),(200.,2.,.1)]:
             a=update(400.,30.,c,t,500.,80.,pc,32)

@@ -207,6 +207,9 @@ def synthetic(run):
                 if not np.all(np.any((yy==0)|(yy==1),axis=1)):raise ValueError('Censored synthetic paths')
                 np.savez_compressed(path.with_suffix('.npz'),starts=starts,g=gg,h=hh,y=yy,z=zz,donor=don,prob=ptrue,E=etrue,S=strue)
                 ledger=path.with_suffix('.jsonl');cache={}
+                if ledger.exists():
+                    for line in ledger.read_text().splitlines():
+                        old=json.loads(line);cache[tuple(old['theta'])]=old['nll']
                 def evaluate(x,details=False):
                     pars=np.r_[ex.scales*np.exp(x[:3]),x[3:]]
                     key=tuple(pars)

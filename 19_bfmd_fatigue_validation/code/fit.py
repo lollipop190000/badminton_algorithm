@@ -90,6 +90,7 @@ def choose_kernel(d,outer_train,outer_names,prior):
 
 
 def objective_value(ms,baselines,w):
+    if ms is None:return 1e8
     vals=[]
     for m,b in zip(ms,baselines):
         if m is None:return 1e8
@@ -205,7 +206,7 @@ def run_fold(args):
     choice,pairs,grid=choose_kernel(d,tr,sorted(d.loc[tr,'match'].unique()),prior)
     dump(folder/'baseline_selection.json',dict(choice=choice,grid=grid,test_matches=outer[fold],outer_fold=fold,inner_folds=[dict(train=sorted(d.loc[a,'match'].unique()),validation=sorted(d.loc[b,'match'].unique())) for a,b in pairs]))
     frozen_path=folder/'FROZEN.json'
-    frozen=json.loads(frozen_path.read_text()) if frozen_path.exists() else dict(outer_test_matches=outer[fold],baseline=choice,models={},protocol=dict(maxiter=args.maxiter,restarts=args.restarts,popsize=args.popsize,local_evals=args.local_evals,search_mc=args.search_mc,search_starts=args.search_starts,donors=args.donors),scope='imputation-dependent exploratory analysis; complete-case n=0')
+    frozen=json.loads(frozen_path.read_text()) if frozen_path.exists() else dict(outer_test_matches=outer[fold],baseline=choice,models={},protocol=dict(maxiter=args.maxiter,restarts=args.restarts,popsize=args.popsize,local_evals=args.local_evals,search_mc=args.search_mc,search_starts=args.search_starts,donors=args.donors),scope='imputation-dependent full-cohort analysis; 13 complete rallies analyzed separately')
     for kind in args.kinds:
         contexts=[Context(d,fc,off,a,b,kind,args.donors,choice['alpha'],prior,choice['prior_strength']) for a,b in pairs]
         for model in (1,2,3):
