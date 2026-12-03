@@ -1448,6 +1448,498 @@
           }
         ]
       }
+    },
+    "D-L": {
+      "nll": {
+        "theta": [
+          3336248.1690612817,
+          541.7598082142111,
+          392.8013043644611,
+          0.00042418154318618617,
+          13.582370153149075
+        ],
+        "inner_objective": 0.7869463678222747,
+        "inner_metrics": [
+          {
+            "stroke_nll": 0.7178577807022452,
+            "joint_nll": 2.2538785988003274,
+            "stroke_brier": 0.40020096028065777
+          },
+          {
+            "stroke_nll": 0.6709888915603506,
+            "joint_nll": 2.4864121746170054,
+            "stroke_brier": 0.3567971792779475
+          }
+        ],
+        "objective": "nll",
+        "mc": 0,
+        "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+        "candidate_count": 2013,
+        "optimization_status": "finite budget; global convergence unproven",
+        "optimizers": [
+          {
+            "objective": "nll",
+            "restart": 0,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 750,
+            "value": 0.7886483047380128
+          },
+          {
+            "objective": "nll",
+            "restart": 1,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 750,
+            "value": 0.8180041128181771
+          },
+          {
+            "objective": "nll",
+            "method": "local_Powell",
+            "success": false,
+            "message": "Maximum number of function evaluations has been exceeded.",
+            "nfev": 120,
+            "value": 0.7869463678222747
+          },
+          {
+            "objective": "nll",
+            "method": "expanded_bound_DE",
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "nfev": 390,
+            "value": 0.7869463678222748
+          }
+        ]
+      },
+      "crps": {
+        "theta": [
+          50981.88998947882,
+          39.36596107933796,
+          69.49603892508476,
+          0.7457622009727132,
+          6.427368166969355
+        ],
+        "inner_objective": 0.7817096569303715,
+        "inner_metrics": [
+          {
+            "stroke_nll": 1.1837425360149443,
+            "joint_nll": 2.7197633541130264,
+            "stroke_brier": 0.568989471995137,
+            "crps": 1.0504712301587302,
+            "winner_brier": 0.23865327380952378,
+            "p_A": 0.572265625,
+            "pred_mean_length": 2.353515625
+          },
+          {
+            "stroke_nll": 0.8397362588646465,
+            "joint_nll": 2.655159541921301,
+            "stroke_brier": 0.4798610160463069,
+            "crps": 1.6668320105820105,
+            "winner_brier": 0.28835978835978837,
+            "p_A": 0.53125,
+            "pred_mean_length": 3.9166666666666665
+          }
+        ],
+        "objective": "crps",
+        "mc": 64,
+        "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+        "candidate_count": 1622,
+        "optimization_status": "finite budget; global convergence unproven",
+        "optimizers": [
+          {
+            "objective": "crps",
+            "restart": 0,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 750,
+            "value": 0.7845760841536611
+          },
+          {
+            "objective": "crps",
+            "restart": 1,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 750,
+            "value": 0.8168426524636387
+          },
+          {
+            "objective": "crps",
+            "method": "local_Powell",
+            "success": false,
+            "message": "Maximum number of function evaluations has been exceeded.",
+            "nfev": 120,
+            "value": 0.7818977784002468
+          }
+        ]
+      },
+      "brier": {
+        "theta": [
+          4159.733021377771,
+          6150.02098864135,
+          251.74699399613266,
+          4.04934779488039,
+          27.703943102721823
+        ],
+        "inner_objective": 0.8761892361796091,
+        "inner_metrics": [
+          {
+            "stroke_nll": 0.8862837560730444,
+            "joint_nll": 2.4223045741711267,
+            "stroke_brier": 0.5223704292004796,
+            "crps": 1.2078993055555554,
+            "winner_brier": 0.23071676587301587,
+            "p_A": 0.55078125,
+            "pred_mean_length": 3.02734375
+          },
+          {
+            "stroke_nll": 0.800107952555127,
+            "joint_nll": 2.6155312356117815,
+            "stroke_brier": 0.4481523881980936,
+            "crps": 2.2571097883597884,
+            "winner_brier": 0.20750661375661375,
+            "p_A": 0.453125,
+            "pred_mean_length": 4.0
+          }
+        ],
+        "objective": "brier",
+        "mc": 64,
+        "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+        "candidate_count": 3208,
+        "optimization_status": "finite budget; global convergence unproven",
+        "optimizers": [
+          {
+            "objective": "brier",
+            "restart": 0,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 750,
+            "value": 0.8852779991635562
+          },
+          {
+            "objective": "brier",
+            "restart": 1,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 750,
+            "value": 0.8761892361796091
+          },
+          {
+            "objective": "brier",
+            "method": "local_Powell",
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nfev": 92,
+            "value": 0.9550638380139986
+          }
+        ]
+      },
+      "equal": {
+        "theta": [
+          30957.38320187368,
+          316.7994259566139,
+          260.0331159033486,
+          0.06438004558553523,
+          6.075324239945427
+        ],
+        "inner_objective": 0.8660445234243721,
+        "inner_metrics": [
+          {
+            "stroke_nll": 0.7238398786950666,
+            "joint_nll": 2.2598606967931487,
+            "stroke_brier": 0.40284220207720894,
+            "crps": 1.1984126984126984,
+            "winner_brier": 0.2189360119047619,
+            "p_A": 0.54296875,
+            "pred_mean_length": 3.0234375
+          },
+          {
+            "stroke_nll": 0.6847865313954508,
+            "joint_nll": 2.5002098144521057,
+            "stroke_brier": 0.36106920358088584,
+            "crps": 1.9541997354497356,
+            "winner_brier": 0.22668650793650794,
+            "p_A": 0.4739583333333333,
+            "pred_mean_length": 4.286458333333333
+          }
+        ],
+        "objective": "equal",
+        "mc": 64,
+        "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+        "candidate_count": 4804,
+        "optimization_status": "finite budget; global convergence unproven",
+        "optimizers": [
+          {
+            "objective": "equal",
+            "restart": 0,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 750,
+            "value": 0.8875764219840303
+          },
+          {
+            "objective": "equal",
+            "restart": 1,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 750,
+            "value": 0.8789252894507791
+          },
+          {
+            "objective": "equal",
+            "method": "local_Powell",
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nfev": 101,
+            "value": 0.9009775988457136
+          }
+        ]
+      }
+    },
+    "D-A": {
+      "nll": {
+        "theta": [
+          1159.178155447703,
+          721.7410353865681,
+          38.71733628491626
+        ],
+        "inner_objective": 0.8769772752202776,
+        "inner_metrics": [
+          {
+            "stroke_nll": 0.7535743941025698,
+            "joint_nll": 2.289595212200651,
+            "stroke_brier": 0.40934689023209225
+          },
+          {
+            "stroke_nll": 0.7890389057961376,
+            "joint_nll": 2.599733629574748,
+            "stroke_brier": 0.4259922911689319
+          }
+        ],
+        "objective": "nll",
+        "mc": 0,
+        "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+        "candidate_count": 959,
+        "optimization_status": "finite budget; global convergence unproven",
+        "optimizers": [
+          {
+            "objective": "nll",
+            "restart": 0,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 450,
+            "value": 0.8769772752202776
+          },
+          {
+            "objective": "nll",
+            "restart": 1,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 450,
+            "value": 0.9368739793052848
+          },
+          {
+            "objective": "nll",
+            "method": "local_Powell",
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nfev": 62,
+            "value": 1.0
+          }
+        ]
+      },
+      "crps": {
+        "theta": [
+          74348.28093655882,
+          501.5299721887716,
+          81.44152147319805
+        ],
+        "inner_objective": 0.9158543409952892,
+        "inner_metrics": [
+          {
+            "stroke_nll": 0.8301584856667533,
+            "joint_nll": 2.3661793037648353,
+            "stroke_brier": 0.44610848442103734,
+            "crps": 1.0576636904761905,
+            "winner_brier": 0.1978546626984127,
+            "p_A": 0.580078125,
+            "pred_mean_length": 3.1171875
+          },
+          {
+            "stroke_nll": 0.8193162401126497,
+            "joint_nll": 2.6300109638912597,
+            "stroke_brier": 0.4423161687565458,
+            "crps": 1.7900132275132277,
+            "winner_brier": 0.28984788359788355,
+            "p_A": 0.5416666666666666,
+            "pred_mean_length": 3.1510416666666665
+          }
+        ],
+        "objective": "crps",
+        "mc": 64,
+        "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+        "candidate_count": 961,
+        "optimization_status": "finite budget; global convergence unproven",
+        "optimizers": [
+          {
+            "objective": "crps",
+            "restart": 0,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 450,
+            "value": 0.9390940262805586
+          },
+          {
+            "objective": "crps",
+            "restart": 1,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 450,
+            "value": 0.9180137376942663
+          },
+          {
+            "objective": "crps",
+            "method": "local_Powell",
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nfev": 63,
+            "value": 1.0
+          }
+        ]
+      },
+      "brier": {
+        "theta": [
+          308.1979095623697,
+          887.0024907676732,
+          716.038341844673
+        ],
+        "inner_objective": 0.8888244677257446,
+        "inner_metrics": [
+          {
+            "stroke_nll": 0.858204135880485,
+            "joint_nll": 2.394224953978567,
+            "stroke_brier": 0.47350376560845586,
+            "crps": 1.1296502976190474,
+            "winner_brier": 0.2064732142857143,
+            "p_A": 0.544921875,
+            "pred_mean_length": 3.4453125
+          },
+          {
+            "stroke_nll": null,
+            "joint_nll": null,
+            "stroke_brier": 0.5905172716829235,
+            "crps": 1.7536375661375658,
+            "winner_brier": 0.2620701058201058,
+            "p_A": 0.515625,
+            "pred_mean_length": 3.2552083333333335
+          }
+        ],
+        "objective": "brier",
+        "mc": 64,
+        "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+        "candidate_count": 1916,
+        "optimization_status": "finite budget; global convergence unproven",
+        "optimizers": [
+          {
+            "objective": "brier",
+            "restart": 0,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 450,
+            "value": 0.8933710174717369
+          },
+          {
+            "objective": "brier",
+            "restart": 1,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 450,
+            "value": 0.8888244677257446
+          },
+          {
+            "objective": "brier",
+            "method": "local_Powell",
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nfev": 61,
+            "value": 0.9289620659493348
+          }
+        ]
+      },
+      "equal": {
+        "theta": [
+          1482.7302727980866,
+          830.4184307703541,
+          21.8624409312571
+        ],
+        "inner_objective": 0.9233430620593683,
+        "inner_metrics": [
+          {
+            "stroke_nll": 0.7535743941025698,
+            "joint_nll": 2.289595212200651,
+            "stroke_brier": 0.40934689023209225,
+            "crps": 1.1432291666666665,
+            "winner_brier": 0.21019345238095238,
+            "p_A": 0.556640625,
+            "pred_mean_length": 3.373046875
+          },
+          {
+            "stroke_nll": 0.8017033026683599,
+            "joint_nll": 2.603858048213825,
+            "stroke_brier": 0.42861850500393694,
+            "crps": 1.7936507936507935,
+            "winner_brier": 0.28422619047619047,
+            "p_A": 0.5364583333333334,
+            "pred_mean_length": 3.2135416666666665
+          }
+        ],
+        "objective": "equal",
+        "mc": 64,
+        "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+        "candidate_count": 2864,
+        "optimization_status": "finite budget; global convergence unproven",
+        "optimizers": [
+          {
+            "objective": "equal",
+            "restart": 0,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 450,
+            "value": 0.9254758783623933
+          },
+          {
+            "objective": "equal",
+            "restart": 1,
+            "success": false,
+            "message": "Maximum number of iterations has been exceeded.",
+            "iterations": 24,
+            "nfev": 450,
+            "value": 0.9233430620593683
+          },
+          {
+            "objective": "equal",
+            "method": "local_Powell",
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nfev": 56,
+            "value": 0.9628315802883877
+          }
+        ]
+      }
     }
   }
 }
