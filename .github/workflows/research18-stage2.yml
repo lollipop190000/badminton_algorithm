@@ -1,0 +1,78 @@
+name: Research18 multiobjective checkpoint
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/18-critical-power-capacity
+    paths:
+      - '.github/workflows/research18-stage2.yml'
+concurrency:
+  group: research18-stage2
+  cancel-in-progress: false
+permissions:
+  actions: read
+  contents: write
+jobs:
+  free-rally:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 18_critical_power_capacity
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: python -m pip install numpy scipy pandas pyarrow numba matplotlib
+      - name: Download completed stage1 checkpoint (do not rerun)
+        uses: actions/download-artifact@v4
+        with:
+          name: research18-stage1-checkpoint
+          run-id: 47060895022
+          github-token: ${{ github.token }}
+          path: 18_critical_power_capacity/results/stage1-20261203
+      - name: Retrieve pinned inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/research18-inputs 18_critical_power_capacity/results/stage2-20261203
+          BASE=https://raw.githubusercontent.com/lollipop190000/badminton_algorithm
+          REF=fc71bc99aaf52489ee43b2271128c23f0734fcb1
+          PRIOR=b92d041a0809e6608c83b6a4ba76036d32759604
+          curl --fail --retry 3 -L "$BASE/$REF/11_integrated_transition_energy/results/runs/20261104-integrated-v2-kinggoddowon/C_M3_v2.parquet" -o /tmp/research18-inputs/C_M3_v2.parquet
+          curl --fail --retry 3 -L "$BASE/$REF/15_fatigue_natural_transition/results/runs/20261201-natural-v3/natural_kernel.npz" -o /tmp/research18-inputs/natural_kernel.npz
+          curl --fail --retry 3 -L "$BASE/$PRIOR/16_recoverable_movement_capacity/results/runs/20261202-capacity-v2/stroke_loads.parquet" -o /tmp/research18-inputs/stroke_loads.parquet
+          sha256sum /tmp/research18-inputs/*
+          python -m pip freeze > 18_critical_power_capacity/results/stage2-20261203/environment.txt
+      - name: Preserve stage1 results on research branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f 18_critical_power_capacity/results/stage1-20261203
+          git commit -m 'research(18): preserve completed stage1 checkpoint' || git diff --cached --quiet
+          git push origin HEAD:refs/heads/research/18-critical-power-capacity
+      - name: Independent multiobjective fit and frozen evaluation
+        shell: bash
+        run: |
+          set -o pipefail
+          TOP=18_critical_power_capacity
+          python -u "$TOP/stage2.py" --inputs /tmp/research18-inputs --stage1 "$TOP/results/stage1-20261203" --out "$TOP/results/stage2-20261203" --maxiter 5 --popsize 4 2>&1 | tee "$TOP/results/stage2-20261203/stage2.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research18-stage2-checkpoint
+          path: 18_critical_power_capacity/results/
+          if-no-files-found: warn
+      - name: Preserve stage2 results on research branch
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f 18_critical_power_capacity/results/
+          git diff --cached --quiet || git commit -m 'research(18): preserve stage2 results and search ledger'
+          git push origin HEAD:refs/heads/research/18-critical-power-capacity
