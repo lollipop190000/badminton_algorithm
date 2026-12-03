@@ -1,0 +1,34 @@
+{
+  "mode": 4,
+  "name": "no_CP_simultaneous_recovery",
+  "theta": [
+    232017.6159934652,
+    76639.19644683175,
+    13460.529833194361,
+    9.000478288535156,
+    28.05930642227955
+  ],
+  "inner_nll": 0.39439660781239183,
+  "fixed_physics_theta": [
+    130374.6892223047,
+    73.35091395872,
+    5739.517442376318,
+    22.89406675983219,
+    18.91830816179297
+  ],
+  "optimizers": [
+    {
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "nfev": 720
+    },
+    {
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "nfev": 720
+    }
+  ],
+  "scope": "stroke NLL diagnostic only; main free-rally objectives separately completed",
+  "active_parameters": "E0,S0,Pc,beta_e,beta_f",
+  "noCP_definition": "dS/dt=-P+R(1-S/Smax), R>0, concurrent recovery"
+}
