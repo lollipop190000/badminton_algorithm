@@ -70,3 +70,5 @@ Work 환경 중단의 원 checkpoint는 results/runs/20261202-replace-v1/RUN.jso
 직접 입력·설정 40개의 크기와 SHA256는 [입력 manifest](results/runs/20261202-replace-recovery-v1/dependency_input_manifest.json)에 있습니다. 전체 재현의 --stage all은 보완 정책 비교와 전체 Q 저장까지 포함하며, 완료된 보완 항목 검사는 --stage request-audit로 수행합니다.
 
 실제 실행한 [전체 연구 테스트 로그](results/runs/20261202-replace-recovery-v1/research_tests.log)와 [저장소 규칙 테스트 로그](results/runs/20261202-replace-recovery-v1/rule_tests.log)를 RUN.json의 원 SHA256와 대조해 게시했습니다. 이 단계에서는 계산과 테스트를 재실행하지 않았습니다.
+
+게시 PR: [연구17 PR #32](https://github.com/lollipop190000/badminton_algorithm/pull/32). PR #29 기반이며 최신 HEAD의 필수 검사 상태는 [PR checks](https://github.com/lollipop190000/badminton_algorithm/pull/32/checks)에서 확인합니다.

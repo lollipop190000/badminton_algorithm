@@ -1,9 +1,23 @@
 {
-  "status": "results_and_exact_test_logs_published",
+  "status": "published_with_pull_request",
   "branch": "research/17-capacity-based-terminal",
   "workflow_run": "46879570848",
   "base_dependency_PR": 29,
   "primary_scope": "proxy hypothesis rejected by historical test; numerical scenario not real-win-rate evidence",
   "publication_workflow_run": "47021094940",
-  "validation_scope": "Preserve completed numerical results; restore two ignored logs by their existing RUN hashes; refresh inventory"
+  "validation_scope": "Preserve completed numerical results; restore two ignored logs by their existing RUN hashes; refresh inventory",
+  "pull_request": {
+    "number": 32,
+    "url": "https://github.com/lollipop190000/badminton_algorithm/pull/32",
+    "base": "research/recoverable-movement-capacity",
+    "dependency": 29
+  },
+  "ci": {
+    "required_checks": [
+      "Repository validation",
+      "Research tests"
+    ],
+    "live_checks_url": "https://github.com/lollipop190000/badminton_algorithm/pull/32/checks",
+    "verification": "See live PR checks for the latest head; completed recovery result checks are recorded in verification.json"
+  }
 }
