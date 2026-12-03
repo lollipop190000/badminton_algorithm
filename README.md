@@ -20,6 +20,7 @@
 | 12_integrated_stamina_refit | [통합 타구별 소모량과 고정 Q 승패 재적합](12_integrated_stamina_refit/REPORT.md) |
 | 14_stamina_policy_integration | [첫 타구부터의 소모량과 체력 의존 전술 정책](14_stamina_policy_integration/REPORT.md) |
 | 15_fatigue_natural_transition | [경기별 시계·자연 종료 확률·피로 식별 감사와 타구 전략](15_fatigue_natural_transition/REPORT.md) |
+| 18_critical_power_capacity | [Critical Power 체력 모형·18-D 성능 한계 원인 진단](18_critical_power_capacity/REPORT.md) |
 
 ## 실행
 

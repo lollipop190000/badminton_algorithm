@@ -1,0 +1,105 @@
+[
+  {
+    "phase": "audit",
+    "original_receipt": {
+      "token": "7cb839f6288462d97fde3eb44f7ea746287bd10972bdac7c32cf77a8b012231b",
+      "source": {
+        "run.py": "368a72c9d0cc33e60347f85ebad687a0c8ae56492daee96223fcfd9e40e358e1",
+        "audit.py": "411443407761c58243dd68f56f570c14a10d2b7ff516f4afb721c0aa2fa97fc8",
+        "reporting.py": "6281b0a232fde6be183fae0c24ee4d09b623a866b30626d914ede6d20f5faedb",
+        "montecarlo.py": "cb9a28b9c555364399354f279c50d244b484d0b50417d96858e719b116474e75",
+        "prepare_inputs.py": "74df9590a4bd6d9c6de45b5dbea454a1827de78cadd724496a0848032477d17a",
+        "common.py": "a4bdf21500d269fd33867579022416b4e6ac74583b37710de519924cb872f9d6",
+        "identifiability.py": "3c912f1bc31f7848eb8b1dee1ff8760df643b8634eef7b2841b9b87937839554",
+        "supplement.py": "a3ae531b66d594c0df4134605ec154522a3576833e5271b1244de426cc40107b",
+        "test_diagnostics.py": "c55d70d05a2285fcf4db171ceb036ab386043ea713fb5fff822a263c34bae27a",
+        "predictors.py": "ad80d98bfcc0471d89c99e95e885489edbbd41bb85f476bf57638e029c553a32",
+        "reference.py": "5715bb5b0a493c5bda83c605f18ae2f9f4fa856b57f8c04f8dc085230c752ec1"
+      },
+      "seconds": 15.018505334854126
+    }
+  },
+  {
+    "phase": "predictors",
+    "original_receipt": {
+      "token": "9ac65d09f8a3539cad1be7fd44f0471bbb8627a3c6f67c1aaefd8eee7a2b0a99",
+      "source": {
+        "run.py": "ff84e1e5ce4f5b35f0f6735a23d40c27b50b0a6354a2b4f3ac17ce8e8acc25e0",
+        "audit.py": "8565231037d1eb95ce64c2170dbf138b01667732ab8aa32401907b1e250a1b76",
+        "common.py": "a4bdf21500d269fd33867579022416b4e6ac74583b37710de519924cb872f9d6",
+        "test_diagnostics.py": "2229f78b4eca813b9cd721cc72cb2b2a3bf98909ce89ce7dfed252c7b35e28e3",
+        "predictors.py": "128228c1f70a1e2976dfbc84311102cae9d81e03ca59c425feddf79dee36caab",
+        "reference.py": "5715bb5b0a493c5bda83c605f18ae2f9f4fa856b57f8c04f8dc085230c752ec1"
+      },
+      "seconds": 340.4167003631592
+    }
+  },
+  {
+    "phase": "identifiability",
+    "original_receipt": {
+      "token": "e0fbc69f909b01e7cb68c0478e692042a94b8c60e8738307f113508443865570",
+      "source": {
+        "run.py": "ff84e1e5ce4f5b35f0f6735a23d40c27b50b0a6354a2b4f3ac17ce8e8acc25e0",
+        "audit.py": "8565231037d1eb95ce64c2170dbf138b01667732ab8aa32401907b1e250a1b76",
+        "reporting.py": "750ed98136e0b3457e9f1430f8e2697fac011010727a16da66f72c37c645fda6",
+        "montecarlo.py": "cb9a28b9c555364399354f279c50d244b484d0b50417d96858e719b116474e75",
+        "common.py": "a4bdf21500d269fd33867579022416b4e6ac74583b37710de519924cb872f9d6",
+        "identifiability.py": "b497d69092e24b74948baa0ad1810f58fdd97fcfdd302c8e909a79a85b2de475",
+        "supplement.py": "a3ae531b66d594c0df4134605ec154522a3576833e5271b1244de426cc40107b",
+        "test_diagnostics.py": "2229f78b4eca813b9cd721cc72cb2b2a3bf98909ce89ce7dfed252c7b35e28e3",
+        "predictors.py": "ad80d98bfcc0471d89c99e95e885489edbbd41bb85f476bf57638e029c553a32",
+        "reference.py": "5715bb5b0a493c5bda83c605f18ae2f9f4fa856b57f8c04f8dc085230c752ec1"
+      },
+      "seconds": 370.1558873653412
+    }
+  },
+  {
+    "phase": "mc",
+    "original_receipt": {
+      "token": "2cd654ba21bd9a2452e7dea902fad5bfb0910b4504709cf1cdd0877810f4a5f3",
+      "source": {
+        "run.py": "ff84e1e5ce4f5b35f0f6735a23d40c27b50b0a6354a2b4f3ac17ce8e8acc25e0",
+        "audit.py": "8565231037d1eb95ce64c2170dbf138b01667732ab8aa32401907b1e250a1b76",
+        "montecarlo.py": "cb9a28b9c555364399354f279c50d244b484d0b50417d96858e719b116474e75",
+        "common.py": "a4bdf21500d269fd33867579022416b4e6ac74583b37710de519924cb872f9d6",
+        "test_diagnostics.py": "2229f78b4eca813b9cd721cc72cb2b2a3bf98909ce89ce7dfed252c7b35e28e3",
+        "predictors.py": "128228c1f70a1e2976dfbc84311102cae9d81e03ca59c425feddf79dee36caab",
+        "reference.py": "5715bb5b0a493c5bda83c605f18ae2f9f4fa856b57f8c04f8dc085230c752ec1"
+      },
+      "seconds": 117.40096783638
+    }
+  },
+  {
+    "phase": "supplement",
+    "original_receipt": {}
+  },
+  {
+    "phase": "clock",
+    "original_receipt": {}
+  },
+  {
+    "phase": "synthetic_metrics",
+    "original_receipt": {}
+  },
+  {
+    "phase": "report",
+    "original_receipt": {
+      "token": "81c6f9229ee04432f6044e4775c2d5bc6bddc8110f11e8876a5b92e3e7b4125d",
+      "source": {
+        "run.py": "24e83093eb7d0a2999f393825d8ba5c205ff972dc0df61e0b0de1062ccba2d77",
+        "audit.py": "411443407761c58243dd68f56f570c14a10d2b7ff516f4afb721c0aa2fa97fc8",
+        "reporting.py": "6281b0a232fde6be183fae0c24ee4d09b623a866b30626d914ede6d20f5faedb",
+        "montecarlo.py": "cb9a28b9c555364399354f279c50d244b484d0b50417d96858e719b116474e75",
+        "prepare_inputs.py": "74df9590a4bd6d9c6de45b5dbea454a1827de78cadd724496a0848032477d17a",
+        "finalize.py": "2d277bb4589911a8d561c7701f78faa8918b1fb48f22132d66abd7ef5acf9708",
+        "common.py": "81b7a91f383002a0b324f4fc061b6ddcb4cf52eb564f170a6b307baaa157b637",
+        "identifiability.py": "522942e2fb64c860f5c67fe1f030e21583c56da235d56753291f3a6ccdda886e",
+        "supplement.py": "a3ae531b66d594c0df4134605ec154522a3576833e5271b1244de426cc40107b",
+        "test_diagnostics.py": "c55d70d05a2285fcf4db171ceb036ab386043ea713fb5fff822a263c34bae27a",
+        "predictors.py": "ad80d98bfcc0471d89c99e95e885489edbbd41bb85f476bf57638e029c553a32",
+        "reference.py": "5715bb5b0a493c5bda83c605f18ae2f9f4fa856b57f8c04f8dc085230c752ec1"
+      },
+      "seconds": 4.777209758758545
+    }
+  }
+]

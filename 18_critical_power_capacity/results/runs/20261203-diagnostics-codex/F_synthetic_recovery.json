@@ -246,5 +246,437 @@
     "nfev": 120,
     "optimizer_success": false,
     "validation_matches": 14
+  },
+  {
+    "model": "M-Additional",
+    "level_requested": "none",
+    "regime": "fixed_path",
+    "true_theta": [
+      277.0,
+      100000000.0,
+      100000000.0
+    ],
+    "estimated_theta": [
+      292074.0554632712,
+      34.869138239409914,
+      778.8910528041167
+    ],
+    "actual_probability_effect": 4.652740561399028e-18,
+    "parameter_log_RMSE": 11.660548304590586,
+    "state_MAE": 0.6966672540785247,
+    "probability_MAE": 4.330288093664589e-08,
+    "delta_nll": 3.79665560653564e-07,
+    "lo95": 9.122879432410107e-08,
+    "hi95": 7.399302836073069e-07,
+    "truth_train_nll": 0.39232187710030686,
+    "fit_train_nll": 0.3923203126955528,
+    "nfev": 72,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Additional",
+    "level_requested": "none",
+    "regime": "free_terminated",
+    "true_theta": [
+      277.0,
+      100000000.0,
+      100000000.0
+    ],
+    "estimated_theta": [
+      254.78409388976192,
+      0.7487117937864771,
+      4381.795578873943
+    ],
+    "actual_probability_effect": 4.718773053827501e-18,
+    "parameter_log_RMSE": 12.258123147384206,
+    "state_MAE": 0.022799388271236988,
+    "probability_MAE": 0.0,
+    "delta_nll": 3.366332197152231e-17,
+    "lo95": 1.6038678500176215e-17,
+    "hi95": 4.905634555065722e-17,
+    "truth_train_nll": 0.38390305362746396,
+    "fit_train_nll": 0.38390305362746396,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Additional",
+    "level_requested": "weak",
+    "regime": "fixed_path",
+    "true_theta": [
+      277.0,
+      500,
+      180
+    ],
+    "estimated_theta": [
+      254.78409388976192,
+      0.7487117937864771,
+      4381.795578873943
+    ],
+    "actual_probability_effect": 1.0606616409510931e-05,
+    "parameter_log_RMSE": 4.183285407394582,
+    "state_MAE": 0.021486975898169405,
+    "probability_MAE": 1.060661640950683e-05,
+    "delta_nll": 4.499688021987935e-18,
+    "lo95": -1.5293949015195696e-17,
+    "hi95": 2.7361931511770398e-17,
+    "truth_train_nll": 0.39529795030757536,
+    "fit_train_nll": 0.3952827504730567,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Additional",
+    "level_requested": "weak",
+    "regime": "free_terminated",
+    "true_theta": [
+      277.0,
+      500,
+      180
+    ],
+    "estimated_theta": [
+      254.78409388976192,
+      0.7487117937864771,
+      4381.795578873943
+    ],
+    "actual_probability_effect": 6.421401042753982e-06,
+    "parameter_log_RMSE": 4.183285407394582,
+    "state_MAE": 0.021814709730757983,
+    "probability_MAE": 6.421401042749804e-06,
+    "delta_nll": 3.366332197152231e-17,
+    "lo95": 1.6038678500176215e-17,
+    "hi95": 4.905634555065722e-17,
+    "truth_train_nll": 0.3839728060942107,
+    "fit_train_nll": 0.3839752198582087,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Additional",
+    "level_requested": "medium",
+    "regime": "fixed_path",
+    "true_theta": [
+      277.0,
+      200,
+      80
+    ],
+    "estimated_theta": [
+      91.89200102916824,
+      350.00830768893354,
+      91.56018295425787
+    ],
+    "actual_probability_effect": 0.0008384473233215245,
+    "parameter_log_RMSE": 0.71854310671637,
+    "state_MAE": 0.22447263772115222,
+    "probability_MAE": 0.0010421681922513056,
+    "delta_nll": -0.006752203007599682,
+    "lo95": -0.013496236992478013,
+    "hi95": -0.00041722320863427873,
+    "truth_train_nll": 0.4117366451937485,
+    "fit_train_nll": 0.41570300123793347,
+    "nfev": 72,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Additional",
+    "level_requested": "medium",
+    "regime": "free_terminated",
+    "true_theta": [
+      277.0,
+      200,
+      80
+    ],
+    "estimated_theta": [
+      91.89200102916824,
+      350.00830768893354,
+      91.56018295425787
+    ],
+    "actual_probability_effect": 0.0006500571593380437,
+    "parameter_log_RMSE": 0.71854310671637,
+    "state_MAE": 0.2406755954156945,
+    "probability_MAE": 0.0009044281211775779,
+    "delta_nll": -0.004635123930876248,
+    "lo95": -0.007105731743533475,
+    "hi95": -0.0014514533051692617,
+    "truth_train_nll": 0.4037366446393773,
+    "fit_train_nll": 0.4082988950085624,
+    "nfev": 72,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Additional",
+    "level_requested": "strong",
+    "regime": "fixed_path",
+    "true_theta": [
+      277.0,
+      100,
+      42
+    ],
+    "estimated_theta": [
+      246.30094067994924,
+      68.00982014249504,
+      60.868196666510805
+    ],
+    "actual_probability_effect": 0.038773418810133964,
+    "parameter_log_RMSE": 0.31627699069089626,
+    "state_MAE": 0.04962771520198179,
+    "probability_MAE": 0.02475825064170271,
+    "delta_nll": -0.9212313380229187,
+    "lo95": -1.061712408935644,
+    "hi95": -0.7989786614047428,
+    "truth_train_nll": 0.5546724980659552,
+    "fit_train_nll": 0.8824401916537326,
+    "nfev": 72,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Additional",
+    "level_requested": "strong",
+    "regime": "free_terminated",
+    "true_theta": [
+      277.0,
+      100,
+      42
+    ],
+    "estimated_theta": [
+      91.45500954792162,
+      163.18135949865177,
+      57.392211070056206
+    ],
+    "actual_probability_effect": 0.011939313389578673,
+    "parameter_log_RMSE": 0.72234179333179,
+    "state_MAE": 0.26749556684373066,
+    "probability_MAE": 0.008695686507178177,
+    "delta_nll": -0.27753903850328193,
+    "lo95": -0.30934503410874403,
+    "hi95": -0.2530162822967686,
+    "truth_train_nll": 0.4920121959405847,
+    "fit_train_nll": 0.5580739889879452,
+    "nfev": 72,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Calibrated",
+    "level_requested": "none",
+    "regime": "fixed_path",
+    "true_theta": [
+      277000000.0,
+      39000000.0,
+      42000000.0
+    ],
+    "estimated_theta": [
+      130546.14291310524,
+      4409.921245884385,
+      332.02384234719756
+    ],
+    "actual_probability_effect": 4.652740561399028e-18,
+    "parameter_log_RMSE": 9.648369726295197,
+    "state_MAE": 0.003700401751392892,
+    "probability_MAE": 0.0,
+    "delta_nll": 9.509340686467836e-18,
+    "lo95": -6.3819450650353704e-18,
+    "hi95": 2.4747422802617712e-17,
+    "truth_train_nll": 0.38945322378140407,
+    "fit_train_nll": 0.38945322378140407,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Calibrated",
+    "level_requested": "none",
+    "regime": "free_terminated",
+    "true_theta": [
+      277000000.0,
+      39000000.0,
+      42000000.0
+    ],
+    "estimated_theta": [
+      130546.14291310524,
+      4409.921245884385,
+      332.02384234719756
+    ],
+    "actual_probability_effect": 4.707615238756713e-18,
+    "parameter_log_RMSE": 9.648369726295197,
+    "state_MAE": 0.0038050802645538,
+    "probability_MAE": 0.0,
+    "delta_nll": -2.6672024615619376e-18,
+    "lo95": -3.3683637570652796e-17,
+    "hi95": 2.3033485555036098e-17,
+    "truth_train_nll": 0.3836088883738868,
+    "fit_train_nll": 0.3836088883738868,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Calibrated",
+    "level_requested": "weak",
+    "regime": "fixed_path",
+    "true_theta": [
+      6.629026894195206,
+      33.898012579233274,
+      3220.438252200117
+    ],
+    "estimated_theta": [
+      222.77440614156885,
+      7041.924647748998,
+      1306.529086976286
+    ],
+    "actual_probability_effect": 4.652740561399028e-18,
+    "parameter_log_RMSE": 3.725715981174424,
+    "state_MAE": 0.24447689208215487,
+    "probability_MAE": 3.2938748633408324e-09,
+    "delta_nll": 1.0446728146816302e-08,
+    "lo95": -7.341323297996135e-11,
+    "hi95": 2.919842602199074e-08,
+    "truth_train_nll": 0.38680924833611646,
+    "fit_train_nll": 0.3868092483102575,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Calibrated",
+    "level_requested": "weak",
+    "regime": "free_terminated",
+    "true_theta": [
+      6.629026894195206,
+      33.898012579233274,
+      3220.438252200117
+    ],
+    "estimated_theta": [
+      130546.14291310524,
+      4409.921245884385,
+      332.02384234719756
+    ],
+    "actual_probability_effect": 4.707615238756713e-18,
+    "parameter_log_RMSE": 6.497056160840544,
+    "state_MAE": 0.9961834215648413,
+    "probability_MAE": 0.0,
+    "delta_nll": -2.6672024615619376e-18,
+    "lo95": -3.3683637570652796e-17,
+    "hi95": 2.3033485555036098e-17,
+    "truth_train_nll": 0.3836088883738868,
+    "fit_train_nll": 0.3836088883738868,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Calibrated",
+    "level_requested": "medium",
+    "regime": "fixed_path",
+    "true_theta": [
+      15.597155761557849,
+      93.9045147501709,
+      2025.904150498607
+    ],
+    "estimated_theta": [
+      130546.14291310524,
+      4409.921245884385,
+      332.02384234719756
+    ],
+    "actual_probability_effect": 4.653469677513702e-18,
+    "parameter_log_RMSE": 5.764038136209992,
+    "state_MAE": 0.995822819926967,
+    "probability_MAE": 7.29116114673971e-22,
+    "delta_nll": 1.8988683452789087e-17,
+    "lo95": 1.382998235722866e-18,
+    "hi95": 4.065578181542093e-17,
+    "truth_train_nll": 0.3947378587744162,
+    "fit_train_nll": 0.3947378587744162,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Calibrated",
+    "level_requested": "medium",
+    "regime": "free_terminated",
+    "true_theta": [
+      15.597155761557849,
+      93.9045147501709,
+      2025.904150498607
+    ],
+    "estimated_theta": [
+      130546.14291310524,
+      4409.921245884385,
+      332.02384234719756
+    ],
+    "actual_probability_effect": 4.638756717065674e-18,
+    "parameter_log_RMSE": 5.764038136209992,
+    "state_MAE": 0.9957194613293205,
+    "probability_MAE": 2.1678285155215736e-22,
+    "delta_nll": 2.122737682398725e-18,
+    "lo95": -1.5790627262066622e-17,
+    "hi95": 2.159694723471288e-17,
+    "truth_train_nll": 0.3922857160446749,
+    "fit_train_nll": 0.3922857160446749,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Calibrated",
+    "level_requested": "strong",
+    "regime": "fixed_path",
+    "true_theta": [
+      219.40920230028,
+      80.77538894042127,
+      1509.7562295626365
+    ],
+    "estimated_theta": [
+      222.77440614156885,
+      7041.924647748998,
+      1306.529086976286
+    ],
+    "actual_probability_effect": 1.9684531344960004e-08,
+    "parameter_log_RMSE": 2.5809455560277534,
+    "state_MAE": 0.003817215096345918,
+    "probability_MAE": 1.8886997684002886e-08,
+    "delta_nll": 1.2315395756397674e-08,
+    "lo95": 2.593273577806961e-11,
+    "hi95": 3.2784906325134155e-08,
+    "truth_train_nll": 0.39008440303548747,
+    "fit_train_nll": 0.3900843993473071,
+    "nfev": 72,
+    "optimizer_success": false,
+    "validation_matches": 14
+  },
+  {
+    "model": "M-Calibrated",
+    "level_requested": "strong",
+    "regime": "free_terminated",
+    "true_theta": [
+      219.40920230028,
+      80.77538894042127,
+      1509.7562295626365
+    ],
+    "estimated_theta": [
+      130546.14291310524,
+      4409.921245884385,
+      332.02384234719756
+    ],
+    "actual_probability_effect": 5.8280087422364794e-09,
+    "parameter_log_RMSE": 4.438720050814821,
+    "state_MAE": 0.7601462367856674,
+    "probability_MAE": 5.8280087381393405e-09,
+    "delta_nll": 2.122737682398725e-18,
+    "lo95": -1.5790627262066622e-17,
+    "hi95": 2.159694723471288e-17,
+    "truth_train_nll": 0.3922856987675088,
+    "fit_train_nll": 0.3922857160446749,
+    "nfev": 36,
+    "optimizer_success": true,
+    "validation_matches": 14
   }
 ]

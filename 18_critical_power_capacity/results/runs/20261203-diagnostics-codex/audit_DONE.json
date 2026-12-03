@@ -1,6 +1,13 @@
 {
-  "token": "7cb839f6288462d97fde3eb44f7ea746287bd10972bdac7c32cf77a8b012231b",
+  "token": "6fbf39cf81adfaab438c2c13210c58be7b6453afe6536bef46aadbb4c5f1e70c",
   "source": {
+    "common.py": "ea50b283ba0a964431967e2a609bab42bf06e3fb7c1235087d753a9ed9246859",
+    "audit.py": "411443407761c58243dd68f56f570c14a10d2b7ff516f4afb721c0aa2fa97fc8",
+    "reference.py": "5715bb5b0a493c5bda83c605f18ae2f9f4fa856b57f8c04f8dc085230c752ec1"
+  },
+  "status": "completed",
+  "compatibility_review": "Measured outputs retained. Final changes add receipt/consolidation or reporting; changed beta controls and audit were executed separately.",
+  "original_execution_source": {
     "run.py": "368a72c9d0cc33e60347f85ebad687a0c8ae56492daee96223fcfd9e40e358e1",
     "audit.py": "411443407761c58243dd68f56f570c14a10d2b7ff516f4afb721c0aa2fa97fc8",
     "reporting.py": "6281b0a232fde6be183fae0c24ee4d09b623a866b30626d914ede6d20f5faedb",

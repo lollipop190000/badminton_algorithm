@@ -199,6 +199,14 @@
       "tests": [
         "test_natural_transition.py"
       ]
+    },
+    "18_critical_power_capacity": {
+      "title": "Critical Power 체력 모형 및 성능 한계 원인 진단",
+      "code": [],
+      "tests": [],
+      "standalone_entrypoint": "18_critical_power_capacity/code/diagnostics/run.py",
+      "standalone_tests": "python -m unittest discover -s 18_critical_power_capacity/code/diagnostics -v",
+      "execution_note": "Standalone diagnostics imports frozen topic18 root core/stage1/stage2 in place; does not copy or modify them in .runtime."
     }
   },
   "schema_version": 1,
@@ -578,6 +586,16 @@
       "sha256": "ec1964212f81fd76c1df2cabf827fc4552f1b812ce11095a177280ac1fa459cc"
     },
     {
+      "path": ".github/workflows/research18-stage1.yml",
+      "bytes": 2265,
+      "sha256": "cb64bd76153641dde43db096d2f93042ec5de84e50601319c21215c83a5ca64e"
+    },
+    {
+      "path": ".github/workflows/research18-stage2.yml",
+      "bytes": 3714,
+      "sha256": "09d4e8bbe3ee9e55dcfe158fe0823215af691b5c431809ca820a3105166c1138"
+    },
+    {
       "path": ".github/workflows/smash-action-audit.yml",
       "bytes": 1563,
       "sha256": "dfc2b94d1b01cc18e727c8e38426322f98ea597a68f16b03577189c93d6e0fa3"
@@ -589,8 +607,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 110,
-      "sha256": "13910ecb19ce67e54cb2723873db1d85b5100eff8c031f75079f87db1e04be2b"
+      "bytes": 122,
+      "sha256": "c7b26683e42015f11c1660f30646f13aa2ff3ac64ee8bcaeef8c3f180a676e73"
     },
     {
       "path": "01_data_16zone/code/DETAILS.md",
@@ -12283,6 +12301,896 @@
       "sha256": "4b33ad274d88e55029b932141a65c2b765c9afa09327dafffd9e31c17cd5156e"
     },
     {
+      "path": "18_critical_power_capacity/code/diagnostics/audit.py",
+      "bytes": 17020,
+      "sha256": "411443407761c58243dd68f56f570c14a10d2b7ff516f4afb721c0aa2fa97fc8"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/common.py",
+      "bytes": 3611,
+      "sha256": "ea50b283ba0a964431967e2a609bab42bf06e3fb7c1235087d753a9ed9246859"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/DIAGNOSTIC_PROTOCOL.md",
+      "bytes": 3753,
+      "sha256": "e4e6127c88069118afaf12cccf17fa3218bb5f6387fa1dd1b8d72a363edfa613"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/finalize.py",
+      "bytes": 4523,
+      "sha256": "be72cce60ad40641696eb90063d565659b60c72b3bbabfc2aa9e9193e2e8f832"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/identifiability.py",
+      "bytes": 18745,
+      "sha256": "acf0aa9878a051f33695c281e0e8eb53744227b83d4b6f98be9d83bba8efdba7"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/montecarlo.py",
+      "bytes": 5395,
+      "sha256": "cb9a28b9c555364399354f279c50d244b484d0b50417d96858e719b116474e75"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/predictors.py",
+      "bytes": 12603,
+      "sha256": "ad80d98bfcc0471d89c99e95e885489edbbd41bb85f476bf57638e029c553a32"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/prepare_inputs.py",
+      "bytes": 1342,
+      "sha256": "74df9590a4bd6d9c6de45b5dbea454a1827de78cadd724496a0848032477d17a"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/reference.py",
+      "bytes": 1476,
+      "sha256": "5715bb5b0a493c5bda83c605f18ae2f9f4fa856b57f8c04f8dc085230c752ec1"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/reporting.py",
+      "bytes": 25905,
+      "sha256": "6281b0a232fde6be183fae0c24ee4d09b623a866b30626d914ede6d20f5faedb"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/requirements.txt",
+      "bytes": 66,
+      "sha256": "a9fd909cf80096afe0a5940f8b266abda8487009b97f0e37777ca77d20a05e10"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/run.py",
+      "bytes": 3305,
+      "sha256": "930cce618a8dcb04a2cbe035cf84fa4435503bfcfe239bb3c5b478d8693a942b"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/supplement.py",
+      "bytes": 3738,
+      "sha256": "a3ae531b66d594c0df4134605ec154522a3576833e5271b1244de426cc40107b"
+    },
+    {
+      "path": "18_critical_power_capacity/code/diagnostics/test_diagnostics.py",
+      "bytes": 2680,
+      "sha256": "c55d70d05a2285fcf4db171ceb036ab386043ea713fb5fff822a263c34bae27a"
+    },
+    {
+      "path": "18_critical_power_capacity/core.py",
+      "bytes": 6772,
+      "sha256": "490bedeed79de97e5f8babf67a5a58c9acf5221bdd80506a7144df2c94ed4b57"
+    },
+    {
+      "path": "18_critical_power_capacity/FITTING_METHOD.md",
+      "bytes": 2568,
+      "sha256": "ab364b580b3de4e809c7282a3b781d8c9e4235af817fb83aaa8297e6e188d6c8"
+    },
+    {
+      "path": "18_critical_power_capacity/FITTING_RESULTS.md",
+      "bytes": 1072,
+      "sha256": "fe14779ffebe1b8314b84e2d0befa91f7cd5f1a3b17998950dd9dd2e6dbefabe"
+    },
+    {
+      "path": "18_critical_power_capacity/MODEL_DEFINITION.md",
+      "bytes": 1985,
+      "sha256": "75f9f9cb61714f1216a34f8cc65683615f96d5be703b0597563682e08f91b902"
+    },
+    {
+      "path": "18_critical_power_capacity/REPORT.md",
+      "bytes": 4177,
+      "sha256": "c63169c5f13a71b0886cfb17c3016efe0221244c648ae836bdca5f83df7b2057"
+    },
+    {
+      "path": "18_critical_power_capacity/REQUEST.md",
+      "bytes": 30671,
+      "sha256": "c5848d15533ac6885d1158499e75d951978115688f8c36920408b61eb20eb5bd"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/A_actual_reference_trace.csv",
+      "bytes": 18220,
+      "sha256": "8646ea9615eaff0ad0a4bddce60d9b930648a52b683704d24a808e415605fa4e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/A_feasibility_disagreements.csv",
+      "bytes": 10005,
+      "sha256": "3ede9fc61a35c20f615d627d515c8a2dab9b53f643bb9fdea349d08302327274"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/A_index_and_order.json",
+      "bytes": 648,
+      "sha256": "e8fd533f8772ed425595a850b2efbb346e31227aa132a44379794df8367aedce"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/A_integration_metric_ranges.csv",
+      "bytes": 130,
+      "sha256": "f6c8a7c7d8c23365212708a195221d1fa9a5527d24b8da3cbc0acb1c25e8cad9"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/A_integration_metric_sensitivity.csv",
+      "bytes": 4005,
+      "sha256": "eaef20bbb62e02745e4fe6f6ea0a3b25185c17e51cda82555a863492283dd173"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/A_numerical.json",
+      "bytes": 230,
+      "sha256": "58efb930e11703935accc9d70f45df9cb089a8ade942cfe288d17e38539d9698"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/A_rally_trace.csv",
+      "bytes": 68238,
+      "sha256": "2b89863ddfa29e2c681603ee58f2b78dfd27790e8b839eb87a0ee962cd9f496e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/A_reference_cases.csv",
+      "bytes": 244358,
+      "sha256": "3504ff5176f95656f1234a6adfa2b2eb00dd46a6131b705776c1a9baec441515"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/actual_features.parquet",
+      "bytes": 7255680,
+      "sha256": "31a381359c4bf6c83e3f39796456c3ba68225366a2b9ee722efb54c2a7cbd7da"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/audit_DONE.json",
+      "bytes": 1596,
+      "sha256": "b01af612c81270e8d5b67841ef1efa2b35a9f1e4425458629f0dc59d157ee34f"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_by_actor.csv",
+      "bytes": 10477,
+      "sha256": "5eef6060ce5ab1b0200538f1ff00fc3c0bab3c91334a9b5547e03e3700fd09bf"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_by_hitter.csv",
+      "bytes": 609,
+      "sha256": "eea634233bdbd0bb1ccceeba040eb3d3216158329c98ca95c4c995b8a3925f9a"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_by_shot_type_standardized.csv",
+      "bytes": 2458,
+      "sha256": "d57fff0996b4be9d0080f53a004188a2407da70ced5b0a4e85a8e6cf131e4c02"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_by_state.csv",
+      "bytes": 741479,
+      "sha256": "9cb188da52edb68636118abaebb36ebf4044d0a45e8b6abd4406ad2324788902"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_by_stroke_no.csv",
+      "bytes": 15285,
+      "sha256": "e72b84328a38700f27642b1dc65c21334875eb48714827465cfd1b9cba37301c"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_cost_controls.csv",
+      "bytes": 1303,
+      "sha256": "cb10a652a0c23424b38b97adcefc89daae38a664b5bc4d99a2623c2bba471b1e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_cost_distribution.csv",
+      "bytes": 1335,
+      "sha256": "8d65363767d31f1f2d41112f1f8d71f8cea7a6f9cffba3dbc85391a3064a2786"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_cost_time_correlations.csv",
+      "bytes": 154,
+      "sha256": "751a04437fc5ac5cfc3a92e4c93a762763eac27f15a59fa194aacda0a79238d3"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/B_observed_proxy_vs_lookup.csv",
+      "bytes": 369,
+      "sha256": "d28dcf82fb56c4cd23d2dc4a8899fd8d710d7498c7c1cfc3b62d33041e48f82b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/C_ablations.csv",
+      "bytes": 1444,
+      "sha256": "61f519e165ccde8a79acdf57a0b943344c11490c0d5865173f10e353d8fdbd3b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/C_saturation.csv",
+      "bytes": 4824,
+      "sha256": "b8ae91189c9ef9aa8684dfc8c3bee0e87dd37d0ad808315a5dc8fb05433c1823"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/C_state_distributions.csv",
+      "bytes": 18964,
+      "sha256": "030c964979345d806ebe05d57339442bc05d405369f29e00fedf0748814e8101"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/clock_DONE.json",
+      "bytes": 523,
+      "sha256": "82fec011112d27d561221c77fcc99e25a1b0d44c78b7ba15cfa48ca4dba52574"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/config.json",
+      "bytes": 453,
+      "sha256": "305206baab25d3b607446535c6500183823cf9db1dead0bbbace174aae5f4524"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_calibrated_slack.csv",
+      "bytes": 1054363,
+      "sha256": "fa164a2a997778d8e8962c8b1310de35b4bc30910a33be811aff0687f2d79e69"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_intercepts_active_control.csv",
+      "bytes": 1436309,
+      "sha256": "6086ffe44d0151e3cf5761ae6442892213b5be6ed6c4e94a68ea90ed3dfa22cd"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_intercepts_frozen.csv",
+      "bytes": 1580912,
+      "sha256": "1e4e85767762aad9eeef220745868d21720ad5eacc548fb87f194d1e8a7e2c64"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_intercepts_stage1_nll.csv",
+      "bytes": 1483216,
+      "sha256": "8b831aa19eb9f8ef7cb1d9a29e86ad8ee716d482b8af97cc08801b5b69e75367"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_intercepts_stage2_crps.csv",
+      "bytes": 1535329,
+      "sha256": "7646a312562c35153e2799c93e45d5e0c1fd469ac11ffe8ef857a70b6e03b832"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_logistic_changes.parquet",
+      "bytes": 2447315,
+      "sha256": "a53da7953528d081e562071a002dfe863f551dff523d4071506485199a6882f4"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_mean_preservation.csv",
+      "bytes": 349,
+      "sha256": "afc303b0eea577ae7f7251c2cb54317f614e3506eb241644d261a602ac043d65"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_probability_changes.csv",
+      "bytes": 3260,
+      "sha256": "795eb9f9fe9858fe414f037b01d259b6a20b9d2b293adf540e1def7fe761a02e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_time_donor.json",
+      "bytes": 308,
+      "sha256": "d74fc3a6594fa12c453ee291829016a69ce93fa8a9f8a67ed4134ab66a8c157c"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_time_sensitivity.csv",
+      "bytes": 1034,
+      "sha256": "b6195583608484c7230867f70ba342cd47199dca13a586ec73d8e4b7e6fee851"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_valid_parameter_region.csv",
+      "bytes": 4237,
+      "sha256": "e089add850d86b58a55e29d4bad61aa2fc706726e2e259a3dfd7c5a7be1fa532"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/D_validity.csv",
+      "bytes": 259,
+      "sha256": "38f629c2ba80e5d0884e125e41f3a4e5fe3f599fc4b645f27cd23bd0a280888b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/DIAGNOSTIC_PROTOCOL.md",
+      "bytes": 3753,
+      "sha256": "e4e6127c88069118afaf12cccf17fa3218bb5f6387fa1dd1b8d72a363edfa613"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/DIAGNOSTIC_REPORT.md",
+      "bytes": 19416,
+      "sha256": "5ff6da228f0a1279bcb4f228c909528830ce209582257add8ee2d67f1697d357"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/DIAGNOSTIC_RESUME.md",
+      "bytes": 508,
+      "sha256": "29bdc7dcf6ac463f8a06035ca6787943b55eedea293703138435465ae2afb8bd"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/E_alternative_link.csv",
+      "bytes": 2143,
+      "sha256": "2eea4c43bf60258a372fe9db8391f2325204af338e6f39bfb887d0c11eb1aab2"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/E_flexible_links.csv",
+      "bytes": 637,
+      "sha256": "0a234431534203cd338658fab87be8d2fb21e175cd3a132fa43ce33fc668eb4d"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/E_next_shot_clock_control.csv",
+      "bytes": 304,
+      "sha256": "99650e5525e7a61615823c718bdd1696d40290d3e73feecf87eed0d67f62c277"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/E_next_state_action.csv",
+      "bytes": 448,
+      "sha256": "a5d324929168c7e2433c81da3b292a8c6932fd7f3b7ad0452bb043268a8a1107"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/environment.txt",
+      "bytes": 2300,
+      "sha256": "f92f5496742063708a22d96efddbfcb078e6888c697c954fdf5ddc7695201ec0"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/EXECUTION.json",
+      "bytes": 1997,
+      "sha256": "ce3c7dcfff06b254cd7342e01275629ad34052026d90c9022dbb629575ce5c81"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/EXECUTION_SOURCE_HISTORY.json",
+      "bytes": 5482,
+      "sha256": "606162d8b72db994d09bc315623b3c139256a588681751783c7e8cb82d183a0d"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_all_candidates.csv",
+      "bytes": 165689,
+      "sha256": "305f372f2a9a4af824d0d187348f96f76c6963b1d0d4800cf1d10c0115eab9e8"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_candidate_ranges.csv",
+      "bytes": 1062,
+      "sha256": "7738a1e25a7d6c743a5c93975fbf15d5838f1ffe6e6205a9ac08481a74e2228e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_jacobian.json",
+      "bytes": 302,
+      "sha256": "5c7ee6f581b19f4653e8917c5dd7dbb27511b9cca1c0498b53e5e364c9d5494a"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_parameter_compensation.csv",
+      "bytes": 3078,
+      "sha256": "51a29c2681ba8c71a30baa6dfeb1f47ec2c8bf6b0216d80d02d36965f2c7946d"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_profiles.csv",
+      "bytes": 2579,
+      "sha256": "7741e764f64a1b5ff7f1b5f5c50e851d4b362fbafa8d79ed5e5b4d023474106b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_1_medium.json",
+      "bytes": 2818,
+      "sha256": "59b9b76b8d313e6b5d046f1ce8daa9ba70c997f3a065a0d04bc2534492e675ed"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_1_none.json",
+      "bytes": 2820,
+      "sha256": "a640e5592357fd90809012085ef87a3a4f12987422eed458c293cf0df6ebbf7b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_1_strong.json",
+      "bytes": 2804,
+      "sha256": "b8689da94a6992d1f388af136dc0e559876016b1c45944b12096d792df7a152d"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_1_weak.json",
+      "bytes": 2845,
+      "sha256": "379efeceeb5f492dc73bb9e7fe3dfa80d67ec5353bd1874cc73d87875cae592b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_2_medium.json",
+      "bytes": 2664,
+      "sha256": "e6d30e9e665b35696799263d782679eee2e45c87533cefb44f24c0a1986e4c68"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_2_none.json",
+      "bytes": 2684,
+      "sha256": "daca2ef731400971012c9daa7b6db7aa08f05382409cccf0041047518fb8ded0"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_2_strong.json",
+      "bytes": 2645,
+      "sha256": "609cfef0fa237d4a094e28c53c897f10bf16bfea419d2cb3e9093e6cf877384a"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_2_weak.json",
+      "bytes": 2683,
+      "sha256": "11cc59bad445ee1820e21e0c8bfabd50b62df1b15a3d817766292fe7044df9ac"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_3_medium.json",
+      "bytes": 2743,
+      "sha256": "5a3f539ebc360f982770238041a5cc80b40b5b0d7322f4dc29594f0c7a0ba116"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_3_none.json",
+      "bytes": 2671,
+      "sha256": "d1ed479ca0396cd8c3ca338575dc3730cbcb04ca0d0e593ffa6d4aed27f99ce1"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_3_strong.json",
+      "bytes": 2755,
+      "sha256": "6b68b1566bd194da77ff19b6528d095834b2182eb7ada0be35b3353f3a0b4be7"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_3_weak.json",
+      "bytes": 2727,
+      "sha256": "54b45db0120a98d6b3a52e3ea6d8f0efa0fdbd3e6331c6cd216d34fa72cfc0f8"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_recovery.json",
+      "bytes": 18263,
+      "sha256": "f1e157522f5d9e5625c3ab97ae4073472a67b1fe86bb397e2c9f2e3aa835185e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/F_synthetic_summary.csv",
+      "bytes": 5672,
+      "sha256": "c337e60e6fd17dd86aa783a4090f65d4a0c7dde3e4e4a26376a000ea11a66be6"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/01.png",
+      "bytes": 71245,
+      "sha256": "8e7ca706615c9e65f94c07d06c12e28135ea6d8abec021ebd746139abadce450"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/02.png",
+      "bytes": 27548,
+      "sha256": "42a4a823a73885aa3a72dc688daf0e996dc18fdd131eaba0454b4065d162249b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/03.png",
+      "bytes": 49354,
+      "sha256": "e67fe54a1b0130185d51828b8e04e168847e65a49c0b11d000953dcc51d3bf3c"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/04.png",
+      "bytes": 34124,
+      "sha256": "30b82f6ce1473f22d9dbe3340840f012eaec9465032e1f67e0787358468a945d"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/05.png",
+      "bytes": 42516,
+      "sha256": "241838aaae9570686331207a79bdc09a32d50003924674e1ef5d214be4e5b9d7"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/06.png",
+      "bytes": 41049,
+      "sha256": "9f211910b1cefe4d241647a449c265932458501078810074ec8a7e92227572a0"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/07.png",
+      "bytes": 45405,
+      "sha256": "e4a84f3ac52bf1d15fcdeb09eba44f4006ce92ce1690afd5923ae80aa190b955"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/08.png",
+      "bytes": 118024,
+      "sha256": "851d75744ff33e2f76b3c2b233e0236c8819975f265852e38fc0b3ae03dc3218"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/09.png",
+      "bytes": 42431,
+      "sha256": "621d4f19f739d549ac885cf0d53c890f65ed7e8f20ac51e049593c4c0f3a53d1"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/10.png",
+      "bytes": 67944,
+      "sha256": "149cc08accf6d7538df6cd73f917e15c57734ed1e42fadd375f393ba9d49cd76"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/11.png",
+      "bytes": 92688,
+      "sha256": "3ab4387563fdeb949e01302586c56c17d401111ce9440d095f938ae1bcb31f0f"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/12.png",
+      "bytes": 78741,
+      "sha256": "f021b2b990ab30821f68c8d5b6b2ab118031ef0da2384eede6df0add878308ec"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/13.png",
+      "bytes": 66748,
+      "sha256": "ef792adb182a20eac237863c841146be5d415532fdaf896c43fff3385df1815e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/figures/14.png",
+      "bytes": 31808,
+      "sha256": "71e6e2533cd1ea6302877db91fc4f82a61ed122984ce4bbbe1e029a6aa7a8596"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/FINAL_CHECKS.json",
+      "bytes": 472,
+      "sha256": "64c288154772e3b069fb06b313dffb0f3eb47a624fa30e6735da6f0defc86694"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/G_exploratory_multiplicity.csv",
+      "bytes": 3900,
+      "sha256": "2f3109033e9adedfae586b8389bb6ce9e6407db7882d9e9dbeed893c51b0370e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/G_length_subgroups.csv",
+      "bytes": 1663,
+      "sha256": "5fb1f6f528faceec8d53d93e63b122599751538670c863b915a4965d3ac04a0f"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/G_minimum_detectable_nll.csv",
+      "bytes": 513,
+      "sha256": "fed75d7d13d02acceff0590b6918cb5f3e1209a0f0557340f8ac1977c2fef862"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/G_prospective_subgroups_players.csv",
+      "bytes": 7473,
+      "sha256": "f499a91e5fcf05ffe0b57c4f3769e22502b0eb0ca932a0dbc65e01a1763ab8df"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/G_state_support.csv",
+      "bytes": 347,
+      "sha256": "17d929fcc967eef0f22fd97bbda849cacf06cbfe95b74036761d7ecbd0f5d046"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/G_synthetic_metric_power.csv",
+      "bytes": 3753,
+      "sha256": "b36f16ae268660713ce8312dc697482d5fb8463b4526f274259ee054d36eff7b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/G_synthetic_metric_power_initial.csv",
+      "bytes": 3360,
+      "sha256": "0833067e4eba99dcfcb6a3a729140b686eeaf8167e96839fbfad9830b4aa32a3"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/G_synthetic_power.csv",
+      "bytes": 2265,
+      "sha256": "86670fcff5146b82cbd2d8ff54e0c1cb3791724730f8d365943b7769238439d6"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/H_mc_convergence.csv",
+      "bytes": 7331,
+      "sha256": "52499be92eec0dd18c523d56cb134d79cfd44bc0a57caafac411ffff65b71d0f"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/H_mc_paired.csv",
+      "bytes": 21980,
+      "sha256": "d11bb515e19dbf9ed4b953fb302a05741525a1767ab79bc7a19a0a2f6dd042c8"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/H_mc_seed_summary.csv",
+      "bytes": 834,
+      "sha256": "7eec16a3fe98f23c99644e3346d76ac1fe1255ec99c8da20a9c5f00cfe8a60fd"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/H_objective_correlations.csv",
+      "bytes": 183,
+      "sha256": "4507583c86be28dde5caea50c40fccf0c6019c0ca0b1500df247b4738b987cfd"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/identifiability_DONE.json",
+      "bytes": 1424,
+      "sha256": "291c484d56e65bc30c6e04e7aa4d066e5203a2b7aa5d858951a06c5e9310548c"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/IDENTIFIABILITY_REPORT.md",
+      "bytes": 11240,
+      "sha256": "d4e831ad14f7c8e189a86582e007db127768b5d3003ea4409170b1075c59922e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/IMPLEMENTATION_AUDIT.md",
+      "bytes": 2195,
+      "sha256": "9f8b06162d72426a2cf7f81f766ee67e3b177df6eddf5fdd88002238104991ab"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/legacy_research_tests.txt",
+      "bytes": 37675,
+      "sha256": "d31dc59d092123cdfdf20a0c460a36f12b41dfb708410b4f713950436c02500d"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/M-Additional_states.parquet",
+      "bytes": 2037620,
+      "sha256": "5498855a41ef290d9612903619962184187f69d8bbd5fe1e12ad6b7e29350cff"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/M-Calibrated_states.parquet",
+      "bytes": 2037620,
+      "sha256": "4c753132a60b1f2e60bb00458dd8e6fc31b6fddb26f0e5ca7f4b9dd286f0b427"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/M-Logistic_states.parquet",
+      "bytes": 2037622,
+      "sha256": "e34c828edf33e3627da6e6405083150ec189f29cdd1e6fccb504b1ff19c8d5b9"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261224_0.npz",
+      "bytes": 1769415,
+      "sha256": "8ff1c5ad0a160f7c652c4ea63838b85e81e72f8ce0f48d19fea3fe6a14e5e6af"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261224_1.npz",
+      "bytes": 1759927,
+      "sha256": "08a7b3466c475dab4c669de3eaf11b0ab6530d2ca336754e86df190ce89f4b6c"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261224_2.npz",
+      "bytes": 1769252,
+      "sha256": "db18c99dae6b67a1d53772a43a78a89e24a12fa747ff4952437639da97282c8a"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261224_3.npz",
+      "bytes": 1769416,
+      "sha256": "918d18739d58000a4fe3635e3c2277fee1bdc9e4c2eec53a8131666b1c08043a"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261225_0.npz",
+      "bytes": 1769729,
+      "sha256": "56b1993123979ab25c5bfdab9e458b3f8015a6becbbb6c8d498dcf153222c4d6"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261225_1.npz",
+      "bytes": 1760191,
+      "sha256": "5f2d9672d24699b279f3d88687a3d545e554464b9cbd9f6d24f3ffa170b83cc0"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261225_2.npz",
+      "bytes": 1769477,
+      "sha256": "3ba912e40fb9871fe0aa8a32fb7b01e2d9edeb36f25163d939fc74596cf0d7bc"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261225_3.npz",
+      "bytes": 1769710,
+      "sha256": "0648b490ef648d19b8752bdb951968d6194a08b31f45005d9fbceb70e9c8e035"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261226_0.npz",
+      "bytes": 1770073,
+      "sha256": "541e415a4a214d46aeb871fc174c79dca116dce6c23313b197cf23698915c935"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261226_1.npz",
+      "bytes": 1759994,
+      "sha256": "5076e7917dcbd4b7b72d49b5c2ba6786a49738bd2b8d853fdcb7c053e17fbcfa"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261226_2.npz",
+      "bytes": 1769710,
+      "sha256": "fe2b08119b93d4b4ec88ce4792b938b7c7e74d341d36d0db1ca2e0f3e1c1d42e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/MC_20261226_3.npz",
+      "bytes": 1770052,
+      "sha256": "3430dfb4f462b5126dfb12b9d7a92b0c5bc8d9c612fa758579771f6c8e19a118"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/mc_DONE.json",
+      "bytes": 1146,
+      "sha256": "b442cc0b2f368c83635823defd52ea6f5b7baf65e25c79ec7d8c959e3eea24fb"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/predictors_DONE.json",
+      "bytes": 1059,
+      "sha256": "acfcd059e6d0e67062519bc49386fce6e2563ecf595ffe6cf4e897211f3d7386"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/publication_validation.txt",
+      "bytes": 115,
+      "sha256": "baa3a84e3ea1f99b3a6af6efca0b66b095dca53dea4895895fa74ad482abb224"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/report_DONE.json",
+      "bytes": 1598,
+      "sha256": "ed650e8cff6783cc73797ff8f9e4a6df6dd46efb1ca33e1e298f2aa3d59e02a9"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/repository_rule_tests.txt",
+      "bytes": 1020,
+      "sha256": "4ca35d65bb1725003f36689834db4e58efdd0824f9c6857dafcdb17c4cd6fddd"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/resume_verification.txt",
+      "bytes": 214,
+      "sha256": "9f636924e646302633ef2c5f077ee2d04b06d10c6c3141ada7a986aeaaeea5a8"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/ROOT_CAUSE_MATRIX.csv",
+      "bytes": 4458,
+      "sha256": "030701ca1a9848e76e7c380a719c53fa571c420c363d8e49489ad28166e65b8a"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/RUN.json",
+      "bytes": 21249,
+      "sha256": "e29038b0b1756dbb1d84e67eb4869319a6dfccb14553d5f0a6b59a059dc495bf"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/study_core_tests.txt",
+      "bytes": 757,
+      "sha256": "41452a5ab502cb925ad9cbed97c3834cbe45216f845e974b1fe1adc381536007"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/study_diagnostic_tests.txt",
+      "bytes": 678,
+      "sha256": "365c2324181b6e9b22bc286822b2cb3ce0e492b9a43dfc0eb2ca551cee818d98"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/supplement_DONE.json",
+      "bytes": 523,
+      "sha256": "ee2cedb2d1d4bdbbdf2dfef678fc15bc91397c05d86c60c489a35a57f42bfcba"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/synthetic_metrics_DONE.json",
+      "bytes": 528,
+      "sha256": "de9b912238cd4d94718d18f7e2637b0cbb3132a50baf43598078609869932517"
+    },
+    {
+      "path": "18_critical_power_capacity/results/runs/20261203-diagnostics-codex/VALIDATION.md",
+      "bytes": 661,
+      "sha256": "5073815c4976aa2904194f2d55364e7ea7e1cd3a9eea384128a72fb99eb99347"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage1-20261203/audit.json",
+      "bytes": 944,
+      "sha256": "69a54366f423056e81b57d54d583c1b56bc56120767a9d56c2af4dd061ceb32b"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage1-20261203/candidates.jsonl",
+      "bytes": 89457,
+      "sha256": "aaf824f132cc7100e1e9b39e205e1360d0e28a4afbfc0a2eff2bffe52f9d804c"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage1-20261203/environment.txt",
+      "bytes": 126,
+      "sha256": "3505e527130c55dfa42bf72c60e4bf078a5ecd39d0f63ce5d342276ee8d8b986"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage1-20261203/input_sha256.txt",
+      "bytes": 323,
+      "sha256": "b705a58ebc5d840eeb4942dbcbc2e082a155bd477844b14a6a84548f06a24199"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage1-20261203/stage1.log",
+      "bytes": 1650,
+      "sha256": "10f3e7532eb55c2a02c3bb117baf92f6fd03c994711c66dbd29477d34c8d4d9c"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage1-20261203/stage1_summary.json",
+      "bytes": 2173,
+      "sha256": "ed2395c77b3a9d309329aa08b0f50651dc5b7e3959afe6a71c5fa77a834027be"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/baseline_train.json",
+      "bytes": 313,
+      "sha256": "eb3834350e1c9b1339b18a5ad00d2f1d882430da4f66221b842d192d9217f6dd"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/environment.txt",
+      "bytes": 261,
+      "sha256": "73389f3b8eae7fcb2a0510fc8267ba4098b460b2d46b0eab0c2ed4e404186cf2"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/FROZEN.json",
+      "bytes": 763,
+      "sha256": "f5bbca4baa659c3c67ed0cf6a151b392dd52fd64d856fc5c04139964a9cb37b8"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/historical_test_metrics.csv",
+      "bytes": 749,
+      "sha256": "ee2499cd3983fcedbe3ce629c0d12296084c6375ba3ca8de40220b5108147e45"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Additional_length_distribution.csv",
+      "bytes": 3914,
+      "sha256": "54ae6c100cebb51c0079fad4b53c57e7db370dfb6e79589e9dd700be1a801fd5"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Additional_rally.csv",
+      "bytes": 79411,
+      "sha256": "676654f750d4822e2b2eb380e69efb28403a81f16d186b2fae4713fc677e783c"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Additional_stroke.csv",
+      "bytes": 518660,
+      "sha256": "d553b14204c69d9668fffc672af35cc4ae7ca2299a5ecec0c6f3afdd1f48ddd4"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Calibrated_length_distribution.csv",
+      "bytes": 3673,
+      "sha256": "045044f949a44a8c4d2b595e5d21982d04158a795a3cca50ca312d85b0333e40"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Calibrated_rally.csv",
+      "bytes": 79336,
+      "sha256": "08c2aed3efd57a1f159d135702ff187698d5141fceaed6af7e9f47c6391bb6ee"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Calibrated_stroke.csv",
+      "bytes": 518742,
+      "sha256": "52185036080a57c5ff3c7724f67b1a89939e7f8eb3a4ba30d6d6bdeac1955143"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Logistic_length_distribution.csv",
+      "bytes": 3104,
+      "sha256": "57feab583449ae86ab859973bedc2db9bc2609272e07fd463f1e58fabd69e752"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Logistic_rally.csv",
+      "bytes": 79605,
+      "sha256": "41cb8049915cac496c208e0201044c4fd1ac6a7f35b100bffd06094ddebab378"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Logistic_stroke.csv",
+      "bytes": 518956,
+      "sha256": "d7001feed07d3e64f9126387683c79a1a81f10ec5f987dece72ac89e79e54d14"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Natural_length_distribution.csv",
+      "bytes": 3934,
+      "sha256": "1ee95a14e80e6b54b2c5336f880b1c95d46e95eb7d0ba69e61657f5006ee749e"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Natural_rally.csv",
+      "bytes": 79342,
+      "sha256": "6f06215987959c9ee9c6ed704a57a8dc2e2cf82f9dd677088ff26f5460074d23"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/M-Natural_stroke.csv",
+      "bytes": 518729,
+      "sha256": "2fa2f841c79b4d254ef56b6241789148687b07f100f91d717dd61de4e3cc2114"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/paired.csv",
+      "bytes": 1400,
+      "sha256": "c9fa9335140965d38737301adbd576b1b76724897d321c4a62f5ac36f46bbf42"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/pareto_candidates.csv",
+      "bytes": 101075,
+      "sha256": "5be07c84ada3469b735b6d13993e971b65b7fd2edc58e5f91f3f2918704d13c3"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/shortlist.json",
+      "bytes": 27952,
+      "sha256": "94a78217aa0ab100275661648feebe376d99ae4fcef1b8e8cfee1c4dc379fd01"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/stage2.log",
+      "bytes": 2712,
+      "sha256": "fd6ac79b717fedbf464f370f3547cf67f7586f11525428afe47f327b157ab9a7"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/stage2_candidates.jsonl",
+      "bytes": 225101,
+      "sha256": "3ecbdd6ac0f0b7c1e0dee32b0171a487744e33606d6f57d44b89be55fc347821"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/training_start_rows.csv",
+      "bytes": 6133,
+      "sha256": "0f52c29643e31de2fc77592caa0ad455074947fae56a3e9d3af8bf8178000de7"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/validation.json",
+      "bytes": 36443,
+      "sha256": "9b74348a7fe9199fc8ecb3e7adfc940fc1dc07fb23eaaebc57eaad7d0ab3e4b8"
+    },
+    {
+      "path": "18_critical_power_capacity/results/stage2-20261203/validation_start_rows.csv",
+      "bytes": 32678,
+      "sha256": "dbd9ff0b3576e372ef275635669a0eae6f686bcc244878169efe7d4974733c3f"
+    },
+    {
+      "path": "18_critical_power_capacity/RESUME.md",
+      "bytes": 2316,
+      "sha256": "caaf389f8ec238c450d4f6c4acf01f5431df33352c49736e924d1fdea33fe266"
+    },
+    {
+      "path": "18_critical_power_capacity/stage1.py",
+      "bytes": 13834,
+      "sha256": "2b409e8448eafbec19232c8c4eef050ea92315cb4c55302716bc9aced1db9116"
+    },
+    {
+      "path": "18_critical_power_capacity/stage2.py",
+      "bytes": 17205,
+      "sha256": "8b02900dd1190f74604320500b333b0b5df0f392135f4b34edd034dcf8556972"
+    },
+    {
+      "path": "18_critical_power_capacity/test_core.py",
+      "bytes": 2803,
+      "sha256": "f2c4a96f8add9621a217895c52107d6843d94f4347af4e70038a7889ce31e59c"
+    },
+    {
       "path": "AGENTS.md",
       "bytes": 4605,
       "sha256": "0ce2627da4c793966340b27b936a53e39f40f3808064ab0072f5aeeaba3f1de8"
@@ -12314,8 +13222,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8825,
-      "sha256": "b664ecfbc030c4a4e13d0414750f17208296eae2e76c284b040cb441ed685454"
+      "bytes": 8899,
+      "sha256": "334f7d2fef8fbde1da1f4dd4d9f3974a02db71d7e72fd0ecf5dd4e203293b168"
     },
     {
       "path": "requirements-ci.txt",
@@ -12353,5 +13261,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2132119724
+  "uploaded_content_bytes": 2181737230
 }
