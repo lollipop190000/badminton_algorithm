@@ -1,0 +1,82 @@
+{
+  "M-Logistic": {
+    "best_training_nll": {
+      "model": "M-Logistic",
+      "theta": [
+        16.15899839429857,
+        868.1181739638893,
+        1.3439988888062817,
+        12.910763796562213,
+        13.21235489021201
+      ],
+      "steps": 32,
+      "reason": null,
+      "train": {
+        "stroke_nll": 0.3791768186937439,
+        "joint_nll": 1.9939144706108634,
+        "stroke_brier": 0.19122732766207823
+      },
+      "validation": {
+        "stroke_nll": 0.35862354777916483,
+        "joint_nll": 2.047770815577599,
+        "stroke_brier": 0.1775982021375243
+      }
+    },
+    "optimizer_message": "Optimization terminated successfully.",
+    "optimizer_success": true,
+    "candidates": 105,
+    "status": "PRELIMINARY_NOT_FROZEN"
+  },
+  "M-Additional": {
+    "best_training_nll": {
+      "model": "M-Additional",
+      "theta": [
+        57.239036388261475,
+        6.522606929081745,
+        621.99289283143
+      ],
+      "steps": 32,
+      "reason": null,
+      "train": {
+        "stroke_nll": 0.37926960469735577,
+        "joint_nll": 1.9940161823956781,
+        "stroke_brier": 0.1912606874655363
+      },
+      "validation": {
+        "stroke_nll": 0.3586373047139284,
+        "joint_nll": 2.0477757048834757,
+        "stroke_brier": 0.17766133017951874
+      }
+    },
+    "optimizer_message": "Optimization terminated successfully.",
+    "optimizer_success": true,
+    "candidates": 52,
+    "status": "PRELIMINARY_NOT_FROZEN"
+  },
+  "M-Calibrated": {
+    "best_training_nll": {
+      "model": "M-Calibrated",
+      "theta": [
+        36.417851066931526,
+        259.2198246231189,
+        1523.0040585776073
+      ],
+      "steps": 32,
+      "reason": null,
+      "train": {
+        "stroke_nll": 0.37927078666898795,
+        "joint_nll": 1.9940084353476633,
+        "stroke_brier": 0.19125579731561732
+      },
+      "validation": {
+        "stroke_nll": 0.35875474813835095,
+        "joint_nll": 2.0479020168227686,
+        "stroke_brier": 0.17766785437046864
+      }
+    },
+    "optimizer_message": "Optimization terminated successfully.",
+    "optimizer_success": true,
+    "candidates": 47,
+    "status": "PRELIMINARY_NOT_FROZEN"
+  }
+}

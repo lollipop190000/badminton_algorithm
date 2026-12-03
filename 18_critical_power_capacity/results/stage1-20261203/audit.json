@@ -1,0 +1,37 @@
+{
+  "rows": 63410,
+  "train": 30005,
+  "validation": 7402,
+  "time_route_counts": [
+    524288,
+    524288,
+    335872,
+    139264,
+    26704,
+    559
+  ],
+  "unseen_calibration_groups": 24415,
+  "scales": [
+    277.0738114579193,
+    39.19986412069602,
+    42.52639996211296
+  ],
+  "baseline_train": {
+    "stroke_nll": 0.3792707874825267,
+    "joint_nll": 1.9940084393996462,
+    "stroke_brier": 0.19125579963900832
+  },
+  "baseline_validation": {
+    "stroke_nll": 0.35875477280570006,
+    "joint_nll": 2.0479020406041344,
+    "stroke_brier": 0.1776678563364779
+  },
+  "hashes": {
+    "stroke_loads.parquet": "31eb959ffd4e6bbae0cb79873e91bb628d4b995c12e189b2508388fb44284477",
+    "C_M3_v2.parquet": "0f82a7016bace6703007ac7011c4383db4837264f026f9bec8b4cc4083dd2dad",
+    "natural_kernel.npz": "4e1a39a9bc57b05b3353df96e6495c3f27b2f8947837de344a29a149a129e491"
+  },
+  "seed": 20261203,
+  "steps": 32,
+  "status": "PRELIMINARY_STAGE1_ONLY"
+}
