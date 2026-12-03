@@ -1,0 +1,34 @@
+{
+  "natural": [
+    277.0738114579193,
+    39.19986412069602,
+    42.52639996211296,
+    0.0,
+    0.0
+  ],
+  "models": {
+    "M-Logistic": [
+      29916.70468909951,
+      33284.682547079814,
+      2.8938193367903615,
+      6.091915621018977,
+      1.4106989586026337
+    ],
+    "M-Additional": [
+      57.239036388261475,
+      6.522606929081745,
+      621.99289283143
+    ],
+    "M-Calibrated": [
+      697.136354522741,
+      737.3993840128832,
+      119.04019475999786
+    ]
+  },
+  "selection_rule": "minimum validation equally weighted normalized NLL/CRPS/Brier among fixed shortlist",
+  "seed": 20261204,
+  "search_mc": 48,
+  "validation_mc": 256,
+  "test_mc": 512,
+  "warning": "Historical test; preliminary optimization, not an independent new trial."
+}

@@ -1,0 +1,18 @@
+M-Logistic crps 0.9965997799965427 Optimization terminated successfully.
+M-Logistic brier 0.9779904306220095 Optimization terminated successfully.
+M-Logistic equal 0.9964386115110397 Optimization terminated successfully.
+M-Additional crps 0.9979092952987544 Optimization terminated successfully.
+M-Additional brier 0.9905050505050506 Optimization terminated successfully.
+M-Additional equal 0.997701315872791 Optimization terminated successfully.
+M-Calibrated crps 1.0 Optimization terminated successfully.
+M-Calibrated brier 0.9989792663476872 Optimization terminated successfully.
+M-Calibrated equal 0.999999999329944 Optimization terminated successfully.
+FROZEN HISTORICAL TEST M-Natural {'stroke_nll': 0.39067554346919575, 'joint_nll': 2.0386514987015163, 'stroke_brier': 0.19700358184315428, 'crps': 3.982539487946622, 'winner_brier': 0.250475772164502, 'mean_length': 9.082809209536702, 'actual_mean_length': 8.655836341756919, 'rallies': 831, 'mc': 512, 'n_strokes': 7054, 'censored': 0}
+FROZEN HISTORICAL TEST M-Logistic {'stroke_nll': 0.39057008640899976, 'joint_nll': 2.0385460416413204, 'stroke_brier': 0.19699187223794581, 'crps': 3.9895442039957976, 'winner_brier': 0.2500194866304363, 'mean_length': 9.031503835740072, 'actual_mean_length': 8.655836341756919, 'rallies': 831, 'mc': 512, 'n_strokes': 7054, 'censored': 0}
+FROZEN HISTORICAL TEST M-Additional {'stroke_nll': 0.390534171321361, 'joint_nll': 2.038488868701625, 'stroke_brier': 0.1970040745337745, 'crps': 3.9822178782108457, 'winner_brier': 0.250423766502261, 'mean_length': 9.07704149744284, 'actual_mean_length': 8.655836341756919, 'rallies': 831, 'mc': 512, 'n_strokes': 7054, 'censored': 0}
+FROZEN HISTORICAL TEST M-Calibrated {'stroke_nll': 0.39067601823474774, 'joint_nll': 2.0386514917306116, 'stroke_brier': 0.19700368451728484, 'crps': 3.982537748150877, 'winner_brier': 0.2504764882809562, 'mean_length': 9.082364996991576, 'actual_mean_length': 8.655836341756919, 'rallies': 831, 'mc': 512, 'n_strokes': 7054, 'censored': 0}
+       model  stroke_nll  joint_nll  stroke_brier     crps  winner_brier  mean_length  actual_mean_length  rallies  mc  n_strokes  censored
+   M-Natural    0.390676   2.038651      0.197004 3.982539      0.250476     9.082809            8.655836      831 512       7054         0
+  M-Logistic    0.390570   2.038546      0.196992 3.989544      0.250019     9.031504            8.655836      831 512       7054         0
+M-Additional    0.390534   2.038489      0.197004 3.982218      0.250424     9.077041            8.655836      831 512       7054         0
+M-Calibrated    0.390676   2.038651      0.197004 3.982538      0.250476     9.082365            8.655836      831 512       7054         0
