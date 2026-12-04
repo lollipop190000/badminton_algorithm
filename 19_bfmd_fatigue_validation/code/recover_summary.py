@@ -53,6 +53,7 @@ def main():
  if not (run/'kinematic/task_controls/summary.csv').exists():command('task_controls.py')
  for stage,marker in [('mc','mc_precision.csv'),('assumptions','sensitivity/input_assumptions.csv'),('tables','controls/summary.csv')]:
   if not (run/marker).exists():command('final_analysis.py','--stage',stage)
+ if not (run/'diagnostics/calibration_preservation.csv').exists():command('calibration_audit.py')
  if not (run/'FIGURES.json').exists() or not (TOPIC/'REPORT.md').exists():command('make_report.py','--run',run)
  command('verify.py','--run',run,'--write')
  if a.tests:

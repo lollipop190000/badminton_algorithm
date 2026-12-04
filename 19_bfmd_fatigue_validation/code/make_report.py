@@ -33,7 +33,7 @@ def figures(run):
  for p in (0,1):
   q=d[~d.terminal].dropna(subset=[f'd{p}',f'L{p}']);ax.scatter(q[f'd{p}'],q[f'L{p}'],s=3,alpha=.15)
  ax.plot([0,12],[0,12],'k--');ax.set(xlabel='Straight displacement (m)',ylabel='Integrated path (m)',xlim=(0,12),ylim=(0,15));save(2,'Estimated path versus displacement',fig,'bbox 지상 대리궤적의 거리이며 독립 위치 계측값이 아니다.')
- usable=np.flatnonzero(d.observed_pair&~d.terminal);i=int(usable[np.argsort(d.loc[usable,'cost0'])[int(.8*len(usable))]]);lo,hi=off[i:i+2];power=fc[lo:hi]*30;xx=np.arange(hi-lo)/30;fig,ax=plt.subplots(figsize=(7,4))
+ usable=np.flatnonzero(d.observed_pair&~d.terminal);i=int(usable[np.argsort(d.loc[usable,'cost0'].to_numpy())[int(.8*len(usable))]]);lo,hi=off[i:i+2];power=fc[lo:hi]*30;xx=np.arange(hi-lo)/30;fig,ax=plt.subplots(figsize=(7,4))
  for p in (0,1):ax.step(xx,power[:,p],where='post',label=f'D player {p}');ax.axhline(d.loc[i,f'cost{p}']/d.dt.iloc[i],ls='--',label=f'C player {p}')
  ax.set(xlabel='Time (s)',ylabel='Power (W/kg proxy)');ax.legend();save(3,'Equal total cost: mean and frame power',fig,'첫100ms 스윙 배분은 가정이다. C와D 총비용은 같다.')
  rr=pd.read_csv(run/'rally_audit.csv');rid=rr[rr.complete_pair&(rr.n_hits>=4)].sort_values('n_hits').iloc[-1].rally_id;match=d[d.rally_id==rid].match.iloc[0];fold=next(f for f in range(6) if match in folds(d)[f]);fr=json.loads((run/f'fold{fold}/FROZEN.json').read_text());fig,axes=plt.subplots(1,3,figsize=(12,4))
@@ -148,6 +148,12 @@ D는 프레임 비용 합이C와 같고 P=delta_cost/delta_time이다. 스윙은
  docs['FINAL_ANSWERS.md']='# 핵심12질문\n\n'+'\n\n'.join(f'## {i}. {a}\n\n{b}' for i,(a,b) in enumerate(answers,1))
  docs['REPORT.md']='# 연구19: BFMD 실제 운동학과 Critical Power\n\n## 1. 원인 / 하는 이유 / 개요\n\n동일 체력방정식과 종료구조에서 운동정보 수준을 바꾸고 모든 파라미터를 다시 피팅하여 연구18 부진의 원인을 검토했다.\n\n'+scope+'\n\n'+limit+'\n\n## 2. 과정\n\n84주석 해시를 고정하고 단방향 운동학을 재구성했다. 주9모형×4목적×6fold 및 완전표본의 동일432개 목적별 선택을 수행했다. 운동학/공동피팅·대표비용·ablation·합성·profile/Jacobian·MC/경기불확실성을 별도 검증했다. 연결해제 후 원격Actions의6개fold 산출물을 재사용했다.\n\n'+commands+'\n\n## 3. 결과\n\n'+findings+'\n\n'+table(eq,cols)+'\n독립 완전표본:\n\n'+table(case,cols)+'\n'+links+'\n\n[데이터](DATA_AUDIT.md) · [모형](MODEL_DEFINITION.md) · [비용](COST_RECONSTRUCTION.md) · [피팅](FITTING_RESULTS.md) · [운동학](KINEMATIC_VALIDATION.md) · [식별](IDENTIFIABILITY_REPORT.md) · [한계](DATASET_LIMITATION_REPORT.md) · [12질문](FINAL_ANSWERS.md)\n\n실측 생리 체력·피로 인과효과·실전승률 향상·Bellman 전략을 검증한 결과가 아니다. 제약위반·∞손실·optimizer예산종료를 보존했다. 최종검사/해시는 RUN.json과검증파일을 따른다.'
  docs['REPORT.md']+='\n\n다음 운동 예측에서 기본 자원 추가의 속력 RMSE는 1.930→1.919m/s로 작게 개선됐다. 직전 운동을 통제하면 1.890→1.887, 실제 끝 위치·방향까지 통제하면 1.527→1.525로 약해졌다. 과거 운동 정보의 예측 연관과 실제 피로·능력 측정을 구분한다.\n'
+ calibration=pd.read_csv(run/'diagnostics/calibration_preservation.csv')
+ calerr=calibration[calibration.model.str.endswith('-C')][['max_group_mean_L_error','max_group_mean_W_error','max_group_mean_Q_error']].to_numpy().max()
+ audit=f'\n\n학습 Calibrated 평균 WLQ의 최대 성분 오차는 {calerr:.3g}다. Additional의 평균 추가 W는 fold에 따라 최대 약0.008이며 모든 체력효과가 꺼졌다고 할 수 없다. [학습보존감사]({rel}/diagnostics/calibration_preservation.csv)와 [시험0확률 건수]({rel}/diagnostics/zero_support.csv)를 보존했다. 적분 8→64 / native→8 검사는 fold0의 동결 파라미터에서 실시한 수치 민감도이며 전체fold 검사가 아니다.\n'
+ docs['FITTING_RESULTS.md']+=audit
+ docs['MODEL_DEFINITION.md']+=audit
+ docs['IDENTIFIABILITY_REPORT.md']+='\n\nAblation의 원 active_parameters 문자열은 일부 비활성 좌표도 포함한다. short_only에서는 E0가 비활성, recent_power에서는 S0가 소거된다. 추가 correction.json에 실효 좌표를 기록했으며 원 후보·점수·동결값을 수정하지 않았다.\n'
  docs['RESUME.md']='# 재개/검증\n\nrun: '+run.name+'\n\n원격Actions47093718038의6fold 성공결과를 재사용했다. 초기JSON직렬화/무효후보처리,전체외부학습Calibrated유효성guard,paired통계의pandas index명충돌을 수정했다. 후보/파라미터는 외부결과를 보고 재선택하지 않았다. 초기완전표본0개는 점수복원 후13개로 정정했다. 완료DONE·후보캐시를 우선사용하고 기존01~18/M3표를 변경하지 않는다.\n\n'+commands
  for name,text in docs.items():(topic/name).write_text(text+'\n',encoding='utf-8')
  dump(run/'KEY_RESULTS.json',json_safe(dict(counts=counts,main_equal=eq.to_dict('records'),complete_equal=case.to_dict('records'),caveats=limit)))

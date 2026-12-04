@@ -12,6 +12,14 @@ from core import advance, additional, calibrated
 
 
 class NumericalTests(unittest.TestCase):
+    def test_match_pairing_ignores_index_column_name_collision(self):
+        from validation import paired
+        index=pd.MultiIndex.from_tuples([('m1',1),('m1',2),('m2',1),('m2',2)],names=['match','row'])
+        diff=pd.Series([.1,.2,.3,.4],index=index)
+        r=paired(diff,index.get_level_values('match'))
+        self.assertEqual(r['n_matches'],2)
+        self.assertAlmostEqual(r['delta'],.25)
+
     def test_training_only_feasibility_guard(self):
         from fit import training_feasibility_guard
         class TrainLaw:
