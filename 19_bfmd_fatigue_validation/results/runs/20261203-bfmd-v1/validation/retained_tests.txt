@@ -194,7 +194,7 @@ test_shot_charge_and_body_mass_units (test_transition_energy.TransitionEnergyTes
 test_shrinkage_and_unseen_fallback_positive (test_transition_energy.TransitionEnergyTests.test_shrinkage_and_unseen_fallback_positive) ... ok
 
 ----------------------------------------------------------------------
-Ran 191 tests in 46.106s
+Ran 191 tests in 26.565s
 
 OK
 Copied current runtime results to topic results folders. Large files remain in .runtime.
@@ -208,12 +208,13 @@ test_prefix_physics_never_uses_next_interval (__main__.DatasetTests.test_prefix_
 test_causal_filter_prefix_invariant (__main__.NumericalTests.test_causal_filter_prefix_invariant) ... ok
 test_fair_scores_are_ensemble_unbiased (__main__.NumericalTests.test_fair_scores_are_ensemble_unbiased) ... ok
 test_infeasible_candidate_has_explicit_penalty (__main__.NumericalTests.test_infeasible_candidate_has_explicit_penalty) ... ok
+test_match_pairing_ignores_index_column_name_collision (__main__.NumericalTests.test_match_pairing_ignores_index_column_name_collision) ... ok
 test_moving_cap_feasibility_exposes_shortfall (__main__.NumericalTests.test_moving_cap_feasibility_exposes_shortfall) ... ok
 test_recovery_can_precede_gross_demand (__main__.NumericalTests.test_recovery_can_precede_gross_demand) ... ok
 test_scalar_matches_original_core (__main__.NumericalTests.test_scalar_matches_original_core) ... ok
 test_training_only_feasibility_guard (__main__.NumericalTests.test_training_only_feasibility_guard) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 7.121s
+Ran 14 tests in 4.784s
 
 OK

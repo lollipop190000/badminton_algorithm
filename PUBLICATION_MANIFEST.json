@@ -609,6 +609,11 @@
       "sha256": "80988746b01d4b839d791b41b541e4a33aa840fe1ccedb12724cdba3dd655086"
     },
     {
+      "path": ".github/workflows/research19-validation.yml",
+      "bytes": 1672,
+      "sha256": "ab1a5ae39bab28bc34a951ffefca1f62d189b87365ec1fe621c9d017e5dfa24b"
+    },
+    {
       "path": ".github/workflows/smash-action-audit.yml",
       "bytes": 1563,
       "sha256": "dfc2b94d1b01cc18e727c8e38426322f98ea597a68f16b03577189c93d6e0fa3"
@@ -13255,8 +13260,8 @@
     },
     {
       "path": "19_bfmd_fatigue_validation/code/make_report.py",
-      "bytes": 32459,
-      "sha256": "673b27c8aafcd1662f8ab98dd957cd4f55180c6f6f1769d13e0792309d1ef20a"
+      "bytes": 36765,
+      "sha256": "f4b754053b0a70e6e844b2cf3a86ced15c17c4afbbf49db43918b01c75d64208"
     },
     {
       "path": "19_bfmd_fatigue_validation/code/postprocess.py",
@@ -13330,8 +13335,8 @@
     },
     {
       "path": "19_bfmd_fatigue_validation/FINAL_ANSWERS.md",
-      "bytes": 2332,
-      "sha256": "3f30f2c87ad4dab53a3b79ab03ce78c84a4e4bea8dcef4c924e8aaec974697f5"
+      "bytes": 4914,
+      "sha256": "4e0952ebe29252e8d4351da91d03ad8baec3f45177bba761b35678623da39381"
     },
     {
       "path": "19_bfmd_fatigue_validation/FITTING_METHOD.md",
@@ -35419,9 +35424,14 @@
       "sha256": "8bb03cc80eccf2a60a7e6c674143c7039891412db5191e9e27c159997a4ad17d"
     },
     {
+      "path": "19_bfmd_fatigue_validation/results/runs/20261203-bfmd-v1/publication.json",
+      "bytes": 581,
+      "sha256": "88590b2858c97c0cab82b034401c9492c7dc114dad0a27eff7847df39e51290c"
+    },
+    {
       "path": "19_bfmd_fatigue_validation/results/runs/20261203-bfmd-v1/publication_validation.txt",
       "bytes": 115,
-      "sha256": "84e448f76031440c631fc1768c6116fec67e2b4fa56655aad0ec579c80acd68c"
+      "sha256": "e7a71e21142a64769e0d844d071ffb700983fbf13e66574ed134392b033e8c6d"
     },
     {
       "path": "19_bfmd_fatigue_validation/results/runs/20261203-bfmd-v1/quality/counts.json",
@@ -35470,8 +35480,8 @@
     },
     {
       "path": "19_bfmd_fatigue_validation/results/runs/20261203-bfmd-v1/RUN.json",
-      "bytes": 825594,
-      "sha256": "ae341d6c67b3f8041bdc4c65f21aa98cbe51770b8af01dc9674ae8da49888fd7"
+      "bytes": 825588,
+      "sha256": "916ecbc7271f99af5f07044d3c465f2952a864c2f540ca86f95b482515de1e1d"
     },
     {
       "path": "19_bfmd_fatigue_validation/results/runs/20261203-bfmd-v1/sensitivity/equal_total_cost_checks.csv",
@@ -35780,8 +35790,8 @@
     },
     {
       "path": "19_bfmd_fatigue_validation/results/runs/20261203-bfmd-v1/validation/retained_tests.txt",
-      "bytes": 31121,
-      "sha256": "09b91dc635486f25ea59c7b354518b8198c9e0563c3347b4e9dad7043c88005f"
+      "bytes": 31264,
+      "sha256": "eaacc05297615dcf06d94f4d2606fbd73574eb5827d9b59f680b11495734d0f7"
     },
     {
       "path": "19_bfmd_fatigue_validation/results/runs/20261203-bfmd-v1/verification.json",
@@ -35869,5 +35879,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2850166613
+  "uploaded_content_bytes": 2850175891
 }
