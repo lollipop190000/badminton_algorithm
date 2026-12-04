@@ -1,0 +1,23 @@
+{
+  "run_id": "20261203-bfmd-v1",
+  "source_PR33": "0cb3a347258323c761c1c7d97776b01a6f91feaa",
+  "recovery_workflow_head": "933747e5873c1f5be435916cdedd31a4a5c34283",
+  "seed": 190312,
+  "outer_folds": 6,
+  "inner_folds": 2,
+  "DE": {
+    "maxiter": 24,
+    "popsize": 6,
+    "restarts": 2
+  },
+  "search_mc": 64,
+  "final_equal_mc": 2048,
+  "final_seeds": [
+    191213,
+    192213,
+    193213
+  ],
+  "other_objective_mc": 256,
+  "donors": 4,
+  "scope": "same physical dynamics, common three-shot-type state, nine models/four objectives; separate full and complete cohorts"
+}

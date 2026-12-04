@@ -1,11 +1,15 @@
-# 연구19 재개 기록
+# 재개/검증
 
-연구18 기준: `0cb3a347258323c761c1c7d97776b01a6f91feaa`; fitting source: `b8a9bd3d02534e92199421ea1a2dd509787a4152`. Stage0 결과는 원격 `2ac058040c681e4acce40f026a98c37bff0e8104`에 보존했습니다.
+run: 20261203-bfmd-v1
 
-원자료 84개 주석(원08 해시 고정)을 사용했습니다. 12경기/유효10,989타구/1,028랠리, annotation-causal 완전 이력 4타구 이상 13랠리(6경기)입니다. 기존 양방향 평활화 자료에서는 같은 조건의 완전 랠리13개이며 사후 자료입니다. 기본 fitting은 train-only joint donor 보완에 의존하는 탐색적 비교입니다. 정확한 공간 lookup은 불가하여 원 M3를 구종·역할로 명시적으로 사영합니다. 모든 모형은 3타구 구종 history를 공통으로 사용합니다.
+원격Actions47093718038의6fold 성공결과를 재사용했다. 초기JSON직렬화/무효후보처리,전체외부학습Calibrated유효성guard,paired통계의pandas index명충돌을 수정했다. 후보/파라미터는 외부결과를 보고 재선택하지 않았다. 초기완전표본0개는 점수복원 후13개로 정정했다. 완료DONE·후보캐시를 우선사용하고 기존01~18/M3표를 변경하지 않는다.
 
-6개 외부 fold × 2개 내부 fold × B/C/D × 3 link × 4 objective를 독립 탐색 중입니다. 최초 JSON checkpoint 직렬화 오류는 수정했고 9개 핵심 검사를 통과했습니다. 완료 `_selected.json`과 `candidates.jsonl`을 재사용합니다. 후보 중복 계산 금지. outer-fold FROZEN을 모두 작성한 뒤 outer test 평가합니다.
-
-재개: `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python 19_bfmd_fatigue_validation/code/fit.py --fold 0` (각0..5). 기본 예산 DE24회×2초기값/popsize6, Powell120평가, 경계해 범위 확장; search MC64/128starts, equal 최종2048MC×3seed. 동일 fold의 `active.lock`이 잠겨 있으면 중복 실행하지 않습니다.
-
-남은 단계: 각 fold fitting/evaluation 완료, validation.py(aggregate/kinematic/auxiliary), diagnostics.py(states/profile/synthetic/controls), 시각화·보고서·전체 검증·PR. 계산 성공 전에 완료로 표기하지 않습니다.
+    python 19_bfmd_fatigue_validation/code/download_raw.py --dest RAW19
+    python 19_bfmd_fatigue_validation/code/data.py --raw RAW19 --out results/runs/20261203-bfmd-v1
+    python 19_bfmd_fatigue_validation/code/fit.py --fold 0
+    # fold 0..5 각각 실행; 완료 후보는 캐시 재사용
+    python 19_bfmd_fatigue_validation/code/complete_case.py --fold 0
+    # 완전 표본도 fold 0..5
+    python 19_bfmd_fatigue_validation/code/recover_summary.py
+    python 19_bfmd_fatigue_validation/code/verify.py
+    python 19_bfmd_fatigue_validation/code/test_research19.py -v
