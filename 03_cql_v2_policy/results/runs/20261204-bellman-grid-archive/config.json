@@ -1,0 +1,29 @@
+{
+  "release": "https://github.com/lollipop190000/badminton_algorithm/releases/tag/axelsen-bellman-grids-20261204",
+  "models": [
+    "M0",
+    "M3"
+  ],
+  "opponents": [
+    "axelsen"
+  ],
+  "grids_only": true,
+  "archiver": "Independent Zstandard frames, one frame per 512 MiB input",
+  "grid_revision": "fc71bc99aaf52489ee43b2271128c23f0734fcb1",
+  "historical_grid_manifests": {
+    "m0-axelsen": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/large_artifacts.json",
+    "m3-axelsen": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/large_artifacts.json"
+  },
+  "model_runs": {
+    "m0-axelsen": {
+      "name": "m0-axelsen.config.json",
+      "bytes": 3127,
+      "sha256": "7139b4404e4eb8de40af4c5b344490d6bca19ea2e8187e41bf71fd4583f840ac"
+    },
+    "m3-axelsen": {
+      "name": "m3-axelsen.config.json",
+      "bytes": 3127,
+      "sha256": "7a7b34b2a23965e1608aa5bbb913e462ed1edf8e0e13048edcfbc09fe82cc004"
+    }
+  }
+}

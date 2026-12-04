@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "run_id": "20261204-bellman-grid-archive",
+  "status": "completed",
+  "code_commit": "fc71bc99aaf52489ee43b2271128c23f0734fcb1",
+  "command": "python run.py budget-cql-compare --grids-only --cpu --bellman-threads 32 --archive-grid-with-refinement-warning (see REPRODUCE.md)",
+  "seed": 20261104,
+  "environment": {
+    "provider": "RunPod",
+    "cpu": "cpu3c",
+    "vcpu": 32,
+    "numba_threads": 32,
+    "compute_elapsed_seconds": 1584.0201919078827,
+    "compute_rate_usd_per_hour": 0.96
+  },
+  "inputs": [
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "bytes": 1698819,
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/m3_grid_reference.json",
+      "bytes": 1752,
+      "sha256": "e5170a963ed567b4ec5b571d5d751c6ab3c18d46a391d3b03b6f98306433e4ea"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/large_artifacts.json",
+      "bytes": 266,
+      "sha256": "d977890cc9a65fcfe1779133ad657f2eb59a40ed69f78aaf4a0eda64143cebc9"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/large_artifacts.json",
+      "bytes": 267,
+      "sha256": "42d44938e08a9b43f4e051a4177153af5857bed7794c42e904ce9a0dd1d789f1"
+    }
+  ],
+  "config": {
+    "path": "config.json",
+    "bytes": 1055,
+    "sha256": "2c251134277de517ca6201f0c7b393937df1d0a35a079e2015d48a047b0967c5"
+  },
+  "split": "Use each archived run's train-fitted transition and terminal hazards for Bellman grids.",
+  "metrics": {
+    "grids": {
+      "m0-axelsen": {
+        "intervals": 320,
+        "bytes": 6752895104,
+        "sha256": "64b88782f8754c16a01977ce73e3e636789a83825c95871491eb705d7802ee87",
+        "grid_storage": "mean_value_only_float64",
+        "refinement_passed": true,
+        "max_refinement_difference": 0.01816841463126284,
+        "matches_historical_array": true,
+        "compressed_bytes": 2639810173,
+        "part_count": 13
+      },
+      "m3-axelsen": {
+        "intervals": 400,
+        "bytes": 10538254464,
+        "sha256": "7a41bd670082498560f0bf84003b2d6767b66fcf1e313001626e50a0894454b1",
+        "grid_storage": "mean_value_only_float64",
+        "refinement_passed": false,
+        "max_refinement_difference": 0.020514453724376436,
+        "matches_historical_array": true,
+        "compressed_bytes": 4103777798,
+        "part_count": 20
+      }
+    },
+    "simulated_rallies": 0,
+    "restored_array_hashes_match": true
+  },
+  "outputs": [
+    {
+      "path": "archive.json",
+      "bytes": 14205,
+      "sha256": "4ef0d0461064b4b0645f50e60405595ff9e84384f5f9c8c94d4f46e90a5e2790"
+    },
+    {
+      "path": "config.json",
+      "bytes": 1055,
+      "sha256": "2c251134277de517ca6201f0c7b393937df1d0a35a079e2015d48a047b0967c5"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2348,
+      "sha256": "097a90655d2a4c3bde86afe6beacffc886d95f8dbcac2ca1abc1c4b71f048fde"
+    }
+  ],
+  "limitations": [
+    "No Monte Carlo rollout was generated.",
+    "The archive preserves each grid refinement result. A nonpassing check is not evidence of numerical convergence."
+  ]
+}

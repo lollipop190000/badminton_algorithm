@@ -324,3 +324,14 @@ M0의 A 타구 차례에서 학습 자료에 가장 자주 나온 세 타구 이
 ![Recommended rally sequences against the Axelsen model](results/runs/20261202-axelsen-rally-sequences/axelsen-rally-sequences-player-movement.png)
 
 [벡터 PDF](results/runs/20261202-axelsen-rally-sequences/axelsen-rally-sequences-player-movement.pdf) · [타구·구역별 리턴 확률과 추천](results/runs/20261202-axelsen-rally-sequences/sequences.json) · [재현 방법](results/runs/20261202-axelsen-rally-sequences/REPRODUCE.md)
+
+### 벨만 격자 보관
+
+악셀센 상대용 M0·M3 벨만 격자를 RunPod 32 vCPU에서 계산했다. Numba의 벨만 계산 스레드도 32개로 설정했다. 원본 배열은 총 17.29 GB, GitHub Release의 압축 조각은 총 6.74 GB다. 분할 압축을 풀어 복원한 두 파일의 SHA-256을 이번 계산의 원본과 대조했다. 모의 랠리 실행은 포함하지 않았다.
+
+| 격자 | 구간 | 정밀화 최대 차이 | 이전 배열 SHA-256 |
+|---|---:|---:|---|
+| m0-axelsen | 320 | 1.8168%p (통과) | 일치 |
+| m3-axelsen | 400 | 2.0514%p (기준 초과) | 일치 |
+
+[GitHub Release](https://github.com/lollipop190000/badminton_algorithm/releases/tag/axelsen-bellman-grids-20261204) · [복원 방법](results/runs/20261204-bellman-grid-archive/REPRODUCE.md) · [실행 기록](results/runs/20261204-bellman-grid-archive/RUN.json)
