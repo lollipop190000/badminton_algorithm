@@ -20,7 +20,7 @@ from fit import *
 
 
 def paired(d,match,seed=SEED):
-    q=pd.DataFrame(dict(delta=d,match=match)).groupby('match').delta.agg(['sum','count','mean'])
+    q=pd.DataFrame(dict(delta=np.asarray(d),match=np.asarray(match))).groupby('match').delta.agg(['sum','count','mean'])
     q=q.replace([np.inf,-np.inf],np.nan).dropna()
     rng=np.random.default_rng(seed);ix=rng.integers(len(q),size=(5000,len(q)))
     v=q['sum'].to_numpy()[ix].sum(1)/q['count'].to_numpy()[ix].sum(1)

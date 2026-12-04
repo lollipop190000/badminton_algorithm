@@ -24,7 +24,7 @@ def sha256(path):
 
 def download(item, dest):
     parts = item['path'].replace('\\', '/').split('/')
-    p = dest / parts[-2] / parts[-1]
+    p = dest / 'annotations' / parts[-2] / parts[-1]
     p.parent.mkdir(parents=True, exist_ok=True)
     if p.exists() and sha256(p) == item['sha256']:
         return {'file': str(p), 'sha256': item['sha256'], 'status': 'reused'}
@@ -50,7 +50,7 @@ def download(item, dest):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dest', type=Path, required=True)
-    ap.add_argument('--categories', default='metadata,hit_inferred,court,court_perframe,player_bbox,pose')
+    ap.add_argument('--categories', default='metadata,hit_inferred,court,court_perframe,player_bbox,pose,shot_type')
     ap.add_argument('--workers', type=int, default=8)
     a = ap.parse_args()
     source = ROOT / '08_bfmd_kinematics/results/source_audit/download_audit.json'

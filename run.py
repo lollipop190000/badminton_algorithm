@@ -65,6 +65,7 @@ COMMANDS={
  'bfmd':['-m','bfmd_zago.bfmd_zago_pipeline'],
  'cost-transfer-summary':['scripts/summarize_bfmd_excess_distance.py'],
  'test':['-m','unittest','discover','-s','tests','-v'],
+ 'bfmd-fatigue':[],
 }
 
 
@@ -142,13 +143,18 @@ def main():
   if sync_args.budget_cql_run and not (RUNTIME/'outputs/budget_cql/runs'/sync_args.budget_cql_run/'RUN.json').exists():
    sync_parser.error('Completed dataset run does not exist')
   sync_results(sync_args.budget_cql_run);return
+ if args.stage=='bfmd-fatigue':
+  raise SystemExit(subprocess.call([sys.executable,str(ROOT/'19_bfmd_fatigue_validation/code/recover_summary.py')]+rest,cwd=ROOT))
  runtime=prepare()
  if args.stage=='prepare':print('Prepared '+str(runtime));return
  cmd=rest if args.stage=='exec' else COMMANDS[args.stage]+rest
  if cmd and cmd[0]=='--':cmd=cmd[1:]
  if not cmd:raise SystemExit('exec requires Python arguments')
  print('Runtime: '+str(runtime),flush=True)
- raise SystemExit(subprocess.call([sys.executable]+cmd,cwd=runtime))
+ status=subprocess.call([sys.executable]+cmd,cwd=runtime)
+ if status==0 and args.stage=='test' and (ROOT/'19_bfmd_fatigue_validation/code/test_research19.py').exists():
+  status=subprocess.call([sys.executable,str(ROOT/'19_bfmd_fatigue_validation/code/test_research19.py'),'-v'],cwd=ROOT)
+ raise SystemExit(status)
 
 
 if __name__=='__main__':main()

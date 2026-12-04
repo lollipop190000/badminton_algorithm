@@ -191,9 +191,9 @@ def path_likelihood(starts,gg,hh,yy,zz,don,ep,sp,theta,model,kind,base,la,lb,lat
     return total/count,prob,ee,ss
 
 
-def synthetic(run):
+def synthetic(run,kinds=(0,1,2)):
     folder=run/'synthetic';folder.mkdir(exist_ok=True);results=[]
-    for kind in (0,1,2):
+    for kind in kinds:
         ex,_,_=context_for(run,0,kind,1)
         train_starts=np.array([q.index[3] for _,q in ex.d[ex.train].groupby('rally_id',sort=False) if len(q)>=4 and ex.groups[q.index[3]]>=0 and ex.d.action.iloc[q.index[3]]<8],np.int32)
         for regime in ('active','near_null'):
@@ -264,10 +264,10 @@ def controls(run,fold):
 
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--run',type=Path,default=DEFAULT_RUN);ap.add_argument('--stage',choices=['states','profile','synthetic','controls','all'],default='all');ap.add_argument('--fold',type=int);a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--run',type=Path,default=DEFAULT_RUN);ap.add_argument('--stage',choices=['states','profile','synthetic','controls','all'],default='all');ap.add_argument('--fold',type=int);ap.add_argument('--kinds',type=int,nargs='+',default=[0,1,2]);a=ap.parse_args()
     if a.stage in ('states','all'):state_audit(a.run)
     if a.stage in ('profile','all'):profile(a.run)
-    if a.stage in ('synthetic','all'):synthetic(a.run)
+    if a.stage in ('synthetic','all'):synthetic(a.run,a.kinds)
     if a.stage in ('controls','all'):
         for fold in (range(6) if a.fold is None else [a.fold]):controls(a.run,fold)
 
