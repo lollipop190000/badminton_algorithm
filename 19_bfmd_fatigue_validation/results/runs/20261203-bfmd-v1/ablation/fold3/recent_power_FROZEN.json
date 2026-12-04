@@ -1,0 +1,34 @@
+{
+  "mode": 6,
+  "name": "recent_power",
+  "theta": [
+    52368.10347112886,
+    907.5121615680622,
+    3986.5148047627376,
+    22.40648941233647,
+    24.833834913950632
+  ],
+  "inner_nll": 0.37185688569001385,
+  "fixed_physics_theta": [
+    39.95213840707593,
+    426.47823502572004,
+    0.3338215097228111,
+    27.813583887174946,
+    4.957077432702296
+  ],
+  "optimizers": [
+    {
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "nfev": 450
+    },
+    {
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "nfev": 480
+    }
+  ],
+  "scope": "stroke NLL diagnostic only; main free-rally objectives separately completed",
+  "active_parameters": "E0,S0,Pc,beta_e,beta_f",
+  "noCP_definition": null
+}

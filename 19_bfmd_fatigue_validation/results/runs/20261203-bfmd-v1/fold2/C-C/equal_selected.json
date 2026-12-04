@@ -1,0 +1,61 @@
+{
+  "theta": [
+    81223.43093034529,
+    5540.963577195898,
+    1.2235205153519746
+  ],
+  "inner_objective": 0.9997771429275258,
+  "inner_metrics": [
+    {
+      "stroke_nll": 0.3893495318949375,
+      "joint_nll": 1.5206042639038877,
+      "stroke_brier": 0.18969187101903562,
+      "crps": 4.056842137896826,
+      "winner_brier": 0.2568785652281746,
+      "p_A": 0.5150146484375,
+      "pred_mean_length": 9.6649169921875
+    },
+    {
+      "stroke_nll": 0.36048378377230933,
+      "joint_nll": 1.687920510660303,
+      "stroke_brier": 0.17612690687498014,
+      "crps": 4.365683903769842,
+      "winner_brier": 0.2553865947420635,
+      "p_A": 0.4918212890625,
+      "pred_mean_length": 9.2935791015625
+    }
+  ],
+  "objective": "equal",
+  "mc": 64,
+  "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+  "candidate_count": 520,
+  "optimization_status": "finite budget; global convergence unproven",
+  "optimizers": [
+    {
+      "objective": "equal",
+      "restart": 0,
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "iterations": 4,
+      "nfev": 90,
+      "value": 0.9997771429275258
+    },
+    {
+      "objective": "equal",
+      "restart": 1,
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "iterations": 6,
+      "nfev": 126,
+      "value": 0.9999999999999999
+    },
+    {
+      "objective": "equal",
+      "method": "local_Powell",
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "nfev": 61,
+      "value": 0.9999999999999999
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "selected": {
+    "kinematic": {
+      "theta": [
+        3566.642803709744,
+        0.0825364976340097,
+        128.84579558910227,
+        22.904808097945885,
+        18.92297259567437
+      ],
+      "kinematic_objective": 0.9710211357174264,
+      "ending_objective": 5.049961881496618
+    },
+    "joint": {
+      "theta": [
+        22.240543274194955,
+        397.8337090845171,
+        128.99311440417029,
+        22.904808097945885,
+        18.92297259567437
+      ],
+      "kinematic_objective": 0.9806414965518135,
+      "ending_objective": 1.0012478733349934
+    }
+  },
+  "optimizers": [
+    {
+      "objective": "kinematic",
+      "restart": 0,
+      "message": "Maximum number of iterations has been exceeded.",
+      "success": false,
+      "nfev": 378
+    },
+    {
+      "objective": "kinematic",
+      "restart": 1,
+      "message": "Optimization terminated successfully.",
+      "success": true,
+      "nfev": 378
+    },
+    {
+      "objective": "joint",
+      "restart": 0,
+      "message": "Optimization terminated successfully.",
+      "success": true,
+      "nfev": 252
+    },
+    {
+      "objective": "joint",
+      "restart": 1,
+      "message": "Optimization terminated successfully.",
+      "success": true,
+      "nfev": 162
+    }
+  ],
+  "link": "Ridge on prospective task + four pre-transition fatigue covariates",
+  "free_physical_parameters": 3,
+  "terminal_beta": "fixed from the end-event inner-selected Logistic model",
+  "kinematic_targets": [
+    "speed95",
+    "accel95"
+  ]
+}

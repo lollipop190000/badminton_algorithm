@@ -1,0 +1,108 @@
+{
+  "choice": {
+    "alpha": 100.0,
+    "prior_strength": 10.0,
+    "inner_stroke_nll": 0.37488772468647225
+  },
+  "grid": [
+    {
+      "alpha": 3.0,
+      "prior_strength": 0.0,
+      "inner_stroke_nll": 0.45303533835256227
+    },
+    {
+      "alpha": 3.0,
+      "prior_strength": 10.0,
+      "inner_stroke_nll": 0.38431405022949044
+    },
+    {
+      "alpha": 3.0,
+      "prior_strength": 50.0,
+      "inner_stroke_nll": 0.37744535229278064
+    },
+    {
+      "alpha": 10.0,
+      "prior_strength": 0.0,
+      "inner_stroke_nll": 0.4101836189648762
+    },
+    {
+      "alpha": 10.0,
+      "prior_strength": 10.0,
+      "inner_stroke_nll": 0.3811590667187169
+    },
+    {
+      "alpha": 10.0,
+      "prior_strength": 50.0,
+      "inner_stroke_nll": 0.3769063554161133
+    },
+    {
+      "alpha": 30.0,
+      "prior_strength": 0.0,
+      "inner_stroke_nll": 0.3879860239433628
+    },
+    {
+      "alpha": 30.0,
+      "prior_strength": 10.0,
+      "inner_stroke_nll": 0.37783598064342294
+    },
+    {
+      "alpha": 30.0,
+      "prior_strength": 50.0,
+      "inner_stroke_nll": 0.37617851856644763
+    },
+    {
+      "alpha": 100.0,
+      "prior_strength": 0.0,
+      "inner_stroke_nll": 0.37696957104525153
+    },
+    {
+      "alpha": 100.0,
+      "prior_strength": 10.0,
+      "inner_stroke_nll": 0.37488772468647225
+    },
+    {
+      "alpha": 100.0,
+      "prior_strength": 50.0,
+      "inner_stroke_nll": 0.37536348035528166
+    }
+  ],
+  "test_matches": [
+    "YONEX-All-England-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Lee-Chia-Hao-TPE-F",
+    "YONEX-All-England-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Li-Shi-Feng-CHN-6-SF"
+  ],
+  "outer_fold": 2,
+  "inner_folds": [
+    {
+      "train": [
+        "KAPAL-API-Indonesia-Open-2025-Chou-Tien-Chen-TPE-6-vs.-Kunlavut-Vitidsarn-THA-2-SF",
+        "PETRONAS-Malaysia-Open-2025-Kodai-Naraok-JPN-8-vs.-Anders-Antonsen-DEN-2-SF",
+        "PETRONAS-Malaysia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Li-Shi-Feng-CHN-7-SF",
+        "VICTOR-China-Open-2025-Shi-Yu-Qi-CHN-3-vs.-Wang-Zheng-Xing-CHN-F",
+        "YONEX-All-England-Open-2025-Lee-Chia-Hao-TPE-vs.-Alex-Lanier-FRA-SF"
+      ],
+      "validation": [
+        "KAPAL-API-Indonesia-Open-2025-Anders-Antonsen-DEN-3-vs.-Chou-Tien-Chen-TPE-6-F",
+        "KAPAL-API-Indonesia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Anders-Antonsen-DEN-3-SF",
+        "PETRONAS-Malaysia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Anders-Antonsen-DEN-2-F",
+        "VICTOR-China-Open-2025-Chou-Tien-Chen-TPE-6-vs.-Shi-Yu-Qi-CHN-3-SF",
+        "VICTOR-China-Open-2025-Wang-Zheng-Xing-CHN-vs.-Anders-Antonsen-DEN-2-SF"
+      ]
+    },
+    {
+      "train": [
+        "KAPAL-API-Indonesia-Open-2025-Anders-Antonsen-DEN-3-vs.-Chou-Tien-Chen-TPE-6-F",
+        "KAPAL-API-Indonesia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Anders-Antonsen-DEN-3-SF",
+        "PETRONAS-Malaysia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Anders-Antonsen-DEN-2-F",
+        "VICTOR-China-Open-2025-Chou-Tien-Chen-TPE-6-vs.-Shi-Yu-Qi-CHN-3-SF",
+        "VICTOR-China-Open-2025-Wang-Zheng-Xing-CHN-vs.-Anders-Antonsen-DEN-2-SF"
+      ],
+      "validation": [
+        "KAPAL-API-Indonesia-Open-2025-Chou-Tien-Chen-TPE-6-vs.-Kunlavut-Vitidsarn-THA-2-SF",
+        "PETRONAS-Malaysia-Open-2025-Kodai-Naraok-JPN-8-vs.-Anders-Antonsen-DEN-2-SF",
+        "PETRONAS-Malaysia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Li-Shi-Feng-CHN-7-SF",
+        "VICTOR-China-Open-2025-Shi-Yu-Qi-CHN-3-vs.-Wang-Zheng-Xing-CHN-F",
+        "YONEX-All-England-Open-2025-Lee-Chia-Hao-TPE-vs.-Alex-Lanier-FRA-SF"
+      ]
+    }
+  ]
+}

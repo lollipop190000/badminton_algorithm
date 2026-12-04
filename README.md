@@ -61,3 +61,8 @@ GRU는 관측 history에서의 승리확률 기준모형이다. CQL Q는 승률�
 거리 전달을 실제 학습한 통합 비용은 `python run.py integrated-energy --run-id <새로운-run-id>`로 재현한다. 저장된 01/08/10 입력을 재사용하며, 별도 11번 폴더의 M0·M3 v2 비용표가 각각 2,097,152행이다. 미관측 경기 거리 MAE/RMSE 0.266/0.409m, 고정 beta의 M3 전달, 원 비용 대비 분포·순위 및 추정 한계는 [11번 보고서](11_integrated_transition_energy/REPORT.md)를 참조한다. 기존 01~10 비용·정책·모델은 보존한다.
 
 첫 세 타구의 소모량을 차감한 뒤 네 번째 타구부터 정책을 적용하는 실험은 [14번 보고서](14_stamina_policy_integration/REPORT.md)에 있다. M0_v2와 M3_v2 모두 기본 32조건과 20,000회 시행을 사용했다. 보고서에서 고정 Q 종료확률, 예산 제한, 동결 정책과 재최적화 정책의 차이 및 수치 검증을 확인할 수 있다.
+
+
+## BFMD 체력 검증
+
+[연구19: 실제 운동학 기반 재피팅·데이터 한계](19_bfmd_fatigue_validation/REPORT.md) — 12경기 nested CV, 독립 완전표본13랠리, 운동학 예측·식별·합성 검증.

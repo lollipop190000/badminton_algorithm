@@ -1,0 +1,12 @@
+{
+  "correction": "The provisional zero count required winner_available before score-increment recovery. After score recovery the complete 4+ stroke cohort is 13 rallies in 6 matches, 79 total hits, 38 eligible prediction strokes. Data audit metrics already contain 13; the early scope/limitation strings are stale.",
+  "affected": [
+    "early commentary",
+    "RESUME before correction",
+    "STAGE0_EXECUTION limitations string",
+    "provisional FROZEN scope string"
+  ],
+  "numeric_parameter_results_affected": false,
+  "authoritative": "quality/counts.json and rally_audit.csv",
+  "new_analysis": "complete_case.py independently refits nine models, four objectives, six match folds using complete histories only"
+}

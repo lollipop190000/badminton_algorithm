@@ -1,0 +1,34 @@
+{
+  "mode": 3,
+  "name": "no_recovery",
+  "theta": [
+    80666.77946192342,
+    1380.428524787235,
+    988.5589061653557,
+    18.023518922510473,
+    15.854990016959459
+  ],
+  "inner_nll": 0.3734890285924827,
+  "fixed_physics_theta": [
+    52640.239406555076,
+    28.285454869426452,
+    11.148739173420449,
+    5.172845687950793,
+    5.172177542374079
+  ],
+  "optimizers": [
+    {
+      "success": false,
+      "message": "Maximum number of iterations has been exceeded.",
+      "nfev": 750
+    },
+    {
+      "success": false,
+      "message": "Maximum number of iterations has been exceeded.",
+      "nfev": 750
+    }
+  ],
+  "scope": "stroke NLL diagnostic only; main free-rally objectives separately completed",
+  "active_parameters": "E0,S0,Pc,beta_e,beta_f",
+  "noCP_definition": null
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "n": 1,
+    "title": "Lookup versus observed trajectory costs",
+    "note": "B는 공간 상태를 평균한 구종·역할 사영이며 원16구획 직접 lookup이 아니다.",
+    "png": "figures/01.png",
+    "pdf": "figures/01.pdf"
+  },
+  {
+    "n": 2,
+    "title": "Estimated path versus displacement",
+    "note": "bbox 지상 대리궤적의 거리이며 독립 위치 계측값이 아니다.",
+    "png": "figures/02.png",
+    "pdf": "figures/02.pdf"
+  },
+  {
+    "n": 3,
+    "title": "Equal total cost: mean and frame power",
+    "note": "첫100ms 스윙 배분은 가정이다. C와D 총비용은 같다.",
+    "png": "figures/03.png",
+    "pdf": "figures/03.pdf"
+  },
+  {
+    "n": 4,
+    "title": "Resources along one complete observed rally",
+    "note": "독립 피팅한 각 모형의 정규화 상태이며 생리학적 체력 비교가 아니다.",
+    "png": "figures/04.png",
+    "pdf": "figures/04.pdf"
+  },
+  {
+    "n": 5,
+    "title": "Depletion and recovery intervals",
+    "note": "Pc는 대리 척도이며 실제 회복은 현재S와 감소 상한에 달린다.",
+    "png": "figures/05.png",
+    "pdf": "figures/05.pdf"
+  },
+  {
+    "n": 6,
+    "title": "Out-of-fold predictive improvement",
+    "note": "양수는 개선이다. 무한대NLL은 삭제·clipping하지 않고 표시했다. paired구간은 결과표를 따른다.",
+    "png": "figures/06.png",
+    "pdf": "figures/06.pdf"
+  },
+  {
+    "n": 7,
+    "title": "Held-out resource distributions",
+    "note": "상한 추종과 소진 분포다. 관측된 생리 체력 분포가 아니다.",
+    "png": "figures/07.png",
+    "pdf": "figures/07.pdf"
+  },
+  {
+    "n": 8,
+    "title": "Independently fitted parameters",
+    "note": "6개외부fold의 극한해와 변동을 보존했다. 점추정이 생리학적 식별을 뜻하지 않는다.",
+    "png": "figures/08.png",
+    "pdf": "figures/08.pdf"
+  },
+  {
+    "n": 9,
+    "title": "Past resources and subsequent movement",
+    "note": "다음 구간 비용이 이전 체력에 들어가지 않았다. 산점도는 인과 증거가 아니다.",
+    "png": "figures/09.png",
+    "pdf": "figures/09.pdf"
+  },
+  {
+    "n": 10,
+    "title": "Prospective kinematic prediction",
+    "note": "같은 Ridge구조에서 자원변수만 추가했다. 서로 다른 종속변수의 절대RMSE는 직접 비교하지 않는다.",
+    "png": "figures/10.png",
+    "pdf": "figures/10.pdf"
+  },
+  {
+    "n": 11,
+    "title": "Profiles and local identifiability",
+    "note": "제한예산으로 다른좌표를 재최적화했다. 로그표시 하한1e-20은 원수치를 변경하지 않는다.",
+    "png": "figures/11.png",
+    "pdf": "figures/11.pdf"
+  },
+  {
+    "n": 12,
+    "title": "Full synthetic rally recovery",
+    "note": "3개비용·active/near-null·각2seed의12자료. 상태/확률 복원오차도 별도 보존했다.",
+    "png": "figures/12.png",
+    "pdf": "figures/12.pdf"
+  },
+  {
+    "n": 13,
+    "title": "Cost controls and dynamics ablations",
+    "note": "NLL 진단의 전체파라미터 재피팅이다. 주9개모형은 네 목적함수를 모두 탐색했다.",
+    "png": "figures/13.png",
+    "pdf": "figures/13.pdf"
+  },
+  {
+    "n": 14,
+    "title": "Descriptive within-dataset relative effects",
+    "note": "상태·Q사건·평가표본이 달라 절대성능이나 데이터우열 비교가 아니다. 무한대 값은 표에서 확인한다.",
+    "png": "figures/14.png",
+    "pdf": "figures/14.pdf"
+  },
+  {
+    "n": 15,
+    "title": "Match-level effects and uncertainty",
+    "note": "paired95%구간과 sign permutation은 paired_statistics.csv에 보존했다. 선수 반복은 추가 의존성이다.",
+    "png": "figures/15.png",
+    "pdf": "figures/15.pdf"
+  },
+  {
+    "n": 16,
+    "title": "Continuous-history availability",
+    "note": "전체 운동학 행수와 처음부터 연속인 랠리 수를 구분했다. 완전 표본은13랠리/6경기다.",
+    "png": "figures/16.png",
+    "pdf": "figures/16.pdf"
+  }
+]

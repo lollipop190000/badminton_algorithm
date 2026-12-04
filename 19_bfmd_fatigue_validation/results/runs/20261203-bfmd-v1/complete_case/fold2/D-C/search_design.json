@@ -1,0 +1,70 @@
+{
+  "scales": [
+    364.64420281057664,
+    58.11003799972098,
+    76.34815513129934
+  ],
+  "seed": 282515,
+  "search_mc": 64,
+  "search_start_rows": [
+    [
+      3,
+      9,
+      14,
+      55,
+      60,
+      66,
+      74,
+      78
+    ],
+    [
+      27,
+      31,
+      70
+    ]
+  ],
+  "baseline": [
+    {
+      "stroke_nll": 0.8449697520518672,
+      "joint_nll": 2.456207811254643,
+      "stroke_brier": 0.4925842869999049,
+      "crps": 1.3412078373015872,
+      "winner_brier": 0.3028893849206349,
+      "p_A": 0.484375,
+      "pred_mean_length": 3.0859375
+    },
+    {
+      "stroke_nll": 1.0810507742999114,
+      "joint_nll": 2.3695702981978886,
+      "stroke_brier": 0.5780182987323916,
+      "crps": 1.1883267195767195,
+      "winner_brier": 0.27166005291005296,
+      "p_A": 0.5520833333333334,
+      "pred_mean_length": 3.0260416666666665
+    }
+  ],
+  "train_matches": [
+    [
+      "PETRONAS-Malaysia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Anders-Antonsen-DEN-2-F",
+      "VICTOR-China-Open-2025-Wang-Zheng-Xing-CHN-vs.-Anders-Antonsen-DEN-2-SF"
+    ],
+    [
+      "PETRONAS-Malaysia-Open-2025-Kodai-Naraok-JPN-8-vs.-Anders-Antonsen-DEN-2-SF",
+      "VICTOR-China-Open-2025-Chou-Tien-Chen-TPE-6-vs.-Shi-Yu-Qi-CHN-3-SF",
+      "YONEX-All-England-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Li-Shi-Feng-CHN-6-SF"
+    ]
+  ],
+  "evaluation_matches": [
+    [
+      "PETRONAS-Malaysia-Open-2025-Kodai-Naraok-JPN-8-vs.-Anders-Antonsen-DEN-2-SF",
+      "VICTOR-China-Open-2025-Chou-Tien-Chen-TPE-6-vs.-Shi-Yu-Qi-CHN-3-SF",
+      "YONEX-All-England-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Li-Shi-Feng-CHN-6-SF"
+    ],
+    [
+      "PETRONAS-Malaysia-Open-2025-Shi-Yu-Qi-CHN-1-vs.-Anders-Antonsen-DEN-2-F",
+      "VICTOR-China-Open-2025-Wang-Zheng-Xing-CHN-vs.-Anders-Antonsen-DEN-2-SF"
+    ]
+  ],
+  "donor_k": 4,
+  "source": "original PR33 scalar() plus annotation-causal inputs"
+}

@@ -1,0 +1,45 @@
+{
+  "theta": [
+    329.96671491883495,
+    56411700.571928516,
+    67.63545503291915
+  ],
+  "inner_objective": 1.0,
+  "inner_metrics": [
+    {
+      "stroke_nll": 1.212905068746079,
+      "joint_nll": 2.826812954692243,
+      "stroke_brier": 0.6438440595354352
+    },
+    {
+      "stroke_nll": 0.7577195378366686,
+      "joint_nll": 3.033496269655806,
+      "stroke_brier": 0.42824589883800407
+    }
+  ],
+  "objective": "nll",
+  "mc": 0,
+  "selection": "minimum mean inner-fold normalized objective; no outer test selection",
+  "candidate_count": 148,
+  "optimization_status": "finite budget; global convergence unproven",
+  "optimizers": [
+    {
+      "objective": "nll",
+      "restart": 0,
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "iterations": 4,
+      "nfev": 90,
+      "value": 1.0
+    },
+    {
+      "objective": "nll",
+      "restart": 1,
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "iterations": 2,
+      "nfev": 54,
+      "value": 1.0
+    }
+  ]
+}

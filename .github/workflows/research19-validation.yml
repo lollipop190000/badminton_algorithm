@@ -1,0 +1,56 @@
+name: Research19 publication validation
+on:
+  push:
+    branches: [research/19-bfmd-fatigue-validation]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: research19-validation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  repository:
+    name: Repository validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: github_publish
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: github_publish
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Test repository rules
+        run: python -m unittest discover -s tools/tests -v
+      - name: Verify syntax, report links and artifact hashes
+        run: python tools/check_repository.py
+  research:
+    name: Research tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: github_publish
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: github_publish
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: github_publish/requirements-ci.txt
+      - run: python -m pip install -r requirements-ci.txt
+      - name: Test retained research and Research19
+        env:
+          MPLBACKEND: Agg
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+        run: python run.py test
+      - name: Test preserved Critical Power core
+        run: python -m unittest discover -s 18_critical_power_capacity -p test_core.py -v

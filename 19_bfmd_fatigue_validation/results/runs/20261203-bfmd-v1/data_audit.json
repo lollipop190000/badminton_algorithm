@@ -1,0 +1,29 @@
+{
+  "matches": 12,
+  "recorded_hits": 10989,
+  "archived_player_rows": 19922,
+  "archived_mid_rows": 14088,
+  "archived_complete_T": 7444,
+  "archived_complete_features": 7206,
+  "rallies": 1028,
+  "complete_pair_rallies": 68,
+  "complete_rallies_4plus": 13,
+  "observed_pair_transitions": 3244,
+  "missing_pair_transitions": 6717,
+  "common_state": "last three shot types; current type conditioned; Q next shot type; N=10; no synthetic landing labels",
+  "D_status": "available_with_explicit_100ms_swing_allocation_assumption",
+  "causality": "one-sided court sample; exponential position filter; backward derivatives; upstream bbox/hit annotations may be inferred offline",
+  "M3": {
+    "beta": [
+      0.0,
+      1.0,
+      0.25,
+      0.6234
+    ],
+    "denominator": 2.117928286058064,
+    "v0": 3.0492896829408895,
+    "kappa": 9.436107979461633
+  },
+  "normalization_limitation": "frozen imported BFMD normalization uses historical 8 matches; preserved by instruction, not fold-estimated",
+  "swing_service_proxy": "mean of frozen eight mid-rally swing costs, positive; not measured service cost"
+}

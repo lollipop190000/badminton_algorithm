@@ -1,0 +1,19 @@
+test_evaluation_history_cannot_change_training_calibration (__main__.DatasetTests.test_evaluation_history_cannot_change_training_calibration) ... ok
+test_imputation_preserves_frame_total_and_never_zeros_missing (__main__.DatasetTests.test_imputation_preserves_frame_total_and_never_zeros_missing) ... ok
+test_joint_donors_are_training_only (__main__.DatasetTests.test_joint_donors_are_training_only) ... ok
+test_logistic_train_mean_WLQ_preserved (__main__.DatasetTests.test_logistic_train_mean_WLQ_preserved) ... ok
+test_null_models_equal_natural (__main__.DatasetTests.test_null_models_equal_natural) ... ok
+test_prefix_physics_never_uses_next_interval (__main__.DatasetTests.test_prefix_physics_never_uses_next_interval) ... ok
+test_causal_filter_prefix_invariant (__main__.NumericalTests.test_causal_filter_prefix_invariant) ... ok
+test_fair_scores_are_ensemble_unbiased (__main__.NumericalTests.test_fair_scores_are_ensemble_unbiased) ... ok
+test_infeasible_candidate_has_explicit_penalty (__main__.NumericalTests.test_infeasible_candidate_has_explicit_penalty) ... ok
+test_match_pairing_ignores_index_column_name_collision (__main__.NumericalTests.test_match_pairing_ignores_index_column_name_collision) ... ok
+test_moving_cap_feasibility_exposes_shortfall (__main__.NumericalTests.test_moving_cap_feasibility_exposes_shortfall) ... ok
+test_recovery_can_precede_gross_demand (__main__.NumericalTests.test_recovery_can_precede_gross_demand) ... ok
+test_scalar_matches_original_core (__main__.NumericalTests.test_scalar_matches_original_core) ... ok
+test_training_only_feasibility_guard (__main__.NumericalTests.test_training_only_feasibility_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 5.774s
+
+OK

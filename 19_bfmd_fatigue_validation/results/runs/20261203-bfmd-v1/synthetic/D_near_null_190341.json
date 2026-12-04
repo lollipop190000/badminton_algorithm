@@ -1,0 +1,45 @@
+{
+  "cost": "D",
+  "regime": "near_null",
+  "seed": 190341,
+  "n_rallies": 400,
+  "n_strokes": 3664,
+  "true_theta": [
+    6184847.407818868,
+    631461.4882599219,
+    763031.0746949854,
+    4.0,
+    4.0
+  ],
+  "estimated_theta": [
+    31.759521648749846,
+    0.16103758659290185,
+    51.59489163812452,
+    6.396433717998805,
+    19.332409349940143
+  ],
+  "relative_parameter_error": [
+    0.9999948649466099,
+    0.9999997449763927,
+    0.9999323816639332,
+    0.5991084294997013,
+    3.8331023374850357
+  ],
+  "E_normalized_rmse": 0.9971998954292247,
+  "S_normalized_rmse": 0.9977825965306832,
+  "probability_rmse": 0.0022996391395873447,
+  "nll": 1.5042197060481803,
+  "optimizers": [
+    {
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "nfev": 210
+    },
+    {
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "nfev": 240
+    }
+  ],
+  "calibration_law": "same original train-visit calibration law for generation and recovery; not refitted on synthetic visits"
+}

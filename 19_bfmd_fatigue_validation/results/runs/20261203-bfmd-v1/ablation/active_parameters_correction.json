@@ -1,0 +1,13 @@
+{
+  "scope": "metadata clarification; no candidate, parameter or score changed",
+  "short_only": {
+    "searched": "E0,S0,Pc,beta_e,beta_f",
+    "effective": "S0,Pc,beta_e,beta_f",
+    "reason": "long-term ceiling disabled"
+  },
+  "recent_power": {
+    "searched": "E0,S0,Pc,beta_e,beta_f",
+    "effective": "E0,Pc,beta_e,beta_f",
+    "reason": "S0 cancels from normalized recent-power state"
+  }
+}
