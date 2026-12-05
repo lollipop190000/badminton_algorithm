@@ -176,12 +176,23 @@ def main():
     p.add_argument('--seed',type=int,default=20261104)
     p.add_argument('--grid-intervals',type=int,default=40);p.add_argument('--max-grid-intervals',type=int,default=160)
     p.add_argument('--resume',action='store_true');p.add_argument('--grids-only',action='store_true')
+    p.add_argument('--bellman-threads',type=int,help='Set the number of Numba threads used by the Bellman solver')
+    p.add_argument('--archive-grid-with-refinement-warning',action='store_true',
+                   help='Save a grids-only result with its original refinement diagnostics even if refinement fails')
     p.add_argument('--no-sensitivity',action='store_true')
     p.add_argument('--smash-specialist',action='store_true',help='Opponent only: smash preference and W/L odds both ×1.5')
     p.add_argument('--axelsen-profile',type=Path,help='Axelsen shot and destination probabilities for the opponent only')
     p.add_argument('--recreate-fixed-grid',type=Path,help='Use the archived M3 400-interval grid hashes and retain its nonpassing refinement evidence')
     p.add_argument('--cpu',action='store_true',help='Use CPU for existing CQL checkpoints')
     args=p.parse_args()
+    if args.archive_grid_with_refinement_warning and not args.grids_only:
+        p.error('--archive-grid-with-refinement-warning requires --grids-only')
+    if args.bellman_threads is not None:
+        import numba
+        if not 1 <= args.bellman_threads <= numba.config.NUMBA_NUM_THREADS:
+            p.error('--bellman-threads must be between 1 and the configured Numba thread pool size')
+        numba.set_num_threads(args.bellman_threads)
+        print(f'Bellman threads: {numba.get_num_threads()}',flush=True)
     if args.smash_specialist and args.axelsen_profile:
         p.error('Select one opponent profile')
     if args.recreate_fixed_grid is not None:
@@ -266,7 +277,11 @@ def main():
         mirrored_roles=specialized,recreate_fixed_grid=args.recreate_fixed_grid,
         opponent_metadata=args.opponent_metadata)
     if args.recreate_fixed_grid is None:
-        require_numerical_grid(grid_status)
+        if args.archive_grid_with_refinement_warning:
+            if not grid_status['passed']:
+                print('Saved grid with a nonpassing refinement result',flush=True)
+        else:
+            require_numerical_grid(grid_status)
     elif grid_status.get('grid_recreated_from_reference_sha256') != digest(args.recreate_fixed_grid):
         raise ValueError('Fixed-grid status does not match the archived reference')
     if args.grids_only:return

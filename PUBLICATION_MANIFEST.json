@@ -939,8 +939,8 @@
     },
     {
       "path": "03_cql_v2_policy/code/scripts/compare_integrated_cql.py",
-      "bytes": 24392,
-      "sha256": "682534334fa9f5c90990f6a088da407a2bbedc75a0fc73aca56365eb2f9701a4"
+      "bytes": 25420,
+      "sha256": "36f30f784a0460a2299809100d1148ceadf1a24f1f7cea044f629daead384224"
     },
     {
       "path": "03_cql_v2_policy/code/scripts/download_axelsen_source.py",
@@ -961,6 +961,11 @@
       "path": "03_cql_v2_policy/code/scripts/prepare_axelsen_profile.py",
       "bytes": 9595,
       "sha256": "ef11b6680e3116cdd64ae23f046361bb32487ee48cc3e415a88100e6e5e83193"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/restore_bellman_grids.py",
+      "bytes": 3856,
+      "sha256": "8e4947880eafbd964d7124f1dc9a814efadf4ace0616fa33913839bc9397cfa0"
     },
     {
       "path": "03_cql_v2_policy/code/scripts/summarize_integrated_comparison.py",
@@ -1064,8 +1069,8 @@
     },
     {
       "path": "03_cql_v2_policy/REPORT.md",
-      "bytes": 37361,
-      "sha256": "0fe22984c9cc0c0444475f549a67e74d883479a909216cdf95411af6ffdab59c"
+      "bytes": 38219,
+      "sha256": "fd8deff6e7e1b11e62192873f12b671d4c681ac6943c903f3e76d03ff4ebe66c"
     },
     {
       "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
@@ -3936,6 +3941,26 @@
       "path": "03_cql_v2_policy/results/runs/20261202-axelsen-rally-sequences/sequences.json",
       "bytes": 139045,
       "sha256": "f89d45bf83946b6d1727372c2a4ef065fa04b0319b379136700e3f330b596e65"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261204-bellman-grid-archive/archive.json",
+      "bytes": 14205,
+      "sha256": "4ef0d0461064b4b0645f50e60405595ff9e84384f5f9c8c94d4f46e90a5e2790"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261204-bellman-grid-archive/config.json",
+      "bytes": 1055,
+      "sha256": "2c251134277de517ca6201f0c7b393937df1d0a35a079e2015d48a047b0967c5"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261204-bellman-grid-archive/REPRODUCE.md",
+      "bytes": 2348,
+      "sha256": "097a90655d2a4c3bde86afe6beacffc886d95f8dbcac2ca1abc1c4b71f048fde"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261204-bellman-grid-archive/RUN.json",
+      "bytes": 3426,
+      "sha256": "db03223c4ba8e0c2acb546fa860d875a88b833bd947fea20cfe4d0ecd0225c98"
     },
     {
       "path": "04_markov_parity/code/DETAILS.md",
@@ -12353,5 +12378,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2132119724
+  "uploaded_content_bytes": 2132146500
 }

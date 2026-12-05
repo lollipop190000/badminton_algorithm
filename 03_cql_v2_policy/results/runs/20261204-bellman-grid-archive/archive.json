@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "revision": "fc71bc99aaf52489ee43b2271128c23f0734fcb1",
+  "started_at": 1796390494.047313,
+  "active_numba_threads": 32,
+  "completed_at": 1796392019.026282,
+  "grids": {
+    "m0-axelsen": {
+      "model": "M0",
+      "opponent": "axelsen",
+      "intervals": 320,
+      "value_storage": "mean_value_only_float64",
+      "array": {
+        "name": "integrated_A.npy",
+        "bytes": 6752895104,
+        "sha256": "64b88782f8754c16a01977ce73e3e636789a83825c95871491eb705d7802ee87",
+        "parts": [
+          {
+            "name": "m0-axelsen.part000.zst",
+            "bytes": 45158037,
+            "sha256": "fc0f37126e1538a242d188c65d0607603f34338cc47bfdd48b7f974c846b4829",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part001.zst",
+            "bytes": 97272159,
+            "sha256": "b9a1962e1c920093191512bb1ce87ded1b548681f6d889be1d06f8d5f8be06a7",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part002.zst",
+            "bytes": 134879546,
+            "sha256": "df7385a5c36ee3a25554638fd68201cf3598013bc75893cf2ce60593900cd3ee",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part003.zst",
+            "bytes": 154574207,
+            "sha256": "7c9017e3b5f1ecd26cef1735e4149291b0a0af2412c932907f7d1ecd0398a69a",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part004.zst",
+            "bytes": 181456852,
+            "sha256": "07e9f839413ec4d943e84ec69029c3f3b8cc7a0413f91eb8314f26c4c0488c09",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part005.zst",
+            "bytes": 200486433,
+            "sha256": "5bda12b4feb878823c4a4e6b585cd19540e1ceeb581713882fbcd9e50dabc1f2",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part006.zst",
+            "bytes": 226316306,
+            "sha256": "36f2c4f391527567c6172b05df1b6e2056766ae3613f4a48fc8ba2c038dcf4a6",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part007.zst",
+            "bytes": 244995456,
+            "sha256": "c8e94da4c96ee087e8ab6d145009a47cf403a27ec64f3ad5c543186e4c60d241",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part008.zst",
+            "bytes": 270934423,
+            "sha256": "8bc8742ed92568c83d87df9a51932990480b9f408202af3499772b2a032331c8",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part009.zst",
+            "bytes": 294165714,
+            "sha256": "cfb2777b11f4c871bfbcb53908e8dd8174e7d35d149c9b39db6f2473a7130d34",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part010.zst",
+            "bytes": 306825020,
+            "sha256": "e782b0614616fe30db2f9760d7153e37b5c1d89b14143a0623807a0151aed9d8",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part011.zst",
+            "bytes": 305714664,
+            "sha256": "b124b4373bab7c1f8add3ac6a08862729b8908d8681852a9b4524c9dea02fedc",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m0-axelsen.part012.zst",
+            "bytes": 177031356,
+            "sha256": "350be68c3638d83592193792d8af9339808ca56887b7bfecda2a5a39ced212e3",
+            "grid_bytes": 310444160
+          }
+        ]
+      },
+      "metadata": {
+        "integrated_A.json": {
+          "name": "m0-axelsen.integrated_A.json",
+          "bytes": 158,
+          "sha256": "105b5c164cbee3346a15f2c7a849163fa60a814d5be7e595327cd89bc79f711e"
+        },
+        "grid_status.json": {
+          "name": "m0-axelsen.grid_status.json",
+          "bytes": 1750,
+          "sha256": "ecc0a7b5c8399af0ed636470fbd390518f02e6f1d8db830724def9eb9a161c74"
+        },
+        "config.json": {
+          "name": "m0-axelsen.config.json",
+          "bytes": 3127,
+          "sha256": "7139b4404e4eb8de40af4c5b344490d6bca19ea2e8187e41bf71fd4583f840ac"
+        }
+      },
+      "validation": {
+        "grid_intervals": 320,
+        "max_refinement_difference": 0.01816841463126284,
+        "bellman_residual": 0.0,
+        "coarse_intervals": 160,
+        "grid_storage": "mean_value_only_float64",
+        "passed": true,
+        "player_B": "exact exchange of budgets and parity after tensor symmetry or mirrored-role checks",
+        "cost_fingerprint": "5e65adf8831f485e85067a65a8e2aa26c378ecaceaa7fd73d30c2c3d60753a93",
+        "execution_source_sha256": {
+          "scripts/compare_integrated_cql.py": "36f30f784a0460a2299809100d1148ceadf1a24f1f7cea044f629daead384224",
+          "src/budget_policy_comparison.py": "b0ea696149c547b0a9965286ab276b5a9977ab254236c88cecfa1c6024acb4e4",
+          "src/energy_strategy.py": "9913e0ad0366a67c75d97acd92e7cded3ca0ad5ab745f240634f6958e6b07ef8",
+          "src/budget_cql_contract.py": "e25582770cc887a38848aaee4d22c211848b389de7f22081bae551eef955000e",
+          "src/cql_model.py": "feb8c8d5f62fa935f520878bfad241b2081df0fbdf44e6f0fabe4b3852c09b69",
+          "src/fatigue_baseline.py": "209a80428ae8bbad53230f029023a2e95c1514c911f5087208fe044121e9afd1",
+          "src/build_fatigue_transition.py": "260975e056f5d09829740a886ea0b3ddcdcb48e293c89e800e21198104f28f6b",
+          "src/fit_fatigue_terminal.py": "42eb2f18539547ec6df48296121b644bc9fc6d0695444a9da16038432402a49e",
+          "src/budget_value_grid.py": "841eb0dbbe218e043fb7f5e42e7c3f0998ec12603f87fce749067b449944e07d",
+          "src/opponent_profile.py": "3eb76873547e067576ecf37a7fe4509cbcfd42e59a209c1b089d76c8088d6638",
+          "src/axelsen_opponent.py": "b13b081ae52154d0429566a82728e31d0263817c6d3284b9a01ae237e598c57d"
+        },
+        "grid_file_sha256": {
+          "integrated_A.npy": "64b88782f8754c16a01977ce73e3e636789a83825c95871491eb705d7802ee87",
+          "integrated_A.json": "105b5c164cbee3346a15f2c7a849163fa60a814d5be7e595327cd89bc79f711e"
+        }
+      },
+      "historical_array_sha256": "64b88782f8754c16a01977ce73e3e636789a83825c95871491eb705d7802ee87",
+      "matches_historical_array": true
+    },
+    "m3-axelsen": {
+      "model": "M3",
+      "opponent": "axelsen",
+      "intervals": 400,
+      "value_storage": "mean_value_only_float64",
+      "array": {
+        "name": "integrated_A.npy",
+        "bytes": 10538254464,
+        "sha256": "7a41bd670082498560f0bf84003b2d6767b66fcf1e313001626e50a0894454b1",
+        "parts": [
+          {
+            "name": "m3-axelsen.part000.zst",
+            "bytes": 32435703,
+            "sha256": "360e0fcad9fee835fd176c2083be2cd3232a223dd2cdaa528ba56d4a0c8abca1",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part001.zst",
+            "bytes": 72668548,
+            "sha256": "a1417a72fa5e22a88f665cfe2f7a1a0280588aa3a4db6fcfd9614b38e67d4b8e",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part002.zst",
+            "bytes": 100565881,
+            "sha256": "b841dcc2aa6d9324e39e78a0e17117112f65843538ba1705a63e5a8d663215dc",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part003.zst",
+            "bytes": 120466640,
+            "sha256": "65341ee94c9b17dcb0657de823d44eba4d3c77b6ae4789f6a94333836685595b",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part004.zst",
+            "bytes": 138186626,
+            "sha256": "208eac74a097cb5714ed475d0faedeb7834ff5a7971b38fb7aea0bd67ca8549a",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part005.zst",
+            "bytes": 156832977,
+            "sha256": "d4f8c6d966da6d9604860ffe0d42cf016ebf6207c32bd7ace8de7b562749f89b",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part006.zst",
+            "bytes": 166871139,
+            "sha256": "d4b96ace5cf5903843504603fa41d00be39ce4e2ace11277dbd3af2f7bcdf64d",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part007.zst",
+            "bytes": 186846837,
+            "sha256": "a1b260602b6bae5059e3823784c844040487c147f18a0f556f3eadd24774912e",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part008.zst",
+            "bytes": 199417396,
+            "sha256": "acb59b620c03c0fb32649b1aee74f1c8b2338bba8934a40b58e94e50998c2e14",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part009.zst",
+            "bytes": 213761876,
+            "sha256": "cf2484f512ccc7dc30bf87948a9cc7ff9d2fed838647ca400203548daef78f56",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part010.zst",
+            "bytes": 230056745,
+            "sha256": "f0d64a8d70ed2680b03679dbb6bc97da5ee608a72ab6a36058a3f5daf4972a60",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part011.zst",
+            "bytes": 241085200,
+            "sha256": "b724644c55fb1ec3f0b2ef154f3a4225fab346c881501808c872f541e0e508c4",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part012.zst",
+            "bytes": 260511329,
+            "sha256": "6dec6a7971f8ba4e08d014ffefc3abbae565ac0d6eed6d09678d816e82fe1ea3",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part013.zst",
+            "bytes": 274685495,
+            "sha256": "15db42dd55ac071c23d6fed415130d31c401d5ac7e17bb38ea2b646e74980acd",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part014.zst",
+            "bytes": 292122857,
+            "sha256": "a999101182395a37919b3695c250e3e5c5a9892fd83bd5aefb21d79ed9d092ff",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part015.zst",
+            "bytes": 305806473,
+            "sha256": "2b2f6ea380fd1abb33bf56f099eafba37f5f64c42ccabe23bf63627b2093950e",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part016.zst",
+            "bytes": 306452231,
+            "sha256": "6fa5df2c633487ca4df89395c6e3c95527de98ac1214fb8678136ad6d5f885cd",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part017.zst",
+            "bytes": 306613345,
+            "sha256": "4e4607e6dcbe3bc834f7488148541f6e3b56e4f31251a112a05ce08913520433",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part018.zst",
+            "bytes": 305477079,
+            "sha256": "cec1c60023345d30ed16a35edae309670b2100f35ae15387e933a783468130b4",
+            "grid_bytes": 536870912
+          },
+          {
+            "name": "m3-axelsen.part019.zst",
+            "bytes": 192913421,
+            "sha256": "72d3131df2ffa0e49b033ecc4b97de491ae4b2147032f6ac909b1ebeb1456c04",
+            "grid_bytes": 337707136
+          }
+        ]
+      },
+      "metadata": {
+        "integrated_A.json": {
+          "name": "m3-axelsen.integrated_A.json",
+          "bytes": 158,
+          "sha256": "94e85f787f7640504836f34f1bfbad3707c4f4d4a86a3ea89fc2d0ea6d4d8d1d"
+        },
+        "grid_status.json": {
+          "name": "m3-axelsen.grid_status.json",
+          "bytes": 1752,
+          "sha256": "38854bfcf5e5fa67d0c2621e4c90efd6c61ac905373019ffe4ca0963bd5e2fb3"
+        },
+        "config.json": {
+          "name": "m3-axelsen.config.json",
+          "bytes": 3127,
+          "sha256": "7a7b34b2a23965e1608aa5bbb913e462ed1edf8e0e13048edcfbc09fe82cc004"
+        }
+      },
+      "validation": {
+        "grid_intervals": 400,
+        "max_refinement_difference": 0.020514453724376436,
+        "bellman_residual": 0.0,
+        "coarse_intervals": 200,
+        "grid_storage": "mean_value_only_float64",
+        "passed": false,
+        "player_B": "exact exchange of budgets and parity after tensor symmetry or mirrored-role checks",
+        "cost_fingerprint": "9e8a1dc4c389f412d4dd28fcb2525dfb5c218da8a57a276c8eaf1c48ec80bb93",
+        "execution_source_sha256": {
+          "scripts/compare_integrated_cql.py": "36f30f784a0460a2299809100d1148ceadf1a24f1f7cea044f629daead384224",
+          "src/budget_policy_comparison.py": "b0ea696149c547b0a9965286ab276b5a9977ab254236c88cecfa1c6024acb4e4",
+          "src/energy_strategy.py": "9913e0ad0366a67c75d97acd92e7cded3ca0ad5ab745f240634f6958e6b07ef8",
+          "src/budget_cql_contract.py": "e25582770cc887a38848aaee4d22c211848b389de7f22081bae551eef955000e",
+          "src/cql_model.py": "feb8c8d5f62fa935f520878bfad241b2081df0fbdf44e6f0fabe4b3852c09b69",
+          "src/fatigue_baseline.py": "209a80428ae8bbad53230f029023a2e95c1514c911f5087208fe044121e9afd1",
+          "src/build_fatigue_transition.py": "260975e056f5d09829740a886ea0b3ddcdcb48e293c89e800e21198104f28f6b",
+          "src/fit_fatigue_terminal.py": "42eb2f18539547ec6df48296121b644bc9fc6d0695444a9da16038432402a49e",
+          "src/budget_value_grid.py": "841eb0dbbe218e043fb7f5e42e7c3f0998ec12603f87fce749067b449944e07d",
+          "src/opponent_profile.py": "3eb76873547e067576ecf37a7fe4509cbcfd42e59a209c1b089d76c8088d6638",
+          "src/axelsen_opponent.py": "b13b081ae52154d0429566a82728e31d0263817c6d3284b9a01ae237e598c57d"
+        },
+        "grid_file_sha256": {
+          "integrated_A.npy": "7a41bd670082498560f0bf84003b2d6767b66fcf1e313001626e50a0894454b1",
+          "integrated_A.json": "94e85f787f7640504836f34f1bfbad3707c4f4d4a86a3ea89fc2d0ea6d4d8d1d"
+        }
+      },
+      "historical_array_sha256": "7a41bd670082498560f0bf84003b2d6767b66fcf1e313001626e50a0894454b1",
+      "matches_historical_array": true
+    }
+  },
+  "simulation_runs": 0
+}
