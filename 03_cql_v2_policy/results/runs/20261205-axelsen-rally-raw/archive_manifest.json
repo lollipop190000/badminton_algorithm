@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "release": "https://github.com/lollipop190000/badminton_algorithm/releases/tag/axelsen-rally-raw-20261205",
+  "models": {
+    "M0": {
+      "path": "axelsen-rally-raw-M0.zip",
+      "bytes": 428574009,
+      "sha256": "8fb61a496cb69a63770e902f6c797daf06526fc9e3ef5aa6eb2915c50e48e008",
+      "rows": {
+        "shots": 15125905,
+        "rallies": 3840000
+      },
+      "archive_comparison": {
+        "outcome_A_different": 0,
+        "cost_a_max_abs_error": 0,
+        "cost_b_max_abs_error": 0,
+        "steps_different": 0,
+        "exhaust_a_different": 0,
+        "exhaust_b_different": 0
+      }
+    },
+    "M3": {
+      "path": "axelsen-rally-raw-M3.zip",
+      "bytes": 432128643,
+      "sha256": "c6a465b02a77f4484bd0b483c11ddb9bf5b5d3d2fbf23039ecd8cb424604d822",
+      "rows": {
+        "shots": 15144170,
+        "rallies": 3840000
+      },
+      "archive_comparison": {
+        "outcome_A_different": 1,
+        "cost_a_max_abs_error": 72.60049438476562,
+        "cost_b_max_abs_error": 48.60911452770233,
+        "steps_different": 0,
+        "exhaust_a_different": 1,
+        "exhaust_b_different": 0
+      }
+    }
+  }
+}

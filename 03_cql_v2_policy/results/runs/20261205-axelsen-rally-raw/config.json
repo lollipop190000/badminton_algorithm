@@ -1,0 +1,78 @@
+{
+  "M0": {
+    "model": "M0",
+    "seed": 20261104,
+    "samples": 20000,
+    "conditions": 32,
+    "policies": [
+      "energy",
+      "cql_seed42",
+      "cql_seed43",
+      "cql_seed44",
+      "cql_seed45",
+      "cql_seed46"
+    ],
+    "replay_does_not_solve_grid": true,
+    "revision": "82101c0f245e0ebf57f95e2a74ac5e30dedff5a2",
+    "source_sha256": {
+      "scripts\\capture_axelsen_rallies.py": "6d1dfda298f51dc2de05c63c387a69ce8d2a6fc9a827afefdc8aae95908b78f1",
+      "src\\budget_policy_comparison.py": "48d964a9f3de7e39175614da27e8ccd0caddfdf8c2e70e19254c9cb07e6e8a07"
+    },
+    "grid_sha256": "64b88782f8754c16a01977ce73e3e636789a83825c95871491eb705d7802ee87",
+    "profile_sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612",
+    "training_sha256": "e1aa38b607415e2b4f51c238bfefa2a6bda5cc2fd019a82f7a78d197e4bd0fdc",
+    "cost_fingerprint": "5e65adf8831f485e85067a65a8e2aa26c378ecaceaa7fd73d30c2c3d60753a93",
+    "environment": {
+      "python": "3.13.9",
+      "torch": "2.13.0+cpu",
+      "numpy": "2.5.2",
+      "platform": "Windows"
+    },
+    "terminal_event_codes": {
+      "0": "continues",
+      "1": "actor_error",
+      "2": "actor_winner",
+      "3": "A_budget_exhausted",
+      "4": "B_budget_exhausted",
+      "5": "both_budgets_exhausted"
+    }
+  },
+  "M3": {
+    "model": "M3",
+    "seed": 20261104,
+    "samples": 20000,
+    "conditions": 32,
+    "policies": [
+      "energy",
+      "cql_seed42",
+      "cql_seed43",
+      "cql_seed44",
+      "cql_seed45",
+      "cql_seed46"
+    ],
+    "replay_does_not_solve_grid": true,
+    "revision": "82101c0f245e0ebf57f95e2a74ac5e30dedff5a2",
+    "source_sha256": {
+      "scripts\\capture_axelsen_rallies.py": "6d1dfda298f51dc2de05c63c387a69ce8d2a6fc9a827afefdc8aae95908b78f1",
+      "src\\budget_policy_comparison.py": "48d964a9f3de7e39175614da27e8ccd0caddfdf8c2e70e19254c9cb07e6e8a07"
+    },
+    "grid_sha256": "7a41bd670082498560f0bf84003b2d6767b66fcf1e313001626e50a0894454b1",
+    "profile_sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612",
+    "training_sha256": "a94c5b45f5a4a1179acc0da65d851d62c6ac5375ddb5d73683dcb72cccc30436",
+    "cost_fingerprint": "9e8a1dc4c389f412d4dd28fcb2525dfb5c218da8a57a276c8eaf1c48ec80bb93",
+    "environment": {
+      "python": "3.13.9",
+      "torch": "2.13.0+cpu",
+      "numpy": "2.5.2",
+      "platform": "Windows"
+    },
+    "terminal_event_codes": {
+      "0": "continues",
+      "1": "actor_error",
+      "2": "actor_winner",
+      "3": "A_budget_exhausted",
+      "4": "B_budget_exhausted",
+      "5": "both_budgets_exhausted"
+    }
+  }
+}
