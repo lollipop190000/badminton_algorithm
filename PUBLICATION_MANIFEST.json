@@ -938,6 +938,11 @@
       "sha256": "9a2839245c85a3378a18193445ccd52e6102fd7f5bebe876c8d3cf6878d8447a"
     },
     {
+      "path": "03_cql_v2_policy/code/scripts/capture_axelsen_rallies.py",
+      "bytes": 13299,
+      "sha256": "6d1dfda298f51dc2de05c63c387a69ce8d2a6fc9a827afefdc8aae95908b78f1"
+    },
+    {
       "path": "03_cql_v2_policy/code/scripts/compare_integrated_cql.py",
       "bytes": 25420,
       "sha256": "36f30f784a0460a2299809100d1148ceadf1a24f1f7cea044f629daead384224"
@@ -989,8 +994,8 @@
     },
     {
       "path": "03_cql_v2_policy/code/src/budget_policy_comparison.py",
-      "bytes": 11057,
-      "sha256": "b0ea696149c547b0a9965286ab276b5a9977ab254236c88cecfa1c6024acb4e4"
+      "bytes": 11471,
+      "sha256": "48d964a9f3de7e39175614da27e8ccd0caddfdf8c2e70e19254c9cb07e6e8a07"
     },
     {
       "path": "03_cql_v2_policy/code/src/budget_value_grid.py",
@@ -1069,8 +1074,8 @@
     },
     {
       "path": "03_cql_v2_policy/REPORT.md",
-      "bytes": 38219,
-      "sha256": "fd8deff6e7e1b11e62192873f12b671d4c681ac6943c903f3e76d03ff4ebe66c"
+      "bytes": 38961,
+      "sha256": "6359067ebd57b59afcbd8d07cb1ef1b3a7a44923cd239ca6c9a170791edb2e0f"
     },
     {
       "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
@@ -3961,6 +3966,26 @@
       "path": "03_cql_v2_policy/results/runs/20261204-bellman-grid-archive/RUN.json",
       "bytes": 3426,
       "sha256": "db03223c4ba8e0c2acb546fa860d875a88b833bd947fea20cfe4d0ecd0225c98"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261205-axelsen-rally-raw/archive_manifest.json",
+      "bytes": 1204,
+      "sha256": "c999c7debc5619abbfe076f95ad50a3c0818a53005178949101f000154e81cb7"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261205-axelsen-rally-raw/config.json",
+      "bytes": 2685,
+      "sha256": "9d191d95eca1c39ab786c1f169b83394404cef3a50bfd9864bf81cee57359126"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261205-axelsen-rally-raw/REPRODUCE.md",
+      "bytes": 3220,
+      "sha256": "5804c0e75ed6fa646aae98e049f68ea86403ee48c8420f37659f9e2d2bcd8996"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261205-axelsen-rally-raw/RUN.json",
+      "bytes": 3146,
+      "sha256": "dbf3ddf4145ee0a71298cae8e0def1cecd89f70b7e87a248711f1fa4f8581b48"
     },
     {
       "path": "04_markov_parity/code/DETAILS.md",
@@ -12378,5 +12403,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2132146500
+  "uploaded_content_bytes": 2132171210
 }

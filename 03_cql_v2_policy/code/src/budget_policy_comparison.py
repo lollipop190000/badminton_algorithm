@@ -61,7 +61,7 @@ class Kernel:
         cdf=np.cumsum(p/mass,axis=1)
         return np.minimum((u[:,None]>cdf).sum(axis=1),127)
 
-    def step(self,i,r,a,b,actions,u):
+    def step(self,i,r,a,b,actions,u,*,capture_event=False):
         """Vector counterpart of budget_cql_contract.advance, including swings."""
         i,r,a,b,actions,u=np.broadcast_arrays(i,r,a,b,actions,u)
         if (np.minimum(a,b)<=0).any() or not np.isfinite([a,b]).all():
@@ -78,12 +78,17 @@ class Kernel:
         done=natural|ea|eb
         reward=np.where(natural,np.where(error,np.where(r==1,-1,1),np.where(r==1,1,-1)),
                         np.where(ea&eb,0,np.where(ea,-1,np.where(eb,1,0))))
-        return dict(i=np.where(natural,i,(i%256)*16+zone),r=np.where(natural,r,1-r),
-                    a=np.maximum(aa,0.),b=np.maximum(bb,0.),done=done,reward_A=reward,
-                    cost_a=ca,cost_b=cb,exhaust_a=ea,exhaust_b=eb)
+        result = dict(i=np.where(natural,i,(i%256)*16+zone),r=np.where(natural,r,1-r),
+                      a=np.maximum(aa,0.),b=np.maximum(bb,0.),done=done,reward_A=reward,
+                      cost_a=ca,cost_b=cb,exhaust_a=ea,exhaust_b=eb)
+        if capture_event:
+            result['event'] = np.select(
+                (error,winner,ea&eb,ea,eb), (1,2,5,3,4), default=0
+            ).astype(np.uint8)
+        return result
 
 
-def rollout(kernel, policy, initial_states, parity, budget_a,budget_b,seed,max_steps=10000):
+def rollout(kernel, policy, initial_states, parity, budget_a,budget_b,seed,max_steps=10000,*,record=None):
     """Random numbers indexed by trial AND hit; different termination times pair.
 
     A controller acts for the player who hits at the initial parity. The other
@@ -94,7 +99,7 @@ def rollout(kernel, policy, initial_states, parity, budget_a,budget_b,seed,max_s
     a,b=np.full(n,budget_a,float),np.full(n,budget_b,float)
     result=dict(outcome_A=np.full(n,np.nan),cost_a=np.zeros(n),cost_b=np.zeros(n),
                 steps=np.zeros(n,np.int32),exhaust_a=np.zeros(n,bool),exhaust_b=np.zeros(n,bool))
-    for _ in range(max_steps):
+    for step in range(max_steps):
         ids=np.flatnonzero(np.isnan(result['outcome_A']))
         if not len(ids):return result
         # Always draw for all trial IDs, including already ended trials.
@@ -105,7 +110,11 @@ def rollout(kernel, policy, initial_states, parity, budget_a,budget_b,seed,max_s
         actions[own]=policy(ii[own],rr[own],aa[own],bb[own],action_u[ids[own]])
         if not kernel.masks[ii[own],actions[own]].all():
             raise ValueError('Controller violated common action mask')
-        out=kernel.step(ii,rr,aa,bb,actions,terminal_u[ids])
+        if record is None:
+            out=kernel.step(ii,rr,aa,bb,actions,terminal_u[ids])
+        else:
+            out=kernel.step(ii,rr,aa,bb,actions,terminal_u[ids],capture_event=True)
+            record(step,ids,ii,rr,aa,bb,actions,out)
         for target,key in (('cost_a','cost_a'),('cost_b','cost_b')):
             result[target][ids]+=out[key]
         result['steps'][ids]+=1
