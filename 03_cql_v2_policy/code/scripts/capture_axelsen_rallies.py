@@ -1,4 +1,4 @@
-"""Replay the archived Axelsen comparison and write every simulated stroke."""
+"""Replay an archived opponent comparison and write every simulated stroke."""
 
 import argparse
 from contextlib import ExitStack
@@ -16,12 +16,15 @@ import torch
 from compare_integrated_cql import ROOT, cases, initial_distribution, load_grid
 from src.axelsen_opponent import load_profile, with_axelsen_opponent
 from src.budget_cql_contract import MID_RALLY_ACTIONS, digest, verify_dataset, verify_training
-from src.budget_policy_comparison import CQLPolicy, EnergyPolicy, SwappedGrid, load_common_system, rollout
+from src.budget_policy_comparison import (
+    CQLPolicy, EnergyPolicy, SwappedGrid, load_common_system, player_symmetric, rollout,
+)
 from src.build_budget_cql import write_json
 from src.opponent_profile import verify_mirrored_roles
 
 
 ORIGINAL = {"M0": "axelsen-46834279922-1", "M3": "axelsen-m3-fixed400-46841673710-1"}
+REGULAR = {"M0": "20261104-common-model-refined", "M3": "20261105-common-model-resolution400"}
 EVENTS = ["continues", "actor_error", "actor_winner", "A_budget_exhausted",
           "B_budget_exhausted", "both_budgets_exhausted"]
 
@@ -90,7 +93,8 @@ def compare_archive(result, archive, policy):
     return report
 
 
-def run_condition(case_id, case, seed, initial, controllers, kernel, original, directory, check_trace):
+def run_condition(case_id, case, seed, initial, controllers, kernel, original, directory,
+                  check_trace, *, opponent="axelsen"):
     directory.mkdir(exist_ok=True)
     clock = time.perf_counter()
     a, b, parity = case["a"], case["b"], case["parity"]
@@ -117,7 +121,7 @@ def run_condition(case_id, case, seed, initial, controllers, kernel, original, d
                 initial_budget_a=np.full(n, a),
                 initial_budget_b=np.full(n, b),
                 terminal_event=end_events,
-                winner=np.where(our == 1, "our", np.where(our == 0, "axelsen", "draw")),
+                winner=np.where(our == 1, "our", np.where(our == 0, opponent, "draw")),
                 **result,
             ))
             for kind, table in (("shots", shots), ("rallies", rallies)):
@@ -159,22 +163,27 @@ def verified_receipt(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", choices=tuple(ORIGINAL), required=True)
+    parser.add_argument("--opponent", choices=("axelsen", "regular"), default="axelsen")
     parser.add_argument("--grid", type=Path, required=True, help="Restored integrated_A.npy")
-    parser.add_argument("--old-results", type=Path, required=True)
+    parser.add_argument("--old-results", type=Path, help="Archived paired_episodes directory")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--only-condition", type=int, choices=range(32))
     args = parser.parse_args()
     started = time.perf_counter()
     research = ROOT.parent
-    reference = research / "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison"
-    original = reference / ORIGINAL[args.model]
+    run_name = f"20261104-budget-cql-integrated-{args.model}-codex"
+    topic_results = research / "03_cql_v2_policy/results"
+    if args.opponent == "axelsen":
+        reference = topic_results / "runs/20261202-axelsen-opponent-comparison"
+        original = reference / ORIGINAL[args.model]
+    else:
+        original = topic_results / "budget_cql/runs" / run_name / "comparison" / REGULAR[args.model]
+    old_results = args.old_results or original / "paired_episodes"
     previous = json.loads((original / "config.json").read_text(encoding="utf-8"))
     grid_reference = json.loads((original / "large_artifacts.json").read_text(encoding="utf-8"))["artifacts"][0]
-    profile_path = reference / "profile.npz"
-    if (args.grid.stat().st_size != grid_reference["bytes"] or digest(args.grid) != grid_reference["sha256"]
-            or digest(profile_path) != previous["opponent_profile"]["sha256"]):
-        raise ValueError("Restored grid or opponent profile differs from the archived experiment")
-    run = ROOT / "outputs/budget_cql/runs" / f"20261104-budget-cql-integrated-{args.model}-codex"
+    if args.grid.stat().st_size != grid_reference["bytes"] or digest(args.grid) != grid_reference["sha256"]:
+        raise ValueError("Restored grid differs from the archived experiment")
+    run = ROOT / "outputs/budget_cql/runs" / run_name
     training = run / "training/20261104-full-5seeds"
     verify_dataset(run)
     verify_training(training, run)
@@ -184,10 +193,21 @@ def main():
             or digest(training / "RUN.json") != previous["training_run_sha256"]):
         raise ValueError("The archived cost or CQL training inputs have changed")
     system, nominal = load_common_system(ROOT, run)
-    profile = load_profile(profile_path)
-    system_a, kernel_a = with_axelsen_opponent(system, nominal, profile, 0)
-    system_b, kernel_b = with_axelsen_opponent(system, nominal, profile, 1)
-    verify_mirrored_roles(system_a, kernel_a, system_b, kernel_b)
+    profile_sha = None
+    if args.opponent == "axelsen":
+        profile_path = reference / "profile.npz"
+        profile_sha = digest(profile_path)
+        if profile_sha != previous["opponent_profile"]["sha256"]:
+            raise ValueError("Opponent profile differs from the archived experiment")
+        profile = load_profile(profile_path)
+        system_a, kernel_a = with_axelsen_opponent(system, nominal, profile, 0)
+        system_b, kernel_b = with_axelsen_opponent(system, nominal, profile, 1)
+        verify_mirrored_roles(system_a, kernel_a, system_b, kernel_b)
+    else:
+        if previous.get("opponent_profile") is not None or not player_symmetric(system, nominal):
+            raise ValueError("Expected the archived regular opponent with player-exchange symmetry")
+        system_a = system_b = system
+        kernel_a = kernel_b = nominal
     grid = load_grid(args.grid.with_suffix(""))
     controllers = {
         "A": {"energy": EnergyPolicy(system_a, grid)},
@@ -205,11 +225,12 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     provenance = dict(
         model=args.model, seed=previous["seed"], samples=previous["samples"], conditions=len(conditions),
-        policies=list(controllers["A"]), replay_does_not_solve_grid=True,
+        policies=list(controllers["A"]), replay_does_not_solve_grid=True, sensitivity=False,
+        opponent=args.opponent, archived_comparison=original.relative_to(research).as_posix(),
         revision=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=research, text=True).strip(),
         source_sha256={str(path.relative_to(ROOT)): digest(path) for path in
                        (Path(__file__).resolve(), ROOT / "src/budget_policy_comparison.py")},
-        grid_sha256=grid_reference["sha256"], profile_sha256=previous["opponent_profile"]["sha256"],
+        grid_sha256=grid_reference["sha256"], profile_sha256=profile_sha,
         training_sha256=previous["training_run_sha256"], cost_fingerprint=previous["cost_fingerprint"],
         environment=dict(python=platform.python_version(), torch=torch.__version__, numpy=np.__version__, platform=platform.system()),
     )
@@ -232,12 +253,12 @@ def main():
         initial = np.random.default_rng(previous["seed"] + case_id * 1000).choice(
             q.state.to_numpy(int), size=previous["samples"], p=q.probability
         )
-        with np.load(args.old_results / f"condition_{case_id:03d}.npz") as archive:
+        with np.load(old_results / f"condition_{case_id:03d}.npz") as archive:
             if not np.array_equal(initial, archive["initial_states"]):
                 raise ValueError(f"Initial states differ from original condition {case_id}")
             result = run_condition(
                 case_id, case, previous["seed"], initial, controllers[side], kernels[side],
-                archive, directory, check_trace=args.only_condition is not None,
+                archive, directory, check_trace=args.only_condition is not None, opponent=args.opponent,
             )
         receipts.append(result)
         sizes = sum(file["bytes"] for file in result["files"].values())

@@ -1,0 +1,84 @@
+{
+  "M0": {
+    "model": "M0",
+    "seed": 20261104,
+    "samples": 20000,
+    "conditions": 32,
+    "policies": [
+      "energy",
+      "cql_seed42",
+      "cql_seed43",
+      "cql_seed44",
+      "cql_seed45",
+      "cql_seed46"
+    ],
+    "replay_does_not_solve_grid": true,
+    "sensitivity": false,
+    "opponent": "regular",
+    "archived_comparison": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/comparison/20261104-common-model-refined",
+    "revision": "a7f5bd31f2c2e9dccb7cd47dacc4b362caf5a10f",
+    "source_sha256": {
+      "scripts\\capture_axelsen_rallies.py": "c9903fb0dc89f57dd0e60e3291e82610c4b75cb6d64fd95ee872a31aeb8cafd8",
+      "src\\budget_policy_comparison.py": "48d964a9f3de7e39175614da27e8ccd0caddfdf8c2e70e19254c9cb07e6e8a07"
+    },
+    "grid_sha256": "4655025359463fb0afc07aadfc11e5f12655312895f10de3a354a4f3f653f6ff",
+    "profile_sha256": null,
+    "training_sha256": "e1aa38b607415e2b4f51c238bfefa2a6bda5cc2fd019a82f7a78d197e4bd0fdc",
+    "cost_fingerprint": "5e65adf8831f485e85067a65a8e2aa26c378ecaceaa7fd73d30c2c3d60753a93",
+    "environment": {
+      "python": "3.13.9",
+      "torch": "2.13.0+cpu",
+      "numpy": "2.5.2",
+      "platform": "Windows"
+    },
+    "terminal_event_codes": {
+      "0": "continues",
+      "1": "actor_error",
+      "2": "actor_winner",
+      "3": "A_budget_exhausted",
+      "4": "B_budget_exhausted",
+      "5": "both_budgets_exhausted"
+    }
+  },
+  "M3": {
+    "model": "M3",
+    "seed": 20261104,
+    "samples": 20000,
+    "conditions": 32,
+    "policies": [
+      "energy",
+      "cql_seed42",
+      "cql_seed43",
+      "cql_seed44",
+      "cql_seed45",
+      "cql_seed46"
+    ],
+    "replay_does_not_solve_grid": true,
+    "sensitivity": false,
+    "opponent": "regular",
+    "archived_comparison": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/comparison/20261105-common-model-resolution400",
+    "revision": "a7f5bd31f2c2e9dccb7cd47dacc4b362caf5a10f",
+    "source_sha256": {
+      "scripts\\capture_axelsen_rallies.py": "c9903fb0dc89f57dd0e60e3291e82610c4b75cb6d64fd95ee872a31aeb8cafd8",
+      "src\\budget_policy_comparison.py": "48d964a9f3de7e39175614da27e8ccd0caddfdf8c2e70e19254c9cb07e6e8a07"
+    },
+    "grid_sha256": "eb87ee7b86a8e999d2c2698cc6d433c6af793377057340e05d4550e787de6be8",
+    "profile_sha256": null,
+    "training_sha256": "a94c5b45f5a4a1179acc0da65d851d62c6ac5375ddb5d73683dcb72cccc30436",
+    "cost_fingerprint": "9e8a1dc4c389f412d4dd28fcb2525dfb5c218da8a57a276c8eaf1c48ec80bb93",
+    "environment": {
+      "python": "3.13.9",
+      "torch": "2.13.0+cpu",
+      "numpy": "2.5.2",
+      "platform": "Windows"
+    },
+    "terminal_event_codes": {
+      "0": "continues",
+      "1": "actor_error",
+      "2": "actor_winner",
+      "3": "A_budget_exhausted",
+      "4": "B_budget_exhausted",
+      "5": "both_budgets_exhausted"
+    }
+  }
+}

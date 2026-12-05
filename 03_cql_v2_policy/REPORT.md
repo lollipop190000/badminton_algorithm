@@ -341,3 +341,10 @@ M0의 A 타구 차례에서 학습 자료에 가장 자주 나온 세 타구 이
 보관한 악셀센 상대용 벨만 격자를 불러와 M0·M3의 기존 32개 조건과 정책 6개의 모의 랠리 7,680,000회를 다시 실행했다. 총 30,270,075개 모의 타구의 타구자, 종류, 목표 구역, 양쪽 예산과 종료 정보를 Parquet로 기록했다. 이전 실행과 승패·타수·비용·소진 여부를 랠리별로 대조한 결과를 보관 파일 목록에 기록했다.
 
 [원자료 Release](https://github.com/lollipop190000/badminton_algorithm/releases/tag/axelsen-rally-raw-20261205) · [열 정의와 복원 방법](results/runs/20261205-axelsen-rally-raw/REPRODUCE.md) · [실행 기록](results/runs/20261205-axelsen-rally-raw/RUN.json)
+
+
+### 일반 상대 타구별 모의 랠리 원자료
+
+일반 상대용 벨만 격자 M0 320구간과 M3 400구간을 재사용했다. 악셀센 실험과 맞춘 기본 32개 조건에서 벨만 전략과 기존 CQL 시드 5개의 랠리 7,680,000회를 재실행했다. 총 30,599,952개 타구의 타구자, 종류, 목표 구역, 양쪽 예산과 종료 정보를 Parquet에 저장했다. 랠리 단위 결과를 기존 일반 상대 실험과 대조했다.
+
+[원자료 Release](https://github.com/lollipop190000/badminton_algorithm/releases/tag/regular-rally-raw-20261206) · [열 정의와 재현 방법](results/runs/20261206-regular-rally-raw/REPRODUCE.md) · [실행 기록](results/runs/20261206-regular-rally-raw/RUN.json)
