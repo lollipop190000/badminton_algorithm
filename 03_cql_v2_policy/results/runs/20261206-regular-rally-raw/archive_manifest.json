@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "release": "https://github.com/lollipop190000/badminton_algorithm/releases/tag/regular-rally-raw-20261206",
+  "models": {
+    "M0": {
+      "path": "regular-rally-raw-M0.zip",
+      "bytes": 436021782,
+      "sha256": "11d9296c2b806f7b235f923f944d8d26bb9412d9563a4b206feebf4123da6ad5",
+      "rows": {
+        "shots": 15296625,
+        "rallies": 3840000
+      },
+      "archive_comparison": {
+        "outcome_A_different": 0,
+        "cost_a_max_abs_error": 0,
+        "cost_b_max_abs_error": 0,
+        "steps_different": 0,
+        "exhaust_a_different": 0,
+        "exhaust_b_different": 0
+      }
+    },
+    "M3": {
+      "path": "regular-rally-raw-M3.zip",
+      "bytes": 439366305,
+      "sha256": "a7c329ae95ece1fbe2dfd4712db83f7d5a78c333ac47cb583fe1268e07c50147",
+      "rows": {
+        "shots": 15303327,
+        "rallies": 3840000
+      },
+      "archive_comparison": {
+        "outcome_A_different": 0,
+        "cost_a_max_abs_error": 2.9618388414382935,
+        "cost_b_max_abs_error": 20.331748962402344,
+        "steps_different": 1,
+        "exhaust_a_different": 0,
+        "exhaust_b_different": 1
+      }
+    }
+  }
+}

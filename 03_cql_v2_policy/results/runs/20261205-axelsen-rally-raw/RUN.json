@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "run_id": "20261205-axelsen-rally-raw",
+  "status": "completed",
+  "code_commit": "82101c0f245e0ebf57f95e2a74ac5e30dedff5a2",
+  "command": "python run.py exec scripts/capture_axelsen_rallies.py (see REPRODUCE.md)",
+  "seed": 20261104,
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.13.0+cpu",
+    "numpy": "2.5.2",
+    "platform": "Windows"
+  },
+  "inputs": [
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "bytes": 1698819,
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-46834279922-1/large_artifacts.json",
+      "bytes": 266,
+      "sha256": "d977890cc9a65fcfe1779133ad657f2eb59a40ed69f78aaf4a0eda64143cebc9"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/axelsen-m3-fixed400-46841673710-1/large_artifacts.json",
+      "bytes": 267,
+      "sha256": "42d44938e08a9b43f4e051a4177153af5857bed7794c42e904ce9a0dd1d789f1"
+    }
+  ],
+  "config": {
+    "path": "config.json",
+    "bytes": 2685,
+    "sha256": "9d191d95eca1c39ab786c1f169b83394404cef3a50bfd9864bf81cee57359126"
+  },
+  "split": "Same archived train-fitted inputs, frozen policies and paired starts as PR #30.",
+  "metrics": {
+    "M0": {
+      "path": "axelsen-rally-raw-M0.zip",
+      "bytes": 428574009,
+      "sha256": "8fb61a496cb69a63770e902f6c797daf06526fc9e3ef5aa6eb2915c50e48e008",
+      "rows": {
+        "shots": 15125905,
+        "rallies": 3840000
+      },
+      "archive_comparison": {
+        "outcome_A_different": 0,
+        "cost_a_max_abs_error": 0,
+        "cost_b_max_abs_error": 0,
+        "steps_different": 0,
+        "exhaust_a_different": 0,
+        "exhaust_b_different": 0
+      }
+    },
+    "M3": {
+      "path": "axelsen-rally-raw-M3.zip",
+      "bytes": 432128643,
+      "sha256": "c6a465b02a77f4484bd0b483c11ddb9bf5b5d3d2fbf23039ecd8cb424604d822",
+      "rows": {
+        "shots": 15144170,
+        "rallies": 3840000
+      },
+      "archive_comparison": {
+        "outcome_A_different": 1,
+        "cost_a_max_abs_error": 72.60049438476562,
+        "cost_b_max_abs_error": 48.60911452770233,
+        "steps_different": 0,
+        "exhaust_a_different": 1,
+        "exhaust_b_different": 0
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "archive_manifest.json",
+      "bytes": 1204,
+      "sha256": "c999c7debc5619abbfe076f95ad50a3c0818a53005178949101f000154e81cb7"
+    },
+    {
+      "path": "config.json",
+      "bytes": 2685,
+      "sha256": "9d191d95eca1c39ab786c1f169b83394404cef3a50bfd9864bf81cee57359126"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 3220,
+      "sha256": "5804c0e75ed6fa646aae98e049f68ea86403ee48c8420f37659f9e2d2bcd8996"
+    }
+  ],
+  "limitations": [
+    "This dataset contains model-simulated strokes from stroke 4 onward.",
+    "Natural terminal events keep the chosen target in the log without updating the court state."
+  ]
+}

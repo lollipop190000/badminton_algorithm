@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "run_id": "20261206-regular-rally-raw",
+  "status": "completed",
+  "code_commit": "a7f5bd31f2c2e9dccb7cd47dacc4b362caf5a10f",
+  "command": "python run.py exec scripts/capture_axelsen_rallies.py --opponent regular (see REPRODUCE.md)",
+  "seed": 20261104,
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.13.0+cpu",
+    "numpy": "2.5.2",
+    "platform": "Windows"
+  },
+  "inputs": [
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/comparison/20261104-common-model-refined/config.json",
+      "bytes": 2842,
+      "sha256": "32e45dc665ded987122b47248839036f959c671bee8758a556cd938b9a198dfc"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/comparison/20261104-common-model-refined/large_artifacts.json",
+      "bytes": 278,
+      "sha256": "502c25202de0063c3684575aa0a09e89481e0d00bb40c328ad810d8090d9a3c0"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/comparison/20261105-common-model-resolution400/config.json",
+      "bytes": 2674,
+      "sha256": "81901317502943cb4df5dcb577096de20008f66c80489096cbf053b88793eebd"
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/comparison/20261105-common-model-resolution400/large_artifacts.json",
+      "bytes": 278,
+      "sha256": "d7db4dfcd2633d59f7eaaf1c658fe9765fcb7b443e6ca288779f272d3971604e"
+    }
+  ],
+  "config": {
+    "path": "config.json",
+    "bytes": 2983,
+    "sha256": "841be592113fdd797818a660f5b5e189de17c658e8ed5f15d4438d66e742574c"
+  },
+  "split": "Archived nominal conditions, paired starts and frozen CQL seeds.",
+  "metrics": {
+    "M0": {
+      "path": "regular-rally-raw-M0.zip",
+      "bytes": 436021782,
+      "sha256": "11d9296c2b806f7b235f923f944d8d26bb9412d9563a4b206feebf4123da6ad5",
+      "rows": {
+        "shots": 15296625,
+        "rallies": 3840000
+      },
+      "archive_comparison": {
+        "outcome_A_different": 0,
+        "cost_a_max_abs_error": 0,
+        "cost_b_max_abs_error": 0,
+        "steps_different": 0,
+        "exhaust_a_different": 0,
+        "exhaust_b_different": 0
+      }
+    },
+    "M3": {
+      "path": "regular-rally-raw-M3.zip",
+      "bytes": 439366305,
+      "sha256": "a7c329ae95ece1fbe2dfd4712db83f7d5a78c333ac47cb583fe1268e07c50147",
+      "rows": {
+        "shots": 15303327,
+        "rallies": 3840000
+      },
+      "archive_comparison": {
+        "outcome_A_different": 0,
+        "cost_a_max_abs_error": 2.9618388414382935,
+        "cost_b_max_abs_error": 20.331748962402344,
+        "steps_different": 1,
+        "exhaust_a_different": 0,
+        "exhaust_b_different": 1
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "archive_manifest.json",
+      "bytes": 1206,
+      "sha256": "b9dd6326e20bc5950c8127347265063192ee8ce3b909c440b6142970f612df61"
+    },
+    {
+      "path": "config.json",
+      "bytes": 2983,
+      "sha256": "841be592113fdd797818a660f5b5e189de17c658e8ed5f15d4438d66e742574c"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2812,
+      "sha256": "adb5a67b364acec03fe2923632e56db6d5852df5bb46543880e71cfc12e73d0e"
+    }
+  ],
+  "limitations": [
+    "Simulation starts after three observed shots.",
+    "Natural terminal events record the selected zone without updating the state.",
+    "The 24 sensitivity conditions are outside the scope of this run."
+  ]
+}
