@@ -10,8 +10,8 @@ from src.incoming_discovery_audit import audit as audit_discovery
 from src.incoming_provenance import save_run
 from src.incoming_observed import prepare_observed
 from src.incoming_results import export_decisions, figure
-from src.incoming_rollout import run_baseline
-from src.incoming_rollout_summary import summarize_all
+from src.incoming_rollout import ARCHIVE, run_baseline
+from src.incoming_rollout_summary import audit_baseline, summarize_all
 from src.ledger import load_ledger
 from src.stamina_environment import REPO, TOPIC, build_environments
 
@@ -40,6 +40,8 @@ def main():
     subprocess.run([sys.executable,'-m','src.incoming_equivalence','--runtime',str(runtime),
                     '--scratch',str(scratch),'--output',str(results/'lambda_zero_audit.json')],check=True)
     run_baseline(runtime,raw,results,range(32))
+    audit_baseline(raw,results,TOPIC/'results/runs'/ARCHIVE).to_csv(
+        results/'rollout_baseline_reproduction.csv',index=False)
     for policy in ('baseline','zone','incoming'):
         subprocess.run([sys.executable,'-m','src.incoming_experiment','--policy',policy,'--raw',str(raw),
                         '--results',str(results),'--observed',str(observed),'--scratch',str(scratch)],check=True)

@@ -185,9 +185,11 @@ def main():
     args = parser.parse_args()
     args.scratch.mkdir(parents=True, exist_ok=True)
     system, strict, envs, _ = build_environments(REPO / '.runtime', 'M0_v2')
-    if not player_symmetric(system, strict):
-        raise ValueError('Exchanging budget axes requires player symmetry')
     kernel = envs['C']
+    if not player_symmetric(system, strict) or any(
+            not np.allclose(arr[0], arr[1], atol=1e-12, rtol=0.)
+            for arr in (kernel.joint, kernel.terminal_mass, kernel.log_odds)):
+        raise ValueError('Exchanging budget axes requires player symmetry')
     ledger = load_ledger(REPO, 'M0_v2', kernel.costs)
     cohort = MatchedCohort(REPO / '.runtime', ledger)
     levels = resolutions()

@@ -65,6 +65,32 @@ def receipt_audit(linked, frame, median_budget):
     return pd.DataFrame(rows)
 
 
+def score_frequencies(linked, zone, context):
+    """Compare the two training distributions on exactly the same mid-rally receptions."""
+    rows=[]
+    mid=linked.loc[linked.split.isin(('validation','test')) & linked.incoming.lt(len(SHOTS))
+                   & linked.stroke_no.ge(4)]
+    for split, group in mid.groupby('split'):
+        z=group.receive_zone.to_numpy()-1
+        previous=group.incoming.to_numpy()
+        actual=group.actual.to_numpy()
+        for method, probabilities in [('zone',zone[z]),('incoming',context[z,previous])]:
+            rows.append(dict(split=split,method=method,matches=group.match_id.nunique(),receipts=len(group),
+                             accuracy=np.mean(probabilities.argmax(axis=1)==actual),
+                             mean_negative_log_probability=-np.log(probabilities[np.arange(len(z)),actual]).mean()))
+    return pd.DataFrame(rows)
+
+
+def nonservice_frequency_check(linked):
+    eligible=linked.loc[linked.incoming.lt(len(SHOTS)) & linked.stroke_no.ge(4)]
+    training=eligible.loc[eligible.split.eq('train')]
+    _,zone,context=fit_priors(training)
+    summary=score_frequencies(eligible,zone,context)
+    summary['training_receipts']=len(training)
+    summary['training_matches']=training.match_id.nunique()
+    return summary
+
+
 def _log_gap(prob):
     return np.log(prob.max(axis=-1, keepdims=True) / prob)
 
@@ -134,6 +160,8 @@ def prepare_observed(repo, runtime, out, kernel, ledger):
     frame['own_load'] = np.where(frame.parity.eq(1),frame.state_D_A,frame.state_D_B)
     frame['other_load'] = np.where(frame.parity.eq(1),frame.state_D_B,frame.state_D_A)
     receipt_audit(linked,frame,ledger.budgets[1]).to_csv(out/'receipt_audit.csv',index=False)
+    score_frequencies(linked,zone,ctx).to_csv(out/'observed_frequency_scoring.csv',index=False)
+    nonservice_frequency_check(linked).to_csv(out/'nonservice_frequency_sensitivity.csv',index=False)
     gap_ctx = _log_gap(ctx[:,:len(SHOTS)])
     grid = load_validated_grid('20261125-stamina-bellman-tier1-codex','M0_v2',50,50,1)
     try:

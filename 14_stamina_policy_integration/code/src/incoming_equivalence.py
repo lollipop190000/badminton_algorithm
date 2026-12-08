@@ -14,7 +14,9 @@ from src.stamina_bellman import StaminaBellmanPolicy, StaminaValueGrid
 from src.stamina_environment import TOPIC, build_environments
 
 
-def audit(runtime, scratch, threads=10):
+def audit(runtime, scratch, threads=None):
+    if threads is None:
+        threads = min(10, numba.config.NUMBA_NUM_THREADS)
     numba.set_num_threads(threads)
     old_run = '20261125-stamina-bellman-m0-p25-codex'
     artifact = json.loads((TOPIC / 'results/runs' / old_run / 'stamina_bellman_grid_artifacts.json').read_text())
@@ -79,7 +81,7 @@ def main():
     parser.add_argument('--runtime', type=Path, required=True)
     parser.add_argument('--scratch', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--threads', type=int, default=10)
+    parser.add_argument('--threads', type=int, help='Defaults to at most 10 available Numba threads')
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)

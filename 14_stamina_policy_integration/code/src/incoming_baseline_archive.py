@@ -195,7 +195,7 @@ def main():
     p.add_argument('--input-runtime', type=Path, help='Use a separate prepared input runtime for a clean rebuild')
     p.add_argument('--assets', type=Path, help='Directory of compressed parts and archive manifest')
     p.add_argument('--manifest', type=Path, help='Repository manifest for a numerical rebuild')
-    p.add_argument('--threads', type=int, default=10, help='Numba threads for optional numerical rebuild')
+    p.add_argument('--threads', type=int, help='Numba threads for numerical rebuild; defaults to at most 10 available')
     args = p.parse_args()
     if args.assets is None and (args.mode != 'rebuild' or args.manifest is None):
         p.error('supply --assets, or use rebuild --manifest <manifest>')
@@ -206,7 +206,8 @@ def main():
     else:
         if args.mode == 'rebuild':
             import numba
-            numba.set_num_threads(args.threads)
+            threads = min(10, numba.config.NUMBA_NUM_THREADS) if args.threads is None else args.threads
+            numba.set_num_threads(threads)
         restore(repo, runtime, args.assets, args.mode == 'rebuild', args.input_runtime, args.manifest)
 
 
