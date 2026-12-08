@@ -1,0 +1,82 @@
+"""Recompute the M0/M3 strength comparison from a prepared checkout and three prior raw ZIPs."""
+import argparse
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+from src.incoming_baseline_archive import restore as rebuild_m0
+from src.incoming_rollout_assets import restore as restore_m0_raw
+from src.stamina_environment import REPO, TOPIC
+from src.strength_baseline import prepare as prepare_grids
+from src.strength_logged_baseline import evaluate_m3, restore_m0 as restore_logged
+from src.strength_logged_summary import summarize as summarize_logged
+from src.strength_observed import prepare as prepare_receipts
+from src.strength_rollout import MODELS, audit_m3_baseline, baseline
+from src.strength_rollout_assets import CONFIGS, REFERENCE_RUN, prepare as pack, prior_source
+from src.strength_rollout_summary import summarize as summarize_rollouts
+
+
+PUBLISHED_RUN = "20261209-response-strengths-v1"
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--run-id", required=True)
+    p.add_argument("--work-dir", type=Path, required=True)
+    p.add_argument("--prior-assets", type=Path, required=True, help="Three M0 ZIPs from m0-incoming-raw-20261209")
+    p.add_argument("--threads", type=int, default=8)
+    args = p.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,88}", args.run_id):
+        p.error("Use a simple unique run ID")
+    results = TOPIC / "results/runs" / args.run_id
+    work = args.work_dir.resolve() / args.run_id
+    if work.exists() or results.exists():
+        p.error("Choose a fresh run ID for the work and results directories")
+    published = results.parent / PUBLISHED_RUN
+    prior = results.parent / REFERENCE_RUN
+    prior_assets = args.prior_assets.resolve()
+    archived = {}
+    for policy in ("baseline", "zone", "incoming"):
+        meta = json.loads((prior / f"raw_assets/{policy}.json").read_bytes())
+        archived[policy] = prior_assets / meta["filename"]
+        if not archived[policy].is_file():
+            p.error(f"Missing prior raw ZIP: {archived[policy]}")
+    frozen = json.loads((published / "protocol.json").read_bytes())
+    frozen["run_id"] = args.run_id
+    frozen["public_raw_release"] = None
+    results.mkdir()
+    work.mkdir(parents=True)
+    (results / "protocol.json").write_text(json.dumps(frozen, indent=2) + "\n", encoding="utf-8")
+    raw, reference_raw, scratch = work / "raw", work / "prior-raw", work / "grids"
+    scratch.mkdir()
+    runtime = REPO / ".runtime"
+    for policy, archive in archived.items():
+        restore_m0_raw(prior, archive, reference_raw, policy)
+    rebuild_m0(REPO, runtime, None, rebuild=True, manifest_path=prior / "m0-baseline-rebuild.json")
+    prepare_grids(REPO, runtime, "M3_v2", published / "m3-baseline-sidecars.json")
+    prepare_receipts(REPO, results / "calibration")
+    restore_logged(REPO, results)
+    evaluate_m3(REPO, results)
+    baseline(runtime, results, raw, "M3_v2", range(32))
+    audit_m3_baseline(runtime, results, raw).to_csv(results / "strength_m3_baseline_reproduction.csv", index=False)
+    subprocess.run([sys.executable, "-m", "src.strength_zero_check", "--scratch", str(scratch),
+                    "--output", str(results / "M3_v2/lambda_zero_audit.json"), "--threads", str(args.threads)], check=True)
+    for model in MODELS:
+        for strength, policy in CONFIGS:
+            if policy != "baseline" and not prior_source(model, strength, policy):
+                subprocess.run([sys.executable, "-m", "src.strength_experiment", "--model", model,
+                                "--strength", strength, "--policy", policy, "--results", str(results),
+                                "--raw", str(raw), "--scratch", str(scratch), "--threads", str(args.threads)], check=True)
+            pack(results, raw, prior, reference_raw, work / "release-assets", model, strength, policy)
+    summarize_logged(results)
+    for name, frame in summarize_rollouts(results, raw, prior, reference_raw).items():
+        frame.to_csv(results / (name + ".csv"), index=False)
+    from src.strength_evidence import finalize
+    finalize(REPO, results)
+    print(f"Validated {results}; raw files in {work}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
