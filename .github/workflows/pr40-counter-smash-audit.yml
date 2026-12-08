@@ -1,0 +1,132 @@
+name: PR 40 counter-smash audit
+
+on:
+  push:
+    branches: ['codex/pr40-counter-smash-audit-20261209']
+    paths: ['.github/workflows/pr40-counter-smash-audit.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  aggregate:
+    name: Count responses in the published PR 40 rally logs
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install Parquet tools
+        run: python -m pip install --disable-pip-version-check numpy pyarrow==25.0.1
+      - name: Download verified release assets and count consecutive strokes
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          python - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from hashlib import file_digest
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import time
+          from urllib.request import Request, urlopen
+          from zipfile import ZipFile
+
+          import numpy as np
+          import pyarrow as pa
+          import pyarrow.compute as pc
+          import pyarrow.parquet as pq
+
+          repo = 'lollipop190000/badminton_algorithm'
+          source_tags = ('response-strengths-20261209', 'm0-incoming-raw-20261209')
+          fields = ['trial', 'stroke_no', 'controlled', 'previous_shot', 'selected_shot']
+          work = Path(os.environ['RUNNER_TEMP']) / 'pr40-counter-smash'
+          work.mkdir()
+
+          def get(url):
+              return urlopen(Request(url, headers={'User-Agent':'pr40-rally-audit'}), timeout=90)
+
+          def files(tag):
+              with get(f'https://api.github.com/repos/{repo}/releases/tags/{tag}') as response:
+                  return [a for a in json.load(response)['assets'] if a['name'].endswith('-rollout.zip')]
+
+          def checked_download(asset):
+              path = work / asset['name']
+              for attempt in range(3):
+                  try:
+                      with get(asset['browser_download_url']) as reader, path.open('wb') as stream:
+                          while chunk := reader.read(1024**2):
+                              stream.write(chunk)
+                      with path.open('rb') as stream:
+                          digest = file_digest(stream, 'sha256').hexdigest()
+                      if path.stat().st_size != asset['size'] or asset['digest'] != 'sha256:' + digest:
+                          raise ValueError(f'Hash or size mismatch: {path.name}')
+                  except (OSError, ValueError):
+                      if attempt == 2:
+                          raise
+                      time.sleep(2**attempt)
+                  else:
+                      return path
+
+          def group_name(name):
+              fresh = re.fullmatch(r'20261209-response-strengths-v1-(M[03])_v2-(low|middle|high|baseline)-(incoming|zone|baseline)-rollout\.zip', name)
+              if fresh:
+                  return fresh.groups()
+              earlier = re.fullmatch(r'20261209-m0-incoming-v1-(incoming|zone|baseline)-rollout\.zip', name)
+              if earlier:
+                  policy = earlier[1]
+                  return 'M0', 'baseline' if policy == 'baseline' else 'middle', policy
+              raise ValueError(f'Unexpected release asset: {name}')
+
+          def inspect(path):
+              model, strength, policy = group_name(path.name)
+              totals = np.zeros(4, dtype=np.int64)
+              with ZipFile(path) as archive:
+                  names = sorted(name for name in archive.namelist() if name.endswith('/hits.parquet'))
+                  if len(names) != 32 or len(set(names)) != 32:
+                      raise ValueError(f'Expected 32 distinct hit tables in {path.name}')
+                  for name in names:
+                      table = pq.ParquetFile(pa.BufferReader(archive.read(name))).read(columns=fields)
+                      if any(column.null_count for column in table.columns):
+                          raise ValueError(f'Missing stroke fields: {name}')
+                      ids = table['trial'].to_numpy()
+                      step = table['stroke_no'].to_numpy()
+                      own = table['controlled'].to_numpy()
+                      smash = pc.equal(table['selected_shot'], 'smash').to_numpy()
+                      previous = pc.equal(table['previous_shot'], 'smash').to_numpy()
+                      order = np.lexsort((step, ids))
+                      ids, step, own, smash, previous = (values[order] for values in (ids, step, own, smash, previous))
+                      adjacent = ids[:-1] == ids[1:]
+                      if (np.any(step[1:][adjacent] != step[:-1][adjacent] + 1)
+                              or np.any(own[:-1][adjacent] == own[1:][adjacent])
+                              or np.any(previous[1:][adjacent] != smash[:-1][adjacent])):
+                          raise ValueError(f'Inconsistent stroke order: {name}')
+                      answer = adjacent & own[:-1] & smash[:-1] & ~own[1:]
+                      totals += [len(table), own[smash].sum(), answer.sum(), (answer & smash[1:]).sum()]
+              strokes, own_smash, replied, counter = map(int, totals)
+              if not 0 <= counter <= replied <= own_smash <= strokes:
+                  raise ValueError(f'Inconsistent counts: {path.name}')
+              result = dict(model=model, strength=strength, policy=policy, strokes=strokes,
+                            own_smash=own_smash, replied=replied, counter_smash=counter,
+                            pct_of_replies=100*counter/replied, pct_of_all_smashes=100*counter/own_smash)
+              print(f'Counted {path.name}: {counter:,}/{replied:,}', flush=True)
+              return result
+
+          assets = [asset for tag in source_tags for asset in files(tag)]
+          if len(assets) != 14 or len({a['name'] for a in assets}) != 14:
+              raise ValueError('Expected the 14 distinct PR 40 rollout ZIPs')
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              paths = list(pool.map(checked_download, assets))
+          results = sorted((inspect(path) for path in paths), key=lambda row: (row['model'], row['policy'], row['strength']))
+          if sum(row['strokes'] for row in results) != 33_108_079:
+              raise ValueError('Stroke count differs from the 14 published PR 40 archives')
+          print('RESULT_JSON=' + json.dumps(results, separators=(',', ':')), flush=True)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
+              summary.write('### PR #40 opponent counter-smash\n\n')
+              summary.write('| Model | Policy | Strength | Our smashes | Replies | Counter-smashes | Of replies | Of all smashes |\n')
+              summary.write('|---|---|---|---:|---:|---:|---:|---:|\n')
+              for row in results:
+                  summary.write('| {model} | {policy} | {strength} | {own_smash:,} | {replied:,} | {counter_smash:,} | {pct_of_replies:.3f}% | {pct_of_all_smashes:.3f}% |\n'.format(**row))
+          PY
