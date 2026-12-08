@@ -1,0 +1,216 @@
+{
+  "model": "M0_v2",
+  "environment": "C",
+  "stage": "baseline rebuild",
+  "source_run": "20261125-updated-stamina-bellman-m0-all-codex",
+  "threads": 4,
+  "seconds": 978.5457646999857,
+  "reconstruct_method": "original float64 solve_value_grid with stored fine resolution; SHA256 compared to versioned historical artifacts",
+  "outputs": [
+    {
+      "pair": "p25_p25",
+      "extension": ".npy",
+      "sha256": "7eaf0aa054ae44641f1b54d7048a11e37c8c2b131da6032e0c5ff616bb394fde",
+      "bytes": 419430528
+    },
+    {
+      "pair": "p25_p25",
+      "extension": ".json",
+      "sha256": "9c81b0af72f87586f0a00956458359f130117add6bdce99cddad2b84c3a1a3e6",
+      "bytes": 161
+    },
+    {
+      "pair": "p25_p50",
+      "extension": ".npy",
+      "sha256": "e77f03e4ea9675109e04423f606c2181059f095f491efba5368060119ac805a2",
+      "bytes": 190775424
+    },
+    {
+      "pair": "p25_p50",
+      "extension": ".json",
+      "sha256": "979c2148222cbf4471bdb1ead1e94e9780644d8b32b45b96daad86ba6b71fc00",
+      "bytes": 161
+    },
+    {
+      "pair": "p50_p25",
+      "extension": ".npy",
+      "sha256": "282371cf10f9a743c6f267c683e5b327a28493f109dda05b1f02fe54f8dbc819",
+      "bytes": 190775424
+    },
+    {
+      "pair": "p50_p25",
+      "extension": ".json",
+      "sha256": "ed96e26b33b266f4ee470630d20f0f79020b3ccf9c6f73e2a0bf42d7d73c0f5a",
+      "bytes": 161
+    },
+    {
+      "pair": "p25_p75",
+      "extension": ".npy",
+      "sha256": "923927ac23c3c05c49755338b59386f7d6b4dd4c81a7eeca99d8fbd161351224",
+      "bytes": 317063296
+    },
+    {
+      "pair": "p25_p75",
+      "extension": ".json",
+      "sha256": "1ef5a8c6eda7293afb7feec85791621fe6e12f3f3f87d0d2936d7bdb5518ce75",
+      "bytes": 160
+    },
+    {
+      "pair": "p75_p25",
+      "extension": ".npy",
+      "sha256": "654f16ce6164ba821cfff138afa70f82a4c9b5b030f3cd58d2926f57ed5d03b7",
+      "bytes": 317063296
+    },
+    {
+      "pair": "p75_p25",
+      "extension": ".json",
+      "sha256": "62685e713403d6119d4158dcb63944d9a5aaaa94f77ff12081963bc7585b4d83",
+      "bytes": 160
+    },
+    {
+      "pair": "p50_p50",
+      "extension": ".npy",
+      "sha256": "1fef50dffe0b6b7abf1b3a1db017df7e0d0b1f5dc57ee493946c6a2e449d941b",
+      "bytes": 330367104
+    },
+    {
+      "pair": "p50_p50",
+      "extension": ".json",
+      "sha256": "723820cc874d96c149072d68cb16dc13cf657ac11c3a9c5d0495d0cb44bcf050",
+      "bytes": 161
+    },
+    {
+      "pair": "p25_p90",
+      "extension": ".npy",
+      "sha256": "438c49961f36dca30722ea93beba78d8387a7dfedccae251f7f2505995010aa0",
+      "bytes": 491716736
+    },
+    {
+      "pair": "p25_p90",
+      "extension": ".json",
+      "sha256": "cc02c945e1b860983d04ecbfe5abc35f5d33743522bbdbdd43392e9e3e398573",
+      "bytes": 160
+    },
+    {
+      "pair": "p90_p25",
+      "extension": ".npy",
+      "sha256": "b2cb390ab53e23fc1929495be344df74b78670aba911b57f4c10c1325872f3c6",
+      "bytes": 491716736
+    },
+    {
+      "pair": "p90_p25",
+      "extension": ".json",
+      "sha256": "fe318803f3f45c3eb7d4e6f43da5d5e9c5cfc0b69f83cd4f43c657fd27500850",
+      "bytes": 160
+    },
+    {
+      "pair": "p50_p75",
+      "extension": ".npy",
+      "sha256": "c0eb9f92f6aae3e833b1f6a3947d903260e846c4f62dcde9c0a7da887eed8e73",
+      "bytes": 549060736
+    },
+    {
+      "pair": "p50_p75",
+      "extension": ".json",
+      "sha256": "5fdb740a8d40513a65fe26fa94513d360ecf34634e1dc2cf7b9806aa4566c1c6",
+      "bytes": 160
+    },
+    {
+      "pair": "p75_p50",
+      "extension": ".npy",
+      "sha256": "029b4ba385683d209c1e573b88b61db4f289baaff218334a45ea3e28ec68d6fd",
+      "bytes": 549060736
+    },
+    {
+      "pair": "p75_p50",
+      "extension": ".json",
+      "sha256": "99e6bf6beb7b586702d39d58e24bcc20681705e3767699af3d401da622835a3e",
+      "bytes": 160
+    },
+    {
+      "pair": "p50_p90",
+      "extension": ".npy",
+      "sha256": "a970d844f8fc506e4b37cd49350c2c6d64c9a5203d74efc80703e4bcb1acc528",
+      "bytes": 851509376
+    },
+    {
+      "pair": "p50_p90",
+      "extension": ".json",
+      "sha256": "5dfc60d355ef4da357b50f1d34e519ac28189eb5b91250348122201fa3a13085",
+      "bytes": 160
+    },
+    {
+      "pair": "p90_p50",
+      "extension": ".npy",
+      "sha256": "44c1e2daab46782b8aab2bd3de59fcdf6dc4d7fcdb6d005464050d447763863b",
+      "bytes": 851509376
+    },
+    {
+      "pair": "p90_p50",
+      "extension": ".json",
+      "sha256": "53c111471a89bd72879c212e1323338874e8e26272b8cd2cc764e9d14f058f87",
+      "bytes": 160
+    },
+    {
+      "pair": "p75_p75",
+      "extension": ".npy",
+      "sha256": "88085e55553313cf473244ca47933befee17e0f2c733f935829934253782b012",
+      "bytes": 912523392
+    },
+    {
+      "pair": "p75_p75",
+      "extension": ".json",
+      "sha256": "388a454f4450f637fdd27ef8ae5e3f6525cbabb2dbb3f87d0c67ab8d5886dd23",
+      "bytes": 159
+    },
+    {
+      "pair": "p75_p90",
+      "extension": ".npy",
+      "sha256": "ed23102a47609c8c4bfc9a8305a262a96663844433674dd7cf987adfd43e3c9b",
+      "bytes": 1415184512
+    },
+    {
+      "pair": "p75_p90",
+      "extension": ".json",
+      "sha256": "fb5146ee8d625841899b0910f00d709fa503623a944817a4c12c440260425040",
+      "bytes": 159
+    },
+    {
+      "pair": "p90_p75",
+      "extension": ".npy",
+      "sha256": "2285312213bdbcffff1f1ed3437a50e16be59c45fa5515d68909ff5eab99efa9",
+      "bytes": 1415184512
+    },
+    {
+      "pair": "p90_p75",
+      "extension": ".json",
+      "sha256": "162da8459038c7d92d883f656b32648cc595aa93c0cbc569b4142069da949535",
+      "bytes": 159
+    },
+    {
+      "pair": "p90_p90",
+      "extension": ".npy",
+      "sha256": "8847133b3cc44fdb66fd776fb12e48441822e21646bd14baf90d51e563381326",
+      "bytes": 2194735232
+    },
+    {
+      "pair": "p90_p90",
+      "extension": ".json",
+      "sha256": "cc27813fb5144384e7acc15bc0594fe140fd773f6515e52280b95d24ebd48d92",
+      "bytes": 159
+    }
+  ],
+  "archive_manifest_sha256": "f0b7aa4b8d280d55dab38b4fdda5dab3927417656e5cbe541d5a02eb297307fc",
+  "rebuild_manifest_sha256": "4c967c26c13916604d76a01ff084297b9c579d4bfe18e691410718bb5e00dc40",
+  "environment_versions": {
+    "python": "3.13.5",
+    "system": "Windows",
+    "machine": "AMD64",
+    "numpy": "2.4.4",
+    "numba": "0.65.1"
+  },
+  "input_checkout": "65d98e0",
+  "compared_array_count": 16,
+  "compared_array_bytes": 11487676416,
+  "compared_metadata_bytes": 2560
+}
