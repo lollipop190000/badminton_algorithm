@@ -383,3 +383,8 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 평가에 포함한 14개 구성은 총 8,960,000랠리, 33,108,079타구다. 기존 M0 자료 1,920,000랠리를 공개 해시로 재사용했고, 7,040,000랠리를 새로 진행했다. M3의 기존 64만 시행은 보관본과 첫 행동·종료 원인·보상이 일치했다. M3 p25/p25에서 감점 0의 확장 격자 943,718,400개 값이 기존과 일치했고 8,192개 질의에서 첫 행동이 모두 같았다. 12개 보정 구성의 384조건에서 독립 잔차 최댓값은 1.4e-15, 최종 격자 세분화 차이는 0.01786, 정확 비용 모의 보상과 예측값의 차이는 0.01069 이하였다. [수치 검증](results/runs/20261209-response-strengths-v1/numerical_validation.csv) · [M3 기준 격자 재계산](results/runs/20261209-response-strengths-v1/m3_clean_rebuild_audit.json)
 
 이번에 새로 계산한 격자 중 가장 큰 단일 파일은 10.20GB였다. 작업 폴더를 30초마다 확인한 사용량의 최댓값은 31.63GB였다. 공용 입력·기존 기준 격자와 다른 폴더의 복사본은 이 값의 범위 밖이다. 전력량은 실측하지 않았다. [측정 범위와 시각](results/runs/20261209-response-strengths-v1/resource_usage.json) · [공개 파일 복원·전체 재계산](RESPONSE_STRENGTHS.md) · [원자료 ZIP의 크기·행 수·SHA-256](results/runs/20261209-response-strengths-v1/release_assets.csv)
+
+
+### CQL과 벨만의 드문 수신·응답 조합 비교
+
+[정책별 결과와 원고 문안](RARE_RESPONSE_COMPARISON.md)에 실제 시험 타구와 모의 랠리의 구종별 추천률을 정리했다. 희귀 조합 11개의 도판, 전체 64개 조합의 건수와 분모, 시드별 검증 자료를 제공한다.

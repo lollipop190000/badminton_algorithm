@@ -49,3 +49,13 @@ python run.py exec -m src.research_paper_figures --run-id FIGURES_RUN --validati
 ```
 
 [최신 실행 기록](results/runs/20261130-manuscript-layout-codex/RUN.json)에 입력과 출력 SHA256이 있다. [이전 그림 실행](results/runs/20261130-paper-figures-codex/RUN.json)도 보존한다. 공통 색상·패널 표기·출력 형식은 [AgentFigureGallery 논문용 예시](https://github.com/Dsadd4/AgentFigureGallery/tree/main/examples/plot_type_examples)를 참고했다.
+
+
+## 드물게 관측된 응답의 정책별 비교
+
+| 그림 | 캡션 | 파일 |
+|---|---|---|
+| 시험 경기 네 사례 | 시험 15경기에서 중앙 예산(p50/p50)에 적격인 동일 수신 상태(M0 3,631타, M3 3,615타)에서의 구종별 추천률. 막대마다 해당 직전 구종을 받은 타구 수가 분모다. CQL 값은 시드 42–46의 평균이다. 채운 막대는 M0, 테두리만 표시한 막대는 M3다. 점은 0%다. 패널마다 비율 축의 범위가 다르다. | [PDF](results/runs/20261209-cql-response-comparison-v1/test_receipts_examples.pdf) · [PNG](results/runs/20261209-cql-response-comparison-v1/test_receipts_examples.png) |
+| 모의 랠리의 첫 추천 | 환경 C의 네 번째 타구에서 직전 구종별 추천률. 비용 모형마다 공통 32조건, 조건당 2만 개 시작 상태를 사용하였다. 같은 직전 구종에 해당하는 시작 상태 수가 분모다. CQL은 5개 고정 정책의 평균이다. 채운 막대는 M0, 테두리 막대는 M3이며 점은 0%다. | [PDF](results/runs/20261209-cql-response-comparison-v1/simulation_fourth_examples.pdf) · [PNG](results/runs/20261209-cql-response-comparison-v1/simulation_fourth_examples.png) |
+
+[희귀 11개 조합의 도판, 전체 빈도표, 논문 반영 문안](RARE_RESPONSE_COMPARISON.md)
