@@ -1,0 +1,78 @@
+{
+  "opponent": "regular",
+  "recent_zones": 2,
+  "recent_incoming_shots": 1,
+  "position_state_encoding": "(older_zone - 1) * 16 + (latest_zone - 1)",
+  "existing_state_lookup": "state_i modulo 256",
+  "shot_labels": [
+    "defensive_shot",
+    "drive",
+    "drop",
+    "hairpin",
+    "high_clear",
+    "push",
+    "smash",
+    "under_clear"
+  ],
+  "eligible_response": {
+    "minimum_stroke_number": 5,
+    "incoming": "previous consecutive opponent stroke",
+    "destination": "recorded in-court targets of continuing replies"
+  },
+  "outputs": {
+    "pi_shape": [
+      256,
+      8,
+      8
+    ],
+    "target_shape": [
+      256,
+      8,
+      8,
+      16
+    ],
+    "joint": "pi[..., reply] * target[..., reply, zone]"
+  },
+  "smoothing": {
+    "method": "(counts + alpha * less specific parent) / (n + alpha)",
+    "levels": [
+      "reply prior",
+      "incoming shot",
+      "incoming shot + one zone",
+      "incoming shot + two zones"
+    ],
+    "alpha_by_level": {
+      "reply_shot": {
+        "0": 1,
+        "1": 5,
+        "2": 200
+      },
+      "target_given_reply_shot": {
+        "0": 80,
+        "1": 20,
+        "2": 200
+      }
+    }
+  },
+  "intended_models": [
+    "M0",
+    "M3"
+  ],
+  "splits": {
+    "train": {
+      "matches": 62,
+      "eligible_replies": 26697,
+      "replies_with_destination": 23655
+    },
+    "validation": {
+      "matches": 14,
+      "eligible_replies": 6702,
+      "replies_with_destination": 6016
+    },
+    "test": {
+      "matches": 15,
+      "eligible_replies": 6149,
+      "replies_with_destination": 5420
+    }
+  }
+}

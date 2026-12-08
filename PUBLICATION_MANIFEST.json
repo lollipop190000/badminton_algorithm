@@ -953,6 +953,11 @@
       "sha256": "b5cbc330d64e6f4603c8dc8c0a48ec293204f5643e66f813f9269cb4ce203d90"
     },
     {
+      "path": "03_cql_v2_policy/code/scripts/build_two_zone_opponent_profile.py",
+      "bytes": 9910,
+      "sha256": "e2fafc9663c41b7d29dbfb3c704df8ed385127daaaf6ecc0a738fd5c3bb09c4c"
+    },
+    {
       "path": "03_cql_v2_policy/code/scripts/compare_integrated_cql.py",
       "bytes": 25420,
       "sha256": "36f30f784a0460a2299809100d1148ceadf1a24f1f7cea044f629daead384224"
@@ -1094,8 +1099,8 @@
     },
     {
       "path": "03_cql_v2_policy/REPORT.md",
-      "bytes": 39805,
-      "sha256": "86e4400d2ddbdf8743a9b6186bf21da50cf5f24f2d72b2fdf975c75dad4194af"
+      "bytes": 40782,
+      "sha256": "67f24abc4bacd477a014edf8cb88b7c1171dd87c1e66b664817b8ff0a099959e"
     },
     {
       "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
@@ -4146,6 +4151,36 @@
       "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/RUN.json",
       "bytes": 9519,
       "sha256": "9434514a1bddf334259e322fe33da86f17542112bb31b2dc622439845e879ae0"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/config.json",
+      "bytes": 1656,
+      "sha256": "09269062d2895433879fe4b27c08a8849726feadb434b97328a6b71ba9d9b405"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/opponent_response.npz",
+      "bytes": 876371,
+      "sha256": "f7f36cb537d8a7a99e674d917a9ae9d56adf7e84eb8225179992565877973987"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/REPRODUCE.md",
+      "bytes": 5535,
+      "sha256": "f6ff1e665e8d1a0c5bb1e5163d9e8c429fac00ffc3e82db1adbf49f95f96cb15"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/RUN.json",
+      "bytes": 7342,
+      "sha256": "beebbb5267a7cc32fa78c982f91aa0a8a74423e124768755638cb73344761119"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/shot_probability_table.csv",
+      "bytes": 310969,
+      "sha256": "69fd2974b0347cb58439fe8c3503767d2e36cc87d57b08fc7e528a562c441827"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/validation.json",
+      "bytes": 4434,
+      "sha256": "6b9c811d8a1673f8c55096bf7cc43bb94c4f007ab225238d975ac81da7de76ac"
     },
     {
       "path": "04_markov_parity/code/DETAILS.md",
@@ -12524,8 +12559,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8959,
-      "sha256": "02844f877af5e3dbf84b6ed4ad6d051ff10724b7c211bdfe5c218d319737575a"
+      "bytes": 9088,
+      "sha256": "27782c3ccba23ab2484b0a6ca357f3826c83ee2812915e558019e9ed40f362c8"
     },
     {
       "path": "requirements-ci.txt",
@@ -12563,5 +12598,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2135782659
+  "uploaded_content_bytes": 2136999982
 }

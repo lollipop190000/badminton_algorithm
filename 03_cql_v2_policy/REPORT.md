@@ -336,6 +336,14 @@ M0의 A 타구 차례에서 학습 자료에 가장 자주 나온 세 타구 이
 
 [분석 재현](results/runs/20261208-regular-axelsen-rally-analysis/REPRODUCE.md) · [모의랠리 결과표와 그림](results/runs/20261208-regular-axelsen-rally-analysis/comparison/README.md) · [실제 경기 대조](results/runs/20261208-regular-axelsen-rally-analysis/calibration/README.md) · [실행 기록](results/runs/20261208-regular-axelsen-rally-analysis/RUN.json)
 
+### 직전 샷과 두 구역에 따른 일반 상대의 응답
+
+일반 경기의 학습 62경기에서, 직전 상대 샷에 대한 응답 26,697건과 이어진 타구의 도착 구역 23,655건을 집계했다. 직전 샷과 최근 두 도착 구역으로 상대 리턴 종류 및 목표 구역을 추정했다. 직전 샷은 유지하고 위치 조건을 줄인 분포로 표본이 드문 조건을 보정했다.
+
+별도 15경기에서 리턴 종류의 로그 손실은 직전 샷 없이 3구역을 쓴 모형 1.244, 직전 샷과 2구역을 쓴 모형 1.062였다. 스매시 반격은 실제 응답 761건 중 1건이었으며, 새 모형의 평균 예측은 0.058%였다.
+
+[확률표·벨만 연결·재현 방법](results/runs/20261208-two-zone-opponent-response/REPRODUCE.md) · [샷 확률과 표본 수](results/runs/20261208-two-zone-opponent-response/shot_probability_table.csv) · [실행 기록](results/runs/20261208-two-zone-opponent-response/RUN.json)
+
 ### 벨만 격자 보관
 
 악셀센 상대용 M0·M3 벨만 격자를 RunPod 32 vCPU에서 계산했다. Numba의 벨만 계산 스레드도 32개로 설정했다. 원본 배열은 총 17.29 GB, GitHub Release의 압축 조각은 총 6.74 GB다. 분할 압축을 풀어 복원한 두 파일의 SHA-256을 이번 계산의 원본과 대조했다. 모의 랠리 실행은 포함하지 않았다.
