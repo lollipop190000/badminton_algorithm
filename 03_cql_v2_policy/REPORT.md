@@ -325,6 +325,17 @@ M0의 A 타구 차례에서 학습 자료에 가장 자주 나온 세 타구 이
 
 [벡터 PDF](results/runs/20261202-axelsen-rally-sequences/axelsen-rally-sequences-player-movement.pdf) · [타구·구역별 리턴 확률과 추천](results/runs/20261202-axelsen-rally-sequences/sequences.json) · [재현 방법](results/runs/20261202-axelsen-rally-sequences/REPRODUCE.md)
 
+### 일반 상대와 악셀센 상대 모의랠리 비교
+
+기존 두 릴리스의 M0·M3 기본 32조건을 분석했다. 각 조건에서 벨만 전략과 CQL 5개 시드를 같은 시작 상태에서 비교했고, 총 15,360,000랠리와 60,870,027개 모의 타구를 집계했다.
+
+- 벨만 승률은 CQL 평균보다 11.3~11.7%p 높았다. 두 선수의 시작 예산이 모두 최저인 조건에서는 격차가 35.6~37.5%p로 가장 컸다.
+- 상대 체력 소진으로 얻은 승리 비율은 벨만이 15.8~17.3%p 높았다. 전체 랠리를 분모로 세 승리 유형의 차이를 더하면 승률 격차가 된다.
+- 공통으로 관찰된 도착 구역·남은 예산·타구 순서에서는 벨만이 헤어핀과 드롭을 더 많이 선택했다. 동일한 시작 상태에서 상대 모형을 바꿨을 때 벨만의 첫 모의 타구 선택은 23.9~25.4%에서 달라졌다.
+- 실제 악셀센 20경기에서 하이클리어 비중은 3.64%, 언더클리어는 24.17%였다. 두 분류의 합은 해당 경기를 제외한 일반 학습 표본과 비슷했다. 경기별 검증에서 악셀센 모형의 타구 종류 예측은 일반 모형보다 개선되지 않았다.
+
+[분석 재현](results/runs/20261208-regular-axelsen-rally-analysis/REPRODUCE.md) · [모의랠리 결과표와 그림](results/runs/20261208-regular-axelsen-rally-analysis/comparison/README.md) · [실제 경기 대조](results/runs/20261208-regular-axelsen-rally-analysis/calibration/README.md) · [실행 기록](results/runs/20261208-regular-axelsen-rally-analysis/RUN.json)
+
 ### 벨만 격자 보관
 
 악셀센 상대용 M0·M3 벨만 격자를 RunPod 32 vCPU에서 계산했다. Numba의 벨만 계산 스레드도 32개로 설정했다. 원본 배열은 총 17.29 GB, GitHub Release의 압축 조각은 총 6.74 GB다. 분할 압축을 풀어 복원한 두 파일의 SHA-256을 이번 계산의 원본과 대조했다. 모의 랠리 실행은 포함하지 않았다.

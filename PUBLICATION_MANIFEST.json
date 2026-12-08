@@ -923,6 +923,16 @@
       "sha256": "5f375a1aca3e496cdb2966c644f7eff665888e2b420af958ccd519a118c3e9c8"
     },
     {
+      "path": "03_cql_v2_policy/code/scripts/analyze_rallies.py",
+      "bytes": 19266,
+      "sha256": "c2a0827be22223915dc837f4b226c6b964c2c3ef088eb16534cf947893bc2ad4"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/audit_axelsen_shot_mix.py",
+      "bytes": 7009,
+      "sha256": "899ef94c103c3118c3f4d8db86d2073d0e1ebbc82acda053a1305b196830cf83"
+    },
+    {
       "path": "03_cql_v2_policy/code/scripts/audit_cql_initial_actions.py",
       "bytes": 5735,
       "sha256": "d9c56212361ab3321afb6d17fb8b10c1515afbc1ed27284b3f6eb8e32b7c1982"
@@ -936,6 +946,11 @@
       "path": "03_cql_v2_policy/code/scripts/benchmark_smash.py",
       "bytes": 3711,
       "sha256": "9a2839245c85a3378a18193445ccd52e6102fd7f5bebe876c8d3cf6878d8447a"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/build_rally_baseline.py",
+      "bytes": 9864,
+      "sha256": "b5cbc330d64e6f4603c8dc8c0a48ec293204f5643e66f813f9269cb4ce203d90"
     },
     {
       "path": "03_cql_v2_policy/code/scripts/compare_integrated_cql.py",
@@ -953,9 +968,19 @@
       "sha256": "4b7ce9c6aead7ccc589eabc0b632ec629af628b55dc139edbf9118d9a7865cb8"
     },
     {
+      "path": "03_cql_v2_policy/code/scripts/first_shot_check.py",
+      "bytes": 4485,
+      "sha256": "e5c6b7a4590c9d562fd52f583fb9ba8c40559d417ef32f42b1e998d4fd72f42e"
+    },
+    {
       "path": "03_cql_v2_policy/code/scripts/plot_axelsen_rally_sequences.py",
       "bytes": 7220,
       "sha256": "a05159f6e4c0db953906e8cf5f8790174f5610c909765ec8de7185e21750b5e6"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/plot_rally_analysis.py",
+      "bytes": 5540,
+      "sha256": "d388c72e7d5fd0e017254cf603886d50b3a7811af8dc5f4b09d28bda1c396595"
     },
     {
       "path": "03_cql_v2_policy/code/scripts/prepare_axelsen_profile.py",
@@ -1069,8 +1094,8 @@
     },
     {
       "path": "03_cql_v2_policy/REPORT.md",
-      "bytes": 38219,
-      "sha256": "fd8deff6e7e1b11e62192873f12b671d4c681ac6943c903f3e76d03ff4ebe66c"
+      "bytes": 39805,
+      "sha256": "86e4400d2ddbdf8743a9b6186bf21da50cf5f24f2d72b2fdf975c75dad4194af"
     },
     {
       "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
@@ -3961,6 +3986,166 @@
       "path": "03_cql_v2_policy/results/runs/20261204-bellman-grid-archive/RUN.json",
       "bytes": 3426,
       "sha256": "db03223c4ba8e0c2acb546fa860d875a88b833bd947fea20cfe4d0ecd0225c98"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/baseline/overview.csv",
+      "bytes": 2384,
+      "sha256": "a6b426fb85f19b7e95118af92a79aed5fa4ef602c666047e7ca7495608a3f12a"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/baseline/paired_opponents_by_condition.csv",
+      "bytes": 28146,
+      "sha256": "b17eb8920be9d223e48efc5dbfa83f4647557d09ddf4b3e16b909f4aa6f22148"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/baseline/rally_by_condition.csv",
+      "bytes": 222410,
+      "sha256": "da87774982959cfb75076e54d15451637c758aca27b8d4e7e9bb75c0237a5572"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/baseline/README.md",
+      "bytes": 3213,
+      "sha256": "5a97cb4f8ccfb295fda91d6e80bdcb66c1d3428016ed5c0314fd9ec62b13feeb"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/baseline/shot_mix.csv",
+      "bytes": 9722,
+      "sha256": "ef3e3112325237cabd0afc37152a8c3a7dea4f214dac54d2a87a43286bb35692"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/baseline/shot_zone_by_condition.parquet",
+      "bytes": 805204,
+      "sha256": "fabce469895d240e6ba2bcf6e107798c097b858d02236a15f2d02e8bef000bc7"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/calibration/observed_shot_shares.csv",
+      "bytes": 832,
+      "sha256": "fc4cecec231107eba8f8efabc4a807487826a4aeec81e9bb8620b5bf8551759e"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/calibration/README.md",
+      "bytes": 2151,
+      "sha256": "89a7082107bf2610a86f91366a126a868c709a6bb33c50bc0e3512f0956e7d5f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/calibration/simulated_shot_decomposition.csv",
+      "bytes": 1092,
+      "sha256": "ddc266f4624ff61baeaf10961992cf2a2acc8abef212ab866b42dc26f2da012f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/calibration/validation.json",
+      "bytes": 1325,
+      "sha256": "54dc4f8c291e734b4c6ffc6af9f10ac9e50e5b70670ad36959d4f02573efb5a9"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/01_budget_win_gap.png",
+      "bytes": 155203,
+      "sha256": "b6d2b4a42afedf7f76da7863a5c078f4857f7f3e4a709e6d44943e5a5fe39e44"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/02_win_endings.png",
+      "bytes": 59744,
+      "sha256": "de8733015d5315838d3cea7c70c2be247c023f0ee1af445eb3388c78d09f05d3"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/03_matched_shots.png",
+      "bytes": 113431,
+      "sha256": "730047aa2ab01726def713498d095cc494d198d713c1cf2f33b5a5fd6b11c43f"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/budget_gaps.csv",
+      "bytes": 4377,
+      "sha256": "3fb7da4efbb18beb711c09311a98c9c8c612cb3c3c0f908f9382bb8868f9e61b"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/budget_gaps_by_role.csv",
+      "bytes": 13428,
+      "sha256": "4b955f04d4d0ffcee017cdcc647c824acfb27d5d4ab19900b3e9b8453dc01f85"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/exact_initial_shot_by_condition.csv",
+      "bytes": 14568,
+      "sha256": "e4d0166a4dc4f3cdfa99cc9024dee597f28e4371b428aac089ecc2b0c2334896"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/exact_initial_shot_distribution.parquet",
+      "bytes": 30114,
+      "sha256": "8641849a96df43793d4f8cf8b1984733c4304a79a1cdde100dfe87ab0cd8f954"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/exact_initial_shot_overview.csv",
+      "bytes": 937,
+      "sha256": "3e37cd37059f225e31eb8d4f7139c0c1689e39aad81c24ba88eff13d6d302a0a"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/matched_coverage_and_costs.csv",
+      "bytes": 17859,
+      "sha256": "f44bc2e953ced439bcd8f7bcdc51a767c46734a5aa81a943f4eea272bf3b0562"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/matched_shots.csv",
+      "bytes": 41991,
+      "sha256": "8ac1f4bd6587e47c8b26e0a27a28c902c73a003bb3a9cd6e98b1b3261674f975"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/matched_shots_by_condition.csv",
+      "bytes": 1430313,
+      "sha256": "dffffe5d99da698ef6339cf275fc4c43b91e819b5db2d42b3241d0489d53ae0c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/opponent_effect_on_policy_gap.csv",
+      "bytes": 176,
+      "sha256": "821ef2e6c32884b7a80fe73cd359f026922604256c5f6db8a1e25f2d088be121"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/README.md",
+      "bytes": 5647,
+      "sha256": "bcf8ad0c1d1d64f49d8b48223c9c5b5f06d7699c525c3fbaad6ecb29689d33b8"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/representative_budgets.csv",
+      "bytes": 725,
+      "sha256": "29eadf7cb8deae19f77a10ba68cac6a83a7242dece82d2c77dd81d804acc8a7b"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/representative_sequences.csv",
+      "bytes": 7662,
+      "sha256": "e6d1456b995c6d7b6f57447658c2219a5101fd1a71489f6e47f5244a643ad5c1"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/shot_replies.parquet",
+      "bytes": 206169,
+      "sha256": "8516ac97a3221c4fa1074bf32ab7cd0095271cf2c5167b34c3b842eadd488852"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/three_stroke_sequences.parquet",
+      "bytes": 336145,
+      "sha256": "228f7b157d71115d6dcd41cf5635b2680ddade24cd5255f9147cd92165eeac83"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/win_endings.csv",
+      "bytes": 55582,
+      "sha256": "93325b0ee0f47909033e10ed4177a9c37bf0a8732ef9fafd288382c16ca4722d"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/comparison/win_endings_overview.csv",
+      "bytes": 1917,
+      "sha256": "26e31a7cb09135f72ea9cbd5cdd74ff938cf7979e4c8b123ee01df2d241eccfd"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/config.json",
+      "bytes": 3325,
+      "sha256": "d031e7f0b47f8c86ffa6d26a37c6aa5abee5fb1ba620928f98008a31ea009b19"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/REPRODUCE.md",
+      "bytes": 2964,
+      "sha256": "8e13e9be993146a35860ca2b724cdb683b682f969bc6f37f75e4a364d857aa37"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/RUN.json",
+      "bytes": 9519,
+      "sha256": "9434514a1bddf334259e322fe33da86f17542112bb31b2dc622439845e879ae0"
     },
     {
       "path": "04_markov_parity/code/DETAILS.md",
@@ -12339,8 +12524,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8825,
-      "sha256": "b664ecfbc030c4a4e13d0414750f17208296eae2e76c284b040cb441ed685454"
+      "bytes": 8959,
+      "sha256": "02844f877af5e3dbf84b6ed4ad6d051ff10724b7c211bdfe5c218d319737575a"
     },
     {
       "path": "requirements-ci.txt",
@@ -12378,5 +12563,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2132146500
+  "uploaded_content_bytes": 2135782659
 }
