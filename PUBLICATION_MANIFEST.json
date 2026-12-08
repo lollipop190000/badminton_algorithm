@@ -6903,6 +6903,26 @@
       "sha256": "0491ebaee695aca9b22200cf1ba0c9e1e8cf85d3f2a6f693f29251be748885b1"
     },
     {
+      "path": "14_stamina_policy_integration/code/src/incoming_cql_eval.py",
+      "bytes": 9688,
+      "sha256": "5a187a7b0483cc4ce35b040574e22ba7ee0cd48ed9e6114fbc01fdf3c0502ca2"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/incoming_cql_figures.py",
+      "bytes": 2662,
+      "sha256": "2881c38953624e525fa83ac7a9fd2eb803b68f2cea3638878da3cbcaf8ec40ce"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/incoming_cql_summary.py",
+      "bytes": 7477,
+      "sha256": "014be719c3848e96a6fbeb42f2732c9cc759189e9b280a2e6cb8cb19fbe909ab"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/incoming_cql_train.py",
+      "bytes": 10695,
+      "sha256": "e9a89f2fabd7d2e91966dd265ae751430e86c789bdfb5fa86c1f3a031ebd6e0a"
+    },
+    {
       "path": "14_stamina_policy_integration/code/src/incoming_discovery_audit.py",
       "bytes": 4078,
       "sha256": "8cdac99b6c34a9cd1e5d9c46d9a51469691714c4878e838d8d6f0931ee9b38a7"
@@ -7158,6 +7178,11 @@
       "sha256": "3072059e1a66c5740051e196811822acc253618b68ef86b730d9f7dbcdd7d2a5"
     },
     {
+      "path": "14_stamina_policy_integration/code/tests/test_incoming_cql.py",
+      "bytes": 1305,
+      "sha256": "3251f1a90fff07c905cf2813ac3d4682964aed2cda77066f1cb44008c9acaeae"
+    },
+    {
       "path": "14_stamina_policy_integration/code/tests/test_incoming_observed.py",
       "bytes": 3032,
       "sha256": "7bcb951aa2ff8ffb6f12be2fd4a704057beac87667627013696ff10d6eabf0af"
@@ -7243,14 +7268,19 @@
       "sha256": "f28e2ab880546c3cfdd79da0e80c1d3724b3a1c58187404c33a40606fadb9f72"
     },
     {
+      "path": "14_stamina_policy_integration/CQL_RECEIVED_SHOT.md",
+      "bytes": 8171,
+      "sha256": "9e62860d33add27ab1eee1868c77df4e5866740baf03789102f8f1b0e8088d08"
+    },
+    {
       "path": "14_stamina_policy_integration/INCOMING_M0_REPRODUCTION.md",
       "bytes": 4460,
       "sha256": "13fd2da5ab0ac81bbd601d27628c00a8b1020534038d9a381a18540d74614417"
     },
     {
       "path": "14_stamina_policy_integration/manuscript_figures.md",
-      "bytes": 10459,
-      "sha256": "312e33637ded435fc53e8bca07539d036171b4481bb7efa8eb0508de6f9f61cf"
+      "bytes": 11067,
+      "sha256": "7e89d8e59b42b85959b6d65bdea5bf0b50184ec33a0963888acb6d6cbfde36f3"
     },
     {
       "path": "14_stamina_policy_integration/prior_movement.md",
@@ -7264,8 +7294,8 @@
     },
     {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 53618,
-      "sha256": "40824e5a023fdd8541aa1590fd8c535e45d31b90941343fdbe67b2737e733f8d"
+      "bytes": 53949,
+      "sha256": "16fb409f2dd9dc873ca51326a3de6cea643c977f1a361f72be6d2088d5c4e9ff"
     },
     {
       "path": "14_stamina_policy_integration/RESPONSE_PENALTY_METHOD.md",
@@ -11846,6 +11876,251 @@
       "path": "14_stamina_policy_integration/results/runs/20261201-stroke-fatigue-v2/source_run.json",
       "bytes": 43302,
       "sha256": "b8d8337ee056d8245292a2390ff5143da8dbf1ebdccfe1c14547c5bc4d19d7f3"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/cql_incoming_comparison.pdf",
+      "bytes": 21236,
+      "sha256": "a8b6e76ab2a210b3e97db82afc3a4f9b08f93fb96f5b0bb5f6f1eeaeba7e6dad"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/cql_incoming_comparison.png",
+      "bytes": 179357,
+      "sha256": "e7f5701a7e4e716103a2b75548651b6d39726705af9384216564c5fbf6a99151"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/independent_readback.json",
+      "bytes": 317,
+      "sha256": "dd95e1713be2ce55b5ff2af6d177b90b5bd3908761d827f73495282850f69944"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/conditions.csv",
+      "bytes": 57589,
+      "sha256": "219d44aae9f9827ec0f87f4a14851038e0ebed5deea7681b000ed4b582dbe399"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/matched_trials.npz",
+      "bytes": 3711436,
+      "sha256": "4efbaf2d3e957f2b3a7a86118db0333a0d245d1e8ff7851304f74a68c0736829"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/policy_seed42.pt",
+      "bytes": 168669,
+      "sha256": "8270011edd4c2e77b9f9dd67ebff6af15a471580f06b12aa67160cd9e10c0aa6"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/policy_seed43.pt",
+      "bytes": 168669,
+      "sha256": "d17421813878d87b81cf2fd01b611f7b0aff516b313f6d25e4890a88c154438f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/policy_seed44.pt",
+      "bytes": 168669,
+      "sha256": "eb67d2d4d1962756835788996b0119da944ae31653ff3bd9eedf3a69171d7e5b"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/policy_seed45.pt",
+      "bytes": 168669,
+      "sha256": "a36521dff72360e24d6b4acd580e8efb074362c81545a6be98bf50c715aea5c6"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/policy_seed46.pt",
+      "bytes": 168669,
+      "sha256": "6b0d78a764d7fb3a4c654d41de60bf1057a0c684740cfa7cf498c756d5d8fa05"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/simulation_audit.json",
+      "bytes": 468,
+      "sha256": "bc55ded6abc588cb541e3b17593b9f7c524eedc8d8482cea9e6fdeee1a31f73b"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_contract.json",
+      "bytes": 3924,
+      "sha256": "11069ea2443b1e443dca42de187a19de11504468a21224dde6cdc23958aeda4e"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed42.csv",
+      "bytes": 3337,
+      "sha256": "67066be4acb635b76b9741efe0d5cc4bff88775b6a7ae4d1f8aed5f0efac52ef"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed42.json",
+      "bytes": 300,
+      "sha256": "35c80365d54b18e7be6d955d9deac6f71e0fc6f005674244499c5de8b726b405"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed43.csv",
+      "bytes": 3144,
+      "sha256": "7b2e8d96bfe0f4fd19cbe7c0fde52dbd4f2f52ce8f78d8bdcc62511ab165d348"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed43.json",
+      "bytes": 301,
+      "sha256": "a268daf1dddb139fc1941fee0c0ae192673b4c1196b29d1c744fbe10ef99d5b2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed44.csv",
+      "bytes": 3152,
+      "sha256": "d03ebe51799492398eb8abda4eff2fa3ee619efc1cd1a77b9dfa1f1e4979ab18"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed44.json",
+      "bytes": 301,
+      "sha256": "0c0affabd19481bebeb30bccba859b7a01bccce04ff44725f460133be3a65d99"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed45.csv",
+      "bytes": 3152,
+      "sha256": "8932b88d5b47acb8cf5204bf3362630604a82cb06dedb6d46d42b3036c36214b"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed45.json",
+      "bytes": 301,
+      "sha256": "546e6779384bd40c8fd3b54db62fa8a417da731d4a0eef1787d800d43085d10c"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed46.csv",
+      "bytes": 3147,
+      "sha256": "8cabbe4f0c47f3430b9e3df82e47d6e3b9e740d799a280efad354f6a2e1e8e44"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M0_v2/training_seed46.json",
+      "bytes": 300,
+      "sha256": "259c3036a20f7b935e778696bc84519f8e0bb6fe9d6978b5be80b096c9a9468f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/conditions.csv",
+      "bytes": 57552,
+      "sha256": "a680f532618c3a3d239223ac8277ccbb81151ccfdfa377ac59b7698c002e8b05"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/matched_trials.npz",
+      "bytes": 3720330,
+      "sha256": "6b32b6794919dab1e10f1476e5bd7bc1d98292ff2b91f901e2994a32dd5aaed4"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/policy_seed42.pt",
+      "bytes": 168669,
+      "sha256": "15c156787b26f4fe75c3b5d8d5aea2bf9094b066c8a9f6db9cd2abc4381badb1"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/policy_seed43.pt",
+      "bytes": 168669,
+      "sha256": "f13bf7b7de676d89a303eec6f1bca60f436a8c826f22a9def43a1589c07ef60f"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/policy_seed44.pt",
+      "bytes": 168669,
+      "sha256": "731c965ec890b5cf28f7e7a2563659df72a3b7b83202ad2f9f15b9dee9873751"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/policy_seed45.pt",
+      "bytes": 168669,
+      "sha256": "c3811d282b7feb4e2bf688fbda569d961f7d915cfafd2b2252ad1fb094310773"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/policy_seed46.pt",
+      "bytes": 168669,
+      "sha256": "71456553b1693793d2fcd54adba0670709ebcb69364880129b871b3f4e1907a5"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/simulation_audit.json",
+      "bytes": 468,
+      "sha256": "3bb7ef69f580845447f76917911ce372e7b82d4d9cfdcc37c8c85a200afbc90a"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_contract.json",
+      "bytes": 3924,
+      "sha256": "86d1f2147f75094301d7e0cf13ecdae1fc8b059d925518f5f59df45e316c7370"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed42.csv",
+      "bytes": 3157,
+      "sha256": "f8789952226c0b1a859d29333705b0bd7ad53067df89bfc62be0be9e15350596"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed42.json",
+      "bytes": 300,
+      "sha256": "673860bb76d50a358d40423ae55b8e7314b86757405d6bed4be915b670a8e855"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed43.csv",
+      "bytes": 3146,
+      "sha256": "a1aa0106cbe70ac6f0aca58615d4f2197803f5f65172dcd93568b94d389aa27a"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed43.json",
+      "bytes": 301,
+      "sha256": "14a363bc6223af245ea05b4fe4e72118ad41b18d554425de683b77f608b024a2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed44.csv",
+      "bytes": 3144,
+      "sha256": "2aef7dbc9e0a45df784d8cc73da8157678f6d2632ec514da5555625ee9d53043"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed44.json",
+      "bytes": 299,
+      "sha256": "4e4f8d3c47210abb15ec8ea0d42965793fa97d3663dfb680ba0ebbdc048cf0d8"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed45.csv",
+      "bytes": 3330,
+      "sha256": "dbbd652f8ddb93c05571988a53db83035ba62c71c30df4d5802b41e305e4fb1c"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed45.json",
+      "bytes": 301,
+      "sha256": "f68293ef1e86253ec4dce6bac3924426157f1e0836e8bcb77ceb71b91d4debae"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed46.csv",
+      "bytes": 3157,
+      "sha256": "3b6c170779f7b08739be823cb059a5b9392684d03eb32ecd4135c282a081a7cf"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/M3_v2/training_seed46.json",
+      "bytes": 301,
+      "sha256": "2ae783e91b28a6fd47264124de0579edfa5063adf026ef9ead4526816914c3f4"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/observed_metrics.csv",
+      "bytes": 5749,
+      "sha256": "7b0dbe540b6803b4a9fe00c8d4d443626f0f400c7cabdcfb325a7c00d58e47e0"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/observed_paired.csv",
+      "bytes": 4619,
+      "sha256": "8662dfd0c718bc61356c4fb7f9b61f897e6843f2551bed400f1e14f56e996c33"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/observed_predictions.parquet",
+      "bytes": 533804,
+      "sha256": "ea9496002ee227f5b5aafc81f0637a0ec6df0692fdb77e5504d829e7d8ab3fa2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/payoff_condition_paired.csv",
+      "bytes": 2942,
+      "sha256": "bfa8bf17f5b5347a53c148472d4b40f1c2392db3979adee5ee5cb714f353aed0"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/payoff_paired.csv",
+      "bytes": 250,
+      "sha256": "f58790f516cdd03ca37507898ee64d53e1b9ac0ae5672d567de0312653eb9f97"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/protocol.json",
+      "bytes": 476,
+      "sha256": "9913bdd3270daf394a110a8bc43922eac0d153112d9bdd03fed9ab759092d336"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/RUN.json",
+      "bytes": 19440,
+      "sha256": "f424e42bcece84e401fe50e024b03a291b2143bc8020f746f453ca8832502381"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-cql-incoming-v1/simulation_comparison.csv",
+      "bytes": 1846,
+      "sha256": "bc8a0800e5301daa2eac88b2389a6f08e5afd5a554da2b27697d4d93e829b7b1"
     },
     {
       "path": "14_stamina_policy_integration/results/runs/20261209-cql-response-comparison-v1/cql_observed_audit.json",
@@ -16613,5 +16888,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2163201066
+  "uploaded_content_bytes": 2173289291
 }

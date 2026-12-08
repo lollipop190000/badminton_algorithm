@@ -59,3 +59,10 @@ python run.py exec -m src.research_paper_figures --run-id FIGURES_RUN --validati
 | 모의 랠리의 첫 추천 | 환경 C의 네 번째 타구에서 직전 구종별 추천률. 비용 모형마다 공통 32조건, 조건당 2만 개 시작 상태를 사용하였다. 같은 직전 구종에 해당하는 시작 상태 수가 분모다. CQL은 5개 고정 정책의 평균이다. 채운 막대는 M0, 테두리 막대는 M3이며 점은 0%다. | [PDF](results/runs/20261209-cql-response-comparison-v1/simulation_fourth_examples.pdf) · [PNG](results/runs/20261209-cql-response-comparison-v1/simulation_fourth_examples.png) |
 
 [희귀 11개 조합의 도판, 전체 빈도표, 논문 반영 문안](RARE_RESPONSE_COMPARISON.md)
+
+
+## 직전 상대 구종을 추가한 CQL
+
+| 그림 | 캡션 | 파일 |
+|---|---|---|
+| CQL의 직전 구종 입력 | 시험 경기의 스매시 수신, 같은 모의 랠리의 첫 추천과 전체 추천 차례에서의 맞스매시 비율, 원래 모의 기대보상. 채운 막대는 M0, 테두리 막대는 M3이다. CQL은 5개 학습 시드의 평균이다. Incoming은 수신 구획과 직전 구종으로 감점한 벨만이다. 점은 0%이다. | [PDF](results/runs/20261209-cql-incoming-v1/cql_incoming_comparison.pdf) · [PNG](results/runs/20261209-cql-incoming-v1/cql_incoming_comparison.png) |

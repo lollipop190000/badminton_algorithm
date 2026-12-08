@@ -388,3 +388,8 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 ### CQL과 벨만의 드문 수신·응답 조합 비교
 
 [정책별 결과와 원고 문안](RARE_RESPONSE_COMPARISON.md)에 실제 시험 타구와 모의 랠리의 구종별 추천률을 정리했다. 희귀 조합 11개의 도판, 전체 64개 조합의 건수와 분모, 시드별 검증 자료를 제공한다.
+
+
+### 직전 상대 구종을 추가한 CQL과 보정 벨만
+
+[같은 수신 상태에서의 비교](CQL_RECEIVED_SHOT.md)에 기존 53차원 CQL, 직전 구종을 추가한 61차원 CQL, 보정 벨만의 맞스매시 비율 및 원래 승패 보상을 제시했다. [실행 기록](results/runs/20261209-cql-incoming-v1/RUN.json)
