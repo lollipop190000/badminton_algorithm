@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 from src.ledger import source_files
-from src.stamina_environment import FROZEN_DATASETS, REFIT
+from src.stamina_environment import FROZEN_DATASETS, REFIT, REPO
 from src.strength_rollout import ARCHIVES, MODELS
 from src.strength_rollout_assets import CONFIGS, REFERENCE_RELEASE, REFERENCE_RUN, prior_source
 
@@ -118,6 +118,17 @@ def finalize(repo, run, source_commit=None):
     prior = topic/"results/runs"/REFERENCE_RUN
     protocol = json.loads((run/"protocol.json").read_bytes())
     effective = json.loads((run/"calibration/strengths.json").read_bytes())
+    zero = json.loads((run/"M3_v2/lambda_zero_audit.json").read_bytes())
+    if (zero["compared_grid_values"] != 943718400 or zero["max_absolute_grid_difference"] != 0
+            or zero["max_independent_residual"] > protocol["numerical_tolerances"]["sampled_residual"]
+            or sorted(c["parity"] for c in zero["policy_comparisons"]) != [0,1]
+            or any(c["changed_actions"] != 0 or c["boundary_modified_supported_scores"] == 0 or
+                   c["max_supported_action_score_difference"] > 1e-12 for c in zero["policy_comparisons"])):
+        raise ValueError("M3 zero-penalty equivalence check failed")
+    replay = pd.read_csv(run/"strength_m3_baseline_reproduction.csv")
+    if (sorted(replay.condition) != list(range(32)) or not replay.trials.eq(20000).all()
+            or not replay.different_action_counts.eq(0).all() or not replay.max_absolute_aggregate_discrepancy.eq(0).all()):
+        raise ValueError("M3 baseline differs from the paper's 32 archived conditions")
     expected = {s: protocol["calibrated_middle"] * f for s,f in protocol["multipliers"].items()}
     if effective["lambda_by_level"] != expected:
         raise ValueError("Computed and prespecified strength schedules differ")
@@ -154,8 +165,14 @@ def finalize(repo, run, source_commit=None):
             sources.update([root/"RUN.json",root/"config.json"])
             for grid_run in json.loads((root/"config.json").read_bytes())["bellman_run"]:
                 sources.update(topic/"results/runs"/grid_run/f for f in ("stamina_bellman_grid_artifacts.json","stamina_bellman_validation.csv"))
+    refit = repo/REFIT.relative_to(REPO)
     sources.update([prior/"RUN.json", prior/"logged_predictions.parquet", prior/"calibration/penalties.npz",
-                    REFIT/"RUN.json", REFIT/"coefficients.csv", repo/".runtime/outputs/fatigue_terminal/baseline_train.npz"])
+                    prior/"m0-baseline-rebuild.json",refit/"RUN.json", refit/"coefficients.csv",
+                    repo/".runtime/outputs/fatigue_terminal/baseline_train.npz"])
+    sources.add(repo/"05_energy_budget/code/src/energy_strategy.py")
+    published = topic/"results/runs/20261209-response-strengths-v1"
+    if run.name != published.name:
+        sources.update([published/"protocol.json",published/"m3-baseline-sidecars.json",published/"RUN.json"])
     for policy in ("baseline","zone","incoming"):
         sources.add(prior/f"raw_assets/{policy}.json")
     source_commit = source_commit or subprocess.check_output(["git","rev-parse","HEAD"],cwd=repo,text=True).strip()
