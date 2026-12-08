@@ -62,3 +62,5 @@ GRU는 관측 history에서의 승리확률 기준모형이다. CQL Q는 승률�
 첫 세 타구의 소모량을 차감한 뒤 네 번째 타구부터 정책을 적용하는 실험은 [14번 보고서](14_stamina_policy_integration/REPORT.md)에 있다. M0_v2와 M3_v2 모두 기본 32조건과 20,000회 시행을 사용했다. 보고서에서 고정 Q 종료확률, 예산 제한, 동결 정책과 재최적화 정책의 차이 및 수치 검증을 확인할 수 있다.
 
 주제 14의 [M0 수신 상황 보정 결과](14_stamina_policy_integration/REPORT.md#m0에서-직전-상대-구종을-반영한-벨만-추천)와 [원자료·재현 안내](14_stamina_policy_integration/INCOMING_M0_REPRODUCTION.md)에서 32조건 모의 랠리와 시험 타구 비교를 확인할 수 있다.
+
+[M0·M3의 세 감점 강도에 따른 추천과 전략 비교](14_stamina_policy_integration/REPORT.md#m0m3에서-직전-구종-보정-강도에-따른-전략-변화)는 구종 적중률과 모의 승패 보상, 예산 소진, 타구로 끝난 랠리의 승률을 함께 보고한다. [14개 구성의 원자료와 재현 방법](14_stamina_policy_integration/RESPONSE_STRENGTHS.md)

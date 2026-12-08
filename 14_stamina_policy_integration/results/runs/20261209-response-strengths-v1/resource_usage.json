@@ -1,0 +1,15 @@
+{
+  "sampling_start": "2026-12-08T19:01:29.792551+00:00",
+  "sampling_end": "2026-12-08T21:06:44.522254+00:00",
+  "samples": 247,
+  "nominal_sampling_interval_seconds": 30,
+  "initial_free_bytes": 132656291840,
+  "smallest_sampled_free_bytes": 97614499840,
+  "largest_sampled_workspace_bytes": 31631212991,
+  "largest_grid_file_bytes": 10202775680,
+  "corrected_solver_sum_seconds": 12647.326909199823,
+  "solver_grid_pairs": 160,
+  "power_measured": false,
+  "paid_compute_service": null,
+  "scope": "Workspace file lengths include temporary verification copies and active grids. Shared historical inputs and other worktrees excluded. 30-second sampling is not a continuous peak measurement. Solver times overlap across workers and omit publication."
+}
