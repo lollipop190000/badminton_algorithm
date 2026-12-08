@@ -123,4 +123,4 @@ if __name__ == '__main__':
     args.out.mkdir(parents=True,exist_ok=True)
     for name,frame in tables.items():
         with (args.out/(name+'.csv')).open('x',encoding='utf-8',newline='') as f:
-            frame.to_csv(f,index=False)
+            frame.to_csv(f, index=False, lineterminator='\r\n')

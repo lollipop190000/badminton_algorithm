@@ -80,7 +80,7 @@ def main():
             pack(results, raw, prior, reference_raw, work / "release-assets", model, strength, policy)
     summarize_logged(results)
     for name, frame in summarize_rollouts(results, raw, prior, reference_raw).items():
-        frame.to_csv(results / (name + ".csv"), index=False)
+        frame.to_csv(results / (name + ".csv"), index=False, lineterminator="\r\n")
     from src.strength_evidence import finalize
     finalize(REPO, results)
     print(f"Validated {results}; raw files in {work}", flush=True)
