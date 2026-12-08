@@ -8,7 +8,7 @@
 |---|---|
 | 01_data_16zone | [ShuttleSet 통합·데이터 감사·16구획](01_data_16zone/REPORT.md) |
 | 02_gru_probability | [GRU 랠리 승리확률 기준모형](02_gru_probability/REPORT.md) |
-| 03_cql_v2_policy | [CQL v2: 문맥과 support를 고려한 전술 추천](03_cql_v2_policy/REPORT.md) · [악셀센 상대 추천 전개](03_cql_v2_policy/REPORT.md#악셀센-상대-모형에서의-추천-랠리-전개) |
+| 03_cql_v2_policy | [CQL v2: 문맥과 support를 고려한 전술 추천](03_cql_v2_policy/REPORT.md) · [악셀센 상대 추천 전개](03_cql_v2_policy/REPORT.md#악셀센-상대-모형에서의-추천-랠리-전개) · [일반·악셀센 상대 모의랠리 분석](03_cql_v2_policy/results/runs/20261208-regular-axelsen-rally-analysis/REPRODUCE.md) |
 | 04_markov_parity | [3타구 패턴 Markov Q·C·K·V](04_markov_parity/REPORT.md) |
 | 05_energy_budget | [누적 이동에너지·잔여 예산 V·타구와 목표 구획 전략](05_energy_budget/REPORT.md) · [고정 Q 샷별 체력 모형](05_energy_budget/code/FIXED_Q_SHOT_MODEL.md) |
 | 06_rally_simulator | [GRU·CQL v2·에너지 전략 히트맵 시뮬레이터](06_rally_simulator/REPORT.md) |

@@ -1,0 +1,48 @@
+{
+  "match_count": 20,
+  "archive_sha256": "c39ae968b3633de61ac6c55730fe221203d749c00aa8cf7ff0101a41e57253d1",
+  "profile_sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612",
+  "matched_profile_arrays": true,
+  "preprocessing": {
+    "ShuttleSet": {
+      "raw_strokes": 7896,
+      "raw_rallies": 853,
+      "rallies_rejected_in_preprocessing": 336,
+      "rallies_with_no_verified_winner_after_preprocessing": 3
+    },
+    "ShuttleSet22": {
+      "raw_strokes": 8009,
+      "raw_rallies": 670,
+      "rallies_rejected_in_preprocessing": 112,
+      "rallies_with_no_verified_winner_after_preprocessing": 2
+    }
+  },
+  "excluded_overlapping_train_matches": [
+    "ShuttleSet22:19",
+    "ShuttleSet22:32",
+    "ShuttleSet22:51",
+    "ShuttleSet22:55",
+    "ShuttleSet:16",
+    "ShuttleSet:18",
+    "ShuttleSet:19",
+    "ShuttleSet:26",
+    "ShuttleSet:27",
+    "ShuttleSet:28",
+    "ShuttleSet:33",
+    "ShuttleSet:37"
+  ],
+  "validation": {
+    "axelsen": {
+      "shot_nll": 1.2821302986415601,
+      "destination_nll": 1.8926501530013307,
+      "shots": 4340,
+      "continuing": 3938
+    },
+    "generic": {
+      "shot_nll": 1.2785038083871987,
+      "destination_nll": 1.9259223867777155,
+      "shots": 4340,
+      "continuing": 3938
+    }
+  }
+}

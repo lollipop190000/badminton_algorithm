@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "run_id": "20261208-regular-axelsen-rally-analysis",
+  "status": "completed",
+  "code_commit": "dca8e4e9602eabde7262a9bc2ad4011c0df413ae",
+  "command": "python run.py exec scripts/build_rally_baseline.py and comparison/audit commands in REPRODUCE.md",
+  "seed": 20261104,
+  "environment": {
+    "platform": "Windows",
+    "python": "3.13.9",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "pyarrow": "25.0.1",
+    "matplotlib": "3.10.9"
+  },
+  "inputs": [
+    {
+      "path": "https://github.com/lollipop190000/badminton_algorithm/releases/download/regular-rally-raw-20261206/regular-rally-raw-M0.zip",
+      "bytes": 436021782,
+      "sha256": "11d9296c2b806f7b235f923f944d8d26bb9412d9563a4b206feebf4123da6ad5"
+    },
+    {
+      "path": "https://github.com/lollipop190000/badminton_algorithm/releases/download/regular-rally-raw-20261206/regular-rally-raw-M3.zip",
+      "bytes": 439366305,
+      "sha256": "a7c329ae95ece1fbe2dfd4712db83f7d5a78c333ac47cb583fe1268e07c50147"
+    },
+    {
+      "path": "https://github.com/lollipop190000/badminton_algorithm/releases/download/axelsen-rally-raw-20261205/axelsen-rally-raw-M0.zip",
+      "bytes": 428574009,
+      "sha256": "8fb61a496cb69a63770e902f6c797daf06526fc9e3ef5aa6eb2915c50e48e008"
+    },
+    {
+      "path": "https://github.com/lollipop190000/badminton_algorithm/releases/download/axelsen-rally-raw-20261205/axelsen-rally-raw-M3.zip",
+      "bytes": 432128643,
+      "sha256": "c6a465b02a77f4484bd0b483c11ddb9bf5b5d3d2fbf23039ecd8cb424604d822"
+    },
+    {
+      "path": "axelsen_badminton_project_handoff.zip",
+      "bytes": 522389,
+      "sha256": "c39ae968b3633de61ac6c55730fe221203d749c00aa8cf7ff0101a41e57253d1"
+    },
+    {
+      "path": "01_data_16zone/results/splits/train.csv",
+      "bytes": 20950636,
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/file_checksums.csv",
+      "bytes": 19523,
+      "sha256": "20083c35515fefc8852bc66302edd87902e85f2b6eff1bee18e6c0b65c52617c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "bytes": 1698819,
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile_provenance.json",
+      "bytes": 10846,
+      "sha256": "376c63d3ac8e1062ef299b4db93d6dbd73dcc3d77cb7b5da03d7b19fd780710f"
+    }
+  ],
+  "config": {
+    "path": "config.json",
+    "bytes": 3325,
+    "sha256": "d031e7f0b47f8c86ffa6d26a37c6aa5abee5fb1ba620928f98008a31ea009b19"
+  },
+  "split": "Existing nominal simulation conditions with paired starts and fixed CQL checkpoints; leave-one-match-out for observed validation.",
+  "metrics": {
+    "rallies": 15360000,
+    "simulated_strokes": 60870027,
+    "budget_pair_count_per_model_opponent": 16,
+    "role_conditions_per_model_opponent": 32,
+    "strict_win_gap_pp_min": 3.603,
+    "strict_win_gap_pp_max": 37.5435,
+    "first_bellman_action_switch_pct": {
+      "M0": 25.4115625,
+      "M3": 23.89453125
+    },
+    "real_axelsen_matches": 20,
+    "real_axelsen_eligible_shots": 4340,
+    "real_axelsen_high_clear_count": 158,
+    "observed_match_validation": {
+      "axelsen": {
+        "shot_nll": 1.2821302986415601,
+        "destination_nll": 1.8926501530013307,
+        "shots": 4340,
+        "continuing": 3938
+      },
+      "generic": {
+        "shot_nll": 1.2785038083871987,
+        "destination_nll": 1.9259223867777155,
+        "shots": 4340,
+        "continuing": 3938
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "baseline/overview.csv",
+      "bytes": 2384,
+      "sha256": "a6b426fb85f19b7e95118af92a79aed5fa4ef602c666047e7ca7495608a3f12a"
+    },
+    {
+      "path": "baseline/paired_opponents_by_condition.csv",
+      "bytes": 28146,
+      "sha256": "b17eb8920be9d223e48efc5dbfa83f4647557d09ddf4b3e16b909f4aa6f22148"
+    },
+    {
+      "path": "baseline/rally_by_condition.csv",
+      "bytes": 222410,
+      "sha256": "da87774982959cfb75076e54d15451637c758aca27b8d4e7e9bb75c0237a5572"
+    },
+    {
+      "path": "baseline/README.md",
+      "bytes": 3213,
+      "sha256": "5a97cb4f8ccfb295fda91d6e80bdcb66c1d3428016ed5c0314fd9ec62b13feeb"
+    },
+    {
+      "path": "baseline/shot_mix.csv",
+      "bytes": 9722,
+      "sha256": "ef3e3112325237cabd0afc37152a8c3a7dea4f214dac54d2a87a43286bb35692"
+    },
+    {
+      "path": "baseline/shot_zone_by_condition.parquet",
+      "bytes": 805204,
+      "sha256": "fabce469895d240e6ba2bcf6e107798c097b858d02236a15f2d02e8bef000bc7"
+    },
+    {
+      "path": "calibration/observed_shot_shares.csv",
+      "bytes": 832,
+      "sha256": "fc4cecec231107eba8f8efabc4a807487826a4aeec81e9bb8620b5bf8551759e"
+    },
+    {
+      "path": "calibration/README.md",
+      "bytes": 2151,
+      "sha256": "89a7082107bf2610a86f91366a126a868c709a6bb33c50bc0e3512f0956e7d5f"
+    },
+    {
+      "path": "calibration/simulated_shot_decomposition.csv",
+      "bytes": 1092,
+      "sha256": "ddc266f4624ff61baeaf10961992cf2a2acc8abef212ab866b42dc26f2da012f"
+    },
+    {
+      "path": "calibration/validation.json",
+      "bytes": 1325,
+      "sha256": "54dc4f8c291e734b4c6ffc6af9f10ac9e50e5b70670ad36959d4f02573efb5a9"
+    },
+    {
+      "path": "comparison/01_budget_win_gap.png",
+      "bytes": 155203,
+      "sha256": "b6d2b4a42afedf7f76da7863a5c078f4857f7f3e4a709e6d44943e5a5fe39e44"
+    },
+    {
+      "path": "comparison/02_win_endings.png",
+      "bytes": 59744,
+      "sha256": "de8733015d5315838d3cea7c70c2be247c023f0ee1af445eb3388c78d09f05d3"
+    },
+    {
+      "path": "comparison/03_matched_shots.png",
+      "bytes": 113431,
+      "sha256": "730047aa2ab01726def713498d095cc494d198d713c1cf2f33b5a5fd6b11c43f"
+    },
+    {
+      "path": "comparison/budget_gaps.csv",
+      "bytes": 4377,
+      "sha256": "3fb7da4efbb18beb711c09311a98c9c8c612cb3c3c0f908f9382bb8868f9e61b"
+    },
+    {
+      "path": "comparison/budget_gaps_by_role.csv",
+      "bytes": 13428,
+      "sha256": "4b955f04d4d0ffcee017cdcc647c824acfb27d5d4ab19900b3e9b8453dc01f85"
+    },
+    {
+      "path": "comparison/exact_initial_shot_by_condition.csv",
+      "bytes": 14568,
+      "sha256": "e4d0166a4dc4f3cdfa99cc9024dee597f28e4371b428aac089ecc2b0c2334896"
+    },
+    {
+      "path": "comparison/exact_initial_shot_distribution.parquet",
+      "bytes": 30114,
+      "sha256": "8641849a96df43793d4f8cf8b1984733c4304a79a1cdde100dfe87ab0cd8f954"
+    },
+    {
+      "path": "comparison/exact_initial_shot_overview.csv",
+      "bytes": 937,
+      "sha256": "3e37cd37059f225e31eb8d4f7139c0c1689e39aad81c24ba88eff13d6d302a0a"
+    },
+    {
+      "path": "comparison/matched_coverage_and_costs.csv",
+      "bytes": 17859,
+      "sha256": "f44bc2e953ced439bcd8f7bcdc51a767c46734a5aa81a943f4eea272bf3b0562"
+    },
+    {
+      "path": "comparison/matched_shots.csv",
+      "bytes": 41991,
+      "sha256": "8ac1f4bd6587e47c8b26e0a27a28c902c73a003bb3a9cd6e98b1b3261674f975"
+    },
+    {
+      "path": "comparison/matched_shots_by_condition.csv",
+      "bytes": 1430313,
+      "sha256": "dffffe5d99da698ef6339cf275fc4c43b91e819b5db2d42b3241d0489d53ae0c"
+    },
+    {
+      "path": "comparison/opponent_effect_on_policy_gap.csv",
+      "bytes": 176,
+      "sha256": "821ef2e6c32884b7a80fe73cd359f026922604256c5f6db8a1e25f2d088be121"
+    },
+    {
+      "path": "comparison/README.md",
+      "bytes": 5647,
+      "sha256": "bcf8ad0c1d1d64f49d8b48223c9c5b5f06d7699c525c3fbaad6ecb29689d33b8"
+    },
+    {
+      "path": "comparison/representative_budgets.csv",
+      "bytes": 725,
+      "sha256": "29eadf7cb8deae19f77a10ba68cac6a83a7242dece82d2c77dd81d804acc8a7b"
+    },
+    {
+      "path": "comparison/representative_sequences.csv",
+      "bytes": 7662,
+      "sha256": "e6d1456b995c6d7b6f57447658c2219a5101fd1a71489f6e47f5244a643ad5c1"
+    },
+    {
+      "path": "comparison/shot_replies.parquet",
+      "bytes": 206169,
+      "sha256": "8516ac97a3221c4fa1074bf32ab7cd0095271cf2c5167b34c3b842eadd488852"
+    },
+    {
+      "path": "comparison/three_stroke_sequences.parquet",
+      "bytes": 336145,
+      "sha256": "228f7b157d71115d6dcd41cf5635b2680ddade24cd5255f9147cd92165eeac83"
+    },
+    {
+      "path": "comparison/win_endings.csv",
+      "bytes": 55582,
+      "sha256": "93325b0ee0f47909033e10ed4177a9c37bf0a8732ef9fafd288382c16ca4722d"
+    },
+    {
+      "path": "comparison/win_endings_overview.csv",
+      "bytes": 1917,
+      "sha256": "26e31a7cb09135f72ea9cbd5cdd74ff938cf7979e4c8b123ee01df2d241eccfd"
+    },
+    {
+      "path": "config.json",
+      "bytes": 3325,
+      "sha256": "d031e7f0b47f8c86ffa6d26a37c6aa5abee5fb1ba620928f98008a31ea009b19"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2964,
+      "sha256": "8e13e9be993146a35860ca2b724cdb683b682f969bc6f37f75e4a364d857aa37"
+    }
+  ],
+  "limitations": [
+    "Simulation intervals reflect Monte Carlo variability in the fixed models and conditions.",
+    "Observed match frequencies describe the selected and filtered sample.",
+    "Matched later shots use grouped budgets and incoming zones and are descriptive.",
+    "Three-stroke frequency uses occurrences with all three strokes recorded."
+  ]
+}

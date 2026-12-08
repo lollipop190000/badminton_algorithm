@@ -1,0 +1,98 @@
+{
+  "opponents": [
+    "regular",
+    "axelsen"
+  ],
+  "models": [
+    "M0",
+    "M3"
+  ],
+  "nominal_conditions": 32,
+  "samples_per_policy_condition": 20000,
+  "cql_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "simulation_inputs": {
+    "regular": {
+      "release": "https://github.com/lollipop190000/badminton_algorithm/releases/tag/regular-rally-raw-20261206",
+      "assets": {
+        "M0": {
+          "path": "https://github.com/lollipop190000/badminton_algorithm/releases/download/regular-rally-raw-20261206/regular-rally-raw-M0.zip",
+          "bytes": 436021782,
+          "sha256": "11d9296c2b806f7b235f923f944d8d26bb9412d9563a4b206feebf4123da6ad5"
+        },
+        "M3": {
+          "path": "https://github.com/lollipop190000/badminton_algorithm/releases/download/regular-rally-raw-20261206/regular-rally-raw-M3.zip",
+          "bytes": 439366305,
+          "sha256": "a7c329ae95ece1fbe2dfd4712db83f7d5a78c333ac47cb583fe1268e07c50147"
+        }
+      }
+    },
+    "axelsen": {
+      "release": "https://github.com/lollipop190000/badminton_algorithm/releases/tag/axelsen-rally-raw-20261205",
+      "assets": {
+        "M0": {
+          "path": "https://github.com/lollipop190000/badminton_algorithm/releases/download/axelsen-rally-raw-20261205/axelsen-rally-raw-M0.zip",
+          "bytes": 428574009,
+          "sha256": "8fb61a496cb69a63770e902f6c797daf06526fc9e3ef5aa6eb2915c50e48e008"
+        },
+        "M3": {
+          "path": "https://github.com/lollipop190000/badminton_algorithm/releases/download/axelsen-rally-raw-20261205/axelsen-rally-raw-M3.zip",
+          "bytes": 432128643,
+          "sha256": "c6a465b02a77f4484bd0b483c11ddb9bf5b5d3d2fbf23039ecd8cb424604d822"
+        }
+      }
+    }
+  },
+  "real_and_calibration_inputs": [
+    {
+      "path": "axelsen_badminton_project_handoff.zip",
+      "bytes": 522389,
+      "sha256": "c39ae968b3633de61ac6c55730fe221203d749c00aa8cf7ff0101a41e57253d1"
+    },
+    {
+      "path": "01_data_16zone/results/splits/train.csv",
+      "bytes": 20950636,
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/file_checksums.csv",
+      "bytes": 19523,
+      "sha256": "20083c35515fefc8852bc66302edd87902e85f2b6eff1bee18e6c0b65c52617c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "bytes": 1698819,
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile_provenance.json",
+      "bytes": 10846,
+      "sha256": "376c63d3ac8e1062ef299b4db93d6dbd73dcc3d77cb7b5da03d7b19fd780710f"
+    }
+  ],
+  "matching": {
+    "previous_zone_count": 1,
+    "remaining_budget_bins": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "stroke_phase_starts": [
+      4,
+      7,
+      10
+    ],
+    "min_shots_per_policy_family_per_context": 25,
+    "cql_pooled_min_shots": 125,
+    "fixed_condition_weights": "equal"
+  },
+  "strict_win": "1 for a win, 0 for a draw or loss",
+  "win_value": "1 for a win, 0.5 for a draw, 0 for a loss"
+}
