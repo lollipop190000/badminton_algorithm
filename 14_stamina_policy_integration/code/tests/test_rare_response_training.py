@@ -2,7 +2,6 @@ import unittest
 
 import numpy as np
 import pandas as pd
-import pytest
 
 from src.rare_response_training import SHOTS, response_tables
 
@@ -23,5 +22,5 @@ class RareResponseTrainingTests(unittest.TestCase):
         assert selected.loc[3, 'rare'] and selected.loc[3, 'unobserved']
         assert zones.loc[zones.receive_zone.eq(2), 'zone_rate'].isna().all()
         assert len(receipts) == pairs.observed_count.sum() == zones.zone_observed_count.sum()
-        with pytest.raises(ValueError, match='unique linked training'):
+        with self.assertRaisesRegex(ValueError, 'unique linked training'):
             response_tables(pd.concat([receipts, receipts.iloc[:1]]))
