@@ -12,9 +12,9 @@ import json
 import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
-from numba import config as numba_config, njit, prange, set_num_threads
-
-set_num_threads(min(8, numba_config.NUMBA_NUM_THREADS))
+from numba import njit, prange, set_num_threads
+import os
+set_num_threads(min(8,os.cpu_count() or 1))
 
 from src.estimate_markov_q import N_STATES, MID_RALLY_ACTIONS, state_id
 from src.fatigue_baseline import Baseline, baseline_events
