@@ -1,0 +1,22 @@
+{
+  "model": "M3_v2",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "conditions": 32,
+  "samples": 20000,
+  "old_53_end_to_end_control_trials": 120000,
+  "matched_trials_sha256": "6b32b6794919dab1e10f1476e5bd7bc1d98292ff2b91f901e2994a32dd5aaed4",
+  "trial_axes": [
+    "condition",
+    "seed 42\u201346",
+    "trial index 0\u201319999"
+  ],
+  "device": "cuda",
+  "environment": "C",
+  "original_outcomes": "payoff2 divided by two"
+}

@@ -1,0 +1,104 @@
+{
+  "models": [
+    {
+      "model": "M0_v2",
+      "total_budget_per_player": 348.25612593448403,
+      "receipts": 3631,
+      "matches": 15,
+      "distinct_rallies": 816,
+      "percentiles": [
+        50,
+        50
+      ],
+      "training_run": "20261125-stamina-cql-m0-training",
+      "fingerprint": "5e65adf8831f485e85067a65a8e2aa26c378ecaceaa7fd73d30c2c3d60753a93",
+      "supported_predictions": 18155,
+      "archived_unique_p50_receipts": 3514,
+      "matching_replay_receipts": 3514,
+      "maximum_input_difference": {
+        "state_i": 0.0,
+        "parity": 0.0,
+        "remaining_A": 0.0,
+        "remaining_B": 0.0,
+        "spent_A": 0.0,
+        "spent_B": 0.0
+      },
+      "source_sha256": {
+        "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/RUN.json": "1fce44ac55cf1351a44920843c8ddb4f92c1540c0602b54a6063f4253c399008",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/RUN.json": "c148623237b9608e95cc53608caa48f1a39aedeab4f38f8ef5740641cf43c706",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-replay/RUN.json": "0cdcdf40f244c41e60c7db07aef122ac82e05c17ec03587a399a4848ec0f2076",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-replay/stamina_cql_dataset_contract.json": "e607bdac69ab65fefb4dcf61f76b908bd44d628c6434bdae3739657a11a690fd",
+        "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277",
+        "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/strength_logged_predictions_M0_v2.parquet": "d7ba5672d4b0ac45aa654058b93583e584f1db8e6d1930a3fb20f4e84f9d5699",
+        "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/calibration/M0_v2/observed.parquet": "160b2690ed97f05b5963a7729c590b00aa16c8b3aaa55e334779109045ee9cb7",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-replay/stamina_cql_rows_test.parquet": "fae58ce3a41a9e32c2c5afd3d52e2ee2d2df48a109527c9136a93e045c4cf227",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed42.pt": "14885825b6438a8a895733d950f40a6d5c2c21a13447a455c987821cccdc1471",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed43.pt": "547ed9474488c383d4a945e078b9042ebd18a7c03dc9152c41c31729d1288a57",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed44.pt": "f9199926eb9ac2f7171491bfd7c1807193871c0463810a6eb0c544a63528931a",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed45.pt": "daeb369420d309e95c57fff1d4c78f2ed137f977215686fbad8781ec86882b38",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed46.pt": "e2424afa84c9db9970674a56ba41f00152ec6077a40a1eec1de21506ce4a1f99"
+      }
+    },
+    {
+      "model": "M3_v2",
+      "total_budget_per_player": 353.9675190394225,
+      "receipts": 3615,
+      "matches": 15,
+      "distinct_rallies": 816,
+      "percentiles": [
+        50,
+        50
+      ],
+      "training_run": "20261125-stamina-cql-m3-training",
+      "fingerprint": "9e8a1dc4c389f412d4dd28fcb2525dfb5c218da8a57a276c8eaf1c48ec80bb93",
+      "supported_predictions": 18075,
+      "archived_unique_p50_receipts": 3498,
+      "matching_replay_receipts": 3498,
+      "maximum_input_difference": {
+        "state_i": 0.0,
+        "parity": 0.0,
+        "remaining_A": 0.0,
+        "remaining_B": 0.0,
+        "spent_A": 0.0,
+        "spent_B": 0.0
+      },
+      "source_sha256": {
+        "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/RUN.json": "1fce44ac55cf1351a44920843c8ddb4f92c1540c0602b54a6063f4253c399008",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/RUN.json": "140a9c3831dfa0dfc1889ac5e9ff80bde18e3126bff74d82dfa9c31d85676af1",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/RUN.json": "e97c8ed0379fa2be6be76cbedf2ed3fc60ffe64c018d3709672e8343ba4faad5",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/stamina_cql_dataset_contract.json": "5871ee8773edaf3e4a7ca763d2d96af028bebda674ad444576ff2c8667a8611a",
+        "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M3-codex/common_mask.npy": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277",
+        "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/strength_logged_predictions_M3_v2.parquet": "07c7970ee1a11abcbf1392e76c7883b0539049322617caa9530ff5c7ffb7e984",
+        "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/calibration/M3_v2/observed.parquet": "44a93b9ce4c055d1cac76913dc67ab1cdc4b06e60cbb7cedd8c7233d3cd8064d",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/stamina_cql_rows_test.parquet": "f6e48817bd465ae16092b0dc6b7ad0b93a5ae72d1125e253a1cb3feeff9403e8",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed42.pt": "af93e6bafec3f3b550245771c04fcd3ecbee3ad2f156b80fb509ca682ef489a9",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed43.pt": "ef215620606f078cd568020870ab6464cd798fbb5f556a5e8e5a3643dfbf66e8",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed44.pt": "d0d3fd44d5264a89184ff0ffb60254afb9f5f7eb5b491909539832b72f59678c",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed45.pt": "b301a82e45065dbf1a2f862e873e822db698fd9a698ab59324daa6ddd931ac08",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed46.pt": "ddc1d58b2287b1892076e814f7ff4b70071f5b0c14ea596c0d135ddad6cdf0c3"
+      }
+    }
+  ],
+  "torch_version": "2.9.1+cu128",
+  "device": "cpu",
+  "threads": 1,
+  "seed_ids": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "interval": "2000 paired whole-match resamples, fixed training seeds",
+  "bootstrap_seed": 20261209,
+  "shot_order": [
+    "defensive_shot",
+    "drive",
+    "drop",
+    "hairpin",
+    "high_clear",
+    "push",
+    "smash",
+    "under_clear"
+  ]
+}

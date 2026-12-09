@@ -1,0 +1,334 @@
+{
+  "bytes": 94299881,
+  "filename": "20261209-m0-incoming-v1-baseline-rollout.zip",
+  "members": {
+    "baseline/condition_00/hits.parquet": {
+      "bytes": 907500,
+      "rows": 35908,
+      "sha256": "d7b2ad2d4c6e4b67e08b9428bb1c5bf6035cdb719defb601aa0f5cd563bd1d5f"
+    },
+    "baseline/condition_00/rallies.parquet": {
+      "bytes": 516926,
+      "rows": 20000,
+      "sha256": "238fb16607eafbdc8d0cd4ef1da8543e13faa864e850ab9ad8c6f795a1610323"
+    },
+    "baseline/condition_01/hits.parquet": {
+      "bytes": 948752,
+      "rows": 37376,
+      "sha256": "d4c5d49fc5db1ff9013ea727462d16b291be342cb430ed4dce46eb740223c115"
+    },
+    "baseline/condition_01/rallies.parquet": {
+      "bytes": 524835,
+      "rows": 20000,
+      "sha256": "217a5bfeabe42b8ceb4692b91bb5618658345f4028bac674ceaebbc4eeb28123"
+    },
+    "baseline/condition_02/hits.parquet": {
+      "bytes": 967047,
+      "rows": 38870,
+      "sha256": "047111266c0a308922e04c7eac4c5b41d484f1cf6d732a88980f0c351eec2e11"
+    },
+    "baseline/condition_02/rallies.parquet": {
+      "bytes": 519359,
+      "rows": 20000,
+      "sha256": "1d3c9ba25123dd43757e99b31a9a38ee68ce07298f267e607a524032a37ea7ed"
+    },
+    "baseline/condition_03/hits.parquet": {
+      "bytes": 1252330,
+      "rows": 45965,
+      "sha256": "dc7e57d29431582c0dc6753fdc4a1722f31ef63f9d9be9708b1079de65c5a37d"
+    },
+    "baseline/condition_03/rallies.parquet": {
+      "bytes": 558551,
+      "rows": 20000,
+      "sha256": "012e9c28d70fe6ad73ded351360e6b256f1145c40adbdaf5a2593f1e24a1fd43"
+    },
+    "baseline/condition_04/hits.parquet": {
+      "bytes": 963996,
+      "rows": 38918,
+      "sha256": "90c2e9a979488c20079b079cb3dd69472186302862e779f5d362734ce40c2142"
+    },
+    "baseline/condition_04/rallies.parquet": {
+      "bytes": 517306,
+      "rows": 20000,
+      "sha256": "12f49a22588b8ec5d9f168ef4d0b3bf22eace2f845709fad7875bf1a464dc7e5"
+    },
+    "baseline/condition_05/hits.parquet": {
+      "bytes": 1255063,
+      "rows": 46173,
+      "sha256": "59adb1d49b40940a710878bb4a65d40d32d3bbdd1c3842d1aa440b9d9bf28c74"
+    },
+    "baseline/condition_05/rallies.parquet": {
+      "bytes": 558936,
+      "rows": 20000,
+      "sha256": "bf19ea5021a986bfa559c832c10261ec12acfbdcb40d9a359d2d8a7119388709"
+    },
+    "baseline/condition_06/hits.parquet": {
+      "bytes": 864278,
+      "rows": 37131,
+      "sha256": "9ac42a346c1035b477acfe3e62dc02863fb1d0f9c8432005081a46be1af92237"
+    },
+    "baseline/condition_06/rallies.parquet": {
+      "bytes": 490123,
+      "rows": 20000,
+      "sha256": "4997016f8e7f39f00fb503ff4b68dd9f17fbb74a27a38d35323d5e77fce63fcc"
+    },
+    "baseline/condition_07/hits.parquet": {
+      "bytes": 958986,
+      "rows": 41549,
+      "sha256": "75f9e834e4caffc4c2ec3c64267a86e9e310d938bf56552ec89a61d7415557d4"
+    },
+    "baseline/condition_07/rallies.parquet": {
+      "bytes": 496396,
+      "rows": 20000,
+      "sha256": "4e21e52dab5542167c401b280c503df8e87b1665534dc2c4f91cf6a00407309d"
+    },
+    "baseline/condition_08/hits.parquet": {
+      "bytes": 1240771,
+      "rows": 45419,
+      "sha256": "5720c13c4f2d238610dbbbab0cabcfc66de33c617c38fb9cc08852a9510a87f8"
+    },
+    "baseline/condition_08/rallies.parquet": {
+      "bytes": 557777,
+      "rows": 20000,
+      "sha256": "86c8c31e607b4da2e810f6216bc44af6b2e2dac813bfe104fd1e5470004aaaa0"
+    },
+    "baseline/condition_09/hits.parquet": {
+      "bytes": 1013754,
+      "rows": 40421,
+      "sha256": "ada964ce3712f85518d31f19759e7709b85fc85692390f11495e5e1bfc17cd26"
+    },
+    "baseline/condition_09/rallies.parquet": {
+      "bytes": 525536,
+      "rows": 20000,
+      "sha256": "81dbdf6020d107fb62b600f80d25f3e180c5522b2ca10f3f54961694772d4cdd"
+    },
+    "baseline/condition_10/hits.parquet": {
+      "bytes": 2659732,
+      "rows": 80500,
+      "sha256": "cfe2d7b5eb35bc73299b2b5e6729d1d9b6ef380f8daa9aa9de54af38a02cfbd3"
+    },
+    "baseline/condition_10/rallies.parquet": {
+      "bytes": 627664,
+      "rows": 20000,
+      "sha256": "8b9aeb37157c337ed143a0944d04a80b982f4d3253ab1c1f4527c2eabf92230a"
+    },
+    "baseline/condition_11/hits.parquet": {
+      "bytes": 2677118,
+      "rows": 81266,
+      "sha256": "548aad72d6d07b8d8be259a20d47e3f7302e0b64e70d9a9a64d8cc37625aa581"
+    },
+    "baseline/condition_11/rallies.parquet": {
+      "bytes": 628682,
+      "rows": 20000,
+      "sha256": "fae8b15d1595d5853a4e74ad7889ecd8a6565fc554532bee6504476d152dde86"
+    },
+    "baseline/condition_12/hits.parquet": {
+      "bytes": 2731607,
+      "rows": 83555,
+      "sha256": "1f1c93c3ebf27a392b31777c219be516847624d7a2eda556596831e4030ed638"
+    },
+    "baseline/condition_12/rallies.parquet": {
+      "bytes": 624636,
+      "rows": 20000,
+      "sha256": "9be98fade18a791815196af942a9327ac6367aa30bb62403d955845302b00714"
+    },
+    "baseline/condition_13/hits.parquet": {
+      "bytes": 2620967,
+      "rows": 79645,
+      "sha256": "8c38254d155919d12b8b8101aee66f4eca7b99939255eb93e1208afa30fcd361"
+    },
+    "baseline/condition_13/rallies.parquet": {
+      "bytes": 588368,
+      "rows": 20000,
+      "sha256": "2a1d46c92f86dec1e6234533df634748461e45fad6e2c27915f1de0c16ab632c"
+    },
+    "baseline/condition_14/hits.parquet": {
+      "bytes": 2635602,
+      "rows": 83250,
+      "sha256": "5f83bdf04e6f1f6c94ef55bc40ae2bb176ed33432d42ab8af64e03a029efd9d5"
+    },
+    "baseline/condition_14/rallies.parquet": {
+      "bytes": 612669,
+      "rows": 20000,
+      "sha256": "d17434e35431be62caf56c26f7f6a9f6c8d79edbd3299fa9a7597b75ffefbb8e"
+    },
+    "baseline/condition_15/hits.parquet": {
+      "bytes": 2440145,
+      "rows": 79065,
+      "sha256": "729157bc350391d740e3db687de933d4b01335e145d28de0e9c5c2cdd9f9c143"
+    },
+    "baseline/condition_15/rallies.parquet": {
+      "bytes": 548407,
+      "rows": 20000,
+      "sha256": "1df0429b158ef015349508b2935b792cc3c73082f8b708e4577a3d99f62ce54d"
+    },
+    "baseline/condition_16/hits.parquet": {
+      "bytes": 1236189,
+      "rows": 45664,
+      "sha256": "29b34292a916170e5e22da0715e336261bb418894f97eda4ff662559a3d972f8"
+    },
+    "baseline/condition_16/rallies.parquet": {
+      "bytes": 558827,
+      "rows": 20000,
+      "sha256": "4c5bfde8b66fb78eace994fd4875bc7131ac1dd4af1bc9bff19b9164c5d5c81b"
+    },
+    "baseline/condition_17/hits.parquet": {
+      "bytes": 1014868,
+      "rows": 40632,
+      "sha256": "0fe7a4fa93c4d66e8f988492fa8abc0dd7e8193540b99a984e819c43730e1c3a"
+    },
+    "baseline/condition_17/rallies.parquet": {
+      "bytes": 523940,
+      "rows": 20000,
+      "sha256": "a75e9faab6295422fe3d68a752152f5426ce30c3445f1aff212b9a108cb2f4b6"
+    },
+    "baseline/condition_18/hits.parquet": {
+      "bytes": 2573489,
+      "rows": 78144,
+      "sha256": "7f3302f49d18f578e31906628f7494298b96078c774206a638bf90eaafec7fa5"
+    },
+    "baseline/condition_18/rallies.parquet": {
+      "bytes": 586339,
+      "rows": 20000,
+      "sha256": "33d9714002d0f91ea3c501d79a6e3e2a4e7e156b68c6c30564403083456503f1"
+    },
+    "baseline/condition_19/hits.parquet": {
+      "bytes": 2794268,
+      "rows": 85310,
+      "sha256": "bbe95dfbeb97532d992c647c50ea5f2efc27041080d090b938ec09c88d3df680"
+    },
+    "baseline/condition_19/rallies.parquet": {
+      "bytes": 626181,
+      "rows": 20000,
+      "sha256": "6b22746102f373a096153c8781c99811035aafdb3a4be9e1493e0da50f61ed20"
+    },
+    "baseline/condition_20/hits.parquet": {
+      "bytes": 4481893,
+      "rows": 121537,
+      "sha256": "152a512da4cc9b83d52e2780163c34acd0a5162f63020babe92ab517d2d61d35"
+    },
+    "baseline/condition_20/rallies.parquet": {
+      "bytes": 627420,
+      "rows": 20000,
+      "sha256": "0ca7ff00af986bb663b0b3ce99bcd0865ece1726067172a841f53177a563968c"
+    },
+    "baseline/condition_21/hits.parquet": {
+      "bytes": 4505531,
+      "rows": 122688,
+      "sha256": "949bc47cfa86472c82866c037464606a92f8e59a8074759458014aa9cb507f60"
+    },
+    "baseline/condition_21/rallies.parquet": {
+      "bytes": 629253,
+      "rows": 20000,
+      "sha256": "8599de0357f5fad27d0454d51203f1a342ee0d181185e9f7fe36fccc347b7e99"
+    },
+    "baseline/condition_22/hits.parquet": {
+      "bytes": 4558545,
+      "rows": 125774,
+      "sha256": "2192d592c88902e3e89bd330cae5d20b02b51b13c67a514eab364bbccac729c9"
+    },
+    "baseline/condition_22/rallies.parquet": {
+      "bytes": 617689,
+      "rows": 20000,
+      "sha256": "fcb15c45c46ed291424ee243a6bc925a6896ebb16cf9140b5282d44942103dc6"
+    },
+    "baseline/condition_23/hits.parquet": {
+      "bytes": 3346252,
+      "rows": 100781,
+      "sha256": "9fdc0ff3be13ecf871861031c77e90e6da3bce13b44c16d120cde33638f7e150"
+    },
+    "baseline/condition_23/rallies.parquet": {
+      "bytes": 562445,
+      "rows": 20000,
+      "sha256": "a99f81ae1894b44c950a3e50e6ef20bfc0223dcac016792eada690edc770abda"
+    },
+    "baseline/condition_24/hits.parquet": {
+      "bytes": 991859,
+      "rows": 41879,
+      "sha256": "cec928c85b621d96e894069077b24bdb0e8fcfb872c8749ff4c3e9acf13d09cf"
+    },
+    "baseline/condition_24/rallies.parquet": {
+      "bytes": 501548,
+      "rows": 20000,
+      "sha256": "919271afab493bd67b2c7e851b2ff28a50b45bc78015ff7b6fa40458ecf3b45f"
+    },
+    "baseline/condition_25/hits.parquet": {
+      "bytes": 902901,
+      "rows": 38521,
+      "sha256": "fbadcbbea7cdf9042c093383a10a595ebe4c69578273c436279fd345b2198396"
+    },
+    "baseline/condition_25/rallies.parquet": {
+      "bytes": 494667,
+      "rows": 20000,
+      "sha256": "f176ec012d9a3038ec1a8432beeed0d0027ca9b21d0e2d1da3d1b40080e45305"
+    },
+    "baseline/condition_26/hits.parquet": {
+      "bytes": 2456083,
+      "rows": 78899,
+      "sha256": "17bfad7749a606d7a1953e390ccc0e0c36c573fd22f4543a39d60e2e3f6802f9"
+    },
+    "baseline/condition_26/rallies.parquet": {
+      "bytes": 552912,
+      "rows": 20000,
+      "sha256": "4ec8dfc11c39b9d6e3db939dbd7a63eb3d932b5d2a4732b4c314828f64861fce"
+    },
+    "baseline/condition_27/hits.parquet": {
+      "bytes": 2651473,
+      "rows": 84152,
+      "sha256": "c3620dd876983dbf6fcea7d89be14abf8b7a73d9812ed31ac357631d7a006e62"
+    },
+    "baseline/condition_27/rallies.parquet": {
+      "bytes": 611827,
+      "rows": 20000,
+      "sha256": "923e82ea94d3371c8ba25e5e7af77d1a2309cc9733d321cfcad418a6a6206eb0"
+    },
+    "baseline/condition_28/hits.parquet": {
+      "bytes": 3356520,
+      "rows": 99967,
+      "sha256": "d95677372f7dc0f11997f73f4dc5c47672d0ee22bef1059b264b252b1223424f"
+    },
+    "baseline/condition_28/rallies.parquet": {
+      "bytes": 566633,
+      "rows": 20000,
+      "sha256": "94b19395c4076ffb3fdc96424c2913463f47dc86503d090020a862e9ad25cab4"
+    },
+    "baseline/condition_29/hits.parquet": {
+      "bytes": 4548706,
+      "rows": 125969,
+      "sha256": "59fc84f61ea94e8ba6c05e5d1740e8fe6a960663e9cdb2b02d33307bbbabafb6"
+    },
+    "baseline/condition_29/rallies.parquet": {
+      "bytes": 615770,
+      "rows": 20000,
+      "sha256": "a9e16057bd47c7ab9d1c893bdbaf419e5515923761f12f3604c453c0211d6ea8"
+    },
+    "baseline/condition_30/hits.parquet": {
+      "bytes": 5270208,
+      "rows": 143931,
+      "sha256": "393ffa247ca328293219c70af9d4f3bf56fd22ff81b7cb375fb60cbec49147b0"
+    },
+    "baseline/condition_30/rallies.parquet": {
+      "bytes": 593433,
+      "rows": 20000,
+      "sha256": "708e0babfd184e24270795e7dd42e3764fbce11b7a467deaafe59612bb4324af"
+    },
+    "baseline/condition_31/hits.parquet": {
+      "bytes": 5295648,
+      "rows": 145118,
+      "sha256": "014f06378dd522b7fd0bc6aa23489c5efd3b0d2242af00096d452014aa16a18c"
+    },
+    "baseline/condition_31/rallies.parquet": {
+      "bytes": 591589,
+      "rows": 20000,
+      "sha256": "b31aae7726dec495ee4d8320c9770d02af7b89ffc5aa099609b97159c5a0a77f"
+    }
+  },
+  "model": "M0_v2",
+  "policy": "baseline",
+  "release_tag": "m0-incoming-raw-20261209",
+  "reused_from": "20261209-m0-incoming-v1",
+  "run_id": "20261209-m0-incoming-v1",
+  "sha256": "efb27531639bb47981db76688a9f06b9d441369b9b226973acbca96bbbd6d961",
+  "source_commit": "8c6af0c95bce6bb6ff89d539c84cf5ce81f9c407",
+  "strength": "baseline"
+}

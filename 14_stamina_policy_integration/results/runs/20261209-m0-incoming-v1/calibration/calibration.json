@@ -1,0 +1,29 @@
+{
+  "strength": 0.027387867808205305,
+  "unique_training_receipts": 38603,
+  "pseudocount_mass": 8.0,
+  "validation_eligible": 3371,
+  "validation_finite": 2663,
+  "validation_matches": 14,
+  "baseline_run": "20261125-stamina-bellman-tier1-codex",
+  "budget_pair": [
+    50,
+    50
+  ],
+  "formula": "median across matches of within-match median finite first switch threshold; comparison uses best supported target for each shot and context log probability ratio at historical continuation values",
+  "input_hashes": {
+    "train": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc",
+    "validation": "36297a5ca55d0481e286386b7fa7f0755cf7d6693b49b43952f7cd4ad720c7b3",
+    "test": "ced8a328b9d66c382cea434a2471f76a184a1859407569feb6d31d1b25ff411c"
+  },
+  "shot_order": [
+    "defensive_shot",
+    "drive",
+    "drop",
+    "hairpin",
+    "high_clear",
+    "push",
+    "smash",
+    "under_clear"
+  ]
+}

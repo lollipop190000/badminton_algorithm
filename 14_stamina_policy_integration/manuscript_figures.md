@@ -2,6 +2,12 @@
 
 M0와 M3는 각각 M0_v2와 M3_v2 통합 비용 모형이다. 비용은 이동·타격 대리량이며, 모형 승리 가치는 지정한 종료 및 예산 판정에 따른 평균이다.
 
+### Z8에서 수신 구종과 스매시 응답 감점
+
+방법 §6.3에서 직전 구종을 상태에 포함하는 이유를 설명할 때 배치한다. Z8 수신 뒤 스매시로 응답한 횟수와 추천 감점. 왼쪽의 분모는 해당 구종을 Z8에서 받은 학습 타구 수다. 스매시 수신 뒤에는 0/925건, 하이클리어 수신 뒤에는 138/394건, 구종을 합치면 363/2,244건이었다. 오른쪽은 같은 스매시 후보에 약·중·강 계수를 적용한 감점이다. 회색은 수신 구획만으로 계산했다. 두 패널의 기호는 같은 조건을 가리킨다.
+
+[벡터 PDF](results/figures/z8_response_penalty/z8_response_penalty.pdf) · [320 dpi PNG](results/figures/z8_response_penalty/z8_response_penalty.png)
+
 ## 본문 권장 순서
 
 | 그림 | 배치와 캡션 | 파일 |
@@ -49,3 +55,20 @@ python run.py exec -m src.research_paper_figures --run-id FIGURES_RUN --validati
 ```
 
 [최신 실행 기록](results/runs/20261130-manuscript-layout-codex/RUN.json)에 입력과 출력 SHA256이 있다. [이전 그림 실행](results/runs/20261130-paper-figures-codex/RUN.json)도 보존한다. 공통 색상·패널 표기·출력 형식은 [AgentFigureGallery 논문용 예시](https://github.com/Dsadd4/AgentFigureGallery/tree/main/examples/plot_type_examples)를 참고했다.
+
+
+## 드물게 관측된 응답의 정책별 비교
+
+| 그림 | 캡션 | 파일 |
+|---|---|---|
+| 시험 경기 네 사례 | 시험 15경기에서 중앙 예산(p50/p50)에 적격인 동일 수신 상태(M0 3,631타, M3 3,615타)에서의 구종별 추천률. 막대마다 해당 직전 구종을 받은 타구 수가 분모다. CQL 값은 시드 42–46의 평균이다. 채운 막대는 M0, 테두리만 표시한 막대는 M3다. 점은 0%다. 패널마다 비율 축의 범위가 다르다. | [PDF](results/runs/20261209-cql-response-comparison-v1/test_receipts_examples.pdf) · [PNG](results/runs/20261209-cql-response-comparison-v1/test_receipts_examples.png) |
+| 모의 랠리의 첫 추천 | 환경 C의 네 번째 타구에서 직전 구종별 추천률. 비용 모형마다 공통 32조건, 조건당 2만 개 시작 상태를 사용하였다. 같은 직전 구종에 해당하는 시작 상태 수가 분모다. CQL은 5개 고정 정책의 평균이다. 채운 막대는 M0, 테두리 막대는 M3이며 점은 0%다. | [PDF](results/runs/20261209-cql-response-comparison-v1/simulation_fourth_examples.pdf) · [PNG](results/runs/20261209-cql-response-comparison-v1/simulation_fourth_examples.png) |
+
+[희귀 11개 조합의 도판, 전체 빈도표, 논문 반영 문안](RARE_RESPONSE_COMPARISON.md)
+
+
+## 직전 상대 구종을 추가한 CQL
+
+| 그림 | 캡션 | 파일 |
+|---|---|---|
+| CQL의 직전 구종 입력 | 시험 경기의 스매시 수신, 같은 모의 랠리의 첫 추천과 전체 추천 차례에서의 맞스매시 비율, 원래 모의 기대보상. 채운 막대는 M0, 테두리 막대는 M3이다. CQL은 5개 학습 시드의 평균이다. Incoming은 수신 구획과 직전 구종으로 감점한 벨만이다. 점은 0%이다. | [PDF](results/runs/20261209-cql-incoming-v1/cql_incoming_comparison.pdf) · [PNG](results/runs/20261209-cql-incoming-v1/cql_incoming_comparison.png) |

@@ -1,0 +1,22 @@
+{
+  "source_run": "20261209-m0-incoming-v1",
+  "middle_lambda": 0.027387867808205305,
+  "lambda_by_level": {
+    "low": 0.013693933904102652,
+    "middle": 0.027387867808205305,
+    "high": 0.05477573561641061
+  },
+  "source_penalty_sha256": "fa864795db70316e6ea1bec3cd7adb614fa76d1fb865203e161ca13adcf88c9b",
+  "source_observed_m0_sha256": "160b2690ed97f05b5963a7729c590b00aa16c8b3aaa55e334779109045ee9cb7",
+  "models": [
+    "M0_v2",
+    "M3_v2"
+  ],
+  "calibration_split": "M0 historical 14-match validation, p50/p50; no new fit",
+  "training_receipts": 38603,
+  "observed_splits": {
+    "train": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc",
+    "validation": "36297a5ca55d0481e286386b7fa7f0755cf7d6693b49b43952f7cd4ad720c7b3",
+    "test": "ced8a328b9d66c382cea434a2471f76a184a1859407569feb6d31d1b25ff411c"
+  }
+}
