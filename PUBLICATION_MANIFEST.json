@@ -6893,14 +6893,24 @@
       "sha256": "7628343cd5372ad2e790bf481b24574705a006681cf1b3c53d776885b50fe6be"
     },
     {
+      "path": "14_stamina_policy_integration/code/scripts/compare_pr41_rallies_p50.py",
+      "bytes": 9787,
+      "sha256": "36e977d2c4ac8aa3d2694d549f4f7c3ed50d091a14c2829000cd0aa0b7ff1b4e"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/scripts/solve_high_pr41_p50.py",
+      "bytes": 8144,
+      "sha256": "0f0fa28d3541fce350f41f9f5c6ab0fe0e275cd620807a31532d0828687747e9"
+    },
+    {
       "path": "14_stamina_policy_integration/code/src/incoming_baseline_archive.py",
       "bytes": 10172,
       "sha256": "57934abf9cd6de40911aa2d80c08040080f58ec0f4113a4fb326040a03104337"
     },
     {
       "path": "14_stamina_policy_integration/code/src/incoming_bellman.py",
-      "bytes": 12212,
-      "sha256": "0491ebaee695aca9b22200cf1ba0c9e1e8cf85d3f2a6f693f29251be748885b1"
+      "bytes": 14429,
+      "sha256": "a81a5affe97f4e3d33c388fb8dde6dad7050d0b4f0eb08e3ec3d91999881cd3d"
     },
     {
       "path": "14_stamina_policy_integration/code/src/incoming_cql_eval.py",
@@ -6959,8 +6969,8 @@
     },
     {
       "path": "14_stamina_policy_integration/code/src/incoming_rollout.py",
-      "bytes": 11165,
-      "sha256": "c975ce0ed9d8ddd7a27ec8638d0d3c831a4933bfbfb6bc154a3b311e4f9a26c2"
+      "bytes": 11703,
+      "sha256": "ce64d4c2cf2f9b348f1956a5bbf5469ab41c1381b21a9b90a4a8dcadbdc89d28"
     },
     {
       "path": "14_stamina_policy_integration/code/src/incoming_rollout_assets.py",
@@ -7059,8 +7069,8 @@
     },
     {
       "path": "14_stamina_policy_integration/code/src/stamina_environment.py",
-      "bytes": 11526,
-      "sha256": "d503e9384c3a02d736f379cc37b9abd8f0854996783d4efad535faa07e5d35e5"
+      "bytes": 11678,
+      "sha256": "c1c211fb71fe1eaedf3955d7ceec7cc5beaf08276200c3b4765fa3a85de8c79f"
     },
     {
       "path": "14_stamina_policy_integration/code/src/stamina_figures.py",
@@ -7174,8 +7184,8 @@
     },
     {
       "path": "14_stamina_policy_integration/code/tests/test_incoming_bellman.py",
-      "bytes": 3309,
-      "sha256": "3072059e1a66c5740051e196811822acc253618b68ef86b730d9f7dbcdd7d2a5"
+      "bytes": 3963,
+      "sha256": "d5e593ac15da22bb2fb48e3ce78e729a44fdeee5c03cdb7a2dbbf542fb5d3c67"
     },
     {
       "path": "14_stamina_policy_integration/code/tests/test_incoming_cql.py",
@@ -7294,8 +7304,8 @@
     },
     {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 53949,
-      "sha256": "16fb409f2dd9dc873ca51326a3de6cea643c977f1a361f72be6d2088d5c4e9ff"
+      "bytes": 54477,
+      "sha256": "d36ffb293ad44cd18628d5d2fa4d5b9094311bade013b92d1bda3b6cefea6064"
     },
     {
       "path": "14_stamina_policy_integration/RESPONSE_PENALTY_METHOD.md",
@@ -13118,6 +13128,66 @@
       "sha256": "bca6ff1b757c8ca288f849e2e8856385413df6e35f8d98ddb30189d68f099698"
     },
     {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/config.json",
+      "bytes": 1022,
+      "sha256": "1be2f1bdb9a964d6a75f5be60e5415bf381b7768ce19bebc820a322b48b045c3"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M0_v2/conditions.csv",
+      "bytes": 4635,
+      "sha256": "12930fdd1c966b3603f07aaba57f314c7738153e557d7a41a882f01775315fcc"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M0_v2/grid.json",
+      "bytes": 2488,
+      "sha256": "36d9cf67b72f49097c9af9d5d75a1acb880443691259d61bc34de7980fa19981"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M0_v2/paired.json",
+      "bytes": 1002,
+      "sha256": "8323b2894a68c6891c248c78a7fcd6045c552955bd02cb961a79dad0d95ec0e0"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M0_v2/summary.csv",
+      "bytes": 368,
+      "sha256": "c25a5ffedf8ce0a67d411e526654cb280fb9c5df57dd7e1e27a9ab736d9cf354"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M3_v2/conditions.csv",
+      "bytes": 4653,
+      "sha256": "9daa3a8a32227041df705562f3c26c23c9e22cf4db8ac49e9c975c75a4e9f6f6"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M3_v2/grid.json",
+      "bytes": 2515,
+      "sha256": "b99c6ded27665444b74764576399479c07bb4cf3d8b4cfbda667637ea0a3aae3"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M3_v2/paired.json",
+      "bytes": 1032,
+      "sha256": "0185d48f41377f8f1f711d22d55aabf3792d272333f31336656adc34efc3792e"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M3_v2/summary.csv",
+      "bytes": 392,
+      "sha256": "94e1fca7d778cb53b9b365b25561a7c8469caddc0fd634fa061e8588f4326039"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/release-assets.json",
+      "bytes": 9025,
+      "sha256": "83177a675c6add48c0b633a1a2249af16f196e5aadc2ba333a4390ab86352c99"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/REPRODUCE.md",
+      "bytes": 3419,
+      "sha256": "42371f8461a053a345f0ddf8ab5334624bc68aec0e77c32d680e6281bb83e983"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/RUN.json",
+      "bytes": 8233,
+      "sha256": "08af05ced64e334d6178f466ed5a4592236ab243a649197c8db11e11082bae3d"
+    },
+    {
       "path": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/calibration/high/penalties.npz",
       "bytes": 9724,
       "sha256": "22322e72b7451bd9633f006bc9da3985454424115ed6116a4fdc3d803ed5b774"
@@ -16849,8 +16919,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9656,
-      "sha256": "9c9aef66100b83579b7d96045d17b514a0a69faaeb5ab7db15aaf1d80eb7bd79"
+      "bytes": 9829,
+      "sha256": "68ec59e967b8a1b53abd92bb9ab48eb0938b95f82f9fc095074c43ea0c4b69ac"
     },
     {
       "path": "requirements-ci.txt",
@@ -16888,5 +16958,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2173289291
+  "uploaded_content_bytes": 2173350268
 }

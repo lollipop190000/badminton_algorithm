@@ -393,3 +393,8 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 ### 직전 상대 구종을 추가한 CQL과 보정 벨만
 
 [같은 수신 상태에서의 비교](CQL_RECEIVED_SHOT.md)에 기존 53차원 CQL, 직전 구종을 추가한 61차원 CQL, 보정 벨만의 맞스매시 비율 및 원래 승패 보상을 제시했다. [실행 기록](results/runs/20261209-cql-incoming-v1/RUN.json)
+
+
+### PR #41 상대 응답을 반영한 p50/p50 비교
+
+M0와 M3에서 강 보정·직전 상대 구종 반영 벨만을 70×70 해상도로 계산했다. 두 전략은 각 비용 모형의 중앙값 초기 예산과 동일한 시작 표본에서 #41 상대를 만났다. 기대 승리값은 M0 벨만 75.08%, 기존 M0 CQL 46.89%, M3 벨만 75.62%, 기존 M3 CQL 47.93%였다. 동시 소진은 0.5점으로 반영했다. [조건·재현 방법과 전체 로그](results/runs/20261209-pr41-p50-paired-rallies/REPRODUCE.md)
