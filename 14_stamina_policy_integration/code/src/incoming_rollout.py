@@ -126,7 +126,7 @@ class HitTrace:
 
 
 def run_case(kernel, case, name, choose, raw_dir, results_dir, penalty=None, *,
-             opponent=None, uses_load=False):
+             opponent=None, uses_load=False, run_inputs=None):
     """Run all 20,000 archived starts, then publish a complete two-file condition shard."""
     cql_names = {f'cql53_seed{seed}' for seed in range(42, 47)}
     if name not in ('baseline', 'zone', 'incoming') and name not in cql_names:
@@ -181,6 +181,8 @@ def run_case(kernel, case, name, choose, raw_dir, results_dir, penalty=None, *,
     summary = dict(condition=case.condition, qa=case.qa, qb=case.qb, focal=focal, policy=name, hits=len(hits),
                    **case.audit, **metrics, mean_penalty=float(trace.penalty_total.mean()),
                    mean_payoff_minus_penalty=float(rallies.payoff_minus_penalty.mean()), files=files)
+    if run_inputs is not None:
+        summary['run_inputs'] = run_inputs
     with out.open('x', encoding='utf-8') as f:
         json.dump(summary, f, indent=2, allow_nan=False)
     return summary

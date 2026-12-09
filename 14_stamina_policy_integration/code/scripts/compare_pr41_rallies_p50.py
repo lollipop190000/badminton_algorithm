@@ -13,7 +13,7 @@ from src.budget_cql_contract import digest
 from src.estimate_markov_q import MID_RALLY_ACTIONS, RALLY_COLUMNS
 from src.incoming_bellman import IncomingGrid, IncomingPolicy
 from src.incoming_experiment import pairs_for_grid, start_values
-from src.incoming_rollout import run_case
+from src.incoming_rollout import SEED, run_case
 from src.ledger import load_ledger
 from src.rare_simulation import checkpoint_policy
 from src.stamina_bellman import StaminaValueGrid
@@ -78,6 +78,9 @@ def run(args):
     if (metadata['model'], metadata['strength'], metadata['policy'], metadata['opponent_pr'],
             metadata['budget_quantiles']) != (args.model, 'high', 'incoming', 41, [50, 50]):
         raise ValueError('Unexpected Bellman grid configuration')
+    grid_hash = digest(args.grid)
+    if grid_hash != metadata['raw_sha256']:
+        raise ValueError('Bellman grid SHA-256 differs from grid.json')
     run_root = TOPIC / 'results/runs'
     penalty_file = run_root / '20261209-response-strengths-v1/calibration/high/penalties.npz'
     if digest(args.profile) != metadata['profile_sha256'] or digest(penalty_file) != metadata['penalty_sha256']:
@@ -97,6 +100,11 @@ def run(args):
     grid = IncomingGrid(base, 4096, 8, 8, 8)
     checkpoints = {name: checkpoint_policy(run_root, args.model, seed, kernel, 'cpu')
                    for name, seed in zip(CQL, SEEDS, strict=True)}
+    checkpoint_hashes = {name: item[1] for name, item in checkpoints.items()}
+    shared_inputs = dict(model=args.model, environment='C', grid_sha256=grid_hash,
+                         total_budgets=metadata['total_budgets'], profile_sha256=metadata['profile_sha256'],
+                         penalty_sha256=metadata['penalty_sha256'], cql_checkpoint_sha256=checkpoint_hashes,
+                         cost_fingerprint=kernel.costs.metadata['fingerprint'])
     raw_dir = args.out / 'raw'
     cases = sorted(pairs_for_grid(cohort, 50, 50), key=lambda case: case.condition)
     records, differences = [], []
@@ -105,6 +113,8 @@ def run(args):
         for case in cases:
             policies = {BELL: IncomingPolicy(kernel, grid, penalty, focal_parity=case.parity).choose,
                         **{name: item[0] for name, item in checkpoints.items()}}
+            case_inputs = dict(shared_inputs, condition=case.condition, archive_sha256=digest(case.archive),
+                               path_seed=SEED + 1000 * case.condition + 1)
             reference = None
             payoffs = {}
             for name, policy in policies.items():
@@ -112,13 +122,18 @@ def run(args):
                 label = f'condition_{case.condition:02}'
                 shard = raw_dir / name / label
                 marker = args.out / 'rollout' / name / (label + '.json')
+                inputs = dict(case_inputs, policy=name)
                 if marker.exists():
                     record = json.loads(marker.read_text())
+                    if record.get('run_inputs') != inputs:
+                        raise ValueError(f'Unverified or different rollout inputs in {marker}. Use a fresh --out directory.')
                 else:
                     record = run_case(kernel, case, name, policy, raw_dir, args.out,
                                       penalty=np.swapaxes(penalty, 0, 1) if name == BELL else None,
                                       opponent=lambda i, previous, u: sample(cdf, i, previous, u),
-                                      uses_load=name in CQL)
+                                      uses_load=name in CQL, run_inputs=inputs)
+                if set(record['files']) != {'hits.parquet', 'rallies.parquet'}:
+                    raise ValueError(f'Incomplete rollout file inventory in {marker}')
                 for file, descriptor in record['files'].items():
                     if (shard / file).stat().st_size != descriptor['bytes'] or digest(shard / file) != descriptor['sha256']:
                         raise ValueError(f'Log integrity failure in {shard / file}')
@@ -141,7 +156,7 @@ def run(args):
                     record['simulation_minus_grid_penalized'] = (
                         record['mean_payoff_minus_penalty'] - record['grid_expected_penalized'])
                 payoffs[name] = rallies.payoff.to_numpy()
-                records.append({key: value for key, value in record.items() if key != 'files'})
+                records.append({key: value for key, value in record.items() if key not in ('files', 'run_inputs')})
             differences.append(payoffs[BELL] - np.mean([payoffs[name] for name in CQL], axis=0))
     finally:
         values._mmap.close()
@@ -160,8 +175,8 @@ def run(args):
     se = float(np.sqrt(sum(d.var(ddof=1) / len(d) for d in differences)) / len(differences))
     pair = {'model': args.model, 'win_value_difference': mean, 'mc_ci_95': [mean - 1.96 * se, mean + 1.96 * se],
             'unique_matched_starts': sum(map(len, differences)), 'conditions': [case.condition for case in cases],
-            'cql_seeds': list(SEEDS), 'cql_checkpoint_sha256': {name: item[1] for name, item in checkpoints.items()},
-            'budget_quantiles': [50, 50], 'grid_sha256': metadata['raw_sha256'],
+            'cql_seeds': list(SEEDS), 'cql_checkpoint_sha256': checkpoint_hashes,
+            'budget_quantiles': [50, 50], 'grid_sha256': grid_hash,
             'opponent_sha256': metadata['profile_sha256'], 'opponent_draws_verified': True}
     (args.out / 'paired.json').write_text(json.dumps(pair, indent=2) + '\n')
     status(f'Completed: {args.out}')
