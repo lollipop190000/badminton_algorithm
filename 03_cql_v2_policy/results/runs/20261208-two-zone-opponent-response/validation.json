@@ -1,0 +1,135 @@
+{
+  "splits": {
+    "train": {
+      "matches": 62,
+      "eligible_replies": 26697,
+      "replies_with_destination": 23655
+    },
+    "validation": {
+      "matches": 14,
+      "eligible_replies": 6702,
+      "replies_with_destination": 6016
+    },
+    "test": {
+      "matches": 15,
+      "eligible_replies": 6149,
+      "replies_with_destination": 5420
+    }
+  },
+  "support": {
+    "exported_contexts": 2048,
+    "observed_training_contexts": 838,
+    "contexts_with_at_least_20_replies": 333,
+    "destination_contexts_with_observations": 2318
+  },
+  "test_smash_replies": {
+    "total": 761,
+    "counter_smash": 1,
+    "observed_counter_smash_pct": 0.1314060446780552
+  },
+  "models": {
+    "reply_shot": {
+      "incoming_shot_and_zones": {
+        "0": {
+          "alpha": 1,
+          "validation_nll": 1.15755252898098,
+          "test_nll": 1.1272409304171158,
+          "test_context_with_20_training_examples_pct": 100.0,
+          "predicted_counter_smash_pct": 0.09542387393780781
+        },
+        "1": {
+          "alpha": 5,
+          "validation_nll": 1.0743915344162591,
+          "test_nll": 1.0653102371155958,
+          "test_context_with_20_training_examples_pct": 99.78858350951374,
+          "predicted_counter_smash_pct": 0.06257039172021427
+        },
+        "2": {
+          "alpha": 200,
+          "validation_nll": 1.0729947850593684,
+          "test_nll": 1.0620607386449061,
+          "test_context_with_20_training_examples_pct": 89.36412424784518,
+          "predicted_counter_smash_pct": 0.05763707194723222
+        },
+        "3": {
+          "alpha": 80,
+          "validation_nll": 1.0713661626038553,
+          "test_nll": 1.0600456914039578,
+          "test_context_with_20_training_examples_pct": 24.556838510326884,
+          "predicted_counter_smash_pct": 0.05462809038369847
+        }
+      },
+      "zones_only": {
+        "1": {
+          "alpha": 3,
+          "validation_nll": 1.3093362735240588,
+          "test_nll": 1.3194943447221827,
+          "test_context_with_20_training_examples_pct": 100.0,
+          "predicted_counter_smash_pct": 17.39745400382456
+        },
+        "2": {
+          "alpha": 30,
+          "validation_nll": 1.2610218727972167,
+          "test_nll": 1.2492986162210575,
+          "test_context_with_20_training_examples_pct": 98.22735404130754,
+          "predicted_counter_smash_pct": 12.402583693366518
+        },
+        "3": {
+          "alpha": 80,
+          "validation_nll": 1.2569673308709082,
+          "test_nll": 1.2437297806567318,
+          "test_context_with_20_training_examples_pct": 43.35664335664335,
+          "predicted_counter_smash_pct": 12.200798218264854
+        }
+      }
+    },
+    "target_given_reply_shot": {
+      "incoming_shot_and_zones": {
+        "0": {
+          "alpha": 80,
+          "validation_nll": 2.0035750396430934,
+          "test_nll": 1.9884838878803623,
+          "test_context_with_20_training_examples_pct": 99.37269372693727
+        },
+        "1": {
+          "alpha": 20,
+          "validation_nll": 1.8756137592982653,
+          "test_nll": 1.8575219704858266,
+          "test_context_with_20_training_examples_pct": 94.79704797047971
+        },
+        "2": {
+          "alpha": 200,
+          "validation_nll": 1.8736143158702077,
+          "test_nll": 1.8521743402865825,
+          "test_context_with_20_training_examples_pct": 63.69003690036901
+        },
+        "3": {
+          "alpha": null,
+          "validation_nll": 1.8736143158702077,
+          "test_nll": 1.8521743402865825,
+          "test_context_with_20_training_examples_pct": 5.313653136531365
+        }
+      },
+      "zones_only": {
+        "1": {
+          "alpha": 20,
+          "validation_nll": 1.8640370231626378,
+          "test_nll": 1.8599881212410738,
+          "test_context_with_20_training_examples_pct": 99.39114391143912
+        },
+        "2": {
+          "alpha": 200,
+          "validation_nll": 1.859831029468703,
+          "test_nll": 1.851624366503025,
+          "test_context_with_20_training_examples_pct": 78.96678966789668
+        },
+        "3": {
+          "alpha": 800,
+          "validation_nll": 1.8597785189573952,
+          "test_nll": 1.8515849097649222,
+          "test_context_with_20_training_examples_pct": 8.265682656826568
+        }
+      }
+    }
+  }
+}

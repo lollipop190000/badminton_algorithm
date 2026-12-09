@@ -336,6 +336,22 @@ M0의 A 타구 차례에서 학습 자료에 가장 자주 나온 세 타구 이
 
 [분석 재현](results/runs/20261208-regular-axelsen-rally-analysis/REPRODUCE.md) · [모의랠리 결과표와 그림](results/runs/20261208-regular-axelsen-rally-analysis/comparison/README.md) · [실제 경기 대조](results/runs/20261208-regular-axelsen-rally-analysis/calibration/README.md) · [실행 기록](results/runs/20261208-regular-axelsen-rally-analysis/RUN.json)
 
+### 직전 샷과 두 구역에 따른 일반 상대의 응답
+
+일반 경기의 학습 62경기에서, 직전 상대 샷에 대한 응답 26,697건과 이어진 타구의 도착 구역 23,655건을 집계했다. 직전 샷과 최근 두 도착 구역으로 상대 리턴 종류 및 목표 구역을 추정했다. 직전 샷은 유지하고 위치 조건을 줄인 분포로 표본이 드문 조건을 보정했다.
+
+별도 15경기에서 리턴 종류의 로그 손실은 직전 샷 없이 3구역을 쓴 모형 1.244, 직전 샷과 2구역을 쓴 모형 1.062였다. 스매시 반격은 실제 응답 761건 중 1건이었으며, 새 모형의 평균 예측은 0.058%였다.
+
+[확률표·벨만 연결·재현 방법](results/runs/20261208-two-zone-opponent-response/REPRODUCE.md) · [샷 확률과 표본 수](results/runs/20261208-two-zone-opponent-response/shot_probability_table.csv) · [실행 기록](results/runs/20261208-two-zone-opponent-response/RUN.json)
+
+![직전 구종별 상대 응답과 시험 예측 오차](results/figures/two_zone_response/two_zone_response.png)
+
+**직전 구종별 상대 응답과 시험 예측 오차.** 왼쪽은 학습 62경기의 응답 26,697건에서 직전 구종별로 집계한 리턴 분포다. 행마다 가장 자주 나온 리턴에 그 비율(%)을 표시했다. 오른쪽은 시험 15경기 6,149타에서 최근 도착 구역의 수를 바꾸며 계산한 리턴 구종의 평균 로그 손실이다. 값이 작을수록 실제 응답에 높은 확률을 배정했다. 직전 구종을 제외한 3구역 모형은 1.244, 직전 구종을 포함한 2구역 모형은 1.062였다.
+
+기준 원고 §6.2에서 상대 행동 분포를 정의하고, §7.1 표 12 뒤에서 리턴 구종의 별도 검증으로 이 그림을 제시한다. [벡터 PDF](results/figures/two_zone_response/two_zone_response.pdf) · [320 dpi PNG](results/figures/two_zone_response/two_zone_response.png) · [구종별 빈도](results/runs/20261208-two-zone-opponent-response/opponent_response.npz) · [시험 결과](results/runs/20261208-two-zone-opponent-response/validation.json)
+
+저장소 루트에서 `python run.py exec -m scripts.plot_two_zone_response`로 두 파일을 다시 생성할 수 있다.
+
 ### 벨만 격자 보관
 
 악셀센 상대용 M0·M3 벨만 격자를 RunPod 32 vCPU에서 계산했다. Numba의 벨만 계산 스레드도 32개로 설정했다. 원본 배열은 총 17.29 GB, GitHub Release의 압축 조각은 총 6.74 GB다. 분할 압축을 풀어 복원한 두 파일의 SHA-256을 이번 계산의 원본과 대조했다. 모의 랠리 실행은 포함하지 않았다.
