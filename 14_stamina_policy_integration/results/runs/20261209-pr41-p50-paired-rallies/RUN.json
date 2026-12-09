@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "run_id": "20261209-pr41-p50-paired-rallies",
+  "status": "completed",
+  "code_commit": "2bde7852393384ca8a28726564657dbfbadeab63",
+  "command": "From the repository root, run the PowerShell commands in REPRODUCE.md for M0_v2 and M3_v2.",
+  "seed": 20261125,
+  "environment": {
+    "python": "3.13.9",
+    "dependencies": "Repository dependencies and Zstandard",
+    "device": "Local Windows CPU; eight Numba threads for Bellman, four PyTorch threads for CQL"
+  },
+  "inputs": [
+    {
+      "path_or_source": "https://raw.githubusercontent.com/lollipop190000/badminton_algorithm/471de00d9959e5ff691e321ae8378c582a955457/03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/opponent_response.npz",
+      "sha256": "f7f36cb537d8a7a99e674d917a9ae9d56adf7e84eb8225179992565877973987"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/calibration/high/penalties.npz",
+      "sha256": "22322e72b7451bd9633f006bc9da3985454424115ed6116a4fdc3d803ed5b774"
+    },
+    {
+      "path_or_source": "Local M0_v2 70x70 NPY, see M0_v2/grid.json",
+      "sha256": "a052b1b41ae41128b1df0cfc1be6e04015f2dd5031cc6e8757bfa3d738d71563"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed42.pt",
+      "sha256": "14885825b6438a8a895733d950f40a6d5c2c21a13447a455c987821cccdc1471"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed43.pt",
+      "sha256": "547ed9474488c383d4a945e078b9042ebd18a7c03dc9152c41c31729d1288a57"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed44.pt",
+      "sha256": "f9199926eb9ac2f7171491bfd7c1807193871c0463810a6eb0c544a63528931a"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed45.pt",
+      "sha256": "daeb369420d309e95c57fff1d4c78f2ed137f977215686fbad8781ec86882b38"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m0-training/stamina_cql_policy_seed46.pt",
+      "sha256": "e2424afa84c9db9970674a56ba41f00152ec6077a40a1eec1de21506ce4a1f99"
+    },
+    {
+      "path_or_source": "Local M3_v2 70x70 NPY, see M3_v2/grid.json",
+      "sha256": "4ef6f1d9316f790b3329cb6b25e2dc5a33ee726fe2b94a6e37fa2082d0c9b599"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed42.pt",
+      "sha256": "af93e6bafec3f3b550245771c04fcd3ecbee3ad2f156b80fb509ca682ef489a9"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed43.pt",
+      "sha256": "ef215620606f078cd568020870ab6464cd798fbb5f556a5e8e5a3643dfbf66e8"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed44.pt",
+      "sha256": "d0d3fd44d5264a89184ff0ffb60254afb9f5f7eb5b491909539832b72f59678c"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed45.pt",
+      "sha256": "b301a82e45065dbf1a2f862e873e822db698fd9a698ab59324daa6ddd931ac08"
+    },
+    {
+      "path_or_source": "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-training/stamina_cql_policy_seed46.pt",
+      "sha256": "ddc1d58b2287b1892076e814f7ff4b70071f5b0c14ea596c0d135ddad6cdf0c3"
+    }
+  ],
+  "config": {
+    "path": "config.json",
+    "sha256": "1be2f1bdb9a964d6a75f5be60e5415bf381b7768ce19bebc820a322b48b045c3",
+    "bytes": 1022
+  },
+  "split": "Frozen environment C; training-only fourth-hit start population from the matched archive; no CQL refit.",
+  "metrics": {
+    "strict_win": "Fraction of trials ending in a win for the controlled player.",
+    "win_value": "Mean payoff with 1 for win, 0 for loss, and 0.5 for simultaneous exhaustion.",
+    "paired_ci": "Two-sided 95% Monte Carlo interval across paired draws, stratified by focal role; average of five CQL seeds."
+  },
+  "outputs": [
+    {
+      "path": "config.json",
+      "sha256": "1be2f1bdb9a964d6a75f5be60e5415bf381b7768ce19bebc820a322b48b045c3",
+      "bytes": 1022
+    },
+    {
+      "path": "M0_v2/conditions.csv",
+      "sha256": "12930fdd1c966b3603f07aaba57f314c7738153e557d7a41a882f01775315fcc",
+      "bytes": 4635
+    },
+    {
+      "path": "M0_v2/grid.json",
+      "sha256": "36d9cf67b72f49097c9af9d5d75a1acb880443691259d61bc34de7980fa19981",
+      "bytes": 2488
+    },
+    {
+      "path": "M0_v2/paired.json",
+      "sha256": "8323b2894a68c6891c248c78a7fcd6045c552955bd02cb961a79dad0d95ec0e0",
+      "bytes": 1002
+    },
+    {
+      "path": "M0_v2/summary.csv",
+      "sha256": "c25a5ffedf8ce0a67d411e526654cb280fb9c5df57dd7e1e27a9ab736d9cf354",
+      "bytes": 368
+    },
+    {
+      "path": "M3_v2/conditions.csv",
+      "sha256": "9daa3a8a32227041df705562f3c26c23c9e22cf4db8ac49e9c975c75a4e9f6f6",
+      "bytes": 4653
+    },
+    {
+      "path": "M3_v2/grid.json",
+      "sha256": "b99c6ded27665444b74764576399479c07bb4cf3d8b4cfbda667637ea0a3aae3",
+      "bytes": 2515
+    },
+    {
+      "path": "M3_v2/paired.json",
+      "sha256": "0185d48f41377f8f1f711d22d55aabf3792d272333f31336656adc34efc3792e",
+      "bytes": 1032
+    },
+    {
+      "path": "M3_v2/summary.csv",
+      "sha256": "94e1fca7d778cb53b9b365b25561a7c8469caddc0fd634fa061e8588f4326039",
+      "bytes": 392
+    },
+    {
+      "path": "release-assets.json",
+      "sha256": "83177a675c6add48c0b633a1a2249af16f196e5aadc2ba333a4390ab86352c99",
+      "bytes": 9025
+    },
+    {
+      "path": "REPRODUCE.md",
+      "sha256": "42371f8461a053a345f0ddf8ab5334624bc68aec0e77c32d680e6281bb83e983",
+      "bytes": 3419
+    }
+  ],
+  "release_assets": [
+    {
+      "name": "m0-pr41-p50-rallies.zip",
+      "bytes": 38865563,
+      "sha256": "9e501412d4e195bdc1716dd36b7f3e8b8e8c3af20355726a4a4dd2b1977ea677",
+      "url": "https://github.com/lollipop190000/badminton_algorithm/releases/download/pr41-p50-rallies-20261209/m0-pr41-p50-rallies.zip"
+    },
+    {
+      "name": "m3-pr41-p50-rallies.zip",
+      "bytes": 38660092,
+      "sha256": "265ee9e513cbff9abfa8444fa4d68f939b703d6b176b22bdddb17a5e0382fb57",
+      "url": "https://github.com/lollipop190000/badminton_algorithm/releases/download/pr41-p50-rallies-20261209/m3-pr41-p50-rallies.zip"
+    }
+  ],
+  "execution_source_overlay": [
+    {
+      "path": "14_stamina_policy_integration/code/src/incoming_bellman.py",
+      "sha256": "a81a5affe97f4e3d33c388fb8dde6dad7050d0b4f0eb08e3ec3d91999881cd3d",
+      "bytes": 14429
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/incoming_rollout.py",
+      "sha256": "ce64d4c2cf2f9b348f1956a5bbf5469ab41c1381b21a9b90a4a8dcadbdc89d28",
+      "bytes": 11703
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/stamina_environment.py",
+      "sha256": "c1c211fb71fe1eaedf3955d7ceec7cc5beaf08276200c3b4765fa3a85de8c79f",
+      "bytes": 11678
+    },
+    {
+      "path": "14_stamina_policy_integration/code/tests/test_incoming_bellman.py",
+      "sha256": "d5e593ac15da22bb2fb48e3ce78e729a44fdeee5c03cdb7a2dbbf542fb5d3c67",
+      "bytes": 3963
+    },
+    {
+      "path": "14_stamina_policy_integration/code/scripts/solve_high_pr41_p50.py",
+      "sha256": "0f0fa28d3541fce350f41f9f5c6ab0fe0e275cd620807a31532d0828687747e9",
+      "bytes": 8144
+    },
+    {
+      "path": "14_stamina_policy_integration/code/scripts/compare_pr41_rallies_p50.py",
+      "sha256": "36e977d2c4ac8aa3d2694d549f4f7c3ed50d091a14c2829000cd0aa0b7ff1b4e",
+      "bytes": 9787
+    }
+  ],
+  "limitations": "The archived revision was run with local source changes included in this PR. M0 used the single-purpose solver before M3 support was added. Results are conditional on p50/p50, the frozen model, and PR #41 response probabilities."
+}

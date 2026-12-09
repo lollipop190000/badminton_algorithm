@@ -80,7 +80,7 @@ class MatchedCohort:
 class HitTrace:
     """Bridge history-aware recommendations to the published exact-cost simulator."""
 
-    def __init__(self, condition, name, parity, incoming, choose, penalty=None):
+    def __init__(self, condition, name, parity, incoming, choose, penalty=None, *, uses_load=False):
         self.condition = condition
         self.name = name
         self.parity = parity
@@ -88,6 +88,7 @@ class HitTrace:
         self.active = np.arange(len(incoming))
         self.penalty = None if penalty is None else np.broadcast_to(penalty, (8, 16, 8))
         self.choose = choose
+        self.uses_load = uses_load
         self.stroke = 4
         self.blocks = []
         self.penalty_total = np.zeros(len(incoming))
@@ -95,7 +96,10 @@ class HitTrace:
     def controller(self, i, r, a, b, da, db, u):
         if not (r == self.parity).all() or len(i) != len(self.active):
             raise ValueError('Fourth-hit trials must alternate turns together')
-        return self.choose(i, r, a, b, self.previous[self.active])
+        previous = self.previous[self.active]
+        if self.uses_load:
+            return self.choose(i, r, a, b, da, db, previous)
+        return self.choose(i, r, a, b, previous)
 
     def capture(self, ids, i, r, a, b, actions, da, db, out):
         np.testing.assert_array_equal(ids, self.active)
@@ -121,12 +125,14 @@ class HitTrace:
         self.stroke += 1
 
 
-def run_case(kernel, case, name, choose, raw_dir, results_dir, penalty=None):
+def run_case(kernel, case, name, choose, raw_dir, results_dir, penalty=None, *,
+             opponent=None, uses_load=False, run_inputs=None):
     """Run all 20,000 archived starts, then publish a complete two-file condition shard."""
-    if name not in ('baseline', 'zone', 'incoming'):
+    cql_names = {f'cql53_seed{seed}' for seed in range(42, 47)}
+    if name not in ('baseline', 'zone', 'incoming') and name not in cql_names:
         raise ValueError('Unknown policy')
-    if (penalty is None) != (name == 'baseline'):
-        raise ValueError('New policies require their applied penalty table')
+    if (penalty is not None) != (name in ('zone', 'incoming')):
+        raise ValueError('Penalty table must match the policy')
     if penalty is not None and (not np.isfinite(penalty).all() or np.min(penalty) < 0):
         raise ValueError('Penalty must be finite and nonnegative')
     label = f'condition_{case.condition:02}'
@@ -137,10 +143,14 @@ def run_case(kernel, case, name, choose, raw_dir, results_dir, penalty=None):
     raw.parent.mkdir(parents=True, exist_ok=True)
     out.parent.mkdir(parents=True, exist_ok=True)
     entries = case.entries
-    trace = HitTrace(case.condition, name, case.parity, entries.incoming, choose, penalty)
+    trace = HitTrace(case.condition, name, case.parity, entries.incoming, choose, penalty,
+                     uses_load=uses_load)
+    def sample_opponent(states, ids, draws):
+        return opponent(states, trace.previous[ids], draws)
     seed = SEED + 1000 * case.condition
     result = rollout(kernel, trace.controller, entries.state_i.to_numpy(int), case.parity, case.total_a, case.total_b,
-                     entries.opening_A.to_numpy(), entries.opening_B.to_numpy(), seed + 1, trace=trace.capture)
+                     entries.opening_A.to_numpy(), entries.opening_B.to_numpy(), seed + 1, trace=trace.capture,
+                     opponent=sample_opponent if opponent is not None else None)
     focal = 'A' if case.parity == 1 else 'B'
     outcome, metrics = summarize(result, focal)
     if name == 'baseline':
@@ -171,6 +181,8 @@ def run_case(kernel, case, name, choose, raw_dir, results_dir, penalty=None):
     summary = dict(condition=case.condition, qa=case.qa, qb=case.qb, focal=focal, policy=name, hits=len(hits),
                    **case.audit, **metrics, mean_penalty=float(trace.penalty_total.mean()),
                    mean_payoff_minus_penalty=float(rallies.payoff_minus_penalty.mean()), files=files)
+    if run_inputs is not None:
+        summary['run_inputs'] = run_inputs
     with out.open('x', encoding='utf-8') as f:
         json.dump(summary, f, indent=2, allow_nan=False)
     return summary

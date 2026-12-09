@@ -401,3 +401,18 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 ### 직전 상대 구종을 추가한 CQL과 보정 벨만
 
 [같은 수신 상태에서의 비교](CQL_RECEIVED_SHOT.md)에 기존 53차원 CQL, 직전 구종을 추가한 61차원 CQL, 보정 벨만의 맞스매시 비율 및 원래 승패 보상을 제시했다. [실행 기록](results/runs/20261209-cql-incoming-v1/RUN.json)
+
+
+### PR #41 상대 응답을 반영한 p50/p50 비교
+
+M0와 M3에서 강 보정·직전 상대 구종 반영 벨만을 70×70 해상도로 계산했다. 두 전략은 각 비용 모형의 중앙값 초기 예산과 동일한 시작 표본에서 #41 상대를 만났다. 기대 승리값은 M0 벨만 75.08%, 기존 M0 CQL 46.89%, M3 벨만 75.62%, 기존 M3 CQL 47.93%였다. 동시 소진은 0.5점으로 반영했다. [조건·재현 방법과 전체 로그](results/runs/20261209-pr41-p50-paired-rallies/REPRODUCE.md)
+
+![중앙값 예산에서 모의 랠리의 보상과 종료 원인](results/figures/paired_policy_outcomes/paired_policy_outcomes.png)
+
+**중앙값 예산에서 모의 랠리의 보상과 종료 원인.** 양측 초기 예산이 중앙값인 환경 C에서 일반 상대의 응답 분포를 고정했다. 모형마다 같은 A/B 시작 표본 4만 회에 강 보정 벨만과 기존 53차원 CQL의 다섯 체크포인트를 적용했다. (a) 승리 1, 패배 0, 동시 소진 0.5의 평균을 100배 한 값. (b) 시작 표본과 난수를 짝지어 계산한 벨만과 CQL의 차이 및 95% 몬테카를로 구간. (c) 전체 모의 랠리에서 다섯 종료 원인이 차지한 비율. 타구 득실과 예산 소진을 각각 표시했다.
+
+결과 §7.12의 마지막에 상대 모형을 교체한 p50/p50 실험으로 배치한다. [기준 원고의 절별 반영안과 본문 문안](MANUSCRIPT_RESPONSE_POLICIES.md) [벡터 PDF](results/figures/paired_policy_outcomes/paired_policy_outcomes.pdf) · [320 dpi PNG](results/figures/paired_policy_outcomes/paired_policy_outcomes.png) · [M0 조건별 집계](results/runs/20261209-pr41-p50-paired-rallies/M0_v2/conditions.csv) · [M3 조건별 집계](results/runs/20261209-pr41-p50-paired-rallies/M3_v2/conditions.csv) · [짝지은 구간과 재현 방법](results/runs/20261209-pr41-p50-paired-rallies/REPRODUCE.md)
+
+저장소 루트에서 `python run.py exec -m scripts.plot_paired_policy_outcomes`로 두 파일을 다시 생성할 수 있다.
+
+재실행 시 실제 NPY 바이트의 SHA-256을 `grid.json`과 비교한다. 모델·격자·상대 분포·감점·체크포인트·시작 조건이 일치하는 로그만 다시 사용한다. 입력 기록이 없는 이전 로그는 보존하고 새 `--out`에서 실행한다.

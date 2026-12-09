@@ -58,6 +58,17 @@ class IncomingBellmanTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 policy.choose([0], focal, a, b, [-1])
 
+    def test_opponent_responds_to_our_previous_shot_with_profile_support(self):
+        kernel = kernel_for_test(cost=1.)
+        kernel.joint[0, 0] = [1., 0.]
+        kernel.masks[0, 1] = False
+        penalty = np.array([[[.2, 0.], [.1, 0.]]])
+        profile = np.array([[[1., 0.], [0., 1.]]])
+        grid = solve_grid(kernel, 3., 3., penalty, intervals=3, opponent_joint=profile)
+        np.testing.assert_allclose(grid.query(0, False, [0, 1], 2., 2.), [.38, .44])
+        self.assertAlmostEqual(grid.query(0, True, 1, 3., 3.), .2 + .6 * .38 - .1)
+        self.assertLess(sampled_residual(kernel, grid, penalty, 31, opponent_joint=profile), 1e-10)
+
     def test_zone_only_requires_no_incoming_plane_and_full_action_mask(self):
         kernel = kernel_for_test()
         penalty = np.array([[[.1, 0.]]])
