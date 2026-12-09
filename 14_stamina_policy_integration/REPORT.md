@@ -315,6 +315,14 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 
 [감점의 근거·정확한 수식·강도별 전체 값과 원고 문안](RESPONSE_PENALTY_METHOD.md)에서 빈도 평활, 벨만 재귀, 검증 임계값과 1,152개 감점 항을 확인할 수 있다.
 
+![Z8에서 수신 구종과 스매시 응답 감점](results/figures/z8_response_penalty/z8_response_penalty.png)
+
+**Z8에서 수신 구종과 스매시 응답 감점.** Z8 수신 뒤 스매시로 응답한 횟수와 추천 감점. 왼쪽의 분모는 해당 구종을 Z8에서 받은 학습 타구 수다. 스매시 수신 뒤에는 0/925건, 하이클리어 수신 뒤에는 138/394건, 구종을 합치면 363/2,244건이었다. 오른쪽은 같은 스매시 후보에 약·중·강 계수를 적용한 감점이다. 회색은 수신 구획만으로 계산했다. 두 패널의 기호는 같은 조건을 가리킨다.
+
+방법 §6.3에서 직전 구종을 상태에 포함하는 이유를 설명할 때 배치한다. [벡터 PDF](results/figures/z8_response_penalty/z8_response_penalty.pdf) · [320 dpi PNG](results/figures/z8_response_penalty/z8_response_penalty.png) · [관측 횟수와 감점](results/response_penalty_values.csv)
+
+저장소 루트에서 `python run.py exec -m scripts.plot_z8_response_penalty`로 두 파일을 다시 생성할 수 있다.
+
 기존 M0 검증 14경기의 중앙 강도 0.02738787을 기준으로 두 모형 모두 약 0.01369393, 중 0.02738787, 강 0.05477574를 적용했다. 학습 62경기의 고유 수신 타구 38,603건에서 구한 응답 분포, 원래 행동 지원과 고정 상대 정책을 사용했다. 각 보정 정책은 이후 자신의 차례에 받을 감점까지 포함해 벨만 방정식을 풀었다. 시험 15경기를 강도 선정에 쓰지 않았다. [사전에 정한 강도와 평가 기준](results/runs/20261209-response-strengths-v1/protocol.json)
 
 #### 시험 타구 적중률과 논문 표 15의 기대보상

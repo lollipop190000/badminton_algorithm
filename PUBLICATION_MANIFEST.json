@@ -6893,6 +6893,11 @@
       "sha256": "7628343cd5372ad2e790bf481b24574705a006681cf1b3c53d776885b50fe6be"
     },
     {
+      "path": "14_stamina_policy_integration/code/scripts/plot_z8_response_penalty.py",
+      "bytes": 2410,
+      "sha256": "eb8964fe4a495063f8450149f94651dcfb056f350def91e276be11b0a3ac4ceb"
+    },
+    {
       "path": "14_stamina_policy_integration/code/src/incoming_baseline_archive.py",
       "bytes": 10172,
       "sha256": "57934abf9cd6de40911aa2d80c08040080f58ec0f4113a4fb326040a03104337"
@@ -7279,8 +7284,8 @@
     },
     {
       "path": "14_stamina_policy_integration/manuscript_figures.md",
-      "bytes": 11067,
-      "sha256": "7e89d8e59b42b85959b6d65bdea5bf0b50184ec33a0963888acb6d6cbfde36f3"
+      "bytes": 11825,
+      "sha256": "2ab3a468f89a45a9d000335b28cb665278652ef6bf03428d6f8459951fe61a95"
     },
     {
       "path": "14_stamina_policy_integration/prior_movement.md",
@@ -7294,8 +7299,8 @@
     },
     {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 53949,
-      "sha256": "16fb409f2dd9dc873ca51326a3de6cea643c977f1a361f72be6d2088d5c4e9ff"
+      "bytes": 55015,
+      "sha256": "80889ce8f82943e57bfc2cb260e22098aa7941d24f063ee235956672d29ebc08"
     },
     {
       "path": "14_stamina_policy_integration/RESPONSE_PENALTY_METHOD.md",
@@ -7306,6 +7311,16 @@
       "path": "14_stamina_policy_integration/RESPONSE_STRENGTHS.md",
       "bytes": 6255,
       "sha256": "19aa4195b30f56ccac150d37d9825096760d18b7064bd902c08a88b2961c61fc"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/figures/z8_response_penalty/z8_response_penalty.pdf",
+      "bytes": 20053,
+      "sha256": "d259db93b83dadb45d310085c9e494134de898c0955bb04b2bbfa40c278a64d7"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/figures/z8_response_penalty/z8_response_penalty.png",
+      "bytes": 127237,
+      "sha256": "24d8ea933560430ae43502a65133e0e5a9c5acb657e794488a851ef0948c8983"
     },
     {
       "path": "14_stamina_policy_integration/results/response_penalty_values.csv",
@@ -16849,8 +16864,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9656,
-      "sha256": "9c9aef66100b83579b7d96045d17b514a0a69faaeb5ab7db15aaf1d80eb7bd79"
+      "bytes": 9809,
+      "sha256": "12b8e29d95881164d838b13e82f06630156ba64056f7e75ae2ccca273eb4092b"
     },
     {
       "path": "requirements-ci.txt",
@@ -16888,5 +16903,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2173289291
+  "uploaded_content_bytes": 2173440968
 }
