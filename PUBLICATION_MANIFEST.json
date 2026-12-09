@@ -988,6 +988,11 @@
       "sha256": "d388c72e7d5fd0e017254cf603886d50b3a7811af8dc5f4b09d28bda1c396595"
     },
     {
+      "path": "03_cql_v2_policy/code/scripts/plot_two_zone_response.py",
+      "bytes": 3496,
+      "sha256": "d246f902f2735b1f2ec627b0e8295440b3b8e325e6d6da81562e560ac1760bda"
+    },
+    {
       "path": "03_cql_v2_policy/code/scripts/prepare_axelsen_profile.py",
       "bytes": 9595,
       "sha256": "ef11b6680e3116cdd64ae23f046361bb32487ee48cc3e415a88100e6e5e83193"
@@ -1099,8 +1104,8 @@
     },
     {
       "path": "03_cql_v2_policy/REPORT.md",
-      "bytes": 40782,
-      "sha256": "67f24abc4bacd477a014edf8cb88b7c1171dd87c1e66b664817b8ff0a099959e"
+      "bytes": 42058,
+      "sha256": "354de14cfcc31cc4ebcf3a4210e5e0db251cae19c33b45af7eef216b43557947"
     },
     {
       "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/common_mask.npy",
@@ -3256,6 +3261,16 @@
       "path": "03_cql_v2_policy/results/cql_v2/predictions/strategy_comparison_template.csv",
       "bytes": 1056547,
       "sha256": "1c6a6d193497d3cd99230a20c2248e770923c7de85bdb59864e693dec1b57959"
+    },
+    {
+      "path": "03_cql_v2_policy/results/figures/two_zone_response/two_zone_response.pdf",
+      "bytes": 33950,
+      "sha256": "c861f2bcaa4ffcc17860190fafdcae6306638fc3bdf3b8f9fb3649b524cfe631"
+    },
+    {
+      "path": "03_cql_v2_policy/results/figures/two_zone_response/two_zone_response.png",
+      "bytes": 181230,
+      "sha256": "8ecb7222db89d7dae2660cc5bb3609bc59fb97d7d5aaa96a51f58607e0b2e1db"
     },
     {
       "path": "03_cql_v2_policy/results/README.md",
@@ -12559,8 +12574,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9088,
-      "sha256": "27782c3ccba23ab2484b0a6ca357f3826c83ee2812915e558019e9ed40f362c8"
+      "bytes": 9229,
+      "sha256": "0cc7fe7fe5a4c0b266dde20ba8d05c378222e2f7e33833fd7e050b51d572afa0"
     },
     {
       "path": "requirements-ci.txt",
@@ -12598,5 +12613,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2136999982
+  "uploaded_content_bytes": 2137220075
 }
