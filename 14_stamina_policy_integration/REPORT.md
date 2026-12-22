@@ -429,3 +429,14 @@ M0와 M3에서 강 보정·직전 상대 구종 반영 벨만을 70×70 해상�
 전체 모의랠리에서 승리한 비율이며 동시 소진은 승리에 포함하지 않았다. 35×35와 70×70 사이의 감점 반영 가치 차이는 M0 최대 0.014119, M3 최대 0.020159였다. **M3는 정밀화 기준 0.02를 초과했다.** 두 모형 모두 고정 70×70에서 보고하며 실제 경기 승률과 구분한다.
 
 [모의랠리 결과 및 재현 방법](results/runs/20261222-axelsen-high-p50/REPRODUCE.md) · [구종별 응답](results/runs/20261222-axelsen-high-p50/responses.csv) · [격자 검증](results/runs/20261222-axelsen-high-p50/refinement.csv) · [실행 기록](results/runs/20261222-axelsen-high-p50/RUN.json)
+
+
+### Axelsen 랠리 추천 도판과 연속 구종 검산
+
+기존 도판의 여섯 시작 이력과 코트 형식에 M0 p50/p50 강 보정 정책을 적용했다. 행마다 해당 시작 이력에서 가장 많이 표집된 수신 구종을 사용했다. 그림에 표시된 18개 수신·응답 조합은 같은 수신 구획의 실제 경기 기록에서도 관측됐다.
+
+![직전 상대 구종을 반영한 Axelsen 랠리 추천](results/runs/20261222-axelsen-high-rally-sequences/axelsen-rally-sequences-player-movement.png)
+
+푸시 수신 뒤 스매시 비율은 실제 Axelsen이 60/250(24.00%), 강 보정 벨만을 상대한 Axelsen 모형이 M0 1,051/2,500(42.04%), M3 914/2,174(42.04%)였다. 우리 쪽에서는 학습 기록이 374/2,006(18.64%), 강 보정 벨만이 M0 355/5,769(6.15%)와 M3 395/5,725(6.90%)였으며, 기존 CQL은 각각 73.75%, 70.88%였다. 수신 구획과 이력의 분포가 달라질 수 있는 집계 비율이다.
+
+[논문용 벡터 PDF](results/runs/20261222-axelsen-high-rally-sequences/axelsen-rally-sequences-player-movement.pdf) · [구종별 검산과 재현 방법](results/runs/20261222-axelsen-high-rally-sequences/REPRODUCE.md) · [모의 48만 랠리 결과](results/runs/20261222-axelsen-high-p50/summary.csv)
