@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "run_id": "20261222-axelsen-high-rally-sequences",
+  "status": "completed",
+  "code_commit": "ccaf78382e10c77ea465a6bef69deaf2dcfea207",
+  "code_note": "Pinned runtime for the M0 grid and matched starts. See the driver and extractor digests.",
+  "command": "See REPRODUCE.md for the solve, extract and plot commands.",
+  "seed": null,
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux",
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "torch": "2.10.0+cpu",
+    "numba": "0.68.1",
+    "pyarrow": "27.0.0",
+    "matplotlib": "3.10.8"
+  },
+  "inputs": [
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-rally-sequences/sequences.json",
+      "sha256": "f89d45bf83946b6d1727372c2a4ef065fa04b0319b379136700e3f330b596e65"
+    },
+    {
+      "path": "03_cql_v2_policy/code/scripts/plot_axelsen_rally_sequences.py",
+      "sha256": "a05159f6e4c0db953906e8cf5f8790174f5610c909765ec8de7185e21750b5e6"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/axelsen_high_p50/solve.py @ fa626f473bcb049e8b84b7d763922d9da7615b0e",
+      "sha256": "1e045bf7420d2eef17b052e27c92e2c2eff0aa82dbf8b4692823dca50b961158"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/axelsen_high_p50/extract_axelsen_high_sequences.py",
+      "sha256": "5b7595c050df01210dba3615afcf756b55d8f17e1d5a8d255d66f53c0ce6bc0c"
+    },
+    {
+      "path": "03_cql_v2_policy/results/runs/20261202-axelsen-opponent-comparison/profile.npz",
+      "sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/calibration/high/penalties.npz",
+      "sha256": "22322e72b7451bd9633f006bc9da3985454424115ed6116a4fdc3d803ed5b774"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-updated-stamina-bellman-m0-codex/M0_v2/condition_11.npz",
+      "sha256": "16eb296c445fe5e78cc523eae2ea9f03f19a308745b742126d2c589e8bfbb4eb"
+    },
+    {
+      "path": "01_data_16zone/results/splits/train.csv",
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc"
+    }
+  ],
+  "config": {
+    "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M0_v2/grid.json @ fa626f473bcb049e8b84b7d763922d9da7615b0e",
+    "sha256": "a0adfd5acbfb92f8484b6e4e3d548e2d38aa86069a89b4e992c613e1c8dae2e3"
+  },
+  "split": "Original six A-to-hit histories, each represented by one archived training start from M0 condition 11.",
+  "metrics": {
+    "model": "M0_v2",
+    "environment": "C",
+    "condition": 11,
+    "budget": 348.25612593448403,
+    "strength": "high",
+    "budget_quantiles": [
+      50,
+      50
+    ],
+    "intervals": [
+      70,
+      70
+    ],
+    "grid_sha256": "fce308569e638f936ba3e7195369b4ee8e940c4edab285ac42ed06ac9cb5aacf",
+    "reference_grid_sha256": "610861fed3fd563d9500fb0ed2ee170f389b04fd4a37fc38420fd056c659e23c",
+    "max_reference_query_difference": 0.0,
+    "histories": 6,
+    "displayed_replies_per_history": 1
+  },
+  "outputs": [
+    {
+      "path": "sequences.json",
+      "sha256": "a144156061f7017d471dd30b9aa9cd4dae5074bb3dc65f43c33ea5b200249ae8"
+    },
+    {
+      "path": "axelsen-rally-sequences-player-movement.pdf",
+      "sha256": "d0dff7d29dbf5614a1c11f2ec8de45649b2d7666f8a7bf825db8f399b21fac38"
+    },
+    {
+      "path": "axelsen-rally-sequences-player-movement.png",
+      "sha256": "99fa6309ac91fa4f801c8593dcdf44c7fc22832ac12897390384fa8b4fc76378"
+    }
+  ],
+  "limitations": [
+    "The six rows are illustrative starts under the new p50/p50 scenario.",
+    "Reply probabilities are conditional on play continuing to the next focal turn.",
+    "Movement arrows represent successive reception zones."
+  ]
+}
