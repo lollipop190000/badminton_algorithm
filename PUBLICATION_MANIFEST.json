@@ -6828,6 +6828,36 @@
       "sha256": "b2b64ed61d64f2e9669e55fe8a70b1d1d5a33089f098fdd8726cd2ad5d486f09"
     },
     {
+      "path": "14_stamina_policy_integration/code/experiments/axelsen_high_p50/audit_axelsen_responses.py",
+      "bytes": 7485,
+      "sha256": "ac217ff2ce1ee285ba46c943385daae8326b27c96b9621e32d90b0b9f84dc0cc"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/axelsen_high_p50/compare.py",
+      "bytes": 10559,
+      "sha256": "1bca7e2d6335ee82d195cba6641740bc0cdaf5f074879f1dd301b3f1a2cf2f18"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/axelsen_high_p50/extract_axelsen_high_sequences.py",
+      "bytes": 5706,
+      "sha256": "5b7595c050df01210dba3615afcf756b55d8f17e1d5a8d255d66f53c0ce6bc0c"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/axelsen_high_p50/paired_payoffs.py",
+      "bytes": 3511,
+      "sha256": "0e224f3bb623acf4680e9d706c7dc024a1e23cfa377881421799b04f3051d02b"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/axelsen_high_p50/solve.py",
+      "bytes": 4324,
+      "sha256": "1e045bf7420d2eef17b052e27c92e2c2eff0aa82dbf8b4692823dca50b961158"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/experiments/axelsen_high_p50/verify.py",
+      "bytes": 5994,
+      "sha256": "045e0dfe25492d408ddbcdf564a8562d99fd6e863b008cd94698d78622b3d3cb"
+    },
+    {
       "path": "14_stamina_policy_integration/code/experiments/followup_figures.py",
       "bytes": 4540,
       "sha256": "a4956661127ed31cdffec473c07f79817c50827240169f65c9332e13e9864fbe"
@@ -7324,8 +7354,8 @@
     },
     {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 57338,
-      "sha256": "cd043fd4a840a6498b73e860d5391253d9fe54f2480a33b78cdca2190bba9dc4"
+      "bytes": 59948,
+      "sha256": "654d71f20c0b0e27be675f7d4c32f0ca97ba625345ef918442c8422ee97be033"
     },
     {
       "path": "14_stamina_policy_integration/RESPONSE_PENALTY_METHOD.md",
@@ -16048,6 +16078,126 @@
       "sha256": "10b493b3a34db38d5efcc99b5b683582e07cc9e3b305c4d8aefe5389ff3cf6eb"
     },
     {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/config.json",
+      "bytes": 608,
+      "sha256": "aba1a9a44320fa8fd4bdd63cb7664dd74cb7761294835e92d4c2e01c51094f5e"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/local-artifacts.json",
+      "bytes": 9083,
+      "sha256": "c7a1c51c390e76456b09b1aa66e94fb71c2753412e36c680ce431d3275a45bc9"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M0_v2/conditions.csv",
+      "bytes": 4955,
+      "sha256": "2d5cb60f58cda222de0da99536b75cf60e557c1ad1c02d6476dff352f9aa6e7a"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M0_v2/grid.json",
+      "bytes": 2352,
+      "sha256": "a0adfd5acbfb92f8484b6e4e3d548e2d38aa86069a89b4e992c613e1c8dae2e3"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M0_v2/paired.json",
+      "bytes": 1017,
+      "sha256": "22035b56e43c4b94572326f2d5f8a7cb855ed027bff5d082897e75678fdaf8ae"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M0_v2/paired_payoffs.parquet",
+      "bytes": 165841,
+      "sha256": "e116897c5f3a285c3ed1f8dec93d3899eeb0079ff943be8981ca0d16110dfbea"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M0_v2/summary.csv",
+      "bytes": 574,
+      "sha256": "11bf65c4876d65cd290b1f125e27f0af9eb2379bfcd5920c24894049e4764693"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M3_v2/conditions.csv",
+      "bytes": 4978,
+      "sha256": "a4688fd45f51c2197f3fb497724133d393e71cccf0474da63928dce333779784"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M3_v2/grid.json",
+      "bytes": 2351,
+      "sha256": "790f6469bc2606ad691a1d8ff006cdc8504b119bd75ad6186116a8785a56aaf1"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M3_v2/paired.json",
+      "bytes": 1021,
+      "sha256": "209165cb1fed998f6755254c0ffefb964918bcf3f3e142f2faf4be0f4e9b256c"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M3_v2/paired_payoffs.parquet",
+      "bytes": 166298,
+      "sha256": "98e96e4893c9690622f590f669e862e22cbe5eede182ecbb3769ab1aefad1d02"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/M3_v2/summary.csv",
+      "bytes": 595,
+      "sha256": "de3f817521193a3486d6cf4637a6c0b73003e44baffcb5a0b6fb13b3b8dcb9e4"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/refinement.csv",
+      "bytes": 1541,
+      "sha256": "41afef50340d92ad2f6fe8aa1fe57adea17625f650f37563a569ac7e5e9d3938"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/REPRODUCE.md",
+      "bytes": 6423,
+      "sha256": "bd04e281992156a0ed3dc4a3ecb5dfab51a740970a21e5a376e1364ce23b52f6"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/responses.csv",
+      "bytes": 37320,
+      "sha256": "1366dec2e7579e71fc8768bd96faf3ada3769c1304545ae46bea5d9336d79505"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/RUN.json",
+      "bytes": 9316,
+      "sha256": "bb3b93224ed9c4c1496763db2cddf19653861ed2466448a7e8ef42c5016dd283"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-p50/summary.csv",
+      "bytes": 914,
+      "sha256": "e055fed12a3863f51bd5f3caaaba761a3fb3f461bbda17a47118342d84035669"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-rally-sequences/axelsen-rally-sequences-player-movement.pdf",
+      "bytes": 50041,
+      "sha256": "d0dff7d29dbf5614a1c11f2ec8de45649b2d7666f8a7bf825db8f399b21fac38"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-rally-sequences/axelsen-rally-sequences-player-movement.png",
+      "bytes": 613356,
+      "sha256": "99fa6309ac91fa4f801c8593dcdf44c7fc22832ac12897390384fa8b4fc76378"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-rally-sequences/figure_response_audit.csv",
+      "bytes": 2200,
+      "sha256": "313b00a7293215979d3c09b890ca3219e14fc056edea751dc912560855ce47e2"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-rally-sequences/REPRODUCE.md",
+      "bytes": 6960,
+      "sha256": "568f9c4d0f7ae8a6209b5dc5c70ceb755479f365103898d2f4ac1433ef471c89"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-rally-sequences/RUN.json",
+      "bytes": 6180,
+      "sha256": "a20fe16e859384637a38ed30773810ec84d387773f04043f2f367b0229b62683"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-rally-sequences/sequences.json",
+      "bytes": 217767,
+      "sha256": "a144156061f7017d471dd30b9aa9cd4dae5074bb3dc65f43c33ea5b200249ae8"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261222-axelsen-high-rally-sequences/simulation_response_audit.csv",
+      "bytes": 51182,
+      "sha256": "0ee4d8542ff69c1c7d95b5c33c93713c34d28490f8ae291bbf35f0ffeb0d6bba"
+    },
+    {
       "path": "14_stamina_policy_integration/results/stroke_fatigue_log_loss.png",
       "bytes": 118406,
       "sha256": "81a741a812b7ea228314cdfe64e333ed2ca37564e4be868a57cccf3d83ff852f"
@@ -16959,8 +17109,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10155,
-      "sha256": "b232a1e32a562fd735839750a0309e65ded0ccd6f52c51f2f324553bdbd4a4bb"
+      "bytes": 10345,
+      "sha256": "b654573dcaabfd2b5a48c3fff7bfdb2f3afcd84ace8a195b0ab7fc3463983e56"
     },
     {
       "path": "requirements-ci.txt",
@@ -16998,5 +17148,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2173720537
+  "uploaded_content_bytes": 2175123789
 }

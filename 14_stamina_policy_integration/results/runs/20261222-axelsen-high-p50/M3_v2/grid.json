@@ -1,0 +1,99 @@
+{
+  "model": "M3_v2",
+  "environment": "C",
+  "strength": "high",
+  "policy": "incoming",
+  "opponent_pr": 30,
+  "opponent": "Axelsen, last three landing zones",
+  "budget_quantiles": [
+    50,
+    50
+  ],
+  "total_budgets": [
+    353.9675190394225,
+    353.9675190394225
+  ],
+  "intervals": [
+    70,
+    70
+  ],
+  "threads": 8,
+  "query_mode": "bilinear",
+  "shape": [
+    71,
+    71,
+    36864,
+    1
+  ],
+  "dtype": "float64",
+  "state_layout": "8 own incoming shots + 1 opponent plane, each 4096 histories",
+  "shot_order": [
+    "defensive_shot",
+    "drive",
+    "drop",
+    "hairpin",
+    "high_clear",
+    "push",
+    "smash",
+    "under_clear"
+  ],
+  "profile_sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612",
+  "penalty_sha256": "22322e72b7451bd9633f006bc9da3985454424115ed6116a4fdc3d803ed5b774",
+  "refinement_within_0_02": false,
+  "archive": "grid-70x70.npy.zst",
+  "attempts": [
+    {
+      "intervals": [
+        35,
+        35
+      ],
+      "seconds": 6.1196614999789745,
+      "query_values": [
+        [
+          0.7071630789632154,
+          0.5650620317016579,
+          0.7124281807515627,
+          0.5550565667297528
+        ],
+        [
+          0.7159196573441626,
+          0.6003509488370917,
+          0.5750034519660617,
+          0.790060987728114
+        ]
+      ],
+      "max_query_change": null,
+      "sampled_residual": 9.992007221626409e-16,
+      "solver_residual": 0.0
+    },
+    {
+      "intervals": [
+        70,
+        70
+      ],
+      "seconds": 31.851171399990562,
+      "query_values": [
+        [
+          0.7129065431441555,
+          0.5852209126295905,
+          0.7184707839465982,
+          0.5695621589890865
+        ],
+        [
+          0.7212085663111426,
+          0.6012547301403377,
+          0.5927337713738642,
+          0.7916577674873762
+        ]
+      ],
+      "max_query_change": 0.02015888092793261,
+      "sampled_residual": 7.771561172376096e-16,
+      "solver_residual": 0.0
+    }
+  ],
+  "raw_bytes": 1486651520,
+  "raw_sha256": "7e50a77b6b9b75fc6fc63d7d676ef459a5ca30818022919d3f4f6cdcb9ad53d4",
+  "archive_bytes": 582724922,
+  "archive_sha256": "b6d435eacd33df0a91846cd1e99afa2ba06ca79fa71852d79887d6930be0224e",
+  "lambda": 0.05477573561641061
+}

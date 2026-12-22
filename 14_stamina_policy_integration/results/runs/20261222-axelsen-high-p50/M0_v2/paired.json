@@ -1,0 +1,34 @@
+{
+  "model": "M0_v2",
+  "win_value_difference": 0.27613,
+  "mc_ci_95": [
+    0.271112515552362,
+    0.281147484447638
+  ],
+  "unique_matched_starts": 40000,
+  "conditions": [
+    10,
+    11
+  ],
+  "cql_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "cql_checkpoint_sha256": {
+    "cql53_seed42": "14885825b6438a8a895733d950f40a6d5c2c21a13447a455c987821cccdc1471",
+    "cql53_seed43": "547ed9474488c383d4a945e078b9042ebd18a7c03dc9152c41c31729d1288a57",
+    "cql53_seed44": "f9199926eb9ac2f7171491bfd7c1807193871c0463810a6eb0c544a63528931a",
+    "cql53_seed45": "daeb369420d309e95c57fff1d4c78f2ed137f977215686fbad8781ec86882b38",
+    "cql53_seed46": "e2424afa84c9db9970674a56ba41f00152ec6077a40a1eec1de21506ce4a1f99"
+  },
+  "budget_quantiles": [
+    50,
+    50
+  ],
+  "grid_sha256": "610861fed3fd563d9500fb0ed2ee170f389b04fd4a37fc38420fd056c659e23c",
+  "opponent_sha256": "c494a8bbd5c08173b6be7007cf4be5547b99a6c8b1992059d176a828449e1612",
+  "opponent_draws_verified": true
+}
