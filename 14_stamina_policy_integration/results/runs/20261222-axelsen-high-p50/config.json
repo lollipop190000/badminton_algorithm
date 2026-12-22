@@ -1,0 +1,36 @@
+{
+  "environment": "C",
+  "models": [
+    "M0_v2",
+    "M3_v2"
+  ],
+  "opponent": "Axelsen 3 zones (#30)",
+  "penalty": "HIGH incoming (#40), Bellman only",
+  "lambda": 0.05477573561641061,
+  "budget_quantiles": [
+    50,
+    50
+  ],
+  "intervals": [
+    35,
+    70
+  ],
+  "conditions": {
+    "10": "B",
+    "11": "A"
+  },
+  "trials_per_condition": 20000,
+  "cql_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "sampling_seed": "20261125 + 1000 * condition",
+  "path_seed": "sampling_seed + 1",
+  "residual_seed": 20261209,
+  "residual_samples": 512,
+  "refinement_limit": 0.02,
+  "mc_limit": 0.02
+}
