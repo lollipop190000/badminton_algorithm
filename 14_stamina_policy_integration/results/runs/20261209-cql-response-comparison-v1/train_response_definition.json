@@ -1,0 +1,95 @@
+{
+  "calibration_run": "20261209-m0-incoming-v1",
+  "calibration_sha256": "e4c8396f118a16af4e6c4b220e6d6f0f80642990eced9b4ab398297da79547bb",
+  "train_path": "01_data_16zone/results/splits/train.csv",
+  "train_sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc",
+  "matches": 62,
+  "eligible_receipts": 30879,
+  "cohort": "Linked opposite-hitter strokes in the same training rally, stroke_no >= 4, previous shot nonterminal and nonservice, previous target in zones 1..16, response among eight types. Terminal responses included.",
+  "threshold": "rare if 1000 * observed_count <= denominator, summed over the 16 receiving zones",
+  "unobserved": "observed_count == 0 among eligible training receipts for this incoming type",
+  "denominator_by_incoming": {
+    "defensive_shot": 4780,
+    "drive": 1207,
+    "drop": 3582,
+    "hairpin": 6392,
+    "high_clear": 3294,
+    "push": 2006,
+    "smash": 3819,
+    "under_clear": 5799
+  },
+  "zone_table": "Global labels and counts are repeated in every zone; zone_* columns are local. Empty zone_rate means there were no receipts in that incoming-by-zone cell.",
+  "examples": "Three motivating pairs identified by the research question, in fixed order.",
+  "pair_rows": 64,
+  "zone_rows": 1024,
+  "rare_pairs": 11,
+  "unobserved_pairs": 1,
+  "qualifying_pairs": [
+    {
+      "incoming": "drop",
+      "response": "high_clear",
+      "observed_count": 2,
+      "denominator": 3582
+    },
+    {
+      "incoming": "hairpin",
+      "response": "drop",
+      "observed_count": 4,
+      "denominator": 6392
+    },
+    {
+      "incoming": "hairpin",
+      "response": "high_clear",
+      "observed_count": 1,
+      "denominator": 6392
+    },
+    {
+      "incoming": "hairpin",
+      "response": "smash",
+      "observed_count": 4,
+      "denominator": 6392
+    },
+    {
+      "incoming": "high_clear",
+      "response": "hairpin",
+      "observed_count": 2,
+      "denominator": 3294
+    },
+    {
+      "incoming": "high_clear",
+      "response": "push",
+      "observed_count": 1,
+      "denominator": 3294
+    },
+    {
+      "incoming": "high_clear",
+      "response": "under_clear",
+      "observed_count": 0,
+      "denominator": 3294
+    },
+    {
+      "incoming": "smash",
+      "response": "high_clear",
+      "observed_count": 2,
+      "denominator": 3819
+    },
+    {
+      "incoming": "smash",
+      "response": "smash",
+      "observed_count": 3,
+      "denominator": 3819
+    },
+    {
+      "incoming": "under_clear",
+      "response": "push",
+      "observed_count": 4,
+      "denominator": 5799
+    },
+    {
+      "incoming": "under_clear",
+      "response": "under_clear",
+      "observed_count": 5,
+      "denominator": 5799
+    }
+  ]
+}

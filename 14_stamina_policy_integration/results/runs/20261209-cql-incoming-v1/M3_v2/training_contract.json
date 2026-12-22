@@ -1,0 +1,122 @@
+{
+  "model": "M3_v2",
+  "replay": [
+    {
+      "split": "train",
+      "matches": 62,
+      "rows": 333769,
+      "live_rows": 121932,
+      "current_shot_counts": [
+        51316,
+        16386,
+        30184,
+        71035,
+        26305,
+        23321,
+        59442,
+        55780
+      ],
+      "next_shot_counts": [
+        22190,
+        5769,
+        11454,
+        28551,
+        9554,
+        9277,
+        15326,
+        19811
+      ],
+      "original_feature_and_replay_fields_exact": true,
+      "files": {
+        "01_data_16zone/results/splits/train.csv": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc",
+        "14_stamina_policy_integration/results/runs/20261209-m0-incoming-v1/calibration/calibration.json": "e4c8396f118a16af4e6c4b220e6d6f0f80642990eced9b4ab398297da79547bb",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/stamina_cql_rows_train.parquet": "daeb117cb2ceefb25dbbba5bf6bf7dae5f93a608fab9bb3dd87cdabd6ab7a910",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/stamina_cql_replay_train.npz": "a01d712e23d6c6104943430c836fbb3fdfffb0fdc311c4bd037bec97eb2c0e3c",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/stamina_cql_dataset_contract.json": "5871ee8773edaf3e4a7ca763d2d96af028bebda674ad444576ff2c8667a8611a"
+      }
+    },
+    {
+      "split": "validation",
+      "matches": 14,
+      "rows": 74953,
+      "live_rows": 28454,
+      "current_shot_counts": [
+        11339,
+        3049,
+        7342,
+        15682,
+        7531,
+        5134,
+        13221,
+        11655
+      ],
+      "next_shot_counts": [
+        5066,
+        1162,
+        2773,
+        6097,
+        2931,
+        2204,
+        3472,
+        4749
+      ],
+      "original_feature_and_replay_fields_exact": true,
+      "files": {
+        "01_data_16zone/results/splits/validation.csv": "36297a5ca55d0481e286386b7fa7f0755cf7d6693b49b43952f7cd4ad720c7b3",
+        "14_stamina_policy_integration/results/runs/20261209-m0-incoming-v1/calibration/calibration.json": "e4c8396f118a16af4e6c4b220e6d6f0f80642990eced9b4ab398297da79547bb",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/stamina_cql_rows_validation.parquet": "1c46cfc27b26deb16a1d7735a004ea1d9267547ea99bb39104ba9cdfb78355df",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/stamina_cql_replay_validation.npz": "a4bff683f31b87861cfc7ba91cd3975d419ac462144d7c65d9a4416e26fdfe22",
+        "14_stamina_policy_integration/results/runs/20261125-stamina-cql-m3-replay/stamina_cql_dataset_contract.json": "5871ee8773edaf3e4a7ca763d2d96af028bebda674ad444576ff2c8667a8611a"
+      }
+    }
+  ],
+  "device": "cuda",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "tf32": false,
+  "alpha": 0.1,
+  "seed_list": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "config": {
+    "selection_seed": 42,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "hidden_layers": [
+      128,
+      128
+    ],
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "gamma": 1.0,
+    "batch_size": 1024,
+    "max_epochs": 60,
+    "early_stopping_patience": 12,
+    "target_soft_update_tau": 0.005,
+    "gradient_clip_norm": 5.0,
+    "cql_alpha_candidates": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "action_balanced_sampling": true,
+    "balanced_sampling_power": 0.5,
+    "selection_metric": "validation_td_loss",
+    "fqe_epochs": 30,
+    "fqe_seed": 142,
+    "evaluation_samples": 20000,
+    "cost_model": "M3_v2"
+  },
+  "config_sha256": "e80881d2384c8c8ec61c3f23f29c9928af6b700db8b7a33c7186811cfd6db121",
+  "mask_sha256": "7f5a13ecb5c398e6cee03986f5898ebbb563c75953ba2f7fd6cfa6dcb1b36277"
+}

@@ -1,0 +1,90 @@
+{
+  "archive_run": "20261125-updated-stamina-cql-paired-codex",
+  "archive_run_sha256": "59f9588ca221bb12749eed2f3fccce0d5951ec952130e89a2bd506d1981bfce7",
+  "archive_config_sha256": "697246257f6294100f469fcf5ba7a3f116787d12ade2e6e37f63b42e6cb18347",
+  "source_study": "20261209-response-strengths-v1",
+  "model": [
+    "M0_v2",
+    "M3_v2"
+  ],
+  "policy": "cql53",
+  "checkpoints": {
+    "M0_v2": "20261125-stamina-cql-m0-training",
+    "M3_v2": "20261125-stamina-cql-m3-training"
+  },
+  "controller_training_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "retrained": false,
+  "domain": "domain",
+  "opening_sample": "training rallies after three recorded opening shots",
+  "conditions": 32,
+  "draws_per_condition": 20000,
+  "opening_sample_seed": "20261125 + 1000 * condition",
+  "path_seed": "20261126 + 1000 * condition",
+  "environments_in_original_order": [
+    "A",
+    "B",
+    "C",
+    "C0"
+  ],
+  "traced_environment": "C",
+  "raw_member": "MODEL/seedSEED/condition_NN/hits.parquet",
+  "row": "one stroke by either simulated hitter from stroke 4 to termination",
+  "receiving_shot": "actual previous simulated stroke for subsequent shots and actual recorded third stroke for stroke 4",
+  "raw_schema": {
+    "trial": "zero-based row in the matching original model/condition NPZ",
+    "stroke_no": "one-based from 4",
+    "controlled": "fourth hitter (focal) acting",
+    "state_i": "zero-based last-three-arrival history",
+    "previous_shot": "zero-based shot index",
+    "receiving_zone": "1 through 16",
+    "selected_action": "16 * shot index + zero-based target zone",
+    "reason": "-1 for continue, otherwise reason index"
+  },
+  "shots": [
+    "defensive_shot",
+    "drive",
+    "drop",
+    "hairpin",
+    "high_clear",
+    "push",
+    "smash",
+    "under_clear"
+  ],
+  "reasons": [
+    "natural_win_A",
+    "natural_loss_A",
+    "exhaust_A",
+    "exhaust_B",
+    "exhaust_both"
+  ],
+  "verification": "Each CQL replay matches archive trial order, costs and state of each opening, first action, payoff, reason and action count marginals. Intermediate strokes are reconstructed from the frozen policy, original simulator and draws. All adjacent reconstructed events are checked.",
+  "libraries": {
+    "python": "3.13.5",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch_num_threads": 1,
+    "matmul_precision": "highest",
+    "allow_tf32": false,
+    "numpy": "2.4.4",
+    "pandas": "3.0.1",
+    "numba": "0.65.1",
+    "scipy": "1.16.3",
+    "pyarrow": "26.0.1",
+    "operating_system": "Windows",
+    "numba_num_threads": 8
+  },
+  "rates": {
+    "rate": "pooled count / pooled denominator",
+    "seed_mean_rate": "arithmetic mean of defined seed-specific conditional rates",
+    "n_seeds_with_support": "number of seeds having a nonzero conditional denominator",
+    "seed_range": "min and max of defined rates, not a confidence interval",
+    "matched_starts": "condition and trial are identical between policies within model; later paths have policy-specific exposure"
+  }
+}

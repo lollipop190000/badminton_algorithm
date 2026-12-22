@@ -1,0 +1,331 @@
+{
+  "bytes": 97836684,
+  "filename": "20261209-response-strengths-v1-M3_v2-middle-incoming-rollout.zip",
+  "members": {
+    "incoming/condition_00/hits.parquet": {
+      "bytes": 864787,
+      "rows": 34165,
+      "sha256": "7863c77c4bc2cccc59ffc14c62f4981089e8cc273a506c0938384275a6b74f92"
+    },
+    "incoming/condition_00/rallies.parquet": {
+      "bytes": 552495,
+      "rows": 20000,
+      "sha256": "d78fdef762fc95943e087c27231286d2758ffad2d909ff0246aa4841a24a41ad"
+    },
+    "incoming/condition_01/hits.parquet": {
+      "bytes": 899237,
+      "rows": 35311,
+      "sha256": "56f64fe444015ddf49f5119cc10228ffa5194774460bf53a3c5ef91e474d38ec"
+    },
+    "incoming/condition_01/rallies.parquet": {
+      "bytes": 559980,
+      "rows": 20000,
+      "sha256": "b82a5c57ba975058e732c7f7ddbd4e9bf6f6fec9cdc173d6c4075982e6316471"
+    },
+    "incoming/condition_02/hits.parquet": {
+      "bytes": 896587,
+      "rows": 36031,
+      "sha256": "87fbe2279a9074c5bff8d1ff6bb3727857e27e7c8b2e72415daaddb97a29af8b"
+    },
+    "incoming/condition_02/rallies.parquet": {
+      "bytes": 538614,
+      "rows": 20000,
+      "sha256": "57f4d582a9b99ee242f34f2f81cc55630084e4a81fb0bfc48ba047af87118a69"
+    },
+    "incoming/condition_03/hits.parquet": {
+      "bytes": 1278999,
+      "rows": 45966,
+      "sha256": "4492056b5a5b43885620f59199ee2bb74830d2c7b986406ca475a36d00b3c8d1"
+    },
+    "incoming/condition_03/rallies.parquet": {
+      "bytes": 615142,
+      "rows": 20000,
+      "sha256": "066087e9498b1537c204ea7a8e976f4f41159120752e929648873065ef5040a7"
+    },
+    "incoming/condition_04/hits.parquet": {
+      "bytes": 902434,
+      "rows": 36343,
+      "sha256": "fa1af953d9411b99813b0ca25f17cdc0ce60f2d6711e15b222ecb43e1012f5c0"
+    },
+    "incoming/condition_04/rallies.parquet": {
+      "bytes": 536835,
+      "rows": 20000,
+      "sha256": "7890a8eac2b34ed8a5ea7bba8636f15d0b7dc6693eaf2dad404b798a7739a521"
+    },
+    "incoming/condition_05/hits.parquet": {
+      "bytes": 1276104,
+      "rows": 46041,
+      "sha256": "cf8f3ae14e344bdb6186d8486bf61eae71f92aee5ab2bffee361f0e4607e4b18"
+    },
+    "incoming/condition_05/rallies.parquet": {
+      "bytes": 613956,
+      "rows": 20000,
+      "sha256": "cbf17218af8641dce37da08920fd84b70668cfba4127ebb5d139baba3f8fe980"
+    },
+    "incoming/condition_06/hits.parquet": {
+      "bytes": 806324,
+      "rows": 34382,
+      "sha256": "6feddd67189d3bf693b6962127967963dae73b69348a410abae044d28ec43d27"
+    },
+    "incoming/condition_06/rallies.parquet": {
+      "bytes": 505692,
+      "rows": 20000,
+      "sha256": "cfbd5af603adca7182ffe108f157e6a2f8601780f7addc7ae5fc3b62786e0b8b"
+    },
+    "incoming/condition_07/hits.parquet": {
+      "bytes": 993352,
+      "rows": 41521,
+      "sha256": "2fd7df82322c90e3b177864f166d47ff5494efe0e3fb49c15bb2ff3cc6b3814a"
+    },
+    "incoming/condition_07/rallies.parquet": {
+      "bytes": 540757,
+      "rows": 20000,
+      "sha256": "8a6d602f6739614fcc6460bafb3a5b5620439886fb808920d9d21b6ecfe6528e"
+    },
+    "incoming/condition_08/hits.parquet": {
+      "bytes": 1263523,
+      "rows": 45588,
+      "sha256": "0471dc28e4d4823ce55f180a7e9538ab0bf8bb510e23e41cd4c4be5e365a1379"
+    },
+    "incoming/condition_08/rallies.parquet": {
+      "bytes": 614686,
+      "rows": 20000,
+      "sha256": "10fbdc9cd78fbce4c656eb23c61448e0a3d20bbba8af5f980fead956e4acedc6"
+    },
+    "incoming/condition_09/hits.parquet": {
+      "bytes": 945687,
+      "rows": 37911,
+      "sha256": "7d0182dd9c1aef5aa2bdd0cb3579f8060ec4fb64f29d96ab8b4cd54beb2f852b"
+    },
+    "incoming/condition_09/rallies.parquet": {
+      "bytes": 542575,
+      "rows": 20000,
+      "sha256": "bef6b5a15223493c40a244b59bbb6dec052389cb18dd68918cbef87cd295b66a"
+    },
+    "incoming/condition_10/hits.parquet": {
+      "bytes": 2622936,
+      "rows": 79174,
+      "sha256": "61fb7e91f0d6869e4da6ad91698aa8e3cc117bf2e2eb499c458529ddc88257a3"
+    },
+    "incoming/condition_10/rallies.parquet": {
+      "bytes": 729092,
+      "rows": 20000,
+      "sha256": "150c149ccbaae52f5cb25034b40a85e22f8ff97be014d68f967d4653572982cc"
+    },
+    "incoming/condition_11/hits.parquet": {
+      "bytes": 2646151,
+      "rows": 79522,
+      "sha256": "24439eac420a6fc2bac3f96d5a4c02c3984ffffcb8948db9f6d21bfd8e60376b"
+    },
+    "incoming/condition_11/rallies.parquet": {
+      "bytes": 732351,
+      "rows": 20000,
+      "sha256": "93133c1e0b02e2a98e93ef6b2369312b64f150d4258011b0694d734a6bff469e"
+    },
+    "incoming/condition_12/hits.parquet": {
+      "bytes": 2688096,
+      "rows": 81966,
+      "sha256": "7cd3bf6693a85158e06f3a5980262e89d15fa68a4b88bf1be17966b8d0fad4a4"
+    },
+    "incoming/condition_12/rallies.parquet": {
+      "bytes": 690653,
+      "rows": 20000,
+      "sha256": "3a28d6a8f6f0f12c0fa1773d379121c4196559720f9d34f4fc8a6b0473583ac8"
+    },
+    "incoming/condition_13/hits.parquet": {
+      "bytes": 2716295,
+      "rows": 80966,
+      "sha256": "bc038eac85a5e581fd8661bf21f591cd1ef3d230e64bd97b4af390ec6e864c9a"
+    },
+    "incoming/condition_13/rallies.parquet": {
+      "bytes": 692035,
+      "rows": 20000,
+      "sha256": "639bc2605cd4ae86308961d0b0599c92434b388463f9d87e9447be807a91eeb0"
+    },
+    "incoming/condition_14/hits.parquet": {
+      "bytes": 2558731,
+      "rows": 80976,
+      "sha256": "106cc3ad98dc4ae4b4bec35cabeed7491f0daea034d774abeea55cc70b9b6bfc"
+    },
+    "incoming/condition_14/rallies.parquet": {
+      "bytes": 672743,
+      "rows": 20000,
+      "sha256": "55532732b15ad8bd762c11a2bb0874e26661b0b12a71b0b042088d245483b173"
+    },
+    "incoming/condition_15/hits.parquet": {
+      "bytes": 2504081,
+      "rows": 79347,
+      "sha256": "ad4fb0951dd1a9b449e7f6fbfa1ab32492f3679c40a47f2b834388c5e336407a"
+    },
+    "incoming/condition_15/rallies.parquet": {
+      "bytes": 644845,
+      "rows": 20000,
+      "sha256": "77f4775d06338a3ca7e9cebc8805cf0b71e4e6b975b1215378f8eb7223e25fa8"
+    },
+    "incoming/condition_16/hits.parquet": {
+      "bytes": 1265435,
+      "rows": 45835,
+      "sha256": "cc647640d6803da097d64e685be143074465c7fa8a8a8071f7f4676e1eda92aa"
+    },
+    "incoming/condition_16/rallies.parquet": {
+      "bytes": 615414,
+      "rows": 20000,
+      "sha256": "e93d48cd7465635ff639cca89d89431be614b50989bfc2c40d6eb9ad5857cc9c"
+    },
+    "incoming/condition_17/hits.parquet": {
+      "bytes": 942869,
+      "rows": 37873,
+      "sha256": "b60077dc29e5eebb25dded5661a131a017be458bf0c1a23a91577c0795387a2e"
+    },
+    "incoming/condition_17/rallies.parquet": {
+      "bytes": 545517,
+      "rows": 20000,
+      "sha256": "5b500352ae5352f858eb288a5f51c493197df3a9efdf0b2b47afcf99c206527c"
+    },
+    "incoming/condition_18/hits.parquet": {
+      "bytes": 2651335,
+      "rows": 79238,
+      "sha256": "60894d8a0fbe38e7d9b98812dcbe81065409c7d41752a5cd93fa1cfa614be699"
+    },
+    "incoming/condition_18/rallies.parquet": {
+      "bytes": 688644,
+      "rows": 20000,
+      "sha256": "2db4247ff381bbfd1c0ffb78531880be3e9c65cbd6a63d72175ef33dad730706"
+    },
+    "incoming/condition_19/hits.parquet": {
+      "bytes": 2726254,
+      "rows": 83108,
+      "sha256": "b5ea9bfb64c073010c2a156937ec357def81be3bfab3ca43b9e5bde39438cd88"
+    },
+    "incoming/condition_19/rallies.parquet": {
+      "bytes": 689470,
+      "rows": 20000,
+      "sha256": "22e203b95c22c6d421c26bebf8fde7eb462fe81460b821f2f59d4b509fba8c92"
+    },
+    "incoming/condition_20/hits.parquet": {
+      "bytes": 4635080,
+      "rows": 124397,
+      "sha256": "3a92e181aedb8aa5ffbae4a95e12199467449c21d4ec986329077d3dfb64b0ce"
+    },
+    "incoming/condition_20/rallies.parquet": {
+      "bytes": 747252,
+      "rows": 20000,
+      "sha256": "45349dbbe0dee27837fb8f541ed190339f57a58a0e12b5a7b75f722a463a8e83"
+    },
+    "incoming/condition_21/hits.parquet": {
+      "bytes": 4648557,
+      "rows": 124920,
+      "sha256": "66c36e6806cbaf809c81fbf93ca3bd176c6d5b6e5e012ab15b7b4b37b2df443e"
+    },
+    "incoming/condition_21/rallies.parquet": {
+      "bytes": 750032,
+      "rows": 20000,
+      "sha256": "89eef63b9ea9911e570790f5a58100fbd521a565b611fef3344ad331ce237f07"
+    },
+    "incoming/condition_22/hits.parquet": {
+      "bytes": 4606221,
+      "rows": 126405,
+      "sha256": "5a2d9ad919dd1f536b5b22180996b21ae60b3e4623290140f3c2c1911828b027"
+    },
+    "incoming/condition_22/rallies.parquet": {
+      "bytes": 710106,
+      "rows": 20000,
+      "sha256": "cb67df8def4caea25d6add50315d0d2e0438bfd3dce77e607d1344ac6f3789d9"
+    },
+    "incoming/condition_23/hits.parquet": {
+      "bytes": 3399379,
+      "rows": 100311,
+      "sha256": "3f67a94cb38d273d3d45e33e8c3ca1410654cb059c424d1b539b633e037a58c8"
+    },
+    "incoming/condition_23/rallies.parquet": {
+      "bytes": 673340,
+      "rows": 20000,
+      "sha256": "b7a4abeea65d2cb0167feed2f5355d7266937e2d0d932cbcec7008b031995f37"
+    },
+    "incoming/condition_24/hits.parquet": {
+      "bytes": 1061758,
+      "rows": 42582,
+      "sha256": "44aaa2fb0194324c2aeffeda7c8b0ddbcd48fd33247f7a70d8675281a84a904f"
+    },
+    "incoming/condition_24/rallies.parquet": {
+      "bytes": 565788,
+      "rows": 20000,
+      "sha256": "3be746424fab37ecc6e2a2eced0b4213fde12439df8832932e58c50fb6916dcf"
+    },
+    "incoming/condition_25/hits.parquet": {
+      "bytes": 851781,
+      "rows": 36029,
+      "sha256": "1c9effcafffebe64666c292afa45811d5a361f27387b4360cf7f092ab05b0e8b"
+    },
+    "incoming/condition_25/rallies.parquet": {
+      "bytes": 511957,
+      "rows": 20000,
+      "sha256": "e5def29caaed4d5a909d84f0970b59c6f9f30fb4f4beda2db47130426b53f947"
+    },
+    "incoming/condition_26/hits.parquet": {
+      "bytes": 2583080,
+      "rows": 80226,
+      "sha256": "2825782ab4a119c72967cd42ae02a395c525423ff847a7f0a78988a4965a2f8d"
+    },
+    "incoming/condition_26/rallies.parquet": {
+      "bytes": 662605,
+      "rows": 20000,
+      "sha256": "c9bbb5008821d3053705e868107ce47915c3ed56f808fb533aa0ab4ddf87ec08"
+    },
+    "incoming/condition_27/hits.parquet": {
+      "bytes": 2593665,
+      "rows": 81956,
+      "sha256": "df164e71db5bf00228e845ff43e28401264a4f97dd337de81e52b78cd53e917a"
+    },
+    "incoming/condition_27/rallies.parquet": {
+      "bytes": 678483,
+      "rows": 20000,
+      "sha256": "bc3c0cc72beae20c71176eaac4399b1e01c32aff2737b934c32b7a8993ece814"
+    },
+    "incoming/condition_28/hits.parquet": {
+      "bytes": 3454137,
+      "rows": 100960,
+      "sha256": "5324e260333f6d699fa632edeb36da329fc43ed334678996ea871e6f4e12614a"
+    },
+    "incoming/condition_28/rallies.parquet": {
+      "bytes": 689190,
+      "rows": 20000,
+      "sha256": "cca45ea6cf542b0e0b97a3715ff981f40c09ec30cd939a2f84a31304528b91af"
+    },
+    "incoming/condition_29/hits.parquet": {
+      "bytes": 4608864,
+      "rows": 126206,
+      "sha256": "228b63e9b64d39b8cbf5a6e44f2918bcdf56b56cab44496428952efb3a4b1ba2"
+    },
+    "incoming/condition_29/rallies.parquet": {
+      "bytes": 710989,
+      "rows": 20000,
+      "sha256": "523ad1b2db10635b77d68c07a768fb66ce5d3bd4360c7465142c7e90333b5192"
+    },
+    "incoming/condition_30/hits.parquet": {
+      "bytes": 5749917,
+      "rows": 153334,
+      "sha256": "7a2a5bed9967419229872f3f1c4cfd21a990dc1aabba2ba6e8fb8c08ded9c0d2"
+    },
+    "incoming/condition_30/rallies.parquet": {
+      "bytes": 722206,
+      "rows": 20000,
+      "sha256": "e4cca8c9316120aad279562d6b1387b595baea9d4674691b3ddc6b91e9e5f5b2"
+    },
+    "incoming/condition_31/hits.parquet": {
+      "bytes": 5712024,
+      "rows": 153170,
+      "sha256": "42ec3bac9253c8ee4eb31569c7173160e430a80a55ee88f90caa3bd91d9dc7aa"
+    },
+    "incoming/condition_31/rallies.parquet": {
+      "bytes": 718373,
+      "rows": 20000,
+      "sha256": "91785637d71c50c8d247b72193f84a5c752e624f51fd293dae3a6d1a62faf88d"
+    }
+  },
+  "model": "M3_v2",
+  "policy": "incoming",
+  "run_id": "20261209-response-strengths-v1",
+  "sha256": "b35815eeaf65adcb3ee00db5a1444b32ec8b7357b01f662dd23c934ac1bf00f6",
+  "strength": "middle"
+}

@@ -1,0 +1,43 @@
+{
+  "condition": 24,
+  "qa": 90,
+  "qb": 25,
+  "focal": "B",
+  "policy": "incoming",
+  "hits": 41392,
+  "candidates": 1713,
+  "eligible": 1682,
+  "sampled_population": 987,
+  "above_frozen_scale": 695,
+  "model_win_value": 0.25675,
+  "mc_se": 0.003089004527748158,
+  "ci_low": 0.2506955511256136,
+  "ci_high": 0.26280444887438636,
+  "samples": 20000,
+  "length_after_opening": 2.0696,
+  "full_length": 5.069599999999999,
+  "mean_chosen_action_support": 24.399271504623144,
+  "natural_win": 0.25675,
+  "natural_loss": 0.14315,
+  "self_exhaustion": 0.6001,
+  "opponent_exhaustion": 0.0,
+  "both_exhaustion": 0.0,
+  "cost_self": 54.1974261076808,
+  "cost_opp": 44.066947692470436,
+  "total_cost_self": 194.21226262663725,
+  "total_cost_opp": 168.8793229610993,
+  "remaining_self": 1.1102158638651423,
+  "remaining_opp": 737.1760112819037,
+  "mean_penalty": 0.045945373468401884,
+  "mean_payoff_minus_penalty": 0.21080462653159812,
+  "files": {
+    "hits.parquet": {
+      "bytes": 992094,
+      "sha256": "e90947fbc6b656980c7d4385e07b918a9cd60b55c85b9d967314279feaefe28e"
+    },
+    "rallies.parquet": {
+      "bytes": 542909,
+      "sha256": "f66d5fa734930f73ad39bdc17770ab81c725c680fa31650356575d8c09e956aa"
+    }
+  }
+}

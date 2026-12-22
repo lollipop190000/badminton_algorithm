@@ -1,0 +1,17 @@
+model,p_focal,p_other,query_mode,source_run,grid_file,decisions,focal_B_rechecked,mismatches
+M3_v2,25,25,exact-boundary,20261125-stamina-bellman-m3-p25-boundary-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-m3-p25-codex/M3_v2_C_p25_p25_A.npy,3119,1585,0
+M3_v2,25,50,exact-boundary,20261125-stamina-bellman-tier1-boundary-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier1-codex/M3_v2_C_p25_p50_A.npy,3483,1803,0
+M3_v2,25,75,exact-boundary,20261125-stamina-bellman-tier1-boundary-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier1-codex/M3_v2_C_p25_p75_A.npy,3483,1803,0
+M3_v2,25,90,exact-boundary,20261125-stamina-bellman-m3-p25-p90-boundary-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-m3-p25-p90-boundary-codex/M3_v2_C_p25_p90_A.npy,3483,1803,0
+M3_v2,50,25,bilinear,20261125-stamina-bellman-tier1-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier1-codex/M3_v2_C_p50_p25_A.npy,3822,1888,0
+M3_v2,50,50,bilinear,20261125-stamina-bellman-tier1-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier1-codex/M3_v2_C_p50_p50_A.npy,6963,3482,0
+M3_v2,50,75,bilinear,20261125-stamina-bellman-tier2-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier2-codex/M3_v2_C_p50_p75_A.npy,7312,3692,0
+M3_v2,50,90,bilinear,20261125-stamina-bellman-tier2-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier2-codex/M3_v2_C_p50_p90_A.npy,7312,3692,0
+M3_v2,75,25,bilinear,20261125-stamina-bellman-tier1-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier1-codex/M3_v2_C_p75_p25_A.npy,3822,1888,0
+M3_v2,75,50,bilinear,20261125-stamina-bellman-tier2-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier2-codex/M3_v2_C_p75_p50_A.npy,7493,3701,0
+M3_v2,75,75,bilinear,20261125-stamina-bellman-tier2-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier2-codex/M3_v2_C_p75_p75_A.npy,10458,5236,0
+M3_v2,75,90,bilinear,20261125-stamina-bellman-tier3-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier3-codex/M3_v2_C_p75_p90_A.npy,10703,5378,0
+M3_v2,90,25,bilinear,20261125-stamina-bellman-tier2-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier2-codex/M3_v2_C_p90_p25_A.npy,3822,1888,0
+M3_v2,90,50,bilinear,20261125-stamina-bellman-tier2-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier2-codex/M3_v2_C_p90_p50_A.npy,7493,3701,0
+M3_v2,90,75,bilinear,20261125-stamina-bellman-tier3-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier3-codex/M3_v2_C_p90_p75_A.npy,10796,5371,0
+M3_v2,90,90,bilinear,20261125-stamina-bellman-tier3-codex,.runtime/outputs/stamina_bellman_grids/20261125-stamina-bellman-tier3-codex/M3_v2_C_p90_p90_A.npy,12760,6383,0

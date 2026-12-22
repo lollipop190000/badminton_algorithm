@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "source": "20261125-updated-stamina-bellman-m0-all-codex",
+  "grids": {
+    "p25_p25": {
+      "metadata": "{\"budget_a\": 195.32247849050242, \"budget_b\": 195.32247849050242, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        79,
+        79
+      ],
+      "bytes": 419430528,
+      "sha256": "7eaf0aa054ae44641f1b54d7048a11e37c8c2b131da6032e0c5ff616bb394fde"
+    },
+    "p25_p50": {
+      "metadata": "{\"budget_a\": 195.32247849050242, \"budget_b\": 348.25612593448403, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        40,
+        70
+      ],
+      "bytes": 190775424,
+      "sha256": "e77f03e4ea9675109e04423f606c2181059f095f491efba5368060119ac805a2"
+    },
+    "p50_p25": {
+      "metadata": "{\"budget_a\": 348.25612593448403, \"budget_b\": 195.32247849050242, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        70,
+        40
+      ],
+      "bytes": 190775424,
+      "sha256": "282371cf10f9a743c6f267c683e5b327a28493f109dda05b1f02fe54f8dbc819"
+    },
+    "p25_p75": {
+      "metadata": "{\"budget_a\": 195.32247849050242, \"budget_b\": 582.9577358051683, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        40,
+        117
+      ],
+      "bytes": 317063296,
+      "sha256": "923927ac23c3c05c49755338b59386f7d6b4dd4c81a7eeca99d8fbd161351224"
+    },
+    "p75_p25": {
+      "metadata": "{\"budget_a\": 582.9577358051683, \"budget_b\": 195.32247849050242, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        117,
+        40
+      ],
+      "bytes": 317063296,
+      "sha256": "654f16ce6164ba821cfff138afa70f82a4c9b5b030f3cd58d2926f57ed5d03b7"
+    },
+    "p50_p50": {
+      "metadata": "{\"budget_a\": 348.25612593448403, \"budget_b\": 348.25612593448403, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        70,
+        70
+      ],
+      "bytes": 330367104,
+      "sha256": "1fef50dffe0b6b7abf1b3a1db017df7e0d0b1f5dc57ee493946c6a2e449d941b"
+    },
+    "p25_p90": {
+      "metadata": "{\"budget_a\": 195.32247849050242, \"budget_b\": 906.0553342430029, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        40,
+        182
+      ],
+      "bytes": 491716736,
+      "sha256": "438c49961f36dca30722ea93beba78d8387a7dfedccae251f7f2505995010aa0"
+    },
+    "p90_p25": {
+      "metadata": "{\"budget_a\": 906.0553342430029, \"budget_b\": 195.32247849050242, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        182,
+        40
+      ],
+      "bytes": 491716736,
+      "sha256": "b2cb390ab53e23fc1929495be344df74b78670aba911b57f4c10c1325872f3c6"
+    },
+    "p50_p75": {
+      "metadata": "{\"budget_a\": 348.25612593448403, \"budget_b\": 582.9577358051683, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        70,
+        117
+      ],
+      "bytes": 549060736,
+      "sha256": "c0eb9f92f6aae3e833b1f6a3947d903260e846c4f62dcde9c0a7da887eed8e73"
+    },
+    "p75_p50": {
+      "metadata": "{\"budget_a\": 582.9577358051683, \"budget_b\": 348.25612593448403, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        117,
+        70
+      ],
+      "bytes": 549060736,
+      "sha256": "029b4ba385683d209c1e573b88b61db4f289baaff218334a45ea3e28ec68d6fd"
+    },
+    "p50_p90": {
+      "metadata": "{\"budget_a\": 348.25612593448403, \"budget_b\": 906.0553342430029, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        70,
+        182
+      ],
+      "bytes": 851509376,
+      "sha256": "a970d844f8fc506e4b37cd49350c2c6d64c9a5203d74efc80703e4bcb1acc528"
+    },
+    "p90_p50": {
+      "metadata": "{\"budget_a\": 906.0553342430029, \"budget_b\": 348.25612593448403, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        182,
+        70
+      ],
+      "bytes": 851509376,
+      "sha256": "44c1e2daab46782b8aab2bd3de59fcdf6dc4d7fcdb6d005464050d447763863b"
+    },
+    "p75_p75": {
+      "metadata": "{\"budget_a\": 582.9577358051683, \"budget_b\": 582.9577358051683, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        117,
+        117
+      ],
+      "bytes": 912523392,
+      "sha256": "88085e55553313cf473244ca47933befee17e0f2c733f935829934253782b012"
+    },
+    "p75_p90": {
+      "metadata": "{\"budget_a\": 582.9577358051683, \"budget_b\": 906.0553342430029, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        117,
+        182
+      ],
+      "bytes": 1415184512,
+      "sha256": "ed23102a47609c8c4bfc9a8305a262a96663844433674dd7cf987adfd43e3c9b"
+    },
+    "p90_p75": {
+      "metadata": "{\"budget_a\": 906.0553342430029, \"budget_b\": 582.9577358051683, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        182,
+        117
+      ],
+      "bytes": 1415184512,
+      "sha256": "2285312213bdbcffff1f1ed3437a50e16be59c45fa5515d68909ff5eab99efa9"
+    },
+    "p90_p90": {
+      "metadata": "{\"budget_a\": 906.0553342430029, \"budget_b\": 906.0553342430029, \"focal\": \"A\", \"mode\": \"stamina\", \"max_residual\": 0.0, \"grid_storage\": \"mean_value_only_float64\"}",
+      "intervals": [
+        182,
+        182
+      ],
+      "bytes": 2194735232,
+      "sha256": "8847133b3cc44fdb66fd776fb12e48441822e21646bd14baf90d51e563381326"
+    }
+  }
+}

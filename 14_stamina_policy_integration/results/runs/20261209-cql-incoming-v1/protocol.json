@@ -1,0 +1,30 @@
+{
+  "state_dimensions": [
+    53,
+    61
+  ],
+  "incoming_one_hot_size": 8,
+  "cql_alpha": 0.1,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "models": [
+    "M0_v2",
+    "M3_v2"
+  ],
+  "training_matches": 62,
+  "validation_matches": 14,
+  "test_matches": 15,
+  "environment": "C",
+  "conditions": 32,
+  "trials_per_condition": 20000,
+  "original_payoffs": {
+    "win": 1.0,
+    "loss": 0.0,
+    "simultaneous_exhaustion": 0.5
+  }
+}

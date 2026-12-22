@@ -1,0 +1,25 @@
+{
+  "reference_run": "20261125-stamina-bellman-m0-p25-codex",
+  "model": "M0_v2",
+  "environment": "C",
+  "p_self": 25,
+  "p_opponent": 25,
+  "penalty_strength": 0.0,
+  "reference_sha256": "7eaf0aa054ae44641f1b54d7048a11e37c8c2b131da6032e0c5ff616bb394fde",
+  "threads": 10,
+  "seed": 20261209,
+  "grid_shape": [
+    80,
+    80,
+    36864,
+    1
+  ],
+  "grid_bytes": 1887436928,
+  "solver_seconds": 29.037007300008554,
+  "compared_grid_values": 235929600,
+  "max_absolute_grid_difference": 0.0,
+  "max_independent_residual": 1.4432899320127035e-15,
+  "compared_policy_queries": 4096,
+  "changed_actions": 0,
+  "changed_actions_after_player_exchange": 0
+}

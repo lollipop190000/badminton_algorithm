@@ -1,0 +1,29 @@
+{
+  "policy": "zone",
+  "focal_quantile": 25,
+  "other_quantile": 50,
+  "grid_sha256": "96cd3ff75fe09c052232a5dabc627816afb13d38bc02ede74a662d93d94ae926",
+  "identical_shards": [
+    {
+      "path": "zone/condition_03/hits.parquet",
+      "sha256": "d235333875f0acdfb8da3e70ce98741a0c38f8710b66b9fcc1b438fc3ab895ff"
+    },
+    {
+      "path": "zone/condition_03/rallies.parquet",
+      "sha256": "7be0ceb8930749a5b1f2540e6d1373570441b7bfe4443bfc352e96144fbb799b"
+    },
+    {
+      "path": "zone/condition_08/hits.parquet",
+      "sha256": "c1f8269973b251a677a3779d2ffc37b141c0a5f70b739f7b20408d8fc0dc07cd"
+    },
+    {
+      "path": "zone/condition_08/rallies.parquet",
+      "sha256": "89ab093ae9a4908eb2762122671fd1486f82c5876b23d5360378f705156dfc33"
+    },
+    {
+      "path": "logged/zone_p25_p50.parquet",
+      "sha256": "878b66360533b67297360ac202e1eae39ed7f1a16a8864ec7fe1400721312d7d"
+    }
+  ],
+  "mc_trials": 40000
+}

@@ -1,0 +1,27 @@
+{
+  "model": "M0_v2",
+  "environment": "C",
+  "cohort": "domain",
+  "focal": "fourth hitter",
+  "penalty_strength": 0.027387867808205305,
+  "training_matches": 62,
+  "validation_matches": 14,
+  "test_matches": 15,
+  "budgets": [
+    25,
+    50,
+    75,
+    90
+  ],
+  "trials_per_condition": 20000,
+  "policies": [
+    "baseline",
+    "zone",
+    "incoming"
+  ],
+  "independent_residual_tolerance": 1e-10,
+  "max_selected_query_change": 0.02,
+  "max_mc_objective_difference": 0.02,
+  "paired_match_bootstrap_replicates": 2000,
+  "match_bootstrap_seed": 20261209
+}

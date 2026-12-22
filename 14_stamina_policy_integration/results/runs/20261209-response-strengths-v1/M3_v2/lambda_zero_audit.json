@@ -1,0 +1,41 @@
+{
+  "model": "M3_v2",
+  "environment": "C",
+  "focal_budget_quantile": 25,
+  "other_budget_quantile": 25,
+  "penalty_strength": 0.0,
+  "query_mode": "exact-boundary",
+  "threads": 4,
+  "seed": 20261209,
+  "reference_run": "20261125-stamina-bellman-m3-p25-boundary-codex",
+  "reference_sha256": "542f147e6fb3c2e6d4dd1a14c5756833d2e7f0aa2334dc95b60ace370fd32b46",
+  "grid_bytes": 7549747328,
+  "compared_grid_values": 943718400,
+  "max_absolute_grid_difference": 0.0,
+  "max_independent_residual": 1.2212453270876722e-15,
+  "policy_comparisons": [
+    {
+      "parity": 1,
+      "observed_queries": 2048,
+      "near_boundary_queries": 2048,
+      "changed_actions": 0,
+      "supported_action_scores": 133499,
+      "boundary_modified_supported_scores": 18105,
+      "max_supported_action_score_difference": 0.0,
+      "max_boundary_modified_score_difference": 0.0,
+      "max_supported_value_difference": 0.0
+    },
+    {
+      "parity": 0,
+      "observed_queries": 2048,
+      "near_boundary_queries": 2048,
+      "changed_actions": 0,
+      "supported_action_scores": 133891,
+      "boundary_modified_supported_scores": 18236,
+      "max_supported_action_score_difference": 3.3306690738754696e-16,
+      "max_boundary_modified_score_difference": 3.3306690738754696e-16,
+      "max_supported_value_difference": 2.220446049250313e-16
+    }
+  ],
+  "solver_seconds": 415.63115860000835
+}

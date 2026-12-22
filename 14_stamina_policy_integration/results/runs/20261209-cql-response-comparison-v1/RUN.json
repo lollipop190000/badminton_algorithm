@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "run_id": "20261209-cql-response-comparison-v1",
+  "status": "completed",
+  "code_commit": "bf4fa950b481330200f8a34a8c51653160d8fa72",
+  "seed": 20261125,
+  "command": "Follow the verified commands in 14_stamina_policy_integration/RARE_RESPONSE_COMPARISON.md",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.5",
+    "simulation_device": "CUDA 12.8 / RTX 4070 Laptop",
+    "observed_device": "CPU",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "pyarrow": "26.0.1",
+      "torch": "2.9.1",
+      "matplotlib": "3.10.7",
+      "numba": "0.65.1"
+    }
+  },
+  "config": {
+    "path": "rare_sim_protocol.json",
+    "sha256": "dfb2875cdbb9adab9f413ec112f9a11fe730e7a7176d5d3f828ecf998cd9517a",
+    "bytes": 3070
+  },
+  "split": "62 training matches define response rarity; 15 test matches provide same-state decisions; historical training openings provide the environment C replay.",
+  "inputs": [
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-m0-incoming-v1/RUN.json",
+      "sha256": "bca6ff1b757c8ca288f849e2e8856385413df6e35f8d98ddb30189d68f099698",
+      "bytes": 40189
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-m0-incoming-v1/calibration/calibration.json",
+      "sha256": "e4c8396f118a16af4e6c4b220e6d6f0f80642990eced9b4ab398297da79547bb",
+      "bytes": 946
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/RUN.json",
+      "sha256": "1fce44ac55cf1351a44920843c8ddb4f92c1540c0602b54a6063f4253c399008",
+      "bytes": 120824
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/release_assets.csv",
+      "sha256": "9882a7433e911b48f590672ac965e2ea1016400689931a64f538a9cfb65c149d",
+      "bytes": 5082
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/strength_logged_predictions_M0_v2.parquet",
+      "sha256": "d7ba5672d4b0ac45aa654058b93583e584f1db8e6d1930a3fb20f4e84f9d5699",
+      "bytes": 1517233
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/strength_logged_predictions_M3_v2.parquet",
+      "sha256": "07c7970ee1a11abcbf1392e76c7883b0539049322617caa9530ff5c7ffb7e984",
+      "bytes": 1506759
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/strength_rollout_response_all.csv",
+      "sha256": "dbc2f124f844e6249c2e94e90efefae28d8bd6e2ac2cef9f36626ee4bbd4e69c",
+      "bytes": 817964
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-updated-stamina-cql-paired-codex/RUN.json",
+      "sha256": "59f9588ca221bb12749eed2f3fccce0d5951ec952130e89a2bd506d1981bfce7",
+      "bytes": 19904
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-updated-stamina-cql-paired-codex/config.json",
+      "sha256": "697246257f6294100f469fcf5ba7a3f116787d12ade2e6e37f63b42e6cb18347",
+      "bytes": 1172
+    },
+    {
+      "path": "01_data_16zone/results/splits/train.csv",
+      "sha256": "fb46c2827711708cb3b8dcbbe0c249152e2f4b4b8c0032d2b9010b3b3ce19ccc",
+      "bytes": 20950636
+    },
+    {
+      "path": "01_data_16zone/results/splits/test.csv",
+      "sha256": "ced8a328b9d66c382cea434a2471f76a184a1859407569feb6d31d1b25ff411c",
+      "bytes": 4803295
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/research_paper_figures.py",
+      "sha256": "0854744049f35c4987ae2451a8e156397dbbee4228349c109699345022107fb0",
+      "bytes": 28370
+    }
+  ],
+  "executed_sources": [
+    {
+      "path": "14_stamina_policy_integration/code/src/rare_response_figures.py",
+      "sha256": "d8f1e2dbf334e08b9980b15a629e26bc52cf0e192f2bb339e2982bc838b328bf",
+      "bytes": 6102
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/rare_response_summary.py",
+      "sha256": "0aefa9e0232ad14937253c478cf1b7a3f040020b3fc1343b8a3e7156de062d9e",
+      "bytes": 4594
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/rare_response_training.py",
+      "sha256": "fe7fa946843c95331dd0956a7341bbd3899f06d374518cd41872b9908350336f",
+      "bytes": 6706
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/rare_sim_tables.py",
+      "sha256": "1a440ce7c228d656887f33cb43172ce99e0fc1fe0168f3b492bbd1141db0cc24",
+      "bytes": 9251
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/rare_simulation.py",
+      "sha256": "10a58da8e241f82d8f91fef76ca25e61b4060a5f1830ea2195a9ce24508543c8",
+      "bytes": 8624
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/strength_cql_input_audit.py",
+      "sha256": "b3bb1fd85c563df0ad1cfaad556459fc5ffb698a4f21811e3b0a262f06053442",
+      "bytes": 6879
+    },
+    {
+      "path": "14_stamina_policy_integration/code/src/strength_cql_observed.py",
+      "sha256": "f75a112a12fb08a1513ec57fccb19e9728753f83599c2c63dbba14c1d3c7f81e",
+      "bytes": 12499
+    }
+  ],
+  "outputs": [
+    {
+      "path": "cql_observed_audit.json",
+      "sha256": "d657a26eb22a275cdf8491206d34639629472db494bcc4782b3c4a56224881d1",
+      "bytes": 6610
+    },
+    {
+      "path": "cql_observed_contrasts.csv",
+      "sha256": "6b48845f283035c87518d010dc90fc815f81ed6b04092f7c97dfbcd2f0061054",
+      "bytes": 3404
+    },
+    {
+      "path": "cql_observed_family.csv",
+      "sha256": "d91942ea5a067e1103e9eccd329c86cba51fdce4081c92eb82cc3d5687227ccb",
+      "bytes": 4368
+    },
+    {
+      "path": "cql_observed_independent_audit.json",
+      "sha256": "5a798216a9cfaac1071bd8a7db74ec0d6fc2eea533f902f6c30632e9afd3c8b1",
+      "bytes": 11113
+    },
+    {
+      "path": "cql_observed_pairs.csv",
+      "sha256": "d49828841ac3be0ff62c1520189a08b13b7c4ff3094a3de9675db4c485cdbf99",
+      "bytes": 206532
+    },
+    {
+      "path": "cql_observed_predictions.parquet",
+      "sha256": "58c023dd571c27f045229aaa0ec4504e551925c675dafcd14090ca411c836f6a",
+      "bytes": 506012
+    },
+    {
+      "path": "cql_observed_seed_pairs.csv",
+      "sha256": "8ef58a050860f0c886269a5f2ba3bc8498716aa17c750fc56e5646b0816fa4da",
+      "bytes": 116176
+    },
+    {
+      "path": "cql_observed_seeds.csv",
+      "sha256": "a1db16c46b6bef66602dedb5bc081e51678f999c6041dc987970bfe2dc975df3",
+      "bytes": 2538
+    },
+    {
+      "path": "cql_observed_zone_pairs.csv",
+      "sha256": "fe4e1d9b1bf760adee4d56737752522b72847acc508d21ee41101346dec6202a",
+      "bytes": 2549056
+    },
+    {
+      "path": "rare_sim_cql_reproduction.csv",
+      "sha256": "d74f213bcbf33b3c934f4d1fa67a7265bf491300fa1a6e8bf395ce1206723583",
+      "bytes": 102861
+    },
+    {
+      "path": "rare_sim_pairs.csv",
+      "sha256": "25f2ae14b8ea767f5434f9a7975e9359a87451ce9aa8638372f41e2206485647",
+      "bytes": 316610
+    },
+    {
+      "path": "rare_sim_protocol.json",
+      "sha256": "dfb2875cdbb9adab9f413ec112f9a11fe730e7a7176d5d3f828ecf998cd9517a",
+      "bytes": 3070
+    },
+    {
+      "path": "rare_sim_seed_pairs.csv",
+      "sha256": "a5d919497b4ab1f6fc4bd0fb60ca26314d551fbbd46e73c01af6bab23040075f",
+      "bytes": 287685
+    },
+    {
+      "path": "rare_sim_seed_summary.csv",
+      "sha256": "8e29a9856ecfeb9fc7e216ae118635654302de8a395f27652293ead796c292af",
+      "bytes": 7420
+    },
+    {
+      "path": "rare_sim_seed_zone_pairs.parquet",
+      "sha256": "1a91a4ffd6968d33d6ca87fef42880a2bd9d7a53c7e7b9a827b28a44da0b8540",
+      "bytes": 245773
+    },
+    {
+      "path": "rare_sim_summary.csv",
+      "sha256": "223c8608ae1b11e301022aa24e55f98d2a106bfd7a1c389639bd570d44a2043a",
+      "bytes": 8131
+    },
+    {
+      "path": "rare_sim_zone_pairs.csv",
+      "sha256": "4ca4bd53d3946823bafaa690d1530e33a3a87976d535768458d1ca96474a8c7e",
+      "bytes": 3640710
+    },
+    {
+      "path": "response_comparison.csv",
+      "sha256": "f3162c9e695ac3016a32de79baefd2c5a9e0de4d458a83c984663787116128b2",
+      "bytes": 642509
+    },
+    {
+      "path": "simulation_all_all_rare.pdf",
+      "sha256": "130881e963d04746d0042a95aabde2443b2c2f23be94f0a21556c01a87569c89",
+      "bytes": 30168
+    },
+    {
+      "path": "simulation_all_all_rare.png",
+      "sha256": "83c7f06002758a123907f68400474c62a73d7fe593b2970a3aab0157d7d7369b",
+      "bytes": 262184
+    },
+    {
+      "path": "simulation_all_examples.pdf",
+      "sha256": "1ee515bbaaeccaa0cfd0551d5ce834f875c4c19b45b64dc48a5063b35842d6bc",
+      "bytes": 20410
+    },
+    {
+      "path": "simulation_all_examples.png",
+      "sha256": "26ecfe625cc676479277a4bcf21e2ae69efa203e82bc73a98dd3f6704cb411e1",
+      "bytes": 173772
+    },
+    {
+      "path": "simulation_fourth_all_rare.pdf",
+      "sha256": "521fd64ee4b38184beafe8cb2e249326d5084ea31e835b28067a28b7bd1fbebd",
+      "bytes": 30443
+    },
+    {
+      "path": "simulation_fourth_all_rare.png",
+      "sha256": "567d165e67cb01e126d5904a2728c7dbed39893fa777e280fe8f210cc21fc2bf",
+      "bytes": 256358
+    },
+    {
+      "path": "simulation_fourth_examples.pdf",
+      "sha256": "8f4666498417a414397945ce1f62fccb11e41128133d911adc31e32a1b0b7667",
+      "bytes": 23481
+    },
+    {
+      "path": "simulation_fourth_examples.png",
+      "sha256": "314902be574b08df25586fbfc922e2bcec33c4a53885f72d50c7bc23e1e91bce",
+      "bytes": 183359
+    },
+    {
+      "path": "test_receipts_all_rare.pdf",
+      "sha256": "ae812f3573b015300c40c1a0e1ce495d8d6c1cb4c23eaeed745afcc2922bfa75",
+      "bytes": 30592
+    },
+    {
+      "path": "test_receipts_all_rare.png",
+      "sha256": "9351bc1fa01081cc9284658de31c3346fac5b10e34a305349f26da12ff6dc95e",
+      "bytes": 247574
+    },
+    {
+      "path": "test_receipts_examples.pdf",
+      "sha256": "a179a2442aa74342556158b88a355e8d3b5d3fee93aa413a465fb0093c426368",
+      "bytes": 26749
+    },
+    {
+      "path": "test_receipts_examples.png",
+      "sha256": "de6d5baef1d560401f22dda7aca4ab505a97d8d6c16fc8cf771efbcbe27088c3",
+      "bytes": 201860
+    },
+    {
+      "path": "train_response_definition.json",
+      "sha256": "f731d972dec64310041c61811de607f0c2c4c542f29012ae09cc078b01ee5300",
+      "bytes": 2810
+    },
+    {
+      "path": "train_response_examples.csv",
+      "sha256": "fa4eda05072eb1668ca496adb27ffa8b3f50921e49d8d2a808aaf63de2184354",
+      "bytes": 276
+    },
+    {
+      "path": "train_response_pairs.csv",
+      "sha256": "4489c418984ce91b0edc4a57054711a25deb3af0ebfd3e5a03c75be4a17cbf13",
+      "bytes": 4028
+    },
+    {
+      "path": "train_response_zones.csv",
+      "sha256": "dad93319f7188c941ce775657bc5de3e3a4d76dac0157210e5a3dab48612cefe",
+      "bytes": 82064
+    }
+  ],
+  "metrics": {
+    "shot_pairs": 64,
+    "rare_pairs": 11,
+    "unobserved_pairs": 1,
+    "observed_same_state_receipts": {
+      "M0_v2": 3631,
+      "M3_v2": 3615
+    },
+    "compared_cql_seed_actions": 36230,
+    "reproduced_cql_rallies": 6400000,
+    "cql_simulated_hits": 23619502,
+    "cql_simulated_focal_hits": 13640986,
+    "cql_raw_bytes": 132721803
+  },
+  "limitations": [
+    "Rarity is defined by retrospective empirical training frequencies.",
+    "Historical CQL uses its original inputs and does not receive the previous shot label.",
+    "All-turn simulation comparisons have policy-dependent coverage."
+  ]
+}
