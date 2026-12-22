@@ -401,12 +401,3 @@ python run.py exec -m src.research_tactics --run-id TACTICS_RUN --trials 4096 --
 ### 직전 상대 구종을 추가한 CQL과 보정 벨만
 
 [같은 수신 상태에서의 비교](CQL_RECEIVED_SHOT.md)에 기존 53차원 CQL, 직전 구종을 추가한 61차원 CQL, 보정 벨만의 맞스매시 비율 및 원래 승패 보상을 제시했다. [실행 기록](results/runs/20261209-cql-incoming-v1/RUN.json)
-
-
-### 직전 상대 구종을 반영한 Axelsen 랠리 추천 도판
-
-기존 도판의 여섯 시작 구획 이력과 코트 형식을 유지했다. 새 Axelsen 실험의 M0 환경 C, 양측 p50 예산, 70×70 격자, 강 보정 정책으로 첫 추천과 후속 추천을 계산했다. 각 행은 해당 구획 이력에서 가장 많이 표집된 세 번째 구종을 받은 대표 시작이다. 표시한 Axelsen 응답은 우리 다음 타구까지 이어지는 구종·구획 조합 중 조건부 확률이 가장 높았다.
-
-![직전 상대 구종을 반영한 Axelsen 랠리 추천](results/runs/20261222-axelsen-high-rally-sequences/axelsen-rally-sequences-player-movement.png)
-
-[논문용 벡터 PDF](results/runs/20261222-axelsen-high-rally-sequences/axelsen-rally-sequences-player-movement.pdf) · [대표 표본과 재현 방법](results/runs/20261222-axelsen-high-rally-sequences/REPRODUCE.md) · [모든 연속 응답 후보](results/runs/20261222-axelsen-high-rally-sequences/sequences.json)
