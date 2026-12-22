@@ -168,7 +168,7 @@ def build_environments(runtime, model_id):
 
 
 def rollout(kernel, policy, states, parity, total_a, total_b, opening_a, opening_b, seed,
-            max_steps=10000, trace=None):
+            max_steps=10000, trace=None, *, opponent=None):
     """Pair draws by trial and hit, and retain signed terminal balances."""
     i = np.asarray(states, dtype=int).copy()
     n = len(i)
@@ -193,7 +193,10 @@ def rollout(kernel, policy, states, parity, total_a, total_b, opening_a, opening
         aa, bb = total_a - da[ids], total_b - db[ids]
         own = rr == parity
         actions = np.empty(len(ids), dtype=int)
-        actions[~own] = kernel.sample(ii[~own], rr[~own], action_u[~own])
+        if opponent is None:
+            actions[~own] = kernel.sample(ii[~own], rr[~own], action_u[~own])
+        elif (~own).any():
+            actions[~own] = opponent(ii[~own], ids[~own], action_u[~own])
         if own.any():
             chosen = np.asarray(policy(ii[own], rr[own], aa[own], bb[own], da[ids[own]], db[ids[own]], action_u[own]))
             if (not np.issubdtype(chosen.dtype, np.integer) or (chosen < 0).any() or (chosen >= 128).any()

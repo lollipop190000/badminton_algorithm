@@ -64,3 +64,5 @@ GRU는 관측 history에서의 승리확률 기준모형이다. CQL Q는 승률�
 주제 14의 [M0 수신 상황 보정 결과](14_stamina_policy_integration/REPORT.md#m0에서-직전-상대-구종을-반영한-벨만-추천)와 [원자료·재현 안내](14_stamina_policy_integration/INCOMING_M0_REPRODUCTION.md)에서 32조건 모의 랠리와 시험 타구 비교를 확인할 수 있다.
 
 [M0·M3의 세 감점 강도에 따른 추천과 전략 비교](14_stamina_policy_integration/REPORT.md#m0m3에서-직전-구종-보정-강도에-따른-전략-변화)는 구종 적중률과 모의 승패 보상, 예산 소진, 타구로 끝난 랠리의 승률을 함께 보고한다. [14개 구성의 원자료와 재현 방법](14_stamina_policy_integration/RESPONSE_STRENGTHS.md) · [Z8에서 수신 구종과 스매시 응답 감점 그림](14_stamina_policy_integration/results/figures/z8_response_penalty/z8_response_penalty.pdf)
+
+[PR #41 상대와 p50/p50 M0·M3 벨만·CQL 모의랠리 결과 및 원자료](14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/REPRODUCE.md) · [중앙값 예산에서 모의 랠리의 보상과 종료 원인 그림](14_stamina_policy_integration/results/figures/paired_policy_outcomes/paired_policy_outcomes.pdf)

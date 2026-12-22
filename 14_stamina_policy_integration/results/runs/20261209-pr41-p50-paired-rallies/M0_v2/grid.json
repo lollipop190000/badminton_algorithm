@@ -1,0 +1,100 @@
+{
+  "model": "M0_v2",
+  "environment": "C",
+  "strength": "high",
+  "lambda": 0.05477573561641061,
+  "policy": "incoming",
+  "opponent_pr": 41,
+  "pr40_revision": "2bde7852393384ca8a28726564657dbfbadeab63",
+  "pr41_revision": "471de00d9959e5ff691e321ae8378c582a955457",
+  "budget_quantiles": [
+    50,
+    50
+  ],
+  "total_budgets": [
+    348.25612593448403,
+    348.25612593448403
+  ],
+  "baseline_run": "20261125-stamina-bellman-tier1-codex",
+  "query_mode": "bilinear",
+  "intervals": [
+    70,
+    70
+  ],
+  "shape": [
+    71,
+    71,
+    65536,
+    1
+  ],
+  "dtype": "float64",
+  "state_layout": "[own previous-shot planes, opponent previous-shot planes] x 4096 histories",
+  "shot_order": [
+    "defensive_shot",
+    "drive",
+    "drop",
+    "hairpin",
+    "high_clear",
+    "push",
+    "smash",
+    "under_clear"
+  ],
+  "profile_sha256": "f7f36cb537d8a7a99e674d917a9ae9d56adf7e84eb8225179992565877973987",
+  "penalty_sha256": "22322e72b7451bd9633f006bc9da3985454424115ed6116a4fdc3d803ed5b774",
+  "threads": 8,
+  "archive": "m0-high-incoming-pr41-p50-p50.npy.zst",
+  "attempts": [
+    {
+      "intervals": [
+        35,
+        35
+      ],
+      "seconds": 9.840288999956101,
+      "query_values": [
+        [
+          0.7117802591312856,
+          0.6511708469628268,
+          0.7405705743150811,
+          0.6024087714366724
+        ],
+        [
+          0.7163897897710605,
+          0.6169286085829785,
+          0.5706517697322023,
+          0.7955706928320095
+        ]
+      ],
+      "max_query_change": null,
+      "sampled_residual": 1.1102230246251565e-15,
+      "solver_residual": 0.0
+    },
+    {
+      "intervals": [
+        70,
+        70
+      ],
+      "seconds": 205.57618059997912,
+      "query_values": [
+        [
+          0.7172118480951746,
+          0.6627345618271903,
+          0.745243052797598,
+          0.6135884517800608
+        ],
+        [
+          0.7215603310084786,
+          0.6222625475027311,
+          0.5810949072748864,
+          0.7982238274226605
+        ]
+      ],
+      "max_query_change": 0.011563714864363472,
+      "sampled_residual": 1.1102230246251565e-15,
+      "solver_residual": 0.0
+    }
+  ],
+  "raw_bytes": 2642935936,
+  "raw_sha256": "a052b1b41ae41128b1df0cfc1be6e04015f2dd5031cc6e8757bfa3d738d71563",
+  "archive_bytes": 1452100790,
+  "archive_sha256": "6757995ba56899bda9de08a70e44886eaaa60369ce8286dd78a7ffc7a0eb432c"
+}

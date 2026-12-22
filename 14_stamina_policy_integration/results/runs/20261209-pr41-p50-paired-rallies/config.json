@@ -1,0 +1,40 @@
+{
+  "environment": "C",
+  "models": [
+    "M0_v2",
+    "M3_v2"
+  ],
+  "opponent_pr": 41,
+  "profile_revision": "471de00d9959e5ff691e321ae8378c582a955457",
+  "profile_source": "https://raw.githubusercontent.com/lollipop190000/badminton_algorithm/471de00d9959e5ff691e321ae8378c582a955457/03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/opponent_response.npz",
+  "budget_quantiles": [
+    50,
+    50
+  ],
+  "coarse_intervals": [
+    35,
+    35
+  ],
+  "final_intervals": [
+    70,
+    70
+  ],
+  "strength": "high",
+  "bellman_context": "incoming",
+  "penalty_lambda": 0.05477573561641061,
+  "starts_per_focal_role": 20000,
+  "conditions": [
+    10,
+    11
+  ],
+  "cql_features": 53,
+  "cql_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "grid_storage": "Local Zstandard archive; reconstruction recipe and both SHA-256 values in grid.json.",
+  "raw_log_release": "https://github.com/lollipop190000/badminton_algorithm/releases/tag/pr41-p50-rallies-20261209"
+}
