@@ -1,0 +1,35 @@
+{
+  "primary": "long_short",
+  "post_hoc": true,
+  "thresholds": [
+    50.7399165,
+    46.7389195
+  ],
+  "K": [
+    102,
+    92.6364,
+    59.211
+  ],
+  "width": 1,
+  "lambda_high": 0.05477573561641061,
+  "hidden": [
+    128,
+    128
+  ],
+  "updates": 2400,
+  "batch": 256,
+  "alpha": 0.1,
+  "lr": 0.001,
+  "smoothing": [
+    20,
+    5,
+    80
+  ],
+  "grid_intervals": {
+    "main": 10,
+    "free": 44,
+    "legacy": 35
+  },
+  "replicates": 50,
+  "cluster_bootstrap": 10000
+}

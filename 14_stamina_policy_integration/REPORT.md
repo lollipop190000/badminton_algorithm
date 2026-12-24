@@ -58,6 +58,31 @@ python run.py exec -m src.stamina_figures --run-id FIGURE_RUN --evaluation-run F
 
 ## 3. 결과
 
+### 장기–단기 체력 모형과 직전 구종을 반영한 재평가
+
+[검토 의견과 실험 보고서 5쪽](results/runs/20261225-long-short-policy/report.pdf) · [웹 문서](results/runs/20261225-long-short-policy/report.html) · [실행 방법과 수식](code/long_short/README.md) · [실행 기록](results/runs/20261225-long-short-policy/RUN.json)
+
+**검토 의견과 목적.** 세 구획만으로 예측한 맞스매시 확률이 지나치게 높았고, 양쪽에 훈련 중앙값의 예산을 주면 실제로 계속된 랠리의 절반 가까이를 일찍 끝냈다. 같은 환경에서 최적화와 평가를 모두 수행한 비교도 수정했다. 기존의 ‘체력 무관 Bellman’은 여기서 **U 고정 Bellman**으로 쓴다. 자연 종료 확률에 누적량을 쓰지 않아도 예산 소진은 적용했다. 환경 C에서 다시 계산한 전략과의 [차이](results/runs/20261225-long-short-policy/legacy_summary.csv) M0 1.22%p와 M3 1.23%p에는 종료 모형과 재최적화의 영향이 함께 들어 있다.
+
+**과정.** #41의 직전 구종·두 구획 상대를 적용하고 희귀한 응답을 감점했다. 시험 원장 제5구 이후 6,144건 중 스매시를 받은 761건의 맞스매시는 한 번이었다. 재검산한 예측 평균은 0.0576%, 구종 로그손실은 1.0619였다. 기존 53차원 CQL 5개와 강보정 Bellman을 [원고의 32조건](results/runs/20261225-long-short-policy/conditions.csv)별로 보존된 2만 개 시작점에서 다시 비교했다. M0의 평균 보상은 Bellman 65.62%, CQL 56.93%였고 M3는 66.12%, 57.30%였다. 35구간 격자의 양측 p50에서 M0은 74.88%로, #42의 70구간 결과 75.08%와 0.20%p 차이였다.
+
+장기–단기 주 모형에서는 랠리 누적 비용과 연속 동작 부담을 분리했다. 고정 예산이 사라져 32조건을 반복하지 않는다. [Pugliese 등](https://pubmed.ncbi.nlm.nih.gov/40716493/)의 이동비용, 학습 타구 간격과 [Huang 등 표 1](https://www.jstage.jst.go.jp/article/jpts/31/10/31_jpts-2019-062/_pdf/-char/en#page=4)의 셔틀런 속도·하지 파워를 참고해 기존 J2에 가깝도록 사후 보정했다. [Edel 등](https://pubmed.ncbi.nlm.nih.gov/39395198/)은 배드민턴의 복수 에너지 시스템 기여를 추정했다. 논문들이 순간 용량 102·92.64·59.21 J/kg이나 소진 확률 폭 1을 검증한 것은 아니다. 주 모형을 정하기까지 시험 경기를 반복 사용했다.
+
+학습 62경기에서 같은 입력과 허용 행동으로 CQL, 강보정 CQL, 행동 모방을 5개 시드에서 학습했다. 정책을 고정한 뒤 시험 15경기의 제4구 이후 6,960타에서 자연 종료와 득실을 추정하고 제5구 이후 응답으로 상대 분포를 추정했다. 네 번째 타구의 816개 시작점을 같은 경로 난수로 50회씩 평가했다. 아래 수치는 감점 전 모의 평균 보상이다.
+
+| M0 정책 | 기준 4만 회 | 시험 시작점 | 시험 환경 재추정 | 재추정 환경에서 소진 해제 |
+|---|---:|---:|---:|---:|
+| 장기–단기 Bellman | 81.08% | 80.83% | 79.72% | 53.96% |
+| 무소진에 최적화한 Bellman | 69.82% | 69.65% | 63.66% | 62.75% |
+| 행동 모방 | 53.72% | 54.16% | 55.07% | 52.84% |
+| 강보정 CQL | 50.09% | 50.38% | 48.04% | 46.79% |
+| CQL | 49.61% | 49.70% | 46.36% | 46.18% |
+
+**결과의 한계.** M0의 [실제 기록 조기 종료 확률](results/runs/20261225-long-short-policy/early.csv)은 중앙값 한도 49.26%, 기존 J2 6.24%, 주 모형 6.50%, 무소진 0%였다. M3에 주 모형을 옮기면 모의 보상은 84.71%이고 조기 종료율도 26.58%였다. M0에서도 79.72% 가운데 상대만 소진한 비율이 54.91%p였다. [학습에서 관측한 후보를 우선하면](results/runs/20261225-long-short-policy/checks.csv) 보상은 74.60%로 낮아졌다. [경기별 쌍체 구간](results/runs/20261225-long-short-policy/intervals.csv)은 평가 환경과 정책을 고정했다. 관측되지 않은 전술의 실제 경기 승률이나 생리적 인과효과는 확인할 수 없다.
+
+[환경별 전체 결과](results/runs/20261225-long-short-policy/policies.csv) · [M0 시드별 결과](results/runs/20261225-long-short-policy/M0_scores.csv) · [M3 시드별 결과](results/runs/20261225-long-short-policy/M3_scores.csv) · [한 경기씩 제외한 환경](results/runs/20261225-long-short-policy/crossfit.csv) · [격자 크기 및 해시](results/runs/20261225-long-short-policy/grids.json)
+
+
 ### 시작 상태와 예산
 
 | 비용 회계 | p25 | p50 | p75 | p90 |
