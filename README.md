@@ -61,6 +61,8 @@ GRU는 관측 history에서의 승리확률 기준모형이다. CQL Q는 승률�
 
 [장기–단기 체력 모형과 직전 구종을 반영한 재평가](14_stamina_policy_integration/results/runs/20261225-long-short-policy/report.pdf)에서는 기존 32조건을 다시 계산하고, CQL과 행동 모방을 학습해 시험 15경기로 따로 추정한 환경에서 비교했다. [재현 절차](14_stamina_policy_integration/code/long_short/README.md)
 
+[다음 타구 간격과 단기 소진 판정](14_stamina_policy_integration/results/runs/20261225-interval-short/study.md)에서는 구종과 목표 구획으로 시간 분포를 예측해 M0의 Bellman과 학습 정책을 다시 비교했다. [재현 절차](14_stamina_policy_integration/code/interval/README.md)와 [원고 절별 대조표](14_stamina_policy_integration/results/runs/20261225-interval-short/manuscript.md)를 함께 제공한다.
+
 첫 세 타구의 소모량을 차감한 뒤 네 번째 타구부터 정책을 적용하는 실험은 [14번 보고서](14_stamina_policy_integration/REPORT.md)에 있다. M0_v2와 M3_v2 모두 기본 32조건과 20,000회 시행을 사용했다. 보고서에서 고정 Q 종료확률, 예산 제한, 동결 정책과 재최적화 정책의 차이 및 수치 검증을 확인할 수 있다.
 
 주제 14의 [M0 수신 상황 보정 결과](14_stamina_policy_integration/REPORT.md#m0에서-직전-상대-구종을-반영한-벨만-추천)와 [원자료·재현 안내](14_stamina_policy_integration/INCOMING_M0_REPRODUCTION.md)에서 32조건 모의 랠리와 시험 타구 비교를 확인할 수 있다.
