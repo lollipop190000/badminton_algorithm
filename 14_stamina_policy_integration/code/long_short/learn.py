@@ -62,11 +62,11 @@ def path(d, q, rule):
     return D0, s, fail, survival, reach
 
 
-def prepare(m):
+def prepare(m, path_fn=path):
     d = data(m)
     setup(d)
     q = events(m, "train")
-    x, s, fail, surv, reach = path(d, q, MAIN)
+    x, s, fail, surv, reach = path_fn(d, q, MAIN)
     n = len(q)
     i = np.arange(n)
     a = q.action_index.to_numpy(int)
