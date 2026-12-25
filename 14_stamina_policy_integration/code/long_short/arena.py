@@ -34,9 +34,9 @@ def pooled(h, context, y, width, k, alpha, prior):
     return prior
 
 
-def estimate(f, alpha=20):
+def estimate(f, alpha=20, *, part="test"):
     # Training-format empirical transitions: shot-specific win/loss/continue given three zones.
-    assert set(f.split) == {"test"}
+    assert part in ("test", "validation") and set(f.split) == {part}
     h = f.state_i.to_numpy(int)
     a = f.action_index.to_numpy(int)
     prev = f.prev.to_numpy(int)

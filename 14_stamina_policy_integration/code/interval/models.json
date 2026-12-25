@@ -1,0 +1,112 @@
+{
+  "base": [
+    "base"
+  ],
+  "Gupper": [
+    "arc",
+    0.36,
+    1.6
+  ],
+  "Tstage": [
+    "tired",
+    2.0,
+    1.25,
+    1.05
+  ],
+  "Tpower": [
+    "receive",
+    2.0,
+    1.25,
+    1.07
+  ],
+  "Tdist": [
+    "time",
+    1.0,
+    1.25
+  ],
+  "Tmean": [
+    "mean",
+    1.0,
+    1.25
+  ],
+  "Gattack": [
+    "arc",
+    0.36,
+    1.55
+  ],
+  "Gspan": [
+    "arc",
+    0.3,
+    1.0
+  ],
+  "Trec": [
+    "receive",
+    1.2,
+    1.45,
+    0.98
+  ],
+  "Glift": [
+    "lift",
+    0.75
+  ],
+  "Gboth": [
+    "multi",
+    1.45,
+    1.3,
+    0.0
+  ],
+  "Tlimit": [
+    "receive",
+    3.0,
+    1.22,
+    1.12
+  ],
+  "Gfront": [
+    "front",
+    0.36,
+    1.25
+  ],
+  "Tside": [
+    "route_lat",
+    0.35,
+    0.35,
+    1.05
+  ],
+  "Tside2": [
+    "route_lat",
+    0.4,
+    0.35,
+    1.05
+  ],
+  "Gboth2": [
+    "multi",
+    1.5,
+    1.3,
+    0.0
+  ],
+  "Tmix": [
+    "integrated",
+    1.45,
+    1.3
+  ],
+  "Tpoint": [
+    "integrated_mean",
+    1.45,
+    1.3
+  ],
+  "Tpoint2": [
+    "integrated_mean",
+    1.5,
+    1.3
+  ],
+  "Tmix2": [
+    "integrated",
+    1.5,
+    1.3
+  ],
+  "Tall": [
+    "integrated_all",
+    1.5,
+    1.3
+  ]
+}

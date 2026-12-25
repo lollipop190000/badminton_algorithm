@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "run_id": "20261225-interval-short",
+  "status": "completed",
+  "code_commit": "d13d1fade14b833db07352b607807c6a30e925cc",
+  "command": "python 14_stamina_policy_integration/code/interval/pipeline.py ../interval-replay --all --compare",
+  "execution": "Staged runs. The primary and reference grids were also rebuilt through pipeline.py with a clean cache and matched by SHA256. The separate 5-seed learning and fixed-policy evaluations used the same M0 environment.",
+  "seed": {
+    "training": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "paths": [
+      20292472,
+      20293472
+    ],
+    "offset_step": 819043,
+    "paired_match_bootstrap": 95821,
+    "residual": 90134
+  },
+  "environment": {
+    "python": "3.13.5",
+    "device": "CPU",
+    "requirements": "14_stamina_policy_integration/code/long_short/requirements.txt"
+  },
+  "inputs": [
+    {
+      "path": "01_data_16zone/results/processed/merged_elite_QF_SF_F.csv",
+      "sha256": "abc0129e17a1b8520aec6184b9f499bfed2a1750492f6b5e8ed86251157653e9",
+      "bytes": 30493466
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/costs.npz",
+      "sha256": "22deb9d2c71fecc9ed616dc129f1905ff976200d7692930d4a8c1e6dba414af1",
+      "bytes": 531837
+    },
+    {
+      "path": "03_cql_v2_policy/results/budget_cql/runs/20261104-budget-cql-integrated-M0-codex/support.npz",
+      "sha256": "7a1e683b234340dd02ba08d2a517e98983a63c878c36cbfd535895d7062a18c9",
+      "bytes": 159544
+    },
+    {
+      "path": "05_energy_budget/results/fatigue_terminal/baseline_train.npz",
+      "sha256": "8b276c58f724d8fb189d8116280df65826ab1e68399018ec31b420d7407016db",
+      "bytes": 7667667
+    },
+    {
+      "path": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/coefficients.csv",
+      "sha256": "186c0b31e26a9ca89f62cdb70ad1eab6e0a2db83845fd826cd75e07f9d9e5dd5",
+      "bytes": 2113
+    },
+    {
+      "path": "12_integrated_stamina_refit/results/runs/20261104-integrated-cost-fixed-q-refit/config.json",
+      "sha256": "b12bdbd7100ca054dcbb830a736759ed6377c0799dec9e2b56647592f2bbe588",
+      "bytes": 696
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_events.parquet",
+      "sha256": "b7a56d5fbce10738108e02667daaed7d6270ee1cb694a7663e29cfd0c2847645",
+      "bytes": 11795504
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_opening.parquet",
+      "sha256": "1165bd54a1ad0fbcf979413ee78a4660a4d627a89e8bacf4683f73bf7925b7cf",
+      "bytes": 233104
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261125-opening-cost-ledger-codex/ledger_records.parquet",
+      "sha256": "17c143197f4cc801506ae1d053f3e90cfd16f3b32a40b9b452309f0436f05b52",
+      "bytes": 15425477
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-response-strengths-v1/calibration/high/penalties.npz",
+      "sha256": "22322e72b7451bd9633f006bc9da3985454424115ed6116a4fdc3d803ed5b774",
+      "bytes": 9724
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/config.json",
+      "sha256": "1be2f1bdb9a964d6a75f5be60e5415bf381b7768ce19bebc820a322b48b045c3",
+      "bytes": 1022
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261209-pr41-p50-paired-rallies/M0_v2/grid.json",
+      "sha256": "36d9cf67b72f49097c9af9d5d75a1acb880443691259d61bc34de7980fa19981",
+      "bytes": 2488
+    },
+    {
+      "path": "https://raw.githubusercontent.com/lollipop190000/badminton_algorithm/471de00d9959e5ff691e321ae8378c582a955457/03_cql_v2_policy/results/runs/20261208-two-zone-opponent-response/opponent_response.npz",
+      "sha256": "f7f36cb537d8a7a99e674d917a9ae9d56adf7e84eb8225179992565877973987"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/interval/fps.csv",
+      "sha256": "ec9a54a90b08de3a533290e77abc4660f8f96c405e73e9ae04b3e37c471c7a13",
+      "bytes": 6235
+    }
+  ],
+  "config": {
+    "path": "14_stamina_policy_integration/code/interval/models.json",
+    "sha256": "f5751f373c83c354c3e57d27d9d6f0926d3f0a987cac7552ae4a71a7afc2e3fc",
+    "bytes": 1130
+  },
+  "split": {
+    "matches": [
+      62,
+      14,
+      15
+    ],
+    "rallies": [
+      3392,
+      753,
+      816
+    ],
+    "continuations": [
+      26406,
+      6630,
+      6144
+    ],
+    "policy_training": "train",
+    "evaluation": "test refit, separate validation refit",
+    "post_hoc": true
+  },
+  "metrics": {
+    "primary": "Tmix2",
+    "score": "mean simulated payoff before penalty; win=1, simultaneous stop=0.5",
+    "early": "mean probability of shortening an observed rally from shot four, only continuing strokes",
+    "hc": "conditional stop of B in validation rally ShuttleSet22:21:3:6 shot 8",
+    "sample": "816 starts by 50 draws",
+    "screen": "372 validation evaluations with approximate continuation; 21 full grids including reference",
+    "bootstrap": "10000 paired match resamples, fixed fits"
+  },
+  "limitations": [
+    "Exploratory. Test outcomes were known during tuning.",
+    "A time estimate conditional on return does not reveal the timing of a failed return.",
+    "Multipliers and capacities are assumptions. Only M0 rerun. Many proposed actions have no exact training observation.",
+    "No causal fatigue or actual match win claim."
+  ],
+  "outputs": [
+    {
+      "path": "bootstrap.csv",
+      "sha256": "d1d284c1d2e09cf0ed9bccaa5392ed8d70bf47ef3935c4938b61d208de34aa47",
+      "bytes": 7141
+    },
+    {
+      "path": "by_match.csv",
+      "sha256": "f1a757372c5b5082e3d5b0c638df629defe4df39d12bb8c2750b53b15c6d85cc",
+      "bytes": 19402
+    },
+    {
+      "path": "case_rally.csv",
+      "sha256": "020a8ce914f8ce485c4696e7a39b4a1d5c48bdf5cff5361e7a57e092fe7fa457",
+      "bytes": 2286
+    },
+    {
+      "path": "case_stages.csv",
+      "sha256": "15db903093ea0bf3cdb323a03c4859d0018792a6175d68907766b74f26ed665f",
+      "bytes": 151
+    },
+    {
+      "path": "case_time_mass.csv",
+      "sha256": "d2e345dc8834a566f43ae9e15d9729d37b46c9c53f12f69c5e6856552c68b43b",
+      "bytes": 1382
+    },
+    {
+      "path": "comparison.csv",
+      "sha256": "519617c8b17b989ab8d226a1a5c4e4ae4fd680384ceef37cb5ac60ab4b307c70",
+      "bytes": 8469
+    },
+    {
+      "path": "comparison.parquet",
+      "sha256": "6e79454dc85e6a029696f9dfaec27dfa864ee7e970ada1d21f663bcb38b9eb3f",
+      "bytes": 43642
+    },
+    {
+      "path": "gaps.csv",
+      "sha256": "d397b7fd0558439b2fa9f625c3a3bf719bd16012c06a68323c3b38e3ea02676b",
+      "bytes": 1024
+    },
+    {
+      "path": "grids.csv",
+      "sha256": "2ff4a0237caba38aab8c40bc439fe9151b06147cd814311ecc6bcfc60de0b3ac",
+      "bytes": 2555
+    },
+    {
+      "path": "M0_42_log.csv",
+      "sha256": "1b26a5769f85f86c8cc790468bb1c38bf0f6f3e8b70d491f2047e1d7dc47ff02",
+      "bytes": 1934
+    },
+    {
+      "path": "M0_43_log.csv",
+      "sha256": "6987156fda4d3acbe8a0a1c41561632d73eae06eca1a3bc4f0c9ab3aeb95c817",
+      "bytes": 1944
+    },
+    {
+      "path": "M0_44_log.csv",
+      "sha256": "c25fd158a22bdd945b93e516648625565668b29839b87a3dd216ee97b4ef4629",
+      "bytes": 1961
+    },
+    {
+      "path": "M0_45_log.csv",
+      "sha256": "50a29626676e8c79fd838cf758518d81b95a32a9f507e487e43fb2cf99b28029",
+      "bytes": 1947
+    },
+    {
+      "path": "M0_46_log.csv",
+      "sha256": "2c264afffbc26a56375506c982e4a523ef84325699548fd122cdd81404b89d6e",
+      "bytes": 1945
+    },
+    {
+      "path": "M0_BC_42.pt",
+      "sha256": "f42d7fc83ab740f8f57b4bf859e89a1bfc9e37f90f5c6f73b62f67325a03a77c",
+      "bytes": 168417
+    },
+    {
+      "path": "M0_BC_43.pt",
+      "sha256": "e771faf9c27f487d7fbeeaadeb5b6631b2adb7783693874ae2388899797715de",
+      "bytes": 168417
+    },
+    {
+      "path": "M0_BC_44.pt",
+      "sha256": "e66a69d48e6fce234a72797a97a92aa13246454d084715a040d8a5c2fabe2a2d",
+      "bytes": 168417
+    },
+    {
+      "path": "M0_BC_45.pt",
+      "sha256": "4831f4b401e572703f4bd04459d0882a99167f22a256801534214510a4798d08",
+      "bytes": 168417
+    },
+    {
+      "path": "M0_BC_46.pt",
+      "sha256": "bb7be06641de892e66cd6906b524bf4dd186e48419cd53cf6122499d50056f9f",
+      "bytes": 168417
+    },
+    {
+      "path": "M0_CQL_42.pt",
+      "sha256": "12b8e9f1bc380d837921c28880693f80aa86f2e8cd369f1856d7a8136ce54598",
+      "bytes": 168429
+    },
+    {
+      "path": "M0_CQL_43.pt",
+      "sha256": "7c5df4e408fc74ff988091d9fe918de7b373d23264af526b1c12f7cd19564bf3",
+      "bytes": 168429
+    },
+    {
+      "path": "M0_CQL_44.pt",
+      "sha256": "4fe756d4f6b171b15262ffede1682945c99ac4ad9ecc116ecc9bc640275100ec",
+      "bytes": 168429
+    },
+    {
+      "path": "M0_CQL_45.pt",
+      "sha256": "aa1f6c88e3beaa620755f4f14c45caa1229494bebe883b5b6d3b5ed5fb2e10cd",
+      "bytes": 168429
+    },
+    {
+      "path": "M0_CQL_46.pt",
+      "sha256": "f57aa070231c1b99122567148b39658cda8a58180b1c43051f2f7f2e6ba9e0ea",
+      "bytes": 168429
+    },
+    {
+      "path": "M0_CQL_high_42.pt",
+      "sha256": "1e3e51d555ad327b98e381a15143d9b196ad6fdf2416296c189732857d522ec0",
+      "bytes": 168489
+    },
+    {
+      "path": "M0_CQL_high_43.pt",
+      "sha256": "7922aa908da252c64e3e1bfbd324dde339536143a94e17546d146481fc5fa8cc",
+      "bytes": 168489
+    },
+    {
+      "path": "M0_CQL_high_44.pt",
+      "sha256": "a856e96bcef99e5571462ff4bfb090f3aaac7406a54609aada69e0be412bb488",
+      "bytes": 168489
+    },
+    {
+      "path": "M0_CQL_high_45.pt",
+      "sha256": "641be37390583ec3cdc18516dbf79b78c07c22bce6a15f21e43d10208167df1b",
+      "bytes": 168489
+    },
+    {
+      "path": "M0_CQL_high_46.pt",
+      "sha256": "68364f4adea2ddbbfe1f9850f973e0f90e7983592972c0806d79849509fc0ebf",
+      "bytes": 168489
+    },
+    {
+      "path": "M0_dataset.json",
+      "sha256": "a423b5ac0c5433f4d7b918720b68f8b0456d37acd24cea1039eb6a8b40c51e4f",
+      "bytes": 198
+    },
+    {
+      "path": "main.csv",
+      "sha256": "9e6843a8b8421258d9b013d705b4e7f1866af4bee1887d45c0d44355a4fceced",
+      "bytes": 16936
+    },
+    {
+      "path": "manuscript.md",
+      "sha256": "d890585069c2a0da82d5d65f26e873dd22a2fbd0a1fc8e7b127e5c7fd462068b",
+      "bytes": 7969
+    },
+    {
+      "path": "paired.parquet",
+      "sha256": "218e51835ea46f10486745ce1828d0abdde1e50b5fc5c2b66aac6314055e1e42",
+      "bytes": 235332
+    },
+    {
+      "path": "random_seeds.csv",
+      "sha256": "6492670ca536ce354bd7197d751ba09f7a2c0cd9163dac51864efd0dceda7768",
+      "bytes": 6419
+    },
+    {
+      "path": "real_shots.csv",
+      "sha256": "9655f0e47ad989fe6f509f44908a8be365db18998199a702cbd05670490d178e",
+      "bytes": 25721
+    },
+    {
+      "path": "screening.csv",
+      "sha256": "ff235579419b9afd038706922157e45b1281b7b9a7f742310b8a57a3d6477521",
+      "bytes": 160205
+    },
+    {
+      "path": "sequences.csv",
+      "sha256": "71dab7fedac34608d48741ef8260b2f74d06b6c41ae92dc9f0245536171b0a38",
+      "bytes": 3644
+    },
+    {
+      "path": "sim_shots.csv",
+      "sha256": "ed90c62e6b0098a227ad415e8e345e63bb7d74ac4b350728ca83ac9f6eff5e77",
+      "bytes": 38345
+    },
+    {
+      "path": "study.md",
+      "sha256": "c19b8618b34e8e09ec72c62ed3677382a08c19876371b0e8baf40d379c1104f1",
+      "bytes": 14255
+    },
+    {
+      "path": "time_by_shot.csv",
+      "sha256": "e19c64d92181fc1eb0bc9a2172f4d6a70bf0efda57fe0f6a2a33bff2560843fa",
+      "bytes": 2883
+    },
+    {
+      "path": "time_errors.csv",
+      "sha256": "2aa440aa51bbdc106514e1b6f7cba52defa5166b7eea1e52b8cc8ff29355e722",
+      "bytes": 257
+    }
+  ]
+}
