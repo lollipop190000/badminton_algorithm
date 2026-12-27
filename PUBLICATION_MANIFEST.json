@@ -6828,6 +6828,81 @@
       "sha256": "b2b64ed61d64f2e9669e55fe8a70b1d1d5a33089f098fdd8726cd2ad5d486f09"
     },
     {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/audit_source.py",
+      "bytes": 4659,
+      "sha256": "6ef08dbac189c6460f54d48774d0e1698229257567b984a74a27af5efa10839f"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/checks_ax.py",
+      "bytes": 2572,
+      "sha256": "b757fbe6457cf47eed896cc538caf2e744acaacc3c48b5c48584cc57a5a97198"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/cohort.py",
+      "bytes": 1364,
+      "sha256": "b32b3f10bfea27eec1a6a3e7d74f0444c4f6a5bcfd136ad0e4543a2a4dccc2e9"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/compare.py",
+      "bytes": 3871,
+      "sha256": "6dff068f861fdf168040ed95521b59aa8ff2c0ca0fe73392bb4c062dd8c4efdd"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/counts.npz",
+      "bytes": 18836,
+      "sha256": "4f42eb7b33bca7e2bde594ea17d6a835d97e7234d64d3db1891b7f5bee5db083"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/high43.json",
+      "bytes": 2176,
+      "sha256": "8149661d9d3d876bc773b217f974c0b454a242b65e38ef5098a74b60a63955a2"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/make_figure.py",
+      "bytes": 1902,
+      "sha256": "0651b840743bbfc1f7a9383f7190af7e6a7bac6f831be1994c44c6992f6012de"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/paths_ax.py",
+      "bytes": 4062,
+      "sha256": "a930f2ded595384a2c49b294c88b3b4a2e344376fafd45168613432be34ec89d"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/plot_axelsen_rally_sequences.py",
+      "bytes": 8462,
+      "sha256": "b6e1f1a04c7327486bbc9e5eabb11c379a063ca37fdc616f6f12a282dd3c1327"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/profile_matches.json",
+      "bytes": 421,
+      "sha256": "ddeb8550da77814f52037300470712cc3b47fc6a764096fe306de70b1ccef28a"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/README.md",
+      "bytes": 2890,
+      "sha256": "6a34b0095a877a4a85263736f47f95b0bba6a0753c104a0d6245e2bbc3ccc992"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/replay.py",
+      "bytes": 2178,
+      "sha256": "ca22ad153b97b9794b8796e886b33102ad212cb03919a95d7cb015e141298cdb"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/run_ax.py",
+      "bytes": 3545,
+      "sha256": "65853e13032cbe5c32e8acb1ef12c0422966bf9e416e3c8eb2595251e4367571"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/settings.json",
+      "bytes": 415,
+      "sha256": "c6ead9e142ce4c891e9c3ab200e7a7435c2cc4acb45a016c1d4e228ba30a8fb4"
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/verify.py",
+      "bytes": 3491,
+      "sha256": "5b7397256a368a56830592b8a817dfb12fc42029d0a17d4b84785e33870f5298"
+    },
+    {
       "path": "14_stamina_policy_integration/code/experiments/followup_figures.py",
       "bytes": 4540,
       "sha256": "a4956661127ed31cdffec473c07f79817c50827240169f65c9332e13e9864fbe"
@@ -7524,8 +7599,8 @@
     },
     {
       "path": "14_stamina_policy_integration/REPORT.md",
-      "bytes": 64598,
-      "sha256": "78ee76f5b9fa0123534447e76627efe60ced855dd79b120bb3128d9cd45bef5a"
+      "bytes": 65113,
+      "sha256": "732bb8ee4ff1582aac1e924283fa1b5a1f1c798d5dd45bdfd2478574ecdf3fb1"
     },
     {
       "path": "14_stamina_policy_integration/RESPONSE_PENALTY_METHOD.md",
@@ -16778,6 +16853,56 @@
       "sha256": "f5ea91ced36acdd35ee0587b69a535affe4be5c486020bdd81550a0cf9d8cac3"
     },
     {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/ax.json",
+      "bytes": 7414,
+      "sha256": "991c6266e7c79f8d269c660974d1dcef4679a771ba80169a792d8106f648f1f8"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/checks.json",
+      "bytes": 8891,
+      "sha256": "d11a223d7230d9fee0b53cc01444a2f1012ea739f07c0c06fbf655cb3702954b"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/generic.json",
+      "bytes": 7400,
+      "sha256": "7d6c1ed9deccd9fefbcf9c9b24900520386c0cd520a14382aebd4a94634e7141"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/policy_eval.csv",
+      "bytes": 3057,
+      "sha256": "27066cf9c3db0c246d975f8f5394ccd92f583544df535600be8706b4d9ae8062"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/recommendations.csv",
+      "bytes": 53980,
+      "sha256": "da778f4023d9fd37870442f02c17d3b77789057d7ddf5fbfed1935f339c3d63c"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/REPORT.md",
+      "bytes": 1796,
+      "sha256": "8fc25bdb6004ef01e83eb2165381f766aa595008c98c368aa31714eb64807e2e"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/RUN.json",
+      "bytes": 7395,
+      "sha256": "2a2331bae54f70666d18cfba92f8a02759af185f2a7bd57d240b95d787b7cbc8"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/seen_only.csv",
+      "bytes": 428,
+      "sha256": "364f6a25ecd8fa671561cdfeb8d3b3b9b393df66d87a0120c29bce24c6125971"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/six_paths.pdf",
+      "bytes": 49881,
+      "sha256": "022a0c383ae3a9d9ee8f3452a8893f4c517ccde5693d4b59c11adf7024559a68"
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261226-axelsen-interval/solve.json",
+      "bytes": 168,
+      "sha256": "73bb7ff652c0cb0ca6d9f7f3e0bea450fb29224233be3d22622b3307b635411e"
+    },
+    {
       "path": "14_stamina_policy_integration/results/stroke_fatigue_log_loss.png",
       "bytes": 118406,
       "sha256": "81a741a812b7ea228314cdfe64e333ed2ca37564e4be868a57cccf3d83ff852f"
@@ -17689,8 +17814,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10983,
-      "sha256": "68c118b5c06f970d28f65d896203d007900ae61ce1249ad6481e079b8bfeab16"
+      "bytes": 11346,
+      "sha256": "1944bd3e2c67b847d66164a263ef6307928cbfd78917e025d3185d96b959522f"
     },
     {
       "path": "requirements-ci.txt",
@@ -17728,5 +17853,5 @@
       "sha256": "be22f4a2d21ccff47ef06878ab9fa9ed3c4a129faf83f6a58f6f93f4f7393994"
     }
   ],
-  "uploaded_content_bytes": 2182915439
+  "uploaded_content_bytes": 2183117571
 }

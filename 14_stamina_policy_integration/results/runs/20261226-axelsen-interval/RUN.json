@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "run_id": "20261226-axelsen-interval",
+  "status": "completed",
+  "code_commit": "c815116784dffc51144c4d3bd80127b0bb3d8b1c",
+  "command": "python 14_stamina_policy_integration/code/axelsen_interval/replay.py ../axelsen-replay",
+  "seed": {
+    "bootstrap": 20261226,
+    "learned": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "paired": "shared path seeds"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.4.4",
+    "pandas": "3.0.1",
+    "numba": "0.65.1",
+    "scipy": "1.16.3",
+    "torch": "2.9.1",
+    "pyarrow": "27.0.0"
+  },
+  "inputs": [
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/counts.npz",
+      "sha256": "4f42eb7b33bca7e2bde594ea17d6a835d97e7234d64d3db1891b7f5bee5db083",
+      "bytes": 18836
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/high43.json",
+      "sha256": "8149661d9d3d876bc773b217f974c0b454a242b65e38ef5098a74b60a63955a2",
+      "bytes": 2176
+    },
+    {
+      "path": "14_stamina_policy_integration/code/axelsen_interval/profile_matches.json",
+      "sha256": "ddeb8550da77814f52037300470712cc3b47fc6a764096fe306de70b1ccef28a",
+      "bytes": 421
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_BC_42.pt",
+      "sha256": "f42d7fc83ab740f8f57b4bf859e89a1bfc9e37f90f5c6f73b62f67325a03a77c",
+      "bytes": 168417
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_BC_43.pt",
+      "sha256": "e771faf9c27f487d7fbeeaadeb5b6631b2adb7783693874ae2388899797715de",
+      "bytes": 168417
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_BC_44.pt",
+      "sha256": "e66a69d48e6fce234a72797a97a92aa13246454d084715a040d8a5c2fabe2a2d",
+      "bytes": 168417
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_BC_45.pt",
+      "sha256": "4831f4b401e572703f4bd04459d0882a99167f22a256801534214510a4798d08",
+      "bytes": 168417
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_BC_46.pt",
+      "sha256": "bb7be06641de892e66cd6906b524bf4dd186e48419cd53cf6122499d50056f9f",
+      "bytes": 168417
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_42.pt",
+      "sha256": "12b8e9f1bc380d837921c28880693f80aa86f2e8cd369f1856d7a8136ce54598",
+      "bytes": 168429
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_43.pt",
+      "sha256": "7c5df4e408fc74ff988091d9fe918de7b373d23264af526b1c12f7cd19564bf3",
+      "bytes": 168429
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_44.pt",
+      "sha256": "4fe756d4f6b171b15262ffede1682945c99ac4ad9ecc116ecc9bc640275100ec",
+      "bytes": 168429
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_45.pt",
+      "sha256": "aa1f6c88e3beaa620755f4f14c45caa1229494bebe883b5b6d3b5ed5fb2e10cd",
+      "bytes": 168429
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_46.pt",
+      "sha256": "f57aa070231c1b99122567148b39658cda8a58180b1c43051f2f7f2e6ba9e0ea",
+      "bytes": 168429
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_high_42.pt",
+      "sha256": "1e3e51d555ad327b98e381a15143d9b196ad6fdf2416296c189732857d522ec0",
+      "bytes": 168489
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_high_43.pt",
+      "sha256": "7922aa908da252c64e3e1bfbd324dde339536143a94e17546d146481fc5fa8cc",
+      "bytes": 168489
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_high_44.pt",
+      "sha256": "a856e96bcef99e5571462ff4bfb090f3aaac7406a54609aada69e0be412bb488",
+      "bytes": 168489
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_high_45.pt",
+      "sha256": "641be37390583ec3cdc18516dbf79b78c07c22bce6a15f21e43d10208167df1b",
+      "bytes": 168489
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/M0_CQL_high_46.pt",
+      "sha256": "68364f4adea2ddbbfe1f9850f973e0f90e7983592972c0806d79849509fc0ebf",
+      "bytes": 168489
+    },
+    {
+      "path": "14_stamina_policy_integration/results/runs/20261225-interval-short/RUN.json",
+      "sha256": "7b1cb54c78aa7702cf1af1bc235f1830f33b704e0990c3b4ed53f98ac26ca931",
+      "bytes": 11607
+    }
+  ],
+  "config": {
+    "path": "14_stamina_policy_integration/code/axelsen_interval/settings.json",
+    "sha256": "c6ead9e142ce4c891e9c3ab200e7a7435c2cc4acb45a016c1d4e228ba30a8fb4",
+    "bytes": 415
+  },
+  "split": "62 training, 14 validation and 15 test matches. 20 profile matches and a second fit with 14 disjoint matches.",
+  "metrics": {
+    "starts": 816,
+    "paths": 40800,
+    "changed": 238,
+    "zone_only": 204,
+    "mean": {
+      "Axelsen": 0.8131127450980392,
+      "BC": 0.5211911764705882,
+      "CQL": 0.4412156862745098,
+      "CQL_high": 0.4562941176470588,
+      "General": 0.8094117647058824
+    },
+    "excluded": {
+      "score14": 0.8097058823529412,
+      "generic14": 0.8133333333333334,
+      "change14": 168,
+      "zonly14": 129
+    },
+    "sha256": "0ba23f68014cc04b91338caf9b1473e5ad08f833b5884afeedecd9f280bb5a88"
+  },
+  "outputs": [
+    {
+      "path": "ax.json",
+      "sha256": "991c6266e7c79f8d269c660974d1dcef4679a771ba80169a792d8106f648f1f8",
+      "bytes": 7414
+    },
+    {
+      "path": "checks.json",
+      "sha256": "d11a223d7230d9fee0b53cc01444a2f1012ea739f07c0c06fbf655cb3702954b",
+      "bytes": 8891
+    },
+    {
+      "path": "generic.json",
+      "sha256": "7d6c1ed9deccd9fefbcf9c9b24900520386c0cd520a14382aebd4a94634e7141",
+      "bytes": 7400
+    },
+    {
+      "path": "policy_eval.csv",
+      "sha256": "27066cf9c3db0c246d975f8f5394ccd92f583544df535600be8706b4d9ae8062",
+      "bytes": 3057
+    },
+    {
+      "path": "recommendations.csv",
+      "sha256": "da778f4023d9fd37870442f02c17d3b77789057d7ddf5fbfed1935f339c3d63c",
+      "bytes": 53980
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "8fc25bdb6004ef01e83eb2165381f766aa595008c98c368aa31714eb64807e2e",
+      "bytes": 1796
+    },
+    {
+      "path": "seen_only.csv",
+      "sha256": "364f6a25ecd8fa671561cdfeb8d3b3b9b393df66d87a0120c29bce24c6125971",
+      "bytes": 428
+    },
+    {
+      "path": "six_paths.pdf",
+      "sha256": "022a0c383ae3a9d9ee8f3452a8893f4c517ccde5693d4b59c11adf7024559a68",
+      "bytes": 49881
+    },
+    {
+      "path": "solve.json",
+      "sha256": "73bb7ff652c0cb0ca6d9f7f3e0bea450fb29224233be3d22622b3307b635411e",
+      "bytes": 168
+    }
+  ],
+  "limitations": [
+    "Profile overlap changes the ranking. The estimated outcome represents simulated reward only.",
+    "The 15 test matches informed model development."
+  ],
+  "execution": "CPU replay of both personal grids and paired evaluation using a hash-verified #45 Tmix2 cache. Runtime is machine specific."
+}
