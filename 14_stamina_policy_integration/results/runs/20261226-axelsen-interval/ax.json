@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "history": [
+      10,
+      15,
+      3
+    ],
+    "incoming": "under_clear",
+    "stages": [
+      1,
+      1
+    ],
+    "first": "smash Z7",
+    "action": 102,
+    "prior": "high_clear Z2",
+    "first_support": 6,
+    "arrival5": 0.8134987696445389,
+    "arrival6": 0.7124069826928757,
+    "opponent_stop": 2.330831844296233e-30,
+    "responses": [
+      {
+        "action": 10,
+        "shot": "defensive_shot Z11",
+        "p": 0.1873871967380624,
+        "raw": 0.1895440034047712,
+        "next": "hairpin Z13",
+        "nextaction": 60,
+        "follow_support": 1,
+        "reach6": 0.13349594742343932
+      },
+      {
+        "action": 8,
+        "shot": "defensive_shot Z9",
+        "p": 0.18659750929265126,
+        "raw": 0.18874522677736988,
+        "next": "hairpin Z13",
+        "nextaction": 60,
+        "follow_support": 0,
+        "reach6": 0.13293336857318352
+      },
+      {
+        "action": 9,
+        "shot": "defensive_shot Z10",
+        "p": 0.15316170583865088,
+        "raw": 0.1549245807521333,
+        "next": "hairpin Z9",
+        "nextaction": 56,
+        "follow_support": 0,
+        "reach6": 0.10911346872060707
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "history": [
+      11,
+      13,
+      4
+    ],
+    "incoming": "under_clear",
+    "stages": [
+      1,
+      2
+    ],
+    "first": "drop Z16",
+    "action": 47,
+    "prior": "high_clear Z4",
+    "first_support": 1,
+    "arrival5": 5.512500039142153e-06,
+    "arrival6": 4.327670114243677e-06,
+    "opponent_stop": 0.9999940758680553,
+    "responses": [
+      {
+        "action": 59,
+        "shot": "hairpin Z12",
+        "p": 0.10815931024134183,
+        "raw": 0.09798101800196134,
+        "next": "hairpin Z9",
+        "nextaction": 56,
+        "follow_support": 0,
+        "reach6": 4.68077814508665e-07
+      },
+      {
+        "action": 113,
+        "shot": "under_clear Z2",
+        "p": 0.0943795666168228,
+        "raw": 0.08264437368329955,
+        "next": "drop Z16",
+        "nextaction": 47,
+        "follow_support": 0,
+        "reach6": 4.084436298428942e-07
+      },
+      {
+        "action": 112,
+        "shot": "under_clear Z1",
+        "p": 0.09240126263382735,
+        "raw": 0.07853773260911147,
+        "next": "drop Z13",
+        "nextaction": 44,
+        "follow_support": 0,
+        "reach6": 3.998821828187956e-07
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "history": [
+      11,
+      1,
+      8
+    ],
+    "incoming": "smash",
+    "stages": [
+      0,
+      0
+    ],
+    "first": "defensive_shot Z15",
+    "action": 14,
+    "prior": "defensive_shot Z12",
+    "first_support": 0,
+    "arrival5": 0.9018903884161542,
+    "arrival6": 0.7923897224537563,
+    "opponent_stop": 4.70793444598131e-12,
+    "responses": [
+      {
+        "action": 113,
+        "shot": "under_clear Z2",
+        "p": 0.17640772271423566,
+        "raw": 0.1674460566805134,
+        "next": "drop Z16",
+        "nextaction": 47,
+        "follow_support": 0,
+        "reach6": 0.13978366644023238
+      },
+      {
+        "action": 112,
+        "shot": "under_clear Z1",
+        "p": 0.11622927624527869,
+        "raw": 0.11032472773084845,
+        "next": "drop Z13",
+        "nextaction": 44,
+        "follow_support": 0,
+        "reach6": 0.09209888394499735
+      },
+      {
+        "action": 114,
+        "shot": "under_clear Z3",
+        "p": 0.08893350034920755,
+        "raw": 0.08441560103559297,
+        "next": "drop Z16",
+        "nextaction": 47,
+        "follow_support": 0,
+        "reach6": 0.07046999165854961
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "history": [
+      10,
+      8,
+      5
+    ],
+    "incoming": "drive",
+    "stages": [
+      0,
+      0
+    ],
+    "first": "defensive_shot Z15",
+    "action": 14,
+    "prior": "defensive_shot Z9",
+    "first_support": 2,
+    "arrival5": 0.9084321468083802,
+    "arrival6": 0.796539202067783,
+    "opponent_stop": 1.1872117131551447e-16,
+    "responses": [
+      {
+        "action": 113,
+        "shot": "under_clear Z2",
+        "p": 0.17175479674863256,
+        "raw": 0.16528597892564312,
+        "next": "drop Z16",
+        "nextaction": 47,
+        "follow_support": 0,
+        "reach6": 0.13680942875347002
+      },
+      {
+        "action": 112,
+        "shot": "under_clear Z1",
+        "p": 0.11241421106224814,
+        "raw": 0.10818034355050843,
+        "next": "drop Z16",
+        "nextaction": 47,
+        "follow_support": 0,
+        "reach6": 0.08954232598060247
+      },
+      {
+        "action": 114,
+        "shot": "under_clear Z3",
+        "p": 0.088926868528036,
+        "raw": 0.08557760711326816,
+        "next": "drop Z16",
+        "nextaction": 47,
+        "follow_support": 0,
+        "reach6": 0.07083373689970843
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "history": [
+      11,
+      15,
+      3
+    ],
+    "incoming": "under_clear",
+    "stages": [
+      1,
+      1
+    ],
+    "first": "smash Z7",
+    "action": 102,
+    "prior": "high_clear Z4",
+    "first_support": 0,
+    "arrival5": 0.8069617716311277,
+    "arrival6": 0.706682323720572,
+    "opponent_stop": 7.073329198109184e-30,
+    "responses": [
+      {
+        "action": 10,
+        "shot": "defensive_shot Z11",
+        "p": 0.1873871967380624,
+        "raw": 0.1895440034047712,
+        "next": "hairpin Z13",
+        "nextaction": 60,
+        "follow_support": 1,
+        "reach6": 0.13242321962633793
+      },
+      {
+        "action": 8,
+        "shot": "defensive_shot Z9",
+        "p": 0.18659750929265126,
+        "raw": 0.18874522677736988,
+        "next": "hairpin Z13",
+        "nextaction": 60,
+        "follow_support": 0,
+        "reach6": 0.13186516146740182
+      },
+      {
+        "action": 9,
+        "shot": "defensive_shot Z10",
+        "p": 0.15316170583865088,
+        "raw": 0.1549245807521333,
+        "next": "hairpin Z9",
+        "nextaction": 56,
+        "follow_support": 0,
+        "reach6": 0.10823667018706448
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "history": [
+      11,
+      15,
+      15
+    ],
+    "incoming": "hairpin",
+    "stages": [
+      0,
+      0
+    ],
+    "first": "under_clear Z4",
+    "action": 115,
+    "prior": "under_clear Z4",
+    "first_support": 2,
+    "arrival5": 0.9495040282292803,
+    "arrival6": 0.8629880607760873,
+    "opponent_stop": 6.806716735237727e-08,
+    "responses": [
+      {
+        "action": 43,
+        "shot": "drop Z12",
+        "p": 0.17676282484092323,
+        "raw": 0.17217573160468025,
+        "next": "hairpin Z9",
+        "nextaction": 56,
+        "follow_support": 1,
+        "reach6": 0.15254420742677152
+      },
+      {
+        "action": 100,
+        "shot": "smash Z5",
+        "p": 0.11525692630028694,
+        "raw": 0.12359174887017525,
+        "next": "defensive_shot Z9",
+        "nextaction": 8,
+        "follow_support": 0,
+        "reach6": 0.09946535131889704
+      },
+      {
+        "action": 40,
+        "shot": "drop Z9",
+        "p": 0.10257528506100771,
+        "raw": 0.09991339958405583,
+        "next": "hairpin Z13",
+        "nextaction": 60,
+        "follow_support": 0,
+        "reach6": 0.0885212463383534
+      }
+    ]
+  }
+]
