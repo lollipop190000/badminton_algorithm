@@ -461,3 +461,9 @@ M0와 M3에서 강 보정·직전 상대 구종 반영 벨만을 70×70 해상�
 저장소 루트에서 `python run.py exec -m scripts.plot_paired_policy_outcomes`로 두 파일을 다시 생성할 수 있다.
 
 재실행 시 실제 NPY 바이트의 SHA-256을 `grid.json`과 비교한다. 모델·격자·상대 분포·감점·체크포인트·시작 조건이 일치하는 로그만 다시 사용한다. 입력 기록이 없는 이전 로그는 보존하고 새 `--out`에서 실행한다.
+
+### 악셀센의 리턴에 따른 타구 선택
+
+[14번 실험 코드](code/axelsen_interval/README.md) · [여섯 전개도](results/runs/20261226-axelsen-interval/six_paths.pdf) · [시험 경기 중복과 모의 보상](results/runs/20261226-axelsen-interval/REPORT.md)
+
+816개 시작 상태 중 238개에서 첫 추천이 달라졌고, 그중 204개는 목표 구획만 달라졌다. 악셀센의 응답 추정과 시험 경기에서 겹친 6경기를 빼면 두 전략의 모의 보상 순서가 바뀌었다.
